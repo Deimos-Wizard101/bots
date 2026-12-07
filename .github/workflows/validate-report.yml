@@ -1,0 +1,77 @@
+name: Report bot validation
+
+# Second half of the bot submission gate. "Validate bots" runs on the PR with a
+# read-only token and leaves its verdict in an artifact; this workflow reads
+# that verdict and, for a failing submission, comments on the PR and closes it.
+#
+# `workflow_run` is what makes that split work: it runs in the context of the
+# default branch with a write token, no matter whether the PR came from a fork,
+# and it never checks out the PR. Note it only triggers once this file is on the
+# default branch.
+#
+# SECURITY: everything in the artifact was produced by a job that handled
+# untrusted PR files, so treat it as untrusted input -- the PR number and
+# outcome are filtered to a fixed charset, and the validator output only ever
+# reaches a file that becomes a fenced comment block. Never interpolate
+# artifact content into a shell command.
+on:
+  workflow_run:
+    workflows: ["Validate bots"]
+    types: [completed]
+
+permissions:
+  actions: read
+  pull-requests: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      # Absent when the PR added no bot files, which is not a failure.
+      - name: Download the verdict
+        id: verdict
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: bot-validation
+          path: verdict
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - name: Reject and close PR on invalid submission
+        if: steps.verdict.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          pr="$(tr -cd '0-9' < verdict/pr-number)"
+          outcome="$(tr -cd 'a-z' < verdict/outcome)"
+          if [ -z "$pr" ]; then
+            echo "No PR number in the verdict artifact."
+            exit 1
+          fi
+          if [ "$outcome" != "failure" ]; then
+            echo "PR #$pr validated clean; nothing to report."
+            exit 0
+          fi
+          {
+            echo "## ❌ Bot submission rejected"
+            echo
+            echo "This PR adds one or more bots that are missing some required"
+            echo "info, so it was closed automatically."
+            echo
+            echo "The easiest way to submit a bot is the **Publish Bot** button in"
+            echo "Deimos. It fills in everything for you and opens the PR correctly,"
+            echo "so you don't have to edit any files by hand. Use it and you should"
+            echo "be good to go."
+            echo
+            echo "<details><summary>Details</summary>"
+            echo
+            echo '```'
+            cat verdict/validate.out
+            echo '```'
+            echo
+            echo "</details>"
+          } > comment.md
+          gh pr comment "$pr" --body-file comment.md
+          gh pr close "$pr"
