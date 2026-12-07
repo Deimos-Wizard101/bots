@@ -1,0 +1,17 @@
+{
+  "zone": "Ahmarra/AH_Z10_DarkWaterTrench",
+  "world": "Ahmarra",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Skall of Judgement - Solo - CM",
+      "zone": "Ahmarra/AH_Z10_DarkWaterTrench",
+      "world": "Ahmarra",
+      "author": "mugshot",
+      "format": "expertmode",
+      "clients": "==1",
+      "description": "Solo tribunal farm, preferable to use a tanky setup with oni's shadow trained",
+      "path": "bots/Ahmarra/AH_Z10_DarkWaterTrench/Skall_of_Judgement-Solo-CM.txt"
+    }
+  ]
+}
