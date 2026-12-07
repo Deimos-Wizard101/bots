@@ -13,6 +13,10 @@ validated against. Both are reconciled against KingsIsle's patch file list every
 whenever a game revision adds zones. `zones.config.json` decides which `Data/GameData` wads count as zones, so a
 newly released world has to be listed there before its zones are picked up.
 
+`Housing` is a reserved umbrella meaning *any house*, which is what a gauntlet farmer wants: gauntlet sigils
+can be placed in any house, and houses are spread across both `Housing/...` and 400-odd `Housing_<House>`
+worlds, so no ordinary ancestor covers them.
+
 Classic mode re-skins zones that already exist, so it has no folders of its own: a bot for
 `ClassicMode-WC_Hub` belongs in `WizardCity/WC_Hub`. Players in both modes share the room and can see
 each other.
