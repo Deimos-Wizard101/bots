@@ -1,8 +1,28 @@
 {
   "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
   "world": "Mirage",
-  "count": 1,
+  "count": 3,
   "bots": [
+    {
+      "name": "Epic Opal Farm",
+      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
+      "world": "Mirage",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.",
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (2).txt"
+    },
+    {
+      "name": "Epic Opal Farm",
+      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
+      "world": "Mirage",
+      "author": "Discord: manny",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.",
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (3).txt"
+    },
     {
       "name": "Epic Opal Farm",
       "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",

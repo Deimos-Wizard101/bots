@@ -1,0 +1,44 @@
+###deimos_expertmode
+# @name: Epic Opal Farm
+# @zone: Mirage/Interiors/MR_Z04_BaronsAudienceChamber
+# @author: Discord: manny
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.
+
+block Delay {
+    sleep 2
+}
+
+# Sigil
+until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    tp XYZ(2000.0, -2500.0, 2.524)
+    call Delay
+    minustp XYZ(0, 0, 1000.0)
+    call Delay
+}
+
+# Interaction & Loading
+while windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sendkey X, 0.1
+}
+waitforzonechange completion
+call Delay
+
+# Fight
+tp XYZ(0, -2500.0, 2.524)
+waitforcombat completion
+
+# Health & Mana
+times 2 {
+    entitytp Health
+    sleep 1
+    entitytp Mana
+    sleep 1
+}
+call Delay
+
+# Exit
+tp XYZ(0, 450.0, 2.524)
+waitforzonechange completion
+call Delay

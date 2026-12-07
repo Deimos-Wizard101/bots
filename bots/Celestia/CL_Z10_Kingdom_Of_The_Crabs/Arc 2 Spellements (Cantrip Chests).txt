@@ -1,0 +1,35 @@
+# @name: Arc 2 Spellements (Cantrip Chests)
+# @zone: Celestia/CL_Z10_Kingdom_Of_The_Crabs
+# @author: Discord: Emily
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in filename.
+
+p1 tp XYZ(-11052.0, -1732.0, -1184.578369140625)
+sleep 1
+
+p1 tp XYZ(-8612.0, 720.0, -1153.820556640625)
+
+sleep 1 
+
+p1 tp XYZ(-16588.0, 5172.0, -921.9133911132812)
+
+sleep 1
+
+p1 tp XYZ(-11800.0, 5640.0, -731.5015869140625)
+
+sleep 1
+
+p1 tp  XYZ(-11932.0, 14512.0, -288.0)
+
+sleep 1
+
+p1 tp  XYZ(-15352.4765625, 12904.060546875, -289.3419189453125)
+
+sleep 1
+
+p1 tp XYZ(-10341.6787109375, 28017.681640625, -93.41400146484375)
+
+sleep 1
+
+p1 tp XYZ(-6204.70068359375, 31728.607421875, -93.41400146484375)

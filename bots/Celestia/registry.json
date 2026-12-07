@@ -1,7 +1,7 @@
 {
   "zone": "Celestia",
   "world": "Celestia",
-  "count": 33,
+  "count": 34,
   "bots": [
     {
       "name": "(EXPERT MODE) Big Salgio [ Rank 7 Spellements ] [2 wizards]",
@@ -12,6 +12,16 @@
       "clients": "<= 2",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 3 zones, all in Celestia.",
       "path": "bots/Celestia/(EXPERT MODE) Big Salgio [ Rank 7 Spellements ] [2 wizards].txt"
+    },
+    {
+      "name": "Achaelos Badge Farm",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Celestia' in filename (display name was ambiguous).",
+      "path": "bots/Celestia/Achaelos Badge Farm.txt"
     },
     {
       "name": "Celestia Cantrip Chest Farm",
@@ -114,16 +124,6 @@
       "path": "bots/Celestia/Celestian Sanctorium (Final Dungeon of Celestia).txt"
     },
     {
-      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
-      "path": "bots/Celestia/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus).txt"
-    },
-    {
       "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
       "zone": "Celestia",
       "world": "Celestia",
@@ -152,6 +152,16 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Celestia' in post body (display name was ambiguous).",
       "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer.txt"
+    },
+    {
+      "name": "Queen Calpyso Badge Farm",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Celestia' in filename (display name was ambiguous).",
+      "path": "bots/Celestia/Queen Calpyso Badge Farm.txt"
     },
     {
       "name": "Queen Calypso",

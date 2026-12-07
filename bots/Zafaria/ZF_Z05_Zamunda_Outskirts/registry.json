@@ -1,8 +1,18 @@
 {
   "zone": "Zafaria/ZF_Z05_Zamunda_Outskirts",
   "world": "Zafaria",
-  "count": 1,
+  "count": 2,
   "bots": [
+    {
+      "name": "Zafaria Cantrip Chests",
+      "zone": "Zafaria/ZF_Z05_Zamunda_Outskirts",
+      "world": "Zafaria",
+      "author": "Discord: 🪇🪇🪇",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.",
+      "path": "bots/Zafaria/ZF_Z05_Zamunda_Outskirts/Zafaria Cantrip Chests (2).txt"
+    },
     {
       "name": "Zafaria Cantrip Chests",
       "zone": "Zafaria/ZF_Z05_Zamunda_Outskirts",

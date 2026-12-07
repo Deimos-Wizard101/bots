@@ -3,12 +3,8 @@
 # @author: Discord: hail{legend}
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'the necropolis' in post body.
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.
 
-# Start bot in The Necropolis
-Sleep 1.1
-p1 tp XYZ(XYZ(-7557.33935546875, 10153.6865234375, 200.040283203125)
-Sleep 1.1
 p1 sendkey X, 0.1
 p1 waitforzonechange completion
 p1 tp XYZ(208.05117797851562, -5206.1640625, -2.25274658203125)
@@ -104,14 +100,5 @@ p1 sendkey X, 0.1
 p1 tp XYZ(-3236.909423828125, -2011.4803466796875, 30.00360107421875)
 p1 sendkey D, 3
 p1 sendkey X, 0.1
-Sleep 1.1
-mass sendkey ESC, .01
-Sleep 1.2
-mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
-sleep 1.2
-mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
-sleep 1.2
-mass sendkey ENTER, 0.1
-mass waitforpath ['WorldView', 'mainWindow']
-sleep 1.2
-mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 2
+p1 relog

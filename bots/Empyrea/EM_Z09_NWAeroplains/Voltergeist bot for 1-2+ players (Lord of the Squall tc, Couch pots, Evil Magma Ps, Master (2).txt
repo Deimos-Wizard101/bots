@@ -1,0 +1,34 @@
+# @name: Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)
+# @zone: Empyrea/EM_Z09_NWAeroplains
+# @author: Discord: Pluto
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.
+
+mass waitforfree 
+mass buypotions ifneeded
+mass usepotion 40 20
+
+mass tp XYZ(6283.52001953125, -13821.603515625, -932.3197021484375)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+mass sendkey ESC, 0.1
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 4
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 3
+

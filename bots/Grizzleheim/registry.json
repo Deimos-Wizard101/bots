@@ -34,6 +34,16 @@
       "path": "bots/Grizzleheim/(EXPERTMODE)Troubled Warrior Couch Potato Farm.txt"
     },
     {
+      "name": "Asrik widebelt (optimized mass gold farming)",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: jack",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Grizzleheim' in filename.",
+      "path": "bots/Grizzleheim/Asrik widebelt (optimized mass gold farming).txt"
+    },
+    {
       "name": "Grizzleheim Zeke Bot",
       "zone": "Grizzleheim",
       "world": "Grizzleheim",
@@ -52,16 +62,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
       "path": "bots/Grizzleheim/Grizzleheim Zeke Bot.txt"
-    },
-    {
-      "name": "halfang bot",
-      "zone": "Grizzleheim",
-      "world": "Grizzleheim",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Grizzleheim' in post body.",
-      "path": "bots/Grizzleheim/halfang bot.txt"
     },
     {
       "name": "Halfang Bot (example)",

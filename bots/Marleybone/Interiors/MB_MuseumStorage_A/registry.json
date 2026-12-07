@@ -1,0 +1,17 @@
+{
+  "zone": "Marleybone/Interiors/MB_MuseumStorage_A",
+  "world": "Marleybone",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Sandstonesunstonefrozen flower farmer",
+      "zone": "Marleybone/Interiors/MB_MuseumStorage_A",
+      "world": "Marleybone",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'marleybone' in filename.",
+      "path": "bots/Marleybone/Interiors/MB_MuseumStorage_A/Sandstonesunstonefrozen flower farmer.txt"
+    }
+  ]
+}

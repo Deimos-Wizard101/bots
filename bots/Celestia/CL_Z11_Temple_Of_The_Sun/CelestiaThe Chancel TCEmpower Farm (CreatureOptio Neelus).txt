@@ -3,13 +3,15 @@
 # @author: Discord: V
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.
 
-mass tp XYZ(831.572021484375, 11180.23046875, -899.699951171875)
+mass tp XYZ(378.2779846191406, 10860.7802734375, -899.699951171875)
+mass walkto XYZ(831.572021484375, 11180.23046875, -899.699951171875)
+
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
 mass sendkey X, 0.1
 
-mass waitforzonechange to Celestia/CL_Z11_Temple_Of_The_Sun
+mass waitforzonechange 
 
 mass tp XYZ(-3835.568603515625, 17908.228515625, -1994.5679931640625)
 sleep 1
@@ -23,9 +25,10 @@ mass tp closestmob
 mass waitforcombat completion
 sleep 1.5
 
-mass tp XYZ(1.1651747226715088, -9015.6171875, 795.8013916015625)
+mass tp XYZ(7.986966609954834, -8396.4580078125, 795.8013916015625)
+mass walkto XYZ(1.1651747226715088, -9015.6171875, 795.8013916015625)
 
 mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
-mass sendkey ENTER, 0.1
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
 
-mass waitforzonechange from Celestia/CL_Z11_Temple_Of_The_Sun
+mass waitforzonechange

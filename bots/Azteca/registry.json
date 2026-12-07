@@ -1,7 +1,7 @@
 {
   "zone": "Azteca",
   "world": "Azteca",
-  "count": 16,
+  "count": 17,
   "bots": [
     {
       "name": "(EXPERTMODE) Axantho Crab LVL95+ Jewel Farming Bot",
@@ -62,6 +62,16 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
       "path": "bots/Azteca/Bone Dragon Azteca (SOLO).txt"
+    },
+    {
+      "name": "Potent TrapSharpen Blade TC Farming Bot",
+      "zone": "Azteca",
+      "world": "Azteca",
+      "author": "Discord: Pěrçy",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Azteca' in filename.",
+      "path": "bots/Azteca/Potent TrapSharpen Blade TC Farming Bot.txt"
     },
     {
       "name": "Shatter TC Farming for Azteca Raid",

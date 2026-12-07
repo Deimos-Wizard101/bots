@@ -1,28 +1,8 @@
 {
   "zone": "General",
   "world": "General",
-  "count": 116,
+  "count": 98,
   "bots": [
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "<= 2",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/1-25 Power Leveling Bot (WIP) (2).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "<= 2",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/1-25 Power Leveling Bot (WIP).txt"
-    },
     {
       "name": "4 player jade oni respawn",
       "zone": "General",
@@ -102,46 +82,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
       "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (2).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (3).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (4).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (5).txt"
     },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -264,16 +204,6 @@
       "path": "bots/General/Crash The Bandit Coot teamup Bot.txt"
     },
     {
-      "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: The Mystic",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Do-Daga Feb 2025 EXPERTMODE - 1P.txt"
-    },
-    {
       "name": "Do-Daga spellements farm(1-5) elemental",
       "zone": "General",
       "world": "General",
@@ -352,26 +282,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
       "path": "bots/General/Elemental Spellement Farm (Boris Blackrock).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: manny",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Epic Opal Farm (2).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: manny",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Epic Opal Farm.txt"
     },
     {
       "name": "EXPERTMODE universal sigil farmer",
@@ -454,16 +364,6 @@
       "path": "bots/General/Forbidden Library Gauntlet FINAL BOSS ONLY.txt"
     },
     {
-      "name": "Gladiator Dimachaerus 1-4 Wizards",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Gladiator Dimachaerus 1-4 Wizards.txt"
-    },
-    {
       "name": "Grizz + Wintertusk Zeke Bot",
       "zone": "General",
       "world": "General",
@@ -542,36 +442,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
       "path": "bots/General/Jade Oni Scaled Simplifed.txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/labyrinth reagents bot (2).txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/labyrinth reagents bot (3).txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/labyrinth reagents bot.txt"
     },
     {
       "name": "Loch and Key wand Bot",
@@ -834,16 +704,6 @@
       "path": "bots/General/Pet Training.txt"
     },
     {
-      "name": "pierce jewel farmer (the real one)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/pierce jewel farmer (the real one).txt"
-    },
-    {
       "name": "Player Detection + pseudo random realm hop",
       "zone": "General",
       "world": "General",
@@ -872,16 +732,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
       "path": "bots/General/Portal of Peril (Perilous Cup).txt"
-    },
-    {
-      "name": "Potent TrapSharpen Blade TC Farming Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Pěrçy",
-      "format": "bot",
-      "clients": "<= 2",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Potent TrapSharpen Blade TC Farming Bot.txt"
     },
     {
       "name": "Rabbit hole",
@@ -1064,16 +914,6 @@
       "path": "bots/General/uwe bot.txt"
     },
     {
-      "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Pluto",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Master.txt"
-    },
-    {
       "name": "Wandering Mob Farmer",
       "zone": "General",
       "world": "General",
@@ -1132,26 +972,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
       "path": "bots/General/Working 71124 Flying Squid Ink Farm.txt"
-    },
-    {
-      "name": "Youkai Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Wade",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Youkai Bot (2).txt"
-    },
-    {
-      "name": "Youkai Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Wade",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.",
-      "path": "bots/General/Youkai Bot.txt"
     },
     {
       "name": "Zarathax bot and playstyle for Void raid keys",

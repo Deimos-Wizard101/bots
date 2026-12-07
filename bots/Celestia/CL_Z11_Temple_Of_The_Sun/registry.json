@@ -1,7 +1,7 @@
 {
   "zone": "Celestia/CL_Z11_Temple_Of_The_Sun",
   "world": "Celestia",
-  "count": 2,
+  "count": 3,
   "bots": [
     {
       "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
@@ -21,6 +21,16 @@
       "format": "bot",
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Celestia/CL_Z11_Temple_Of_The_Sun/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus) (3).txt"
+    },
+    {
+      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
+      "zone": "Celestia/CL_Z11_Temple_Of_The_Sun",
+      "world": "Celestia",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.",
       "path": "bots/Celestia/CL_Z11_Temple_Of_The_Sun/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus).txt"
     }
   ]

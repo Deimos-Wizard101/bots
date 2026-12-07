@@ -1,8 +1,18 @@
 {
   "zone": "Empyrea/EM_Z09_NWAeroplains",
   "world": "Empyrea",
-  "count": 2,
+  "count": 4,
   "bots": [
+    {
+      "name": "Storage-Based Gold Farming Bot",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: LaffyxTaffy13",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'troll den' in filename.",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Storage-Based Gold Farming Bot.txt"
+    },
     {
       "name": "Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets)",
       "zone": "Empyrea/EM_Z09_NWAeroplains",
@@ -12,6 +22,16 @@
       "clients": "<= 2",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
       "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets).txt"
+    },
+    {
+      "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: Pluto",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Master (2).txt"
     },
     {
       "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",

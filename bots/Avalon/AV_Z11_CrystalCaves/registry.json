@@ -1,8 +1,18 @@
 {
   "zone": "Avalon/AV_Z11_CrystalCaves",
   "world": "Avalon",
-  "count": 1,
+  "count": 2,
   "bots": [
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crystal caves' in filename.",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Arc 2 Spellements (Cantrip Chests).txt"
+    },
     {
       "name": "GUILD MUSEUM CRYSTAL CAVES",
       "zone": "Avalon/AV_Z11_CrystalCaves",

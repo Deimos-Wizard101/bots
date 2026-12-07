@@ -12,21 +12,20 @@ mass sendkey X, 0.1
 mass waitforzonechange to Celestia/CL_Z11_Temple_Of_The_Sun
 
 mass tp XYZ(-3835.568603515625, 17908.228515625, -1994.5679931640625)
-sleep 0.5
+sleep 1
 
-mass entitytp CL-SharkWarrior-Tiger-Boss-R10-2
+mass tp closestmob
 sleep 0.3
-mass entitytp CL-SharkWarrior-Tiger-Boss-R10-2
+mass tp closestmob
 sleep 0.3
-mass entitytp CL-SharkWarrior-Tiger-Boss-R10-2
+mass tp closestmob
 
 mass waitforcombat completion
-sleep 1
+sleep 1.5
 
 mass tp XYZ(1.1651747226715088, -9015.6171875, 795.8013916015625)
 
 mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
-sleep 0.5
 mass sendkey ENTER, 0.1
 
 mass waitforzonechange from Celestia/CL_Z11_Temple_Of_The_Sun

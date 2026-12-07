@@ -1,13 +1,7340 @@
-###deimos_expertmode
 # @name: Agave Nectar Aethyr Ore Comet Tail Reagent Farming
 # @zone: Empyrea/EM_Z07_NimbusCitadel
 # @author: Discord: Monkeyman18
-# @format: expertmode
+# @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'nimbus citadel' in start text.
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.
 
-#Start in Nimbus Citadel on a dead server
-p1 entitytp AetherOre
-sleep 0.5
-p1 sendkey X, 0.5
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Blossom Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
 sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+# Click Blossom Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Centaur Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+# Click Centaur Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Diego Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Diego Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Drake Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Drake Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Dryad Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Dryad Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Dworgyn Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Dworgyn Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Falmea Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Falmea Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Ghoul Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Ghoul Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Greyrose Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Greyrose Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Helephant Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Helephant Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Humongofrog Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Humongofrog Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Imp Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Imp Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Ivan Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Ivan Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Kelvin Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Kelvin Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Kraken Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Kraken Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Leprechaun Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Leprechaun Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Lincoln Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Lincoln Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Orthrus Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Orthrus Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Pheonix Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Pheonix Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Pixie Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Pixie Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Satyr Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Satyr Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Scarecrow Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Scarecrow Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Seraph Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Seraph Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Stormzilla Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Stormzilla Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Sunbird Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Sunbird Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Torrence Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Torrence Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Troll Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Troll Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Unicorn Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Unicorn Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Vampire Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Vampire Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Wraith Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Wraith Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Wu Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 1
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+# Click Wu Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(7869, -3447, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-565, 2833, -234)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-3092, 347, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-8489, -5674, -32)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(-9544, -8711, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Bernie Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep .5
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep .5
+
+# Click Bernie Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep .5
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+sleep 8

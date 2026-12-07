@@ -1,7 +1,7 @@
 {
   "zone": "Krokotopia",
   "world": "Krokotopia",
-  "count": 37,
+  "count": 36,
   "bots": [
     {
       "name": "Full Auto Krokotopia Beetle Collector",
@@ -32,16 +32,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
       "path": "bots/Krokotopia/Krokotopia Zeke Bot.txt"
-    },
-    {
-      "name": "Taking Tree Bot (any amount of players possible)",
-      "zone": "Krokotopia",
-      "world": "Krokotopia",
-      "author": "Discord: Medjuda",
-      "format": "expertmode",
-      "clients": "<= 4",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Krokotopia.",
-      "path": "bots/Krokotopia/Taking Tree Bot (any amount of players possible).txt"
     },
     {
       "name": "1-25 Power Leveling Bot (WIP)",

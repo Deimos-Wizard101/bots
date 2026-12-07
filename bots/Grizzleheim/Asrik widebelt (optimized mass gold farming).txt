@@ -1,0 +1,23 @@
+# @name: Asrik widebelt (optimized mass gold farming)
+# @zone: Grizzleheim
+# @author: Discord: jack
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Grizzleheim' in filename.
+
+# Start at asrik cave.
+# Combat on, dialogue on
+# Pack only enchants and aoes.
+# This is for farming gold as quick as possible.
+
+mass sendkey X, 0.1
+mass waitforzonechange completion
+p2 tp XYZ(-130.4960174560547, -107.74256896972656, 229.19195556640625)
+except p2 tp p2
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-334.45428466796875, -1679.6776123046875, 1.942352294921875)
+mass waitforzonechange completion
+mass tp XYZ(-4531.19189453125, -13817.8046875, -348.5143127441406)
+
+mass usepotion 25, 15

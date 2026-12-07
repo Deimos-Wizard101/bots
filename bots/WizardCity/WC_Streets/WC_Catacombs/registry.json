@@ -1,8 +1,18 @@
 {
   "zone": "WizardCity/WC_Streets/WC_Catacombs",
   "world": "WizardCity",
-  "count": 1,
+  "count": 2,
   "bots": [
+    {
+      "name": "Whispering Spelucher",
+      "zone": "WizardCity/WC_Streets/WC_Catacombs",
+      "world": "WizardCity",
+      "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.",
+      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher (2).txt"
+    },
     {
       "name": "Whispering Spelucher",
       "zone": "WizardCity/WC_Streets/WC_Catacombs",

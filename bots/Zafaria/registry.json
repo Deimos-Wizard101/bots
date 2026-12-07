@@ -84,14 +84,14 @@
       "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     },
     {
-      "name": "Zafaria Cantrip Chests",
+      "name": "Iklaw Warrior Bot",
       "zone": "Zafaria",
       "world": "Zafaria",
-      "author": "Discord: 🪇🪇🪇",
-      "format": "expertmode",
+      "author": "Discord: S〽ojo",
+      "format": "bot",
       "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
-      "path": "bots/Zafaria/Zafaria Cantrip Chests.txt"
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Zafaria' in filename.",
+      "path": "bots/Zafaria/Iklaw Warrior Bot.txt"
     },
     {
       "name": "Zafaria Zeke Bot",

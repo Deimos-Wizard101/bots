@@ -1,7 +1,7 @@
 {
   "zone": "Empyrea",
   "world": "Empyrea",
-  "count": 21,
+  "count": 17,
   "bots": [
     {
       "name": "(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys]",
@@ -32,36 +32,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in start text.",
       "path": "bots/Empyrea/Aethyr Ore POST-UPDATE bot.txt"
-    },
-    {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
-      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (2).txt"
-    },
-    {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
-      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (3).txt"
-    },
-    {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
-      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming.txt"
     },
     {
       "name": "All School Rank 10-11, Arc 3 Shads & King Art Spellements (Arachna Magna Magus)",
@@ -152,16 +122,6 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
       "path": "bots/Empyrea/Paradox deck skip.txt"
-    },
-    {
-      "name": "Storage-Based Gold Farming Bot",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: LaffyxTaffy13",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in post body.",
-      "path": "bots/Empyrea/Storage-Based Gold Farming Bot.txt"
     },
     {
       "name": "spider monkey farmer that manages ur inventory. keeps couch potatoes and good jewels",

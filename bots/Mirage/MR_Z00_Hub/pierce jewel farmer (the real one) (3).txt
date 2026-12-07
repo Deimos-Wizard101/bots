@@ -1,0 +1,818 @@
+###deimos_expertmode
+# @name: pierce jewel farmer (the real one)
+# @zone: Mirage/MR_Z00_Hub
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: sibling file in the same thread resolved to this.
+
+# Start in Thieves' Den in Mirage (Caravan -> Caterwaul Canyons -> Thieves' Den)
+# Unequip ALL Houses
+
+block jewelwork {
+
+    block p1_jewelwork {
+        block p1_openjewelbag {
+            until p1 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+                p1 sendkey Y, 0.1
+                sleep 0.25
+            }
+        }
+    
+        call p1_openjewelbag
+    
+        if not p1 windowtext ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace'] contains "100/100" {
+            p1 sendkey Y, 0.1
+            return
+        }
+   
+        block p1_quicksellsetup {
+            if p1 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'AllAction'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+                sleep 0.5
+            }
+        }
+
+        call p1_quicksellsetup
+
+        block p1_jewelcheck {
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8']
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] contains "piercing" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9']
+                }
+            }
+        }
+    
+        block p1_quicksellfinish {
+            if p1 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+                return
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                sleep 0.5
+            }
+
+            times 5 {
+                if p1 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                    break
+                } else {
+                    sleep 1
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+            }
+        }
+
+        block p1_jewelcheckloop {
+            loop {
+                call p1_jewelcheck
+
+                if p1 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll'] {
+                    break
+                } else {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll']
+                }
+            }
+
+            call p1_quicksellfinish
+        }
+
+        call p1_jewelcheckloop
+    }
+
+    block p2_jewelwork {
+        block p2_openjewelbag {
+            until p2 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+                p2 sendkey Y, 0.1
+                sleep 0.25
+            }
+        }
+
+        call p2_openjewelbag 
+        
+        if not p2 windowtext ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace'] contains "100/100" {
+            p2 sendkey Y, 0.1
+            return
+        }
+
+        block p2_quicksellsetup {
+            if p2 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+                p2 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+                sleep 0.5
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+                p2 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+                sleep 0.5
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+                p2 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+                sleep 0.5
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel'] {
+                p2 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+                sleep 0.5
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'AllAction'] {
+                p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+                sleep 0.5
+            }
+        }
+
+        call p2_quicksellsetup
+
+        block p2_jewelcheck {
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8']
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] {
+                if p2 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] contains "piercing" {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9']
+                }
+            }
+        }
+
+        block p2_quicksellfinish {
+            if p2 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+                return
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+                sleep 0.5
+            }
+
+            if p2 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton'] {
+                p2 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+                sleep 0.5
+            }
+
+            if p2 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                p2 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                sleep 0.5
+            }
+
+            times 5 {
+                if p2 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                    break
+                } else {
+                    sleep 1
+                }
+            }
+
+            if p2 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                p2 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+            }
+        }
+
+        block p2_jewelcheckloop {
+            loop {
+                call p2_jewelcheck
+
+                if p2 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll'] {
+                    break
+                } else {
+                    p2 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll']
+                }
+            }
+            call p2_quicksellfinish
+        }
+
+        call p2_jewelcheckloop
+    }
+
+    block p3_jewelwork {
+        block p3_openjewelbag {
+            until p3 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+                p3 sendkey Y, 0.1
+                sleep 0.25
+            }
+        }
+
+        call p3_openjewelbag
+        
+        if not p3 windowtext ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace'] contains "100/100" {
+            p3 sendkey Y, 0.1
+            return
+        }
+
+        block p3_quicksellsetup {
+            if p3 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+                p3 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+                sleep 0.5
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+                p3 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+                sleep 0.5
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+                p3 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+                sleep 0.5
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel'] {
+                p3 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+                sleep 0.5
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'AllAction'] {
+                p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+                sleep 0.5
+            }
+        }
+
+        call p3_quicksellsetup
+        
+        block p3_jewelcheck {
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8']
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] {
+                if p3 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] contains "piercing" {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9']
+                }
+            }
+        }
+
+        block p3_quicksellfinish {
+            if p3 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+                return
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+                sleep 0.5
+            }
+
+            if p3 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton'] {
+                p3 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+                sleep 0.5
+            }
+
+            if p3 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                p3 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                sleep 0.5
+            }
+
+            times 5 {
+                if p3 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                    break
+                } else {
+                    sleep 1
+                }
+            }
+
+            if p3 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                p3 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+            }
+        }
+
+        block p3_jewelcheckloop {
+            loop {
+                call p3_jewelcheck
+
+                if p3 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll'] {
+                    break
+                } else {
+                    p3 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll']
+                }
+            }
+
+            call p3_quicksellfinish
+        }
+
+        call p3_jewelcheckloop
+    }
+
+    block p4_jewelwork {
+        block p4_openjewelbag {
+            until p4 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+                p4 sendkey Y, 0.1
+                sleep 0.25
+            }
+        }
+
+        call p4_openjewelbag
+
+        if not p4 windowtext ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace'] contains "100/100" {
+            p4 sendkey Y, 0.1
+            return
+        }
+
+        block p4_quicksellsetup {
+            if p4 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+                p4 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+                sleep 0.5
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+                p4 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+                sleep 0.5
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+                p4 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+                sleep 0.5
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel'] {
+                p4 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+                sleep 0.5
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'AllAction'] {
+                p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+                sleep 0.5
+            }
+        }
+
+        call p4_quicksellsetup
+       
+        block p4_jewelcheck {
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8']
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] {
+                if p4 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] contains "piercing" {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9']
+                }
+            }
+        }
+
+        block p4_quicksellfinish {
+            if p4 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+                return
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+                sleep 0.5
+            }
+
+            if p4 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton'] {
+                p4 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+                sleep 0.5
+            }
+
+            if p4 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                sleep 0.5
+            }
+
+            times 5 {
+                if p4 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                    break
+                } else {
+                    sleep 1
+                }
+            }
+
+            if p4 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                p4 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+            }
+        }
+
+        block p4_jewelcheckloop {
+            loop {
+                call p4_jewelcheck
+
+                if p4 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll'] {
+                    break
+                } else {
+                    p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll']
+                }
+            }
+
+            call p4_quicksellfinish
+        }
+
+        call p4_jewelcheckloop
+    }
+
+    if playercount 1 {
+        call p1_jewelwork
+    }
+    
+    elif playercount 2 {
+        call p1_jewelwork
+        call p2_jewelwork
+    }
+    
+    elif playercount 3 {
+        call p1_jewelwork
+        call p2_jewelwork
+        call p3_jewelwork
+    }
+
+    elif playercount 4 {
+        call p1_jewelwork
+        call p2_jewelwork
+        call p3_jewelwork
+        call p4_jewelwork
+    }
+}
+
+block load {
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    while any loading {
+        sleep 0.1
+    }
+
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+        sleep 0.1 
+    }
+
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block set_marker {
+    while any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+        sameany clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 2
+    }
+}
+
+block remove_marker {
+    sleep 1
+    cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    sleep 1
+
+    while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+        sameany clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 1
+        sameany cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        sleep 4
+    }
+
+    sleep 0.1
+}
+
+block recall_marker {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+}
+
+block buypotions_ifneeded {
+    if any potioncount 0 {
+        call remove_marker
+        
+        if any potioncountabove 0 {
+            sameany clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+            sleep 0.1
+        }
+
+        buypotions ifneeded
+        sleep 3 
+        waitforfree
+    }
+}
+
+block collect_wisps {
+    while any healthbelow 100% and sameany inrange "Health" {
+        sameany entitytp Health
+    }
+
+    while any manabelow 100% and sameany inrange "Mana" {
+        sameany entitytp Mana
+    }
+}
+
+if not inzone Mirage/MR_Z07_ThievesDen {
+    print "Players are not in Thieves' Den"
+    kill
+}
+
+tp XYZ(1650.0, 2300.0, 34.792)
+call remove_marker
+sleep 1
+call set_marker
+
+loop {
+    usepotion 30 5
+    call buypotions_ifneeded
+
+    tp XYZ(1650.0, 2300.0, 34.792)
+    sleep 1
+
+    call jewelwork
+    sleep 1
+
+    if p1 inrange "MR_Baboon_Thug_A_01" {
+        until p1 incombat {
+            p1 entitytp MR_Baboon_Thug_A_01
+            sleep 1
+        }
+
+        if playercount > 1 {
+            until except p1 incombat {
+                except p1 tp p1
+                sleep 1
+            }
+        }
+    }
+
+    waitforcombat completion
+    sleep 1
+
+    call collect_wisps
+    sleep 1
+    waitforfree
+
+    if any inzone Mirage/MR_Z07_ThievesDen {
+        sameany tp XYZ(1650.0, 2300.0, 34.792)
+    }
+
+    if any inzone Mirage/MR_Z00_Hub {
+        until sameany manaabove 5% {
+            sameany tp XYZ(0, -3000.0, 0.050)
+            sleep 1
+
+            while sameany healthbelow 100% and sameany inrange "Health" {
+                sameany entitytp Health
+            }
+
+            while sameany manabelow 100% and sameany inrange "Mana" {
+                sameany entitytp Mana
+            }
+
+            sameany tp XYZ(-4999.999, 0.000, 0.052)
+            sleep 1
+
+            while sameany healthbelow 100% and sameany inrange "Health" {
+                sameany entitytp Health
+            }
+
+            while sameany manabelow 100% and sameany inrange "Mana" {
+                sameany entitytp Mana
+            }
+        }
+
+        times 5 {
+            sameany clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        }
+
+        call load
+    }
+}

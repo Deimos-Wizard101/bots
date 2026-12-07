@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/KR_Z11_TheHive",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Khrysalis/KR_Z11_TheHive",
+      "world": "Khrysalis",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'the hive' in filename.",
+      "path": "bots/Khrysalis/KR_Z11_TheHive/Arc 2 Spellements (Cantrip Chests).txt"
+    }
+  ]
+}

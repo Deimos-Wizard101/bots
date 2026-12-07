@@ -41,7 +41,6 @@
     "MooShu",
     "Novus",
     "Polaris",
-    "Raids",
     "Wallaru",
     "WizardCity",
     "Wysteria",
@@ -54,24 +53,24 @@
     "Aquila/AQ_Z01_MountOlympus": 6,
     "Aquila/AQ_Z02_Atlantea": 2,
     "Aquila/AQ_Z03_Tartarus": 4,
-    "Aquila/Interiors/AQ_Z00_I01_GorgonCave": 1,
+    "Aquila/Interiors/AQ_Z00_I01_GorgonCave": 2,
     "Aquila/Interiors/AQ_Z01_TempleOfSisyphus": 1,
     "Arcanum": 3,
     "Avalon": 24,
     "Avalon/AV_Z02_HighRoad": 4,
     "Avalon/AV_Z03_CaerLyon": 2,
     "Avalon/AV_Z04_TheWild": 1,
-    "Avalon/AV_Z11_CrystalCaves": 1,
+    "Avalon/AV_Z11_CrystalCaves": 2,
     "Avalon/Interiors/AV_Z10_TombOfArtorius_Ruined": 1,
-    "Azteca": 16,
+    "Azteca": 17,
     "Azteca/AZ_Z03_MangroveMarsh": 1,
     "Azteca/AZ_Z10_FloatingMountains": 5,
     "Azteca/AZ_Z12_Xibalba": 4,
     "Azteca/Interiors/AZ_Z06_Clearing01": 2,
-    "Celestia": 33,
+    "Celestia": 34,
     "Celestia/CL_Hub": 3,
-    "Celestia/CL_Z10_Kingdom_Of_The_Crabs": 5,
-    "Celestia/CL_Z11_Temple_Of_The_Sun": 2,
+    "Celestia/CL_Z10_Kingdom_Of_The_Crabs": 4,
+    "Celestia/CL_Z11_Temple_Of_The_Sun": 3,
     "Celestia/CL_Z12_Test_of_the_Spheres/StarRoom": 3,
     "Celestia/Interiors/CL_Z10i1_Kingdom_Of_The_Crabs": 1,
     "Celestia/Interiors/CL_Z10i5_Kingdom_Of_The_Crabs": 1,
@@ -81,21 +80,21 @@
     "Darkmoor/DM_Z03_HowlingLands": 4,
     "Darkmoor/DM_Z04_BlackLagoon": 6,
     "Darkmoor/DM_Z05_ScholomanceEntrance": 4,
-    "DragonSpire": 44,
-    "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library": 1,
+    "DragonSpire": 43,
+    "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library": 2,
     "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza": 1,
     "DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_Gauntlet_5Room": 1,
     "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior": 1,
-    "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis": 1,
+    "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis": 4,
     "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena": 4,
     "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone": 1,
     "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Cave1": 1,
-    "Empyrea": 21,
+    "Empyrea": 17,
     "Empyrea/EM_Z01_Jungle": 1,
     "Empyrea/EM_Z02_Zanadu": 1,
     "Empyrea/EM_Z04_InnerAthanor": 1,
-    "Empyrea/EM_Z07_NimbusCitadel": 1,
-    "Empyrea/EM_Z09_NWAeroplains": 2,
+    "Empyrea/EM_Z07_NimbusCitadel": 4,
+    "Empyrea/EM_Z09_NWAeroplains": 4,
     "Empyrea/EM_Z14_ChaosJungle": 1,
     "Empyrea/EM_Z15_Nexus": 1,
     "Empyrea/EM_Z16_Husk": 2,
@@ -112,7 +111,7 @@
     "G14_HS/HS_Z04_HouseOfScales": 5,
     "G14_SB/SB_Z02_PagodaRoom01": 2,
     "G14_SB/SB_Z05_CaveSystem": 1,
-    "General": 116,
+    "General": 98,
     "Grizzleheim": 29,
     "Grizzleheim/GH_AbandCity/GH_Labyrinth": 1,
     "Grizzleheim/GH_AbandCity/GH_Library": 2,
@@ -156,15 +155,16 @@
     "Khrysalis/KR_Z06_CrescentBeach": 1,
     "Khrysalis/KR_Z07_RuinedAlcazar": 1,
     "Khrysalis/KR_Z09_MantisCity": 3,
+    "Khrysalis/KR_Z11_TheHive": 1,
     "Khrysalis/KR_Z12_ShadowPalace": 5,
-    "Krokotopia": 37,
+    "Krokotopia": 36,
     "Krokotopia/KT_Krokosphinx/KT_EntranceHall": 1,
     "Krokotopia/KT_Pyramid/KT_Hall": 2,
     "Krokotopia/KT_Pyramid/KT_PalaceOfFire": 2,
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I08_Storage_A_Int": 1,
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I09_Storage_B_Int": 1,
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium": 3,
-    "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I03_DarkAbode": 2,
+    "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I03_DarkAbode": 3,
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z07_Unknown": 1,
     "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis": 4,
     "Krokotopia/KT_Selenopolis/KT_Z07_Garden": 1,
@@ -176,20 +176,22 @@
     "Lemuria/Interiors/LM_Z05_I02_Cave": 1,
     "Lemuria/LM_Z01_WildLands": 1,
     "Lemuria/LM_Z02_UrsaiVillage": 1,
+    "Lemuria/LM_Z07_Heap": 1,
     "Marleybone": 41,
     "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom": 3,
     "Marleybone/G14_Gauntlet/MB_Z06_Rooftop": 2,
+    "Marleybone/Interiors/MB_MuseumStorage_A": 1,
     "Marleybone/MB_BigBen/MB_CounterweightEast": 7,
     "Marleybone/MB_BigBen/MB_CounterweightWest": 1,
-    "Marleybone/MB_BigBen/MB_Museum_XTRA_C04": 2,
+    "Marleybone/MB_BigBen/MB_Museum_XTRA_C04": 1,
     "Marleybone/MB_Hub": 2,
     "Marleybone/MB_ScotlandYard/MB_KatzLab": 6,
     "Marleybone/MB_ScotlandYard/MB_Roof": 1,
-    "Marleybone/MB_Station/MB_Airport_Instance01": 1,
+    "Marleybone/MB_Station/MB_Airport_Instance01": 3,
     "Marleybone/MB_Station/MB_HydePark": 1,
-    "Mirage": 14,
-    "Mirage/Interiors/MR_Z04_BaronsAudienceChamber": 1,
-    "Mirage/MR_Z00_Hub": 7,
+    "Mirage": 13,
+    "Mirage/Interiors/MR_Z04_BaronsAudienceChamber": 3,
+    "Mirage/MR_Z00_Hub": 9,
     "Mirage/MR_Z02_Aggrobah": 1,
     "Mirage/MR_Z07_ThievesDen": 1,
     "MonthlyEvents": 9,
@@ -200,10 +202,10 @@
     "MooShu": 41,
     "MooShu/Interiors/MS_PageEvent_BossRoom": 1,
     "MooShu/MS_Catmandu": 2,
-    "MooShu/MS_Death/MS_Death_Hub_RuinedTemple": 2,
+    "MooShu/MS_Death/MS_Death_Hub_RuinedTemple": 4,
     "MooShu/MS_Death/MS_Death_Zone2_HauntedVillage": 1,
     "MooShu/MS_Death/MS_Death_Zone3_AncientTree": 6,
-    "MooShu/MS_Hub": 5,
+    "MooShu/MS_Hub": 6,
     "MooShu/MS_Plague/MS_Plague_Hub_FarmVillage": 1,
     "MooShu/MS_Plague/MS_Plague_Zone1_WaterfallCave": 2,
     "MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace": 2,
@@ -218,19 +220,18 @@
     "Polaris/Interiors/PL_Z07_JeweledSlopes": 2,
     "Polaris/PL_Z04_UrvilleStation": 2,
     "Polaris/PL_Z07_BorealisPeaks": 2,
-    "Raids/Raid_LM_Heap": 1,
     "ThePhantomZoneWorld": 1,
-    "Wallaru": 14,
+    "Wallaru": 13,
     "Wallaru/Interiors/WL_Z01_I01_Bank": 2,
     "Wallaru/Interiors/WL_Z02_I02_RebelMine": 1,
     "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon": 5,
     "Wallaru/WL_Z01_Hub": 2,
     "Wallaru/WL_Z02_Outback": 2,
     "Wallaru/WL_Z04_TheDreaming": 1,
-    "Wallaru/WL_Z05_Wobbegong_JT": 4,
+    "Wallaru/WL_Z05_Wobbegong_JT": 5,
     "Wallaru/WL_Z06_CollieRanch": 1,
     "Wallaru/WL_Z08_BillabongResort": 1,
-    "WizardCity": 56,
+    "WizardCity": 55,
     "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01": 10,
     "WizardCity/Interiors/WC_CastleTours": 4,
     "WizardCity/Interiors/WC_Housing_Dorm_Interior": 1,
@@ -242,7 +243,7 @@
     "WizardCity/WC_Streets/Interiors/WC_OldeTown_AuctionHouse": 1,
     "WizardCity/WC_Streets/Interiors/WC_PET_Park": 1,
     "WizardCity/WC_Streets/Interiors/WC_Unicorn_T2": 1,
-    "WizardCity/WC_Streets/WC_Catacombs": 1,
+    "WizardCity/WC_Streets/WC_Catacombs": 2,
     "WizardCity/WC_Streets/WC_Cyclops": 2,
     "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair": 1,
     "WizardCity/WC_Streets/WC_Drains/Z00_ClubBackyard": 1,
@@ -254,8 +255,9 @@
     "Wysteria": 23,
     "Zafaria": 10,
     "Zafaria/ZF_Z00_Hub": 3,
-    "Zafaria/ZF_Z03_Savannah": 2,
-    "Zafaria/ZF_Z05_Zamunda_Outskirts": 1,
+    "Zafaria/ZF_Z03_Savannah": 1,
+    "Zafaria/ZF_Z05_Zamunda_Outskirts": 2,
+    "Zafaria/ZF_Z06_Zamunda": 1,
     "Zafaria/ZF_Z08_Waterfront": 1,
     "Zafaria/ZF_Z11_Mirror_Lake": 16
   },
@@ -448,6 +450,15 @@
       "format": "bot",
       "clients": "<= 4",
       "path": "bots/Aquila/AQ_Z03_Tartarus/Tartarus Farming Bot (1-4 Wizards).txt"
+    },
+    {
+      "name": "Gladiator Dimachaerus 1-4 Wizards",
+      "zone": "Aquila/Interiors/AQ_Z00_I01_GorgonCave",
+      "world": "Aquila",
+      "author": "Discord: GᛟdOfTheAccᛟrd",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Aquila/Interiors/AQ_Z00_I01_GorgonCave/Gladiator Dimachaerus 1-4 Wizards (2).txt"
     },
     {
       "name": "Gladiator Dimachaerus 1-4 Wizards",
@@ -711,6 +722,15 @@
       "path": "bots/Avalon/AV_Z04_TheWild/Healing IV Reagent Farmers (Multi-client compatible).txt"
     },
     {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Arc 2 Spellements (Cantrip Chests).txt"
+    },
+    {
       "name": "GUILD MUSEUM CRYSTAL CAVES",
       "zone": "Avalon/AV_Z11_CrystalCaves",
       "world": "Avalon",
@@ -781,6 +801,15 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Azteca/Bone Dragon Azteca (SOLO).txt"
+    },
+    {
+      "name": "Potent TrapSharpen Blade TC Farming Bot",
+      "zone": "Azteca",
+      "world": "Azteca",
+      "author": "Discord: Pěrçy",
+      "format": "bot",
+      "clients": "<= 2",
+      "path": "bots/Azteca/Potent TrapSharpen Blade TC Farming Bot.txt"
     },
     {
       "name": "Shatter TC Farming for Azteca Raid",
@@ -927,6 +956,15 @@
       "path": "bots/Celestia/(EXPERT MODE) Big Salgio [ Rank 7 Spellements ] [2 wizards].txt"
     },
     {
+      "name": "Achaelos Badge Farm",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Celestia/Achaelos Badge Farm.txt"
+    },
+    {
       "name": "Celestia Cantrip Chest Farm",
       "zone": "Celestia",
       "world": "Celestia",
@@ -1017,15 +1055,6 @@
       "path": "bots/Celestia/Celestian Sanctorium (Final Dungeon of Celestia).txt"
     },
     {
-      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Celestia/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus).txt"
-    },
-    {
       "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
       "zone": "Celestia",
       "world": "Celestia",
@@ -1051,6 +1080,15 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer.txt"
+    },
+    {
+      "name": "Queen Calpyso Badge Farm",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Celestia/Queen Calpyso Badge Farm.txt"
     },
     {
       "name": "Queen Calypso",
@@ -1125,13 +1163,13 @@
       "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED.txt"
     },
     {
-      "name": "Achaelos Badge Farm",
+      "name": "Arc 2 Spellements (Cantrip Chests)",
       "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
       "world": "Celestia",
-      "author": "Discord: manny",
+      "author": "Discord: Emily",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Achaelos Badge Farm.txt"
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Arc 2 Spellements (Cantrip Chests).txt"
     },
     {
       "name": "Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions",
@@ -1141,15 +1179,6 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions.txt"
-    },
-    {
-      "name": "Queen Calpyso Badge Farm",
-      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
-      "world": "Celestia",
-      "author": "Discord: manny",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Queen Calpyso Badge Farm.txt"
     },
     {
       "name": "Silver Trumpet Vine Farm",
@@ -1177,6 +1206,15 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Celestia/CL_Z11_Temple_Of_The_Sun/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus) (2).txt"
+    },
+    {
+      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
+      "zone": "Celestia/CL_Z11_Temple_Of_The_Sun",
+      "world": "Celestia",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Celestia/CL_Z11_Temple_Of_The_Sun/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus) (3).txt"
     },
     {
       "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
@@ -1539,15 +1577,6 @@
       "path": "bots/DragonSpire/Dragonspyre- Zeke Bot.txt"
     },
     {
-      "name": "Loremaster Bot",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "<= 2",
-      "path": "bots/DragonSpire/Loremaster Bot.txt"
-    },
-    {
       "name": "Malistaire Skip AFK bot (Dragonspyre 1 - 4)",
       "zone": "DragonSpire",
       "world": "DragonSpire",
@@ -1725,6 +1754,15 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": "<= 2",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot (2).txt"
+    },
+    {
+      "name": "Loremaster Bot",
+      "zone": "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library",
+      "world": "DragonSpire",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "<= 2",
       "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot.txt"
     },
     {
@@ -1753,6 +1791,33 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior/LoreAzothFarmer.txt"
+    },
+    {
+      "name": "labyrinth reagents bot",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "world": "DragonSpire",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (2).txt"
+    },
+    {
+      "name": "labyrinth reagents bot",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "world": "DragonSpire",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (3).txt"
+    },
+    {
+      "name": "labyrinth reagents bot",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "world": "DragonSpire",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (4).txt"
     },
     {
       "name": "labyrinth reagents bot",
@@ -1845,33 +1910,6 @@
       "path": "bots/Empyrea/Aethyr Ore POST-UPDATE bot.txt"
     },
     {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (2).txt"
-    },
-    {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (3).txt"
-    },
-    {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming.txt"
-    },
-    {
       "name": "All School Rank 10-11, Arc 3 Shads & King Art Spellements (Arachna Magna Magus)",
       "zone": "Empyrea",
       "world": "Empyrea",
@@ -1953,15 +1991,6 @@
       "path": "bots/Empyrea/Paradox deck skip.txt"
     },
     {
-      "name": "Storage-Based Gold Farming Bot",
-      "zone": "Empyrea",
-      "world": "Empyrea",
-      "author": "Discord: LaffyxTaffy13",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Empyrea/Storage-Based Gold Farming Bot.txt"
-    },
-    {
       "name": "Kalamar-Raider Bot [Health+Mana]",
       "zone": "Empyrea/EM_Z01_Jungle",
       "world": "Empyrea",
@@ -1993,9 +2022,45 @@
       "zone": "Empyrea/EM_Z07_NimbusCitadel",
       "world": "Empyrea",
       "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (2).txt"
+    },
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea/EM_Z07_NimbusCitadel",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (3).txt"
+    },
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea/EM_Z07_NimbusCitadel",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
       "format": "expertmode",
       "clients": "== 1",
+      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (4).txt"
+    },
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea/EM_Z07_NimbusCitadel",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
       "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming.txt"
+    },
+    {
+      "name": "Storage-Based Gold Farming Bot",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: LaffyxTaffy13",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Storage-Based Gold Farming Bot.txt"
     },
     {
       "name": "Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets)",
@@ -2005,6 +2070,15 @@
       "format": "bot",
       "clients": "<= 2",
       "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets).txt"
+    },
+    {
+      "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: Pluto",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Master (2).txt"
     },
     {
       "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
@@ -2340,24 +2414,6 @@
       "path": "bots/G14_SB/SB_Z05_CaveSystem/Hollow Mountain.txt"
     },
     {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "<= 2",
-      "path": "bots/General/1-25 Power Leveling Bot (WIP) (2).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "<= 2",
-      "path": "bots/General/1-25 Power Leveling Bot (WIP).txt"
-    },
-    {
       "name": "4 player jade oni respawn",
       "zone": "General",
       "world": "General",
@@ -2428,42 +2484,6 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (2).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (3).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (4).txt"
-    },
-    {
-      "name": "Arc 2 Spellements (Cantrip Chests)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Emily",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) (5).txt"
     },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -2574,15 +2594,6 @@
       "path": "bots/General/Crash The Bandit Coot teamup Bot.txt"
     },
     {
-      "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: The Mystic",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/General/Do-Daga Feb 2025 EXPERTMODE - 1P.txt"
-    },
-    {
       "name": "Do-Daga spellements farm(1-5) elemental",
       "zone": "General",
       "world": "General",
@@ -2653,24 +2664,6 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/General/Elemental Spellement Farm (Boris Blackrock).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: manny",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/General/Epic Opal Farm (2).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: manny",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Epic Opal Farm.txt"
     },
     {
       "name": "EXPERTMODE universal sigil farmer",
@@ -2745,15 +2738,6 @@
       "path": "bots/General/Forbidden Library Gauntlet FINAL BOSS ONLY.txt"
     },
     {
-      "name": "Gladiator Dimachaerus 1-4 Wizards",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Gladiator Dimachaerus 1-4 Wizards.txt"
-    },
-    {
       "name": "Grizz + Wintertusk Zeke Bot",
       "zone": "General",
       "world": "General",
@@ -2824,33 +2808,6 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/General/Jade Oni Scaled Simplifed.txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/labyrinth reagents bot (2).txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/labyrinth reagents bot (3).txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/labyrinth reagents bot.txt"
     },
     {
       "name": "Loch and Key wand Bot",
@@ -3087,15 +3044,6 @@
       "path": "bots/General/Pet Training.txt"
     },
     {
-      "name": "pierce jewel farmer (the real one)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/General/pierce jewel farmer (the real one).txt"
-    },
-    {
       "name": "Player Detection + pseudo random realm hop",
       "zone": "General",
       "world": "General",
@@ -3121,15 +3069,6 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/General/Portal of Peril (Perilous Cup).txt"
-    },
-    {
-      "name": "Potent TrapSharpen Blade TC Farming Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Pěrçy",
-      "format": "bot",
-      "clients": "<= 2",
-      "path": "bots/General/Potent TrapSharpen Blade TC Farming Bot.txt"
     },
     {
       "name": "Rabbit hole",
@@ -3294,15 +3233,6 @@
       "path": "bots/General/uwe bot.txt"
     },
     {
-      "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Pluto",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Master.txt"
-    },
-    {
       "name": "Wandering Mob Farmer",
       "zone": "General",
       "world": "General",
@@ -3357,24 +3287,6 @@
       "path": "bots/General/Working 71124 Flying Squid Ink Farm.txt"
     },
     {
-      "name": "Youkai Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Wade",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Youkai Bot (2).txt"
-    },
-    {
-      "name": "Youkai Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Wade",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Youkai Bot.txt"
-    },
-    {
       "name": "Zarathax bot and playstyle for Void raid keys",
       "zone": "General",
       "world": "General",
@@ -3411,6 +3323,15 @@
       "path": "bots/Grizzleheim/(EXPERTMODE)Troubled Warrior Couch Potato Farm.txt"
     },
     {
+      "name": "Asrik widebelt (optimized mass gold farming)",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: jack",
+      "format": "bot",
+      "clients": "<= 2",
+      "path": "bots/Grizzleheim/Asrik widebelt (optimized mass gold farming).txt"
+    },
+    {
       "name": "Grizzleheim Zeke Bot",
       "zone": "Grizzleheim",
       "world": "Grizzleheim",
@@ -3427,15 +3348,6 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Grizzleheim/Grizzleheim Zeke Bot.txt"
-    },
-    {
-      "name": "halfang bot",
-      "zone": "Grizzleheim",
-      "world": "Grizzleheim",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Grizzleheim/halfang bot.txt"
     },
     {
       "name": "Halfang Bot (example)",
@@ -3564,13 +3476,13 @@
       "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Askrik Gold Farming.txt"
     },
     {
-      "name": "Asrik widebelt (optimized mass gold farming)",
+      "name": "halfang bot",
       "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
       "world": "Grizzleheim",
-      "author": "Discord: jack",
+      "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "<= 2",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Asrik widebelt (optimized mass gold farming).txt"
+      "clients": "== 1",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot (2).txt"
     },
     {
       "name": "halfang bot",
@@ -4338,6 +4250,15 @@
       "path": "bots/Khrysalis/KR_Z09_MantisCity/SardonyxComet Tails, Stardust.txt"
     },
     {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Khrysalis/KR_Z11_TheHive",
+      "world": "Khrysalis",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Khrysalis/KR_Z11_TheHive/Arc 2 Spellements (Cantrip Chests).txt"
+    },
+    {
       "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
       "zone": "Khrysalis/KR_Z12_ShadowPalace",
       "world": "Khrysalis",
@@ -4408,15 +4329,6 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Krokotopia/Krokotopia Zeke Bot.txt"
-    },
-    {
-      "name": "Taking Tree Bot (any amount of players possible)",
-      "zone": "Krokotopia",
-      "world": "Krokotopia",
-      "author": "Discord: Medjuda",
-      "format": "expertmode",
-      "clients": "<= 4",
-      "path": "bots/Krokotopia/Taking Tree Bot (any amount of players possible).txt"
     },
     {
       "name": "1-25 Power Leveling Bot (WIP)",
@@ -4623,6 +4535,15 @@
       "author": "Discord: Medjuda",
       "format": "bot",
       "clients": "== 1",
+      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I03_DarkAbode/Taking Tree Bot (any amount of players possible) (3).txt"
+    },
+    {
+      "name": "Taking Tree Bot (any amount of players possible)",
+      "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I03_DarkAbode",
+      "world": "Krokotopia",
+      "author": "Discord: Medjuda",
+      "format": "expertmode",
+      "clients": "<= 4",
       "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I03_DarkAbode/Taking Tree Bot (any amount of players possible).txt"
     },
     {
@@ -4806,6 +4727,15 @@
       "path": "bots/Lemuria/LM_Z02_UrsaiVillage/Ursai village old one artifacts.txt"
     },
     {
+      "name": "Synthonium Bot (2 Accounts)",
+      "zone": "Lemuria/LM_Z07_Heap",
+      "world": "Lemuria",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "<= 2",
+      "path": "bots/Lemuria/LM_Z07_Heap/Synthonium Bot (2 Accounts).txt"
+    },
+    {
       "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
       "zone": "Marleybone",
       "world": "Marleybone",
@@ -4923,6 +4853,15 @@
       "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops.txt"
     },
     {
+      "name": "Sandstonesunstonefrozen flower farmer",
+      "zone": "Marleybone/Interiors/MB_MuseumStorage_A",
+      "world": "Marleybone",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Marleybone/Interiors/MB_MuseumStorage_A/Sandstonesunstonefrozen flower farmer.txt"
+    },
+    {
       "name": "Counterweight East and West",
       "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
       "world": "Marleybone",
@@ -5004,15 +4943,6 @@
       "path": "bots/Marleybone/MB_BigBen/MB_Museum_XTRA_C04/FoolProofPeppers_Counterweight_East Version 1.0.txt"
     },
     {
-      "name": "Sandstonesunstonefrozen flower farmer",
-      "zone": "Marleybone/MB_BigBen/MB_Museum_XTRA_C04",
-      "world": "Marleybone",
-      "author": "Discord: Capybara Onsen",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Marleybone/MB_BigBen/MB_Museum_XTRA_C04/Sandstonesunstonefrozen flower farmer.txt"
-    },
-    {
       "name": "Simple Scrap Iron Regent's Square",
       "zone": "Marleybone/MB_Hub",
       "world": "Marleybone",
@@ -5092,6 +5022,24 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Scrap Iron.txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Marleybone/MB_Station/MB_Airport_Instance01",
+      "world": "Marleybone",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "<= 2",
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) (2).txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Marleybone/MB_Station/MB_Airport_Instance01",
+      "world": "Marleybone",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "<= 2",
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) (3).txt"
     },
     {
       "name": "1-25 Power Leveling Bot (WIP)",
@@ -5193,13 +5141,22 @@
       "path": "bots/Mirage/Mirage Zeke Bot.txt"
     },
     {
-      "name": "pierce jewel farmer (the real one)",
-      "zone": "Mirage",
+      "name": "Epic Opal Farm",
+      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
       "world": "Mirage",
-      "author": "Discord: Infectious mononucleosis",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (2).txt"
+    },
+    {
+      "name": "Epic Opal Farm",
+      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
+      "world": "Mirage",
+      "author": "Discord: manny",
       "format": "expertmode",
-      "clients": "<= 4",
-      "path": "bots/Mirage/pierce jewel farmer (the real one).txt"
+      "clients": "== 1",
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (3).txt"
     },
     {
       "name": "Epic Opal Farm",
@@ -5263,6 +5220,24 @@
       "format": "expertmode",
       "clients": "<= 4",
       "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) (2).txt"
+    },
+    {
+      "name": "pierce jewel farmer (the real one)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) (3).txt"
+    },
+    {
+      "name": "pierce jewel farmer (the real one)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) (4).txt"
     },
     {
       "name": "pierce jewel farmer (the real one)",
@@ -5514,6 +5489,24 @@
       "author": "Discord: Wade",
       "format": "bot",
       "clients": "== 1",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot (2).txt"
+    },
+    {
+      "name": "Youkai Bot",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: Wade",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot (3).txt"
+    },
+    {
+      "name": "Youkai Bot",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: Wade",
+      "format": "bot",
+      "clients": "== 1",
       "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot.txt"
     },
     {
@@ -5587,6 +5580,15 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/MooShu/MS_Hub/Do Daga Feb 2025.txt"
+    },
+    {
+      "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: The Mystic",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P (2).txt"
     },
     {
       "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
@@ -5895,24 +5897,6 @@
       "path": "bots/Polaris/PL_Z07_BorealisPeaks/Warlord Minak Bot.txt"
     },
     {
-      "name": "Synthonium Bot (2 Accounts)",
-      "zone": "Raids/Raid_LM_Heap",
-      "world": "Raids",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "<= 2",
-      "path": "bots/Raids/Raid_LM_Heap/Synthonium Bot (2 Accounts).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Crash",
-      "zone": "Wallaru",
-      "world": "Wallaru",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Wallaru/(EXPERTMODE) Crash.txt"
-    },
-    {
       "name": "Cantrip Wallaru",
       "zone": "Wallaru",
       "world": "Wallaru",
@@ -6116,6 +6100,15 @@
       "world": "Wallaru",
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash (2).txt"
+    },
+    {
+      "name": "(EXPERTMODE) Crash",
+      "zone": "Wallaru/WL_Z05_Wobbegong_JT",
+      "world": "Wallaru",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
       "clients": "<= 4",
       "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash.txt"
     },
@@ -6253,15 +6246,6 @@
       "format": "expertmode",
       "clients": "== 1",
       "path": "bots/WizardCity/UPDATED Feb, 2nd All my useful scripts.txt"
-    },
-    {
-      "name": "Whispering Spelucher",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
-      "format": "bot",
-      "clients": "<= 2",
-      "path": "bots/WizardCity/Whispering Spelucher.txt"
     },
     {
       "name": "Wizard City Lost Pages Farmer",
@@ -6891,6 +6875,15 @@
       "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
       "format": "bot",
       "clients": "<= 2",
+      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher (2).txt"
+    },
+    {
+      "name": "Whispering Spelucher",
+      "zone": "WizardCity/WC_Streets/WC_Catacombs",
+      "world": "WizardCity",
+      "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
+      "format": "bot",
+      "clients": "<= 2",
       "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher.txt"
     },
     {
@@ -7119,13 +7112,13 @@
       "path": "bots/Wysteria/Wysteria Zeke Bot.txt"
     },
     {
-      "name": "Zafaria Cantrip Chests",
+      "name": "Iklaw Warrior Bot",
       "zone": "Zafaria",
       "world": "Zafaria",
-      "author": "Discord: 🪇🪇🪇",
-      "format": "expertmode",
+      "author": "Discord: S〽ojo",
+      "format": "bot",
       "clients": "== 1",
-      "path": "bots/Zafaria/Zafaria Cantrip Chests.txt"
+      "path": "bots/Zafaria/Iklaw Warrior Bot.txt"
     },
     {
       "name": "Zafaria Zeke Bot",
@@ -7164,15 +7157,6 @@
       "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up).txt"
     },
     {
-      "name": "Iklaw Warrior Bot",
-      "zone": "Zafaria/ZF_Z03_Savannah",
-      "world": "Zafaria",
-      "author": "Discord: S〽ojo",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Zafaria/ZF_Z03_Savannah/Iklaw Warrior Bot.txt"
-    },
-    {
       "name": "SAVANNAH GARDEN(BLACK LOTUS,MANDRAKES, MIST WOOD, ETC.))",
       "zone": "Zafaria/ZF_Z03_Savannah",
       "world": "Zafaria",
@@ -7187,8 +7171,26 @@
       "world": "Zafaria",
       "author": "Discord: 🪇🪇🪇",
       "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Zafaria/ZF_Z05_Zamunda_Outskirts/Zafaria Cantrip Chests (2).txt"
+    },
+    {
+      "name": "Zafaria Cantrip Chests",
+      "zone": "Zafaria/ZF_Z05_Zamunda_Outskirts",
+      "world": "Zafaria",
+      "author": "Discord: 🪇🪇🪇",
+      "format": "expertmode",
       "clients": "<= 3",
       "path": "bots/Zafaria/ZF_Z05_Zamunda_Outskirts/Zafaria Cantrip Chests.txt"
+    },
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Zafaria/ZF_Z06_Zamunda",
+      "world": "Zafaria",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Zafaria/ZF_Z06_Zamunda/Arc 2 Spellements (Cantrip Chests).txt"
     },
     {
       "name": "Captain Hookins (Stone Key Boss) AUTOMATED",
