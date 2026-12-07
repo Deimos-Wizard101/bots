@@ -3,7 +3,7 @@
 # @author: Discord: Capybara Onsen
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+# archived-import: Zone could not be identified; needs correcting.
 
 sleep 3
 p1 tp XYZ(-162.54547119140625, 15856.0693359375, 702.0725708007812)

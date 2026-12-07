@@ -3,7 +3,7 @@
 # @author: Discord: Infectious mononucleosis
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'wizard city' in start text.
+# archived-import: Zone from: 'wizard city' in start text.
 
 #THIS BOT ASSUMES YOU DONT HAVE ANYTHING UNLOCKED ALREADY, IF YOU DO, IT SHOULD HOPEFULLY STILL UNLOCK WHAT YOU DONT HAVE UNLOCKED. UNLOCKS COLOSSUS BLVD AND WYSTERIA FIRST SINCE PEOPLE MOSTLY ALREADY HAVE GRIZZLE. 
 #YES, ITS A BIT SLOW, I TRIED TO OPTIMIZE IT TO WHERE EVEN IF YOU ALREADY HAD SPECIFIC QUESTS UNLOCKED IT WILL STILL DO IT ALL.

@@ -3,7 +3,7 @@
 # @author: Discord: Infectious mononucleosis
 # @format: bot
 # @clients: <= 3
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'celestia base camp' in start text.
+# archived-import: Zone from: 'celestia base camp' in start text.
 
 mass tp XYZ(6236.13818359375, 7712.640625, -702.5845947265625)
 mass waitforzonechange completion

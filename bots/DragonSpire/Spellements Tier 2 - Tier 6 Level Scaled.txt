@@ -3,7 +3,7 @@
 # @author: Discord: syrup
 # @format: bot
 # @clients: <= 3
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'DragonSpire' in post body (display name was ambiguous).
+# archived-import: Zone from: world 'DragonSpire' in post body (display name was ambiguous).
 
 p1:p2:p3 tp XYZ(-22.115352630615234, 6147.6103515625, 100.0)
 p1:p2:p3 clickwindow  ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']

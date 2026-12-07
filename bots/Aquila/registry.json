@@ -10,7 +10,7 @@
       "author": "Discord: deicomos support hotline",
       "format": "bot",
       "clients": "== 1",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Aquila.",
+      "description": "",
       "path": "bots/Aquila/Cronus.txt"
     },
     {
@@ -20,7 +20,7 @@
       "author": "Discord: 1stalen",
       "format": "expertmode",
       "clients": "<= 4",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "description": "",
       "path": "bots/Aquila/Perfected 4 clients 1 round Cronos fight For Aquila Spellments.txt"
     },
     {
@@ -30,7 +30,7 @@
       "author": "Discord: Clearly",
       "format": "expertmode",
       "clients": "<= 4",
-      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Aquila.",
+      "description": "",
       "path": "bots/Aquila/Sand Squid.txt"
     }
   ]

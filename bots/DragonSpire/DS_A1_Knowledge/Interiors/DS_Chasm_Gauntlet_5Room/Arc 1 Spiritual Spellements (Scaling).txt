@@ -3,7 +3,7 @@
 # @author: Discord: Jonnathanks
 # @format: bot
 # @clients: <= 4
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'grand chasm' in post body.
+# archived-import: Zone from: 'grand chasm' in post body.
 
 p2:p3:p4 sendkey END, 0.5
 p2:p3:p4 waitforzonechange completion #basilica

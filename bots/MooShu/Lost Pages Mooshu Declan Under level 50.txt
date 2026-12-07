@@ -4,14 +4,8 @@
 # @author: Discord: Reo420 [18+]
 # @format: expertmode
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+# archived-import: Zone from: world named in title.
 
-# @name: Mooshu Lost-Pages Under Level 50 For Rewards
-# @world: MooShu (Death school "Lost Pages" event)
-# @author: reo420
-# @format: Expertmode
-# @clients: 1-4 (universal - runs the same with any number of wizards)
-# @description: Farms the MooShu Lost Pages event on loop (Mirror -> Sigil -> Mobs -> Boss -> Exit).
 # BEFORE RUNNING:
 #   - Auto Dialogue ON | Auto Combat ON | Auto Potion OFF (It's not needed, the bot will use them if you have them on)
 #   - All wizards start in: MooShu/MS_Death/MS_Death_Zone1_BurialGround

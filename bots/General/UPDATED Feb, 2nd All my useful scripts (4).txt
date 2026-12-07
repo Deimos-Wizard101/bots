@@ -4,7 +4,7 @@
 # @author: Discord: Lvsy
 # @format: expertmode
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+# archived-import: Zone could not be identified; needs correcting.
 
 until p1 windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet'] {
 	p1 presskey U, 0.1

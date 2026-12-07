@@ -3,7 +3,7 @@
 # @author: Discord: bakhtafarid
 # @format: bot
 # @clients: <= 2
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'waterfront' in start text.
+# archived-import: Zone from: 'waterfront' in start text.
 
 mass tp XYZ(-2036.89599609375, 1386.22900390625, 71.90127563476562)
 sleep 2

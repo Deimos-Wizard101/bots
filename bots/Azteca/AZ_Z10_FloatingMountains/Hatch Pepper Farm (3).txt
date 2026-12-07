@@ -4,7 +4,7 @@
 # @author: Discord: Lvsy
 # @format: expertmode
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'well' in post body.
+# archived-import: Zone from: 'well' in post body.
 
 block dungeon {
     mass tp XYZ(3815.999, -11567.999, 3738.932)

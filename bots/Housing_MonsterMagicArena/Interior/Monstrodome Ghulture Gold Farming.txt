@@ -3,7 +3,7 @@
 # @author: Discord: mat²
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+# archived-import: Zone from: zone named in thread title.
 
 p1 tp XYZ(-193.645, 368.608, 23.5)
 p1 waitforcombat completion

@@ -3,7 +3,7 @@
 # @author: Discord: V
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+# archived-import: Zone from: zone named in thread title.
 
 mass sendkey X, 0.1
 mass sendkey X, 0.1

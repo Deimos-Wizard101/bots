@@ -3,7 +3,7 @@
 # @author: Discord: manny
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Celestia' in filename (display name was ambiguous).
+# archived-import: Zone from: world 'Celestia' in filename (display name was ambiguous).
 
 mass tp XYZ(470.171, 28628.929, -290.101)
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']

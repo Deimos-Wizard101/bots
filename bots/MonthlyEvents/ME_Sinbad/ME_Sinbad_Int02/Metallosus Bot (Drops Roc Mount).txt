@@ -3,7 +3,7 @@
 # @author: Discord: Wade
 # @format: bot
 # @clients: <= 2
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title matches 2 zones.
+# archived-import: Zone from: title matches 2 zones.
 
 mass sendkey X, 0.5
 mass sendkey X, 0.5

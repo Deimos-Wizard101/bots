@@ -4,7 +4,7 @@
 # @author: Discord: Infectious mononucleosis
 # @format: expertmode
 # @clients: <= 2
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+# archived-import: Zone could not be identified; needs correcting.
 
 setvar multi_client = False 
 # False by default; set to True if you are using more than one client. doing so will put p1 last in combats 

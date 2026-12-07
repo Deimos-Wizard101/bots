@@ -4,7 +4,7 @@
 # @author: Discord: The Mystic
 # @format: expertmode
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.
+# archived-import: Zone from: tozone command.
 
 block p1_load {
 	while p1 loading {
