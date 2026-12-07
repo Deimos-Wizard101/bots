@@ -2,7 +2,7 @@
 # @zone: Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass usepotion 25 15
 log "Tap Bot - POTION CHECK"

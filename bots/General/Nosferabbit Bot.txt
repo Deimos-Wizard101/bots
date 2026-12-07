@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Kawhi
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # Entering
 mass, sendkey X, 0.1

@@ -2,7 +2,7 @@
 # @zone: Wallaru/WL_Z05_Wobbegong_JT
 # @author: Discord: ĒÐ
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-5839.55517578125, -1944.768310546875, 196.93228149414062)
 mass sendkey X, 0.1

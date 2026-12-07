@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Capybara Onsen
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 sleep 3
 p1 tp XYZ(-162.54547119140625, 15856.0693359375, 702.0725708007812)

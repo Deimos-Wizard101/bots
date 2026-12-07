@@ -9,7 +9,7 @@
       "world": "Marleybone",
       "author": "Discord: Capybara Onsen",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/MB_Hub/Sandstonesunstonefrozen flower farmer.txt"
     },
@@ -29,7 +29,7 @@
       "world": "Marleybone",
       "author": "Discord: Robyn",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/MB_Hub/Simple Scrap Iron Regent's Square.txt"
     }

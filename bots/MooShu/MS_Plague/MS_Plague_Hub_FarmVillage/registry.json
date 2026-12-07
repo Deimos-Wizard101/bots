@@ -9,7 +9,7 @@
       "world": "MooShu",
       "author": "Discord: WillToLive",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Plague/MS_Plague_Hub_FarmVillage/Shirataki Temple Cattail farm.txt"
     },
@@ -19,7 +19,7 @@
       "world": "MooShu",
       "author": "Discord: NOTmikeoxmall(DarkFlameOfDeath)",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Plague/MS_Plague_Hub_FarmVillage/Shoji farmer (Balance sword wand).txt"
     },
@@ -29,7 +29,7 @@
       "world": "MooShu",
       "author": "Discord: ApexDepth",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Plague/MS_Plague_Hub_FarmVillage/Shriataki Temple Retriever Farm Spellement Rank(1-5) (WIP).txt"
     }

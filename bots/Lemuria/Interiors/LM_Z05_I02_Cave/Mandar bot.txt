@@ -2,7 +2,7 @@
 # @zone: Lemuria/Interiors/LM_Z05_I02_Cave
 # @author: Discord: TheFirerBurner5
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 p1 tp XYZ(6324.792, -3947.368, -1311.695)
 p1 waitforzonechange completion

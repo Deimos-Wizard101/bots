@@ -2,7 +2,7 @@
 # @zone: Karamelle
 # @author: Discord: AWM
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-3949.02197265625, -8457.0537109375, -342.7274475097656)
 sleep 2

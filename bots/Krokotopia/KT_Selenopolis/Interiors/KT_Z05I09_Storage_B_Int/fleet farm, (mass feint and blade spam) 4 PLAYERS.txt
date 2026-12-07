@@ -2,7 +2,7 @@
 # @zone: Krokotopia/KT_Selenopolis/Interiors/KT_Z05I09_Storage_B_Int
 # @author: Discord: Medjuda
 # @format: bot
-# @clients: <= 4
+# @clients: == 4
 
 mass tp XYZ(1439.2696533203125, 533.0586547851562, 5.378692626953125)
 sleep 0.5

@@ -2,7 +2,7 @@
 # @zone: Celestia
 # @author: Discord: manny
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(470.171, 28628.929, -290.101)
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']

@@ -29,7 +29,7 @@
       "world": "Azteca",
       "author": "Discord: Ainz Ooal Gown",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/Azteca Eloise Bellflower Quest.txt"
     },
@@ -39,7 +39,7 @@
       "world": "Azteca",
       "author": "Discord: AWM",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/Azteca Zeke Bot (2).txt"
     },
@@ -49,7 +49,7 @@
       "world": "Azteca",
       "author": "Discord: DooF",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/Azteca Zeke Bot.txt"
     },
@@ -69,7 +69,7 @@
       "world": "Azteca",
       "author": "Discord: Pěrçy",
       "format": "bot",
-      "clients": "<= 2",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/Potent TrapSharpen Blade TC Farming Bot.txt"
     },
@@ -79,7 +79,7 @@
       "world": "Azteca",
       "author": "Discord: Lind",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/Shatter TC Farming for Azteca Raid.txt"
     },
@@ -89,7 +89,7 @@
       "world": "Azteca",
       "author": "Discord: Cheeto",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/The Lost Pages - Azteca Bone Dragon Mount (2).txt"
     },
@@ -99,7 +99,7 @@
       "world": "Azteca",
       "author": "Discord: Cheeto",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/The Lost Pages - Azteca Bone Dragon Mount.txt"
     },
@@ -149,7 +149,7 @@
       "world": "WizardCity",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
     },
@@ -159,7 +159,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
@@ -169,7 +169,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     }

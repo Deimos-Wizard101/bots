@@ -2,7 +2,7 @@
 # @zone: WizardCity
 # @author: Discord: bratsche
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # teleport to dungeon sigil
 mass walkto XYZ(9475.322265625, 11235.33984375, -133647061767578)

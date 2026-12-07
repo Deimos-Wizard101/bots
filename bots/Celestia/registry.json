@@ -9,7 +9,7 @@
       "world": "Celestia",
       "author": "Discord: Kevin",
       "format": "expertmode",
-      "clients": "<= 2",
+      "clients": "== 2",
       "description": "",
       "path": "bots/Celestia/(EXPERT MODE) Big Salgio [ Rank 7 Spellements ] [2 wizards].txt"
     },
@@ -19,7 +19,7 @@
       "world": "Celestia",
       "author": "Discord: manny",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Achaelos Badge Farm.txt"
     },
@@ -69,7 +69,7 @@
       "world": "Celestia",
       "author": "Discord: syrup",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Celestia Main Quest Tree (4).txt"
     },
@@ -109,7 +109,7 @@
       "world": "Celestia",
       "author": "Discord: V",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Celestia Zeke Bot.txt"
     },
@@ -119,7 +119,7 @@
       "world": "Celestia",
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Celestian Sanctorium (Final Dungeon of Celestia).txt"
     },
@@ -129,7 +129,7 @@
       "world": "Celestia",
       "author": "Discord: Capybara Onsen",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer (2).txt"
     },
@@ -139,7 +139,7 @@
       "world": "Celestia",
       "author": "Discord: Capybara Onsen",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer (3).txt"
     },
@@ -149,7 +149,7 @@
       "world": "Celestia",
       "author": "Discord: Capybara Onsen",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer.txt"
     },
@@ -159,7 +159,7 @@
       "world": "Celestia",
       "author": "Discord: manny",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Queen Calpyso Badge Farm.txt"
     },
@@ -169,7 +169,7 @@
       "world": "Celestia",
       "author": "Discord: IdealUsername",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Queen Calypso.txt"
     },
@@ -299,7 +299,7 @@
       "world": "WizardCity",
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/The ULTIMATE Training Point Bot Zeke Eloise.txt"
     },
@@ -319,7 +319,7 @@
       "world": "WizardCity",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
     },
@@ -329,7 +329,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
@@ -339,7 +339,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     }

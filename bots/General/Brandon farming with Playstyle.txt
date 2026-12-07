@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Devin
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass usepotion 25, 10
 mass buypotions ifneeded

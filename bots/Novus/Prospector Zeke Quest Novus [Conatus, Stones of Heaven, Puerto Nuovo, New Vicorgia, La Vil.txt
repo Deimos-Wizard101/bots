@@ -2,7 +2,7 @@
 # @zone: Novus
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass waitforfree
 sleep 0.5

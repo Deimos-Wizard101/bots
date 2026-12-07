@@ -2,7 +2,7 @@
 # @zone: Zafaria/ZF_Z00_Hub
 # @author: Discord: cornealthrone45
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass usepotion 50, 15
 sleep 2

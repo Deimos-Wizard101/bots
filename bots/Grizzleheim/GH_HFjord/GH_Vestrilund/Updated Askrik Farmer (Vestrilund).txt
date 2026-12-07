@@ -2,7 +2,7 @@
 # @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
 # @author: Discord: IdealUsername
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-4531.19189453125, -13817.8046875, -348.5143127441406)
 sleep .3

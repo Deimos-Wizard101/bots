@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Nenad
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass usepotion 30,10
 sleep 2

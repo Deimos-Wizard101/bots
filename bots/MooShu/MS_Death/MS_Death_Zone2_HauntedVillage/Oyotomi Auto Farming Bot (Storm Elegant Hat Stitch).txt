@@ -2,7 +2,7 @@
 # @zone: MooShu/MS_Death/MS_Death_Zone2_HauntedVillage
 # @author: Discord: Centrosity
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # use a potion if client falls below 20% health or 22% mana
 mass buypotions ifneeded

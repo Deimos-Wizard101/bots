@@ -3,7 +3,7 @@
 # @zone: Azteca/Interiors/AZ_Z06_Clearing01
 # @author: Discord: Lvsy
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 # ===== VARIABLES =====
 setvar UseClosestMob = False     # Teleport to nearest mob if True

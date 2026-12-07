@@ -19,7 +19,7 @@
       "world": "Polaris",
       "author": "Discord: Small pasta dude",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Polaris/PL_Z07_BorealisPeaks/Jeweled Slopes shortcut bot.txt"
     },
@@ -39,7 +39,7 @@
       "world": "Polaris",
       "author": "Discord: Funnybunny",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Polaris/PL_Z07_BorealisPeaks/Warlord Minak Bot.txt"
     }

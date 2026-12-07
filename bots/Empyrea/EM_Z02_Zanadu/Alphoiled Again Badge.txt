@@ -2,7 +2,7 @@
 # @zone: Empyrea/EM_Z02_Zanadu
 # @author: Discord: BalanceKing
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 ## Enter Dungeon
 mass tp XYZ(-10300.997, 5874.947, 451.905)

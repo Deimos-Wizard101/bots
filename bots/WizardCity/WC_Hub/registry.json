@@ -29,7 +29,7 @@
       "world": "WizardCity",
       "author": "Discord: WizPrincess",
       "format": "bot",
-      "clients": "== 1",
+      "clients": "<= 4",
       "description": "",
       "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP] (2).txt"
     },
@@ -39,7 +39,7 @@
       "world": "WizardCity",
       "author": "Discord: WizPrincess",
       "format": "bot",
-      "clients": "== 1",
+      "clients": "<= 4",
       "description": "",
       "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP].txt"
     },
@@ -59,7 +59,7 @@
       "world": "WizardCity",
       "author": "Discord: vinse.e",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "== 4",
       "description": "",
       "path": "bots/WizardCity/WC_Hub/PERILOUS ACCURSED PLAY EVENT (FOR 4 CLIENTS).txt"
     },
@@ -69,7 +69,7 @@
       "world": "WizardCity",
       "author": "Discord: Nicotine",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/WC_Hub/Updated Grand Tourney Gauntlet Bot.txt"
     }

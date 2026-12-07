@@ -2,7 +2,7 @@
 # @zone: DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza
 # @author: Discord: Painkiller
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass waitforcombat completion
 sleep 1.0

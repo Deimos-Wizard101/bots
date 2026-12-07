@@ -9,7 +9,7 @@
       "world": "Avalon",
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Avalon/AV_Z03_CaerLyon/Cat Tail Mega Farm.txt"
     },
@@ -19,7 +19,7 @@
       "world": "Avalon",
       "author": "Discord: Lind",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Avalon/AV_Z03_CaerLyon/CLEANSE WARD TC.txt"
     }

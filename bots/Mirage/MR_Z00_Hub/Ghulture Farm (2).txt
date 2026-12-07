@@ -3,7 +3,7 @@
 # @zone: Mirage/MR_Z00_Hub
 # @author: Discord: KamarJ
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 while not hasxyz XYZ(-108.31432342529297, -1904.1015625, 0.052001953125) {
 mass tp XYZ(-108.31432342529297, -1904.1015625, 0.052001953125)

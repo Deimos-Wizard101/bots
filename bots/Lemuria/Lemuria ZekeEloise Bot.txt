@@ -2,7 +2,7 @@
 # @zone: Lemuria
 # @author: Discord: matt (unhappy to help)
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-5927.17578125, -12022.52734375, 255.48629760742188)
 sleep 1

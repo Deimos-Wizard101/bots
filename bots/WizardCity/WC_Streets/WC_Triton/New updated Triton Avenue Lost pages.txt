@@ -2,7 +2,7 @@
 # @zone: WizardCity/WC_Streets/WC_Triton
 # @author: Discord: Tempest
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass buypotions ifneeded
 mass usepotion 35 10

@@ -9,7 +9,7 @@
       "world": "MonthlyEvents",
       "author": "Discord: BIGMEATYCL0UT",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02/Grand Tourney Arena (Pixie Energy Gear).txt"
     },

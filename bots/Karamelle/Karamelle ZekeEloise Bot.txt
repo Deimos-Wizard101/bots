@@ -2,7 +2,7 @@
 # @zone: Karamelle
 # @author: Discord: matt (unhappy to help)
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-3979.394287109375, -8524.71484375, -340.4630126953125)
 sleep 1

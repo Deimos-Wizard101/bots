@@ -2,7 +2,7 @@
 # @zone: Krokotopia/KT_Pyramid/KT_Hall
 # @author: Discord: TheEast
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # Run with all clients in Royal Hall 
 mass tp XYZ(38064.265, -27079.505, 2.000)

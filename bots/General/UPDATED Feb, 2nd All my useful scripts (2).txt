@@ -3,7 +3,7 @@
 # @zone: General
 # @author: Discord: Lvsy
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 block dungeon {
     mass tp XYZ(3815.999, -11567.999, 3738.932)

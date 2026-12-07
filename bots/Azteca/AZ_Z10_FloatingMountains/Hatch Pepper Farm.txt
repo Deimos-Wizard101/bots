@@ -3,7 +3,7 @@
 # @zone: Azteca/AZ_Z10_FloatingMountains
 # @author: Discord: Lvsy
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 block dungeon {
     until any windowtext ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton', 'PetPowerCooldownText'] contains "0" {

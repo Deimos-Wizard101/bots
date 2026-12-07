@@ -19,7 +19,7 @@
       "world": "Lemuria",
       "author": "Discord: AWM",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Lemuria/Lemuria Zeke Bot.txt"
     },
@@ -29,7 +29,7 @@
       "world": "Lemuria",
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Lemuria/Lemuria ZekeEloise Bot.txt"
     },
@@ -59,7 +59,7 @@
       "world": "Lemuria",
       "author": "Discord: Small pasta dude",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Lemuria/Scion of the Old One Team Up (Walking version).txt"
     },
@@ -69,7 +69,7 @@
       "world": "WizardCity",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
     },
@@ -79,7 +79,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
@@ -89,7 +89,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     }

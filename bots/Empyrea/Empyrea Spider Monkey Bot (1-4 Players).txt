@@ -2,7 +2,7 @@
 # @zone: Empyrea
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: <= 4
 
 # use pots if clients fall below 25% health or 25% mana
 mass usepotion 25 15

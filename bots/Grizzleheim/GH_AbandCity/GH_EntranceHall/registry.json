@@ -9,7 +9,7 @@
       "world": "Grizzleheim",
       "author": "Discord: Shirayuki",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed) (2).txt"
     },
@@ -19,7 +19,7 @@
       "world": "Grizzleheim",
       "author": "Discord: Shirayuki",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed).txt"
     },
@@ -29,7 +29,7 @@
       "world": "Grizzleheim",
       "author": "Discord: Shirayuki",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Winterdeep Warren (Stone, Frost Flower).txt"
     }

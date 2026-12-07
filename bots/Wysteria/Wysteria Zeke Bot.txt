@@ -2,7 +2,7 @@
 # @zone: Wysteria
 # @author: Discord: AWM
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-7267.47607421875, 10818.8994140625, -1749.708251953125)
 sleep 2

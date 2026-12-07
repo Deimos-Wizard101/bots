@@ -2,7 +2,7 @@
 # @zone: Karamelle
 # @author: Discord: adquantum
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # teleport to dungeon sigil
 mass walkto XYZ(-1655.546875, -252.71617126464844, 17.5)

@@ -2,7 +2,7 @@
 # @zone: Azteca
 # @author: Discord: AWM
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-2648.22216796875, -445.0337829589844, 876.294677734375)
 sleep 2

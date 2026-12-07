@@ -9,7 +9,7 @@
       "world": "DragonSpire",
       "author": "Discord: Painkiller",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza/Earth Elemental Farming.txt"
     }

@@ -3,7 +3,7 @@
 # @zone: Empyrea/EM_Z09_NWAeroplains
 # @author: Discord: LaffyxTaffy13
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 mass waitforfree
 sleep 0.75

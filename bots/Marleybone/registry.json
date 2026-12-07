@@ -119,7 +119,7 @@
       "world": "Marleybone",
       "author": "Discord: Kuriisa",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements) (2).txt"
     },
@@ -129,7 +129,7 @@
       "world": "Marleybone",
       "author": "Discord: Kuriisa",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements).txt"
     },
@@ -139,7 +139,7 @@
       "world": "Marleybone",
       "author": "Discord: fyion",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/Marleybone - Counterweight Scrap IronMistwood.txt"
     },
@@ -149,7 +149,7 @@
       "world": "Marleybone",
       "author": "Discord: Funnybunny",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/Marleybone Zeke bot.txt"
     },
@@ -179,7 +179,7 @@
       "world": "Marleybone",
       "author": "Discord: 1stalen",
       "format": "expertmode",
-      "clients": "<= 4",
+      "clients": "== 4",
       "description": "",
       "path": "bots/Marleybone/The Monster CM Farm 4 Clients 3 Round Strat ( Dev Branch Only, for now).txt"
     },
@@ -189,7 +189,7 @@
       "world": "Marleybone",
       "author": "Discord: Commander Slav™",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/Tier 1-4 Spellements - Jacques.txt"
     },
@@ -259,7 +259,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (10).txt"
     },
@@ -279,7 +279,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (12).txt"
     },
@@ -309,7 +309,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (3).txt"
     },
@@ -329,7 +329,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (5).txt"
     },
@@ -339,7 +339,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (6).txt"
     },
@@ -349,7 +349,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (7).txt"
     },
@@ -369,7 +369,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (9).txt"
     },
@@ -389,7 +389,7 @@
       "world": "WizardCity",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
     },
@@ -399,7 +399,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
@@ -409,7 +409,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     }

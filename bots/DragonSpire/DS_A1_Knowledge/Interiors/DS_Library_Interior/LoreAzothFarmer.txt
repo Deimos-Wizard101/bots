@@ -2,7 +2,7 @@
 # @zone: DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior
 # @author: Discord: Bocek
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tozone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior
 mass teleport XYZ(3032.818603515625, -438.620849609375, 0.0003662109375)

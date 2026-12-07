@@ -2,7 +2,7 @@
 # @zone: Novus/NV_Z05_LaVilleRose
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 p1 buypotions ifneeded
 mass usepotion 50 20

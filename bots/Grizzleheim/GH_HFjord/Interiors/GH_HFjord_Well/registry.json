@@ -9,7 +9,7 @@
       "world": "Grizzleheim",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Mega Snack Farm.txt"
     },
@@ -29,7 +29,7 @@
       "world": "Grizzleheim",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "<= 3",
+      "clients": "<= 4",
       "description": "",
       "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Snack Bot (3-4 Characters).txt"
     }

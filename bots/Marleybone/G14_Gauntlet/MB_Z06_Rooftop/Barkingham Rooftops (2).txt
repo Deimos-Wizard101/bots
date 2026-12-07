@@ -2,7 +2,7 @@
 # @zone: Marleybone/G14_Gauntlet/MB_Z06_Rooftop
 # @author: Discord: TruckstopJuggla
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-2407.817626953125, -5951.96044921875, -4823.625)
 sleep 1

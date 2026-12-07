@@ -2,7 +2,7 @@
 # @zone: Zafaria
 # @author: Discord: S〽ojo
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # use pots if clients fall below 25% health or 25% mana
 mass usepotion 25 15

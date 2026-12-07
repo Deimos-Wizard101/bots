@@ -2,7 +2,7 @@
 # @zone: Krokotopia/KT_Tomb/KT_WellOfSpirits
 # @author: Discord: BalanceKing
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(11.390, 6378.574, -506.197)
 sleep 2

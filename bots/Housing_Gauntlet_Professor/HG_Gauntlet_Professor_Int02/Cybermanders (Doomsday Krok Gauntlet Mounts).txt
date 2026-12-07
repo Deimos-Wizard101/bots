@@ -2,7 +2,7 @@
 # @zone: Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02
 # @author: Discord: CRDodger
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 #ENTER DUNGEON
 p1 buypotions ifneeded

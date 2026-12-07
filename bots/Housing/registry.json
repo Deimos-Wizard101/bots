@@ -9,7 +9,7 @@
       "world": "Housing",
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Housing/69 plot HELPER bot.txt"
     },
@@ -49,7 +49,7 @@
       "world": "Housing",
       "author": "Discord: Pěrçy",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Housing/Golden Coffee Table Farming Bot (Housing Item).txt"
     },

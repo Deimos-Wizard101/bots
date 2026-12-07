@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Thedoctor147
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-35752.265625, 3282.31787109375, 281.840576171875)
 sleep 2

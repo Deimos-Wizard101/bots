@@ -2,7 +2,7 @@
 # @zone: Khrysalis
 # @author: Discord: Ainz Ooal Gown
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(6950.728515625, -329.5714111328125, 371.73321533203125)
 wait 0.5

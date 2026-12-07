@@ -3,7 +3,7 @@
 # @zone: Darkmoor
 # @author: Discord: grave
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 block wait_after_teleport {
    sleep 1.0

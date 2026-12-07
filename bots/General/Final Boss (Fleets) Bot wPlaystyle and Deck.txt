@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: matt (unhappy to help)
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
 sleep 1

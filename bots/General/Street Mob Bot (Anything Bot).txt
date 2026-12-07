@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: dandy
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass buypotions ifneeded # <<< Remove if you don't want to spend gold!
 mass usepotion 25 15

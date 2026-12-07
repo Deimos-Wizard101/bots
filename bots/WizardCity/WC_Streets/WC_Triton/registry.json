@@ -29,7 +29,7 @@
       "world": "WizardCity",
       "author": "Discord: Tempest",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/WC_Streets/WC_Triton/New updated Triton Avenue Lost pages.txt"
     }

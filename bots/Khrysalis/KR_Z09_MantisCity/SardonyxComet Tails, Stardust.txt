@@ -2,7 +2,7 @@
 # @zone: Khrysalis/KR_Z09_MantisCity
 # @author: Discord: Job application
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 sleep 3
 p1 tp XYZ(1524.249, -2855.891, 19.999)

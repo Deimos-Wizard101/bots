@@ -2,7 +2,7 @@
 # @zone: MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02
 # @author: Discord: BIGMEATYCL0UT
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass usepotion 30,10
 sleep 2

@@ -2,7 +2,7 @@
 # @zone: G14_DM/DM_Z07_Graveyard
 # @author: Discord: ĒÐ
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 except p1 tp p1
 sleep 5

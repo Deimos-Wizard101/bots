@@ -9,7 +9,7 @@
       "world": "Novus",
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Novus/NV_Z06_NucleusGallery/Dasiens Duelist.txt"
     },
@@ -19,7 +19,7 @@
       "world": "Novus",
       "author": "Discord: Emily",
       "format": "bot",
-      "clients": "== 1",
+      "clients": "<= 4",
       "description": "",
       "path": "bots/Novus/NV_Z06_NucleusGallery/Dueling Space [Dasein] (1-4 players, BOSS ONLY).txt"
     },
@@ -29,7 +29,7 @@
       "world": "Novus",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Novus/NV_Z06_NucleusGallery/Manticore teamup bot.txt"
     }

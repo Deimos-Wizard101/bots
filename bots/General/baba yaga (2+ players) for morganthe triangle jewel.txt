@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Pluto
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(4824.65283203125, -23887.478515625, 970.296630859375)
 sleep 1 

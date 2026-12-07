@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Nicotine
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass buypotions ifneeded 
 mass usepotion 5 3

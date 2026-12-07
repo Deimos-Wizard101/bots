@@ -3,7 +3,7 @@
 # @zone: Empyrea/EM_Z02_Zanadu
 # @author: Discord: 1stalen
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 block playstyle {
     loadplaystyle `

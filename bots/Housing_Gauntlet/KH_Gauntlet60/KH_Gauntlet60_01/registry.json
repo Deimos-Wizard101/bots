@@ -9,7 +9,7 @@
       "world": "Housing_Gauntlet",
       "author": "Discord: CRDodger",
       "format": "bot",
-      "clients": "== 1",
+      "clients": "<= 4",
       "description": "",
       "path": "bots/Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01/Midnight Sun Pagoda (Bosses Only, 2-4 Players) (2).txt"
     },
@@ -19,7 +19,7 @@
       "world": "Housing_Gauntlet",
       "author": "Discord: CRDodger",
       "format": "bot",
-      "clients": "== 1",
+      "clients": "<= 4",
       "description": "",
       "path": "bots/Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01/Midnight Sun Pagoda (Bosses Only, 2-4 Players).txt"
     }

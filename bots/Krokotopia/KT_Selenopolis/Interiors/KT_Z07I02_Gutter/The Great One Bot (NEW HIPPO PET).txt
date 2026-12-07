@@ -2,7 +2,7 @@
 # @zone: Krokotopia/KT_Selenopolis/Interiors/KT_Z07I02_Gutter
 # @author: Discord: Medjuda
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-23581.751953125, -23987.1953125, 0.018096923828125)
 sleep 0.5

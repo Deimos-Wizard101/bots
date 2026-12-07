@@ -2,7 +2,7 @@
 # @zone: MooShu/MS_Death/MS_Death_Hub_RuinedTemple
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # uses pots for health if below certain percentage
 mass usepotion 25, 25

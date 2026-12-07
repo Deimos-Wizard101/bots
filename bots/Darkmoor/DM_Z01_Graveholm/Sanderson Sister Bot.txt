@@ -2,7 +2,7 @@
 # @zone: Darkmoor/DM_Z01_Graveholm
 # @author: Discord: NolimitJay🛅
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(6404.687, 3072.680, 32.000)
 mass sendkey X, 0.1

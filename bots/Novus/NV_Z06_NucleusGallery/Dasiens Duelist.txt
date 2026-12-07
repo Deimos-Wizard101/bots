@@ -2,7 +2,7 @@
 # @zone: Novus/NV_Z06_NucleusGallery
 # @author: Discord: unfilteredwater {retired member}
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass usepotion 70, 15
 mass buypotions ifneeded

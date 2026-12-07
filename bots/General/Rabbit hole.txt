@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Senny Sattori
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass sendkey D, 0.1 
 mass sendkey FOUR, 0.1 

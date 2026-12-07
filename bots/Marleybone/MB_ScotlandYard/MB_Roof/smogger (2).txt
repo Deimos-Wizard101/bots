@@ -2,7 +2,7 @@
 # @zone: Marleybone/MB_ScotlandYard/MB_Roof
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(-2222.207275390625, 2348.076171875, -220.0830078125)
 sleep 2

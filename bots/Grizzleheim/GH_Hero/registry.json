@@ -39,7 +39,7 @@
       "world": "Grizzleheim",
       "author": "Discord: Aleks",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Grizzleheim/GH_Hero/Troubled Warrior Farming Bot.txt"
     }

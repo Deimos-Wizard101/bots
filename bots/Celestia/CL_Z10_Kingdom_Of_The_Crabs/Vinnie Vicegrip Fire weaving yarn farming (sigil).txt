@@ -2,7 +2,7 @@
 # @zone: Celestia/CL_Z10_Kingdom_Of_The_Crabs
 # @author: Discord: Senny Sattori
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass sendkey X, 0.1
 mass waitforzonechange completion

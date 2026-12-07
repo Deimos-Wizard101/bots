@@ -3,7 +3,7 @@
 # @zone: G14_DM
 # @author: Discord: mapby
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 # By default, everything is "False" please set to "True" (without the " " / Caps matter)
 setvar chests = False # wooden chests

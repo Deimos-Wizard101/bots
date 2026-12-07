@@ -59,7 +59,7 @@
       "world": "MooShu",
       "author": "Discord: Capybara Onsen",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Tree of life mega reagent farmer.txt"
     },
@@ -69,7 +69,7 @@
       "world": "MooShu",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai (Signia Gear & Wooden Keys) BOT.txt"
     },
@@ -89,7 +89,7 @@
       "world": "MooShu",
       "author": "Discord: Wade",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot (3).txt"
     },
@@ -99,7 +99,7 @@
       "world": "MooShu",
       "author": "Discord: Wade",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot.txt"
     }

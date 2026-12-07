@@ -9,7 +9,7 @@
       "world": "Karamelle",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Karamelle/Heidi Bot.txt"
     },
@@ -19,7 +19,7 @@
       "world": "Karamelle",
       "author": "Discord: AWM",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Karamelle/Karamelle Zeke Bot.txt"
     },
@@ -29,7 +29,7 @@
       "world": "Karamelle",
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Karamelle/Karamelle ZekeEloise Bot.txt"
     },
@@ -39,7 +39,7 @@
       "world": "Karamelle",
       "author": "Discord: Small pasta dude",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Karamelle/New Heidi bot.txt"
     },
@@ -69,7 +69,7 @@
       "world": "Karamelle",
       "author": "Discord: adquantum",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Karamelle/Uwe Farming bot.txt"
     },
@@ -79,7 +79,7 @@
       "world": "WizardCity",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
     },
@@ -89,7 +89,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
@@ -99,7 +99,7 @@
       "world": "WizardCity",
       "author": "Discord: kiki the wart",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     }

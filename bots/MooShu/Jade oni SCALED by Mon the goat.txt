@@ -2,7 +2,7 @@
 # @zone: MooShu
 # @author: Discord: trevor
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(19131.478515625, -43.59440231323242, 898.448486328125)
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']

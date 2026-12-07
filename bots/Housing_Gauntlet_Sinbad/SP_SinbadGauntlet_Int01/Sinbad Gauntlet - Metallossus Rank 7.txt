@@ -3,7 +3,7 @@
 # @zone: Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01
 # @author: Discord: Khan
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 block Tp_To_Mule {
     sleep 3

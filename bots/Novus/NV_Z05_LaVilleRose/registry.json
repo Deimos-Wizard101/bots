@@ -9,7 +9,7 @@
       "world": "Novus",
       "author": "Discord: Trident",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Novus/NV_Z05_LaVilleRose/Maxines Office Team Up (Aeon boots).txt"
     },
@@ -19,7 +19,7 @@
       "world": "Novus",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Novus/NV_Z05_LaVilleRose/rententen teamup {aeon boots}.txt"
     }

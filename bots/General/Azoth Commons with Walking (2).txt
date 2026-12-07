@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass walkto XYZ(-2.480, -1.040, -26.737)
 sleep 1

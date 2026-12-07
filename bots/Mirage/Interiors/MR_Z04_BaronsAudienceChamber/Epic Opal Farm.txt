@@ -3,7 +3,7 @@
 # @zone: Mirage/Interiors/MR_Z04_BaronsAudienceChamber
 # @author: Discord: manny
 # @format: expertmode
-# @clients: == 1
+# @clients: >= 1
 
 block Delay {
     sleep 2

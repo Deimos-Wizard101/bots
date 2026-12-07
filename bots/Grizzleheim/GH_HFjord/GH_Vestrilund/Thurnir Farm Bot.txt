@@ -2,7 +2,7 @@
 # @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
 # @author: Discord: doolittle
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # use a potion if client falls below 50% health or 15% mana
 mass usepotion 50 15

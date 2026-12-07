@@ -2,7 +2,7 @@
 # @zone: Housing_PA_Gauntlet/PA_Gauntlet_01/PA_Gauntlet_01_01
 # @author: Discord: BIGMEATYCL0UT
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass usepotion 30,10
 sleep 2

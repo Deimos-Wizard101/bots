@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: lxghtend
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass waitforfree 
 mass usepotion 25 15

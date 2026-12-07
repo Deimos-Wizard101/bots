@@ -2,7 +2,7 @@
 # @zone: Empyrea/EM_Z09_NWAeroplains
 # @author: Discord: Pluto
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass waitforfree 
 mass buypotions ifneeded

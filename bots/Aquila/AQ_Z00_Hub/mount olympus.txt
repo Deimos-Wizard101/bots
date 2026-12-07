@@ -2,7 +2,7 @@
 # @zone: Aquila/AQ_Z00_Hub
 # @author: Discord: trevor
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 sleep 4
 mass usepotion 25 20

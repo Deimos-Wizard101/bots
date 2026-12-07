@@ -2,7 +2,7 @@
 # @zone: Celestia/CL_Hub
 # @author: Discord: ChubbleBlubber
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 ## Enter Dungeon
 mass tp XYZ(28.011322021484375, 15222.0419921875, -1049.6998291015625)

@@ -9,7 +9,7 @@
       "world": "WizardCity",
       "author": "Discord: Funnybunny",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det (2).txt"
     },
@@ -19,7 +19,7 @@
       "world": "WizardCity",
       "author": "Discord: Funnybunny",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det.txt"
     }

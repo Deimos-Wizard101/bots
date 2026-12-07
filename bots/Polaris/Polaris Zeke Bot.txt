@@ -2,7 +2,7 @@
 # @zone: Polaris
 # @author: Discord: AWM
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(30.19767951965332, 5142.044921875, 536.6452026367188)
 mass waitforzonechange from Polaris/PL_Z00_Walruskberg

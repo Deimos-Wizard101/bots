@@ -2,7 +2,7 @@
 # @zone: G14_HS/HS_Z01_ZigazagUpper
 # @author: Discord: A$CE
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # Teleport to Sigil House Of Scales
 mass usepotion 50, 15

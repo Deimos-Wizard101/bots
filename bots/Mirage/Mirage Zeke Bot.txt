@@ -2,7 +2,7 @@
 # @zone: Mirage
 # @author: Discord: connor
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass tp XYZ(3420.452880859375, -4877.20458984375, 684.22314453125)
 sleep 4

@@ -2,7 +2,7 @@
 # @zone: Khrysalis/Interiors/KR_Z12_I03_Galleries
 # @author: Discord: Small pasta dude
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass buypotions ifneeded
 

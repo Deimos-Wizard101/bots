@@ -2,7 +2,7 @@
 # @zone: Mirage/Interiors/MR_Z04_BaronsAudienceChamber
 # @author: Discord: manny
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 ### northeast aeroplains - fangle fight
 mass tp XYZ(-8496.654, -989.164, 60.323)

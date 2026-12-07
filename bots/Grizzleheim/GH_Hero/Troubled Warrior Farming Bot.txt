@@ -2,7 +2,7 @@
 # @zone: Grizzleheim/GH_Hero
 # @author: Discord: Aleks
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 mass buypotions ifneeded
 mass tozone Grizzleheim/GH_Hero

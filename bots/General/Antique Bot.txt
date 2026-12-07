@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: Thedoctor147
 # @format: bot
-# @clients: == 1
+# @clients: >= 1
 
 # Start in Thieves Den
 mass tp XYZ(-2520.99609375, 80.90137481689453, 127.85653686523438)

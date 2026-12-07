@@ -2,7 +2,7 @@
 # @zone: Mirage/MR_Z07_ThievesDen
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 1
+# @clients: <= 4
 
 # use a potion if client falls below 25% health or 20% mana
 mass usepotion 25 20

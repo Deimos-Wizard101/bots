@@ -9,7 +9,7 @@
       "world": "G14_DM",
       "author": "Discord: mapby",
       "format": "expertmode",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/G14_DM/Healing IV Reagent Farmers (Multi-client compatible).txt"
     },
@@ -19,7 +19,7 @@
       "world": "G14_DM",
       "author": "Discord: 1stalen",
       "format": "expertmode",
-      "clients": "<= 2",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/G14_DM/Von Shane Amulets lv 100 farm.txt"
     }
