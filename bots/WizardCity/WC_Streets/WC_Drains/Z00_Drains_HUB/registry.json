@@ -1,8 +1,28 @@
 {
   "zone": "WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB",
   "world": "WizardCity",
-  "count": 1,
+  "count": 3,
   "bots": [
+    {
+      "name": "Abandoned House",
+      "zone": "WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB/Abandoned House.txt"
+    },
+    {
+      "name": "Abandoned House Octo-Client",
+      "zone": "WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 8",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB/Abandoned House Octo-Client.txt"
+    },
     {
       "name": "Drains King Detritus Farm (Dragoon Gear) [TEAM UP, NO COMBAT, 1 PLAYER, SUPPORT & HITTER]",
       "zone": "WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB",

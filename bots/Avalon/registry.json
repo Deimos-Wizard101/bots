@@ -14,14 +14,14 @@
       "path": "bots/Avalon/(EXPERTMODE) ARC 2 Main Quest Tree Bots - AvalonMainQuestTreeP2-Client.txt"
     },
     {
-      "name": "Avalon - [SOLO] Jabberwock Farming",
+      "name": "Avalon",
       "zone": "Avalon",
       "world": "Avalon",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
       "description": "",
-      "path": "bots/Avalon/Avalon - [SOLO] Jabberwock Farming.txt"
+      "path": "bots/Avalon/Avalon.txt"
     },
     {
       "name": "Avalon - [SOLO] Owl Tower First Boss Farming",
@@ -114,14 +114,14 @@
       "path": "bots/Avalon/Five Boxes Event (Avalon) Bot - message.txt"
     },
     {
-      "name": "Lambent Fire Bot",
+      "name": "Rose Bot",
       "zone": "Avalon",
       "world": "Avalon",
-      "author": "Discord: Hoss",
+      "author": "Discord: medicinals",
       "format": "bot",
-      "clients": "> 4",
+      "clients": ">= 1",
       "description": "",
-      "path": "bots/Avalon/Lambent Fire Bot.txt"
+      "path": "bots/Avalon/Rose Bot.txt"
     },
     {
       "name": "Stone Skeleton Keys (Bane Wyrm)",

@@ -1,0 +1,78 @@
+###deimos_expertmode
+# @name: breadcrumb-pet-xp-bot
+# @zone: General
+# @author: Discord: adam
+# @format: expertmode
+# @clients: == 1
+
+#BREADCRUMB PET XP BOT
+#designed by Alphyre_YT
+
+#REQUIREMENTS!!:
+#you need at least 70 slots free of inventory space.
+#you need a BUNCH of gold.
+#you cant have anything in your decoration slot in your backpack.
+#screen resolution must be 1920x1080
+
+#NOTES:
+
+#for getting to the bread crumb bot, it relies on the position in the crown shop. Normaly, you can set z to 13 clicks on the seventh line under command to buy the breadcrumb packs (line 31), but may need to  be adjusted at  times.
+#adjust the z variable at the bottom on the ninth line under feeding the pet the breadcrumbs (line 60) to the same number.
+#make sure the pack is at the bottom visible row on your screen.
+
+#on line 10 under command to buy the breadcrumb packs (line 34):
+#if the pack is in the first column, replace xy with: 444 876
+#if the pack is  in the second column, replace xy with: 727 876
+#if the pack is in the third column, replace xy with: 1005 876
+
+#command to buy the breadcrumb packs
+
+if p1 bagcountabove 70 {
+sleep 0.5
+p1 clickwindow ["WorldView","windowHUD","CrownShopButtonsWindow"]
+sleep 2
+p1 click 566 120
+sleep 1
+times z {
+    p1 click 1183 912
+}
+p1 click xy
+p1 click 1441 751
+p1 click 1535 820
+sleep 2
+times 9 {
+p1 click 899 492
+}
+p1 click 720 659
+sleep 3
+times 10 {
+p1 click 960 857
+}
+p1 click 1634 20
+p1 click 1463 212
+p1 click 1150 652
+}
+
+#feeding the pet the breadcrumbs
+ if p1 windowvisible ["WorldView","DeckConfiguration","FurnitureSpellbookPage","Tab_Decoration"] {
+p1 click 1142 216
+}
+else {
+p1 sendkey U, 0.1
+p1 click 1142 216
+}
+
+times z {
+p1 click 1169 892
+p1 click 963 657
+sleep 1
+if p1 windowvisible ["WorldView","DeckConfiguration","FurnitureSpellbookPage","PetGameRewards","PetLevelUpWindow","wndPetLevelBkg"] {
+p1 clickwindow ["WorldView","DeckConfiguration","FurnitureSpellbookPage","PetGameRewards","PetLevelUpWindow","wndPetLevelBkg","btnPetLevelClose"]
+}
+if p1 windowvisible ["WorldView","PetLevelUpWindow"] {
+p1 clickwindow ["WorldView","PetLevelUpWindow","wndPetLevelBkg","btnPetLevelClose"]
+}
+if p1 windowvisible ["WorldView","DeckConfiguration","FurnitureSpellbookPage","PetGameRewards"] {
+p1 click 648 904
+}
+}

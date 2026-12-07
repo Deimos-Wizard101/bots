@@ -1,0 +1,319 @@
+###deimos_expertmode
+# @name: Halfang - message 11
+# @zone: Grizzleheim
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 1
+
+block p1_wait_for_free {
+    loop {
+        if not p1 loading {
+            sleep 0.5
+            return
+        }
+        sleep 0.1
+    }
+}
+block wait_for_free {
+    loop {
+        if not loading {
+            sleep 0.5
+            return
+        }
+        sleep 0.1
+    }
+}
+block p1_wait_for_x {
+    loop {
+        if p1 windowvisible ['WorldView', 'NPCRangeWin'] {
+            break
+        }
+        sleep 0.1
+    }
+}
+block wait_for_x {
+    loop {
+        if windowvisible ['WorldView', 'NPCRangeWin'] {
+            break
+        }
+        sleep 0.1
+    }
+}
+block port_to_wc {
+    call p1_wait_for_x
+    p1 sendkey X, 0.1
+    loop {
+        if p1 windowvisible ["WorldView", "", "messageBoxBG", "ControlSprite", "optionWindow", "leftButton"] {
+            break
+        }
+        sleep 0.1
+    }
+    loop {
+        if p1 windowdisabled ["WorldView", "", "messageBoxBG", "ControlSprite", "optionWindow", "leftButton"] {
+            break
+        }
+        p1 clickwindow ["WorldView", "", "messageBoxBG", "ControlSprite", "optionWindow", "leftButton"]
+    }
+    loop {
+        if not p1 windowvisible ["WorldView", "", "messageBoxBG", "ControlSprite", "optionWindow", "leftButton"] {
+            break
+        }
+        p1 clickwindow ["WorldView", "", "messageBoxBG", "ControlSprite", "optionWindow", "opt0"]
+        p1 clickwindow ["WorldView", "", "messageBoxBG", "ControlSprite", "teleportButton"]
+    }
+}
+block goto_bazaar {
+    p1 sendkey PAGE_DOWN, 0.1 
+    p1 sendkey HOME, 0.1
+    loop {
+        if not p1 inzone Grizzleheim/GH_HFjord/GH_Vestrilund {
+            break
+        }
+        sleep 0.1
+    }
+    call p1_wait_for_free
+    call port_to_wc
+    loop {
+        if p1 inzone WizardCity/WC_Ravenwood_Teleporter {
+            break
+        }
+        sleep 0.1
+    }
+    call p1_wait_for_free
+    p1 tp XYZ(-8.898651123046875, -3246.8203125, 244.02389526367188)
+    loop {
+        if p1 inzone WizardCity/WC_Ravenwood {
+            break
+        }
+        sleep 0.1
+    }
+    call p1_wait_for_free
+    p1 tp XYZ(-10.987028121948242, -2158.06640625, -149.59793090820312)
+    loop {
+        if p1 inzone WizardCity/WC_Hub {
+            break
+        }
+        sleep 0.1
+    }
+    call p1_wait_for_free
+    p1 tp XYZ(1340.1121826171875, -3721.424560546875, -27.992279052734375)
+    loop {
+        if p1 inzone WizardCity/WC_Shop_Area {
+            break
+        }
+        sleep 0.1
+    }
+    call p1_wait_for_free
+    p1 tp XYZ(-6043.24951171875, -3248.27392578125, -29.363616943359375)
+    loop {
+        if p1 inzone WizardCity/WC_Streets/WC_OldeTown {
+            break
+        }
+        sleep 0.1
+    }
+    call p1_wait_for_free
+    p1 tp XYZ(-1702.312744140625, 2236.939697265625, -272.87261962890625)
+    loop {
+        if p1 inzone WizardCity/WC_Streets/Interiors/WC_OldeTown_AuctionHouse {
+            break
+        }
+        sleep 0.1
+    }
+    call p1_wait_for_free
+    p1 tp XYZ(137.92254638671875, 285.0660095214844, 2.179443359375) 
+    print "Arrived at Bazaar."
+}
+
+block enter_sigil {
+    if not hasxyz XYZ(-11914.5703125, -11893.6103515625, 615.377197265625) {
+        mass tp XYZ(-11513.3779296875, -11659.7431640625, 615.37744140625)
+        mass tp XYZ(-11914.5703125, -11893.6103515625, 615.377197265625)
+    }
+    call wait_for_x
+    mass sendkey X, 0.1
+}
+block sell {
+    block spam_sell {
+        p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+        if not p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+            if not p1 windowvisible ["MessageBoxModalWindow"] {
+                call spam_sell
+            }
+        }
+    }
+    block spam_confirm {
+        if p1 windowvisible ["MessageBoxModalWindow", "messageBoxBG", "messageBoxLayout", "AdjustmentWindow", "Layout", "centerButton"] {
+            p1 clickwindow ["MessageBoxModalWindow", "messageBoxBG", "messageBoxLayout", "AdjustmentWindow", "Layout", "centerButton"]
+            call spam_confirm
+        }
+    }
+    block spam_ok {
+        if p1 windowvisible ["MessageBoxModalWindow", "messageBoxBG", "messageBoxLayout", "AdjustmentWindow", "Layout", "rightButton"] {
+            p1 clickwindow ["MessageBoxModalWindow", "messageBoxBG", "messageBoxLayout", "AdjustmentWindow", "Layout", "rightButton"]
+            call spam_ok
+        }
+    }
+    block sell_item {
+        call spam_sell
+        call spam_confirm
+        sleep 1
+        call spam_ok
+    }
+    block sell_items {
+        loop {
+            if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+                break
+            }
+            call sell_item
+        }
+    }
+    block sell_column {
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist0"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist0"]
+            call sell_items
+        }
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist1"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist1"]
+            call sell_items
+        }
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist2"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist2"]
+            call sell_items
+        }
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist3"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist3"]
+            call sell_items
+        }
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist4"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist4"]
+            call sell_items
+        }
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist5"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist5"]
+            call sell_items
+        }
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist6"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist6"]
+            call sell_items
+        }
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist7"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist7"]
+            call sell_items
+        }
+        if not p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+            p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "rightscroll"]
+            call sell_column
+        }
+    }
+    call p1_wait_for_x
+    loop {
+        if p1 windowvisible ["WorldView", "shopGUI"] {
+            break
+        }
+        p1 sendkey X, 0.1
+    }
+    loop {
+        if p1 windowvisible ["WorldView", "shopGUI", "sellWindow"] {
+            break
+        }
+        p1 clickwindow ["WorldView", "shopGUI", "sellTab"]
+    }
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Robe"]
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Shoes"]
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Weapon"]
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Athame"]
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Amulet"]
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Ring"]
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "NextCategory_HousingStuff"]
+    p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Seed"]
+    call sell_column
+    p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "exit"]
+}
+
+block farm_halfang {
+    call enter_sigil
+    loop {
+        if inzone Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04 {
+            break
+        }
+        mass sendkey X, 0.1
+        sleep 0.1
+
+    }
+    call wait_for_free
+    loop {
+        if hasxyz XYZ(-101.25939178466797, -331.89190673828125, 1.95001220703125) {
+            break
+        }
+        mass tp XYZ(-101.25939178466797, -331.89190673828125, 1.95001220703125)
+    }
+
+    loop {
+        if incombat {
+            break
+        }
+        sendkey W, 0.3
+        sendkey S, 0.3
+    }
+    loop {
+        if not incombat {
+            break
+        }
+        sleep 0.1
+    }
+    call wait_for_free
+    mass tp XYZ(-238.45761108398438, -1712.9588623046875, 1.938018798828125)
+    loop {
+        if inzone Grizzleheim/GH_HFjord/GH_Vestrilund {
+            break
+        }
+        sleep 0.1
+    }
+}
+
+block checks {
+    if healthbelow 10% {
+        print "Health is low. Killing bot."
+        kill
+    }
+    if manabelow 10% {
+        print "Mana is low. Killing bot."
+        kill
+    }
+    print bagcount
+    if p1 bagcountabove 90% {
+        print "Reached bag threshold. Selling Items..."
+        call goto_bazaar
+        call sell
+        p1 sendkey PAGE_UP, 0.1
+        loop {
+            if p1 inzone Grizzleheim/GH_HFjord/GH_Vestrilund {
+                break
+            }
+            sleep 0.1
+        }
+    }
+
+    if p1 goldabove 90% {
+        print ""
+        print ""
+        print "Reached target Gold! Ending Goldfarm. Here is your gold amount:"
+        print gold
+        print ""
+        print "Thank you for using my bot - @Mr. Green"
+        print ""
+        print ""
+        print ""
+        kill
+    }
+}
+
+call farm_halfang
+call checks

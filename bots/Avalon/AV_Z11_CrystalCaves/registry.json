@@ -1,7 +1,7 @@
 {
   "zone": "Avalon/AV_Z11_CrystalCaves",
   "world": "Avalon",
-  "count": 2,
+  "count": 4,
   "bots": [
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -22,6 +22,26 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Avalon/AV_Z11_CrystalCaves/GUILD MUSEUM CRYSTAL CAVES.txt"
+    },
+    {
+      "name": "Lambent Fire Bot",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Lambent Fire Bot.txt"
+    },
+    {
+      "name": "Lambent of Fire",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Lambent of Fire.txt"
     }
   ]
 }

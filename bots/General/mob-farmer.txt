@@ -1,0 +1,11 @@
+# @name: mob-farmer
+# @zone: General
+# @author: Discord: Verethragna
+# @format: bot
+# @clients: == 1
+
+p1 tp closestmob
+p1 waitforcombat completion
+p1 sendkey D 1
+p1 sendkey A 1
+sleep 2

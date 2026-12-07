@@ -1,0 +1,17 @@
+{
+  "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano2",
+  "world": "DragonSpire",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Ascendant Staff - Gurtok Firebender",
+      "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano2",
+      "world": "DragonSpire",
+      "author": "Discord: Abir",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano2/Ascendant Staff - Gurtok Firebender.txt"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+###deimos_expertmode
+# @name: Pretzel Sticks - pretzelstick
+# @zone: Karamelle
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: >= 1
+
+ mass tp XYZ(-160.410, -1342.292, 475.319) 
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(4477.521, -4579.307, 125.860)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(3991.800, -67.047, 103.116)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(7846.070, -3515.167, 123.933)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(-1878.589, -5362.138, 256.823)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(4513.300, -4554.213, 86.915)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(-3445.079, 1017.053, 1071.683)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(7398.972, 236.346, 209.674)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(-2.596, 2864.120, 896.715)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(1834.842, -3752.970, 245.967)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(8617.765, -1703.313, 212.103)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1

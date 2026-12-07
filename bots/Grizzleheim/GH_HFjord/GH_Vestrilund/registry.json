@@ -1,7 +1,7 @@
 {
   "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
   "world": "Grizzleheim",
-  "count": 9,
+  "count": 11,
   "bots": [
     {
       "name": "Askrik Farmer (Vestrilund)",
@@ -44,6 +44,16 @@
       "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Asrik Gold Farmer (No Potions Needed).txt"
     },
     {
+      "name": "Asrik widebelt (optimized mass gold farming)",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: jack",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Asrik widebelt (optimized mass gold farming).txt"
+    },
+    {
       "name": "Gold Farming Asrik Cave",
       "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
       "world": "Grizzleheim",
@@ -52,6 +62,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Gold Farming Asrik Cave.txt"
+    },
+    {
+      "name": "Halfang - VestGoldBot",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Halfang - VestGoldBot.txt"
     },
     {
       "name": "halfang bot",

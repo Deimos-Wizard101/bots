@@ -1,0 +1,417 @@
+###deimos_expertmode
+# @name: Mooshu Lost-Pages Under Level 50 For Rewards
+# @zone: MooShu
+# @author: Discord: Reo420 [18+]
+# @format: expertmode
+# @clients: > 1
+# @description: Farms the MooShu Lost Pages event on loop (Mirror -> Sigil -> Mobs -> Boss -> Exit).
+
+# BEFORE RUNNING:
+#   - Auto Dialogue ON | Auto Combat ON | Auto Potion OFF (It's not needed, the bot will use them if you have them on)
+#   - All wizards start in: MooShu/MS_Death/MS_Death_Zone1_BurialGround
+#   - Un-equip your house so GotoDorm sends you to the correct location (for potion refills)
+#   - TIP: open your spell deck in-game at any time to PAUSE the bot. Close it to resume.
+
+# ============================ SETTINGS ============================ #
+# Flip these between True / False. Capital letters matter.
+var DebugMode = True          # Prints each step so you can see exactly where a break happens.
+var SpeedDelay = 0.5          # Pause between major steps (seconds). Lower = faster, higher = safer.
+var UsePotions = True         # Drink a potion when health/mana gets low mmmm thirsties :).
+var RebuyPotions = True       # Travel to WC Commons and refill when potions run out, RUN BOY RUN.
+var ReconnectToGame = True    # If a wizard gets booted to the character screen, press Play and rejoin.
+
+# ----- internal, do not touch ----- #
+var Run_Failed = False
+# ================================================================= #
+
+
+# ===================== UTILITY / FAILSAFE BLOCKS ===================== #
+
+block Lazy {
+    sleep 0.5
+}
+
+block Close_Menus {
+    while any windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage'] {
+        any sendkey ESC
+        sleep 0.1
+    }
+}
+
+block Load {
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    times 100 {
+        if windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            break
+        } else {
+            cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+            sleep 0.1
+        }
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block Check_If_Paused {
+    if any windowvisible ['WorldView', 'DeckConfiguration', 'DeckConfigurationWindow', 'ControlSprite', 'DeckPage'] {
+        print "Paused. Close the spell deck to resume."
+        loop {
+            if not any windowvisible ['WorldView', 'DeckConfiguration', 'DeckConfigurationWindow', 'ControlSprite', 'DeckPage'] {
+                print "Resumed."
+                break
+            }
+            sleep 0.5
+        }
+    }
+}
+
+block Check_If_On_Char_Screen {
+    if ReconnectToGame = True {
+        if any windowvisible ['WorldView', 'mainWindow', 'btnPlay'] and any windowvisible ['WorldView', 'mainWindow', 'btnNew'] {
+            if DebugMode = True {
+                print "Reconnecting..."
+            }
+            times 3 {
+                sameany clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+            }
+            times 600 {
+                if not sameany windowvisible ['WorldView', 'windowQuickChat', 'btnHelpChat'] {
+                    sleep 0.1
+                } else {
+                    sleep 2
+                    break
+                }
+            }
+        }
+    }
+}
+
+block Set_Marker {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    while any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 2
+    }
+}
+
+block Recall_Marker {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call Load
+}
+
+block Buy_Potions {
+    if RebuyPotions = True {
+        if any potioncountbelow 1 {
+            if DebugMode = True {
+                print "Buying potions."
+            }
+            times 60 {
+                if not any inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+                    clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+                    sleep 1
+                } else {
+                    break
+                }
+            }
+            call Load
+            times 60 {
+                if not any inzone WizardCity/WC_Ravenwood {
+                    tp XYZ(-203.839, 4.139, 0.000)
+                    sleep 0.5
+                } else {
+                    break
+                }
+            }
+            call Load
+            times 60 {
+                if not any inzone WizardCity/WC_Hub {
+                    tp XYZ(14.533, -2207.150, -156.894)
+                    sleep 0.5
+                } else {
+                    break
+                }
+            }
+            call Load
+            times 20 {
+                if any potioncountbelow 1 {
+                    tp XYZ(-4370.792, 1069.406, 229.000)
+                    call Lazy
+                    sendkey X, 0.1
+                    call Lazy
+                    if windowvisible ['WorldView', 'main', 'fillallpotions'] {
+                        clickwindow ['WorldView', 'main', 'fillallpotions']
+                        call Lazy
+                        clickwindow ['WorldView', 'main', 'buyAction']
+                        call Lazy
+                        clickwindow ['WorldView', 'main', 'btnShopPotions']
+                        call Lazy
+                        clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                        call Lazy
+                        clickwindow ['WorldView', 'main', 'fillallpotions']
+                        call Lazy
+                        clickwindow ['WorldView', 'main', 'buyAction']
+                        call Lazy
+                        clickwindow ['WorldView', 'main', 'exit']
+                        call Lazy
+                    }
+                } else {
+                    break
+                }
+            }
+            call Recall_Marker
+        }
+    }
+}
+
+block Combat {
+    if DebugMode = True {
+        print "Fighting mobs."
+    }
+    sleep $SpeedDelay
+    times 30 {
+        if p1 incombat {
+            break
+        } else {
+            p1 tp closestmob
+            sleep 0.2
+            except p1 tp closestmob
+            sleep 0.1
+        }
+    }
+    while any incombat {
+        if not sameany incombat {
+            sameany tp closestmob
+        }
+        if any healthbelow 1% {
+            var Run_Failed = True
+            if any windowvisible ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton'] {
+                any clickwindow ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton']
+            }
+        }
+        sleep 0.1
+    }
+    sleep $SpeedDelay
+}
+
+block Boss_Fight {
+    if DebugMode = True {
+        print "Boss fight."
+    }
+    sleep $SpeedDelay
+    times 30 {
+        if p1 incombat {
+            break
+        } else {
+            p1 entitytp Student-Death-PageEvent
+            sleep 0.2
+            except p1 entitytp Student-Death-PageEvent
+            sleep 0.1
+        }
+    }
+    while any incombat {
+        if not sameany incombat {
+            sameany entitytp Student-Death-PageEvent
+        }
+        if any healthbelow 1% {
+            var Run_Failed = True
+            if any windowvisible ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton'] {
+                any clickwindow ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton']
+            }
+        }
+        sleep 0.1
+    }
+    sleep $SpeedDelay
+    # retry if the boss is still alive (only mobs got pulled)
+    times 5 {
+        if p1 inrange "Student-Death-PageEvent" {
+            walkto XYZ(-99.999, 20.000, -30.000)
+            sleep 1
+            times 20 {
+                if p1 incombat {
+                    break
+                } else {
+                    p1 entitytp Student-Death-PageEvent
+                    sleep 0.2
+                    except p1 entitytp Student-Death-PageEvent
+                    sleep 0.1
+                }
+            }
+            while any incombat {
+                if not sameany incombat {
+                    sameany entitytp Student-Death-PageEvent
+                }
+                if any healthbelow 1% {
+                    var Run_Failed = True
+                    if any windowvisible ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton'] {
+                        any clickwindow ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton']
+                    }
+                }
+                sleep 0.1
+            }
+            sleep $SpeedDelay
+        } else {
+            break
+        }
+    }
+}
+
+
+# ============================== SETUP ============================== #
+call Set_Marker
+
+
+# ============================= MAIN LOOP ============================= #
+loop {
+    call Check_If_Paused
+    call Check_If_On_Char_Screen
+
+    # reset to the marker if a wizard fell last lap
+    if Run_Failed = True {
+        call Close_Menus
+        call Recall_Marker
+        var Run_Failed = False
+    }
+
+    if UsePotions = True {
+        usepotion 40 5
+    }
+    call Buy_Potions
+
+    # Step 1 - Mirror
+    if any inzone MooShu/MS_Death/MS_Death_Zone1_BurialGround {
+        tp XYZ(955.656, -253.558, 9.199)
+        times 10 {
+            if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        sleep $SpeedDelay
+        sendkey X
+        sleep 1
+        times 600 {
+            if any inzone MooShu/MS_Death/MS_Death_Zone1_BurialGround {
+                if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+                    sameany sendkey X
+                    sleep 1
+                } else {
+                    sleep 0.1
+                }
+            } else {
+                break
+            }
+        }
+        call Load
+    }
+    call Check_If_Paused
+    call Check_If_On_Char_Screen
+
+    # Step 2 - Sigil
+    if any inzone MooShu/Interiors/MS_PageEvent_LandingRoom {
+        tp XYZ(2701.860, 10.381, 29.999)
+        times 10 {
+            if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        sleep $SpeedDelay
+        sendkey X
+        sleep 1
+        times 600 {
+            if any inzone MooShu/Interiors/MS_PageEvent_LandingRoom {
+                if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+                    sameany sendkey X
+                    sleep 1
+                } else {
+                    sleep 0.1
+                }
+            } else {
+                break
+            }
+        }
+        call Load
+    }
+    call Check_If_Paused
+    call Check_If_On_Char_Screen
+
+    # Step 3 - Mobs
+    if any inzone MooShu/Interiors/MS_PageEvent_MobRoom {
+        call Combat
+    }
+
+    # Step 4 - Boss Door
+    if any inzone MooShu/Interiors/MS_PageEvent_MobRoom {
+        times 60 {
+            if p1 inzone MooShu/Interiors/MS_PageEvent_MobRoom {
+                p1 tp XYZ(-1820.491, 1652.510, 93.498)
+                call Load
+            } else {
+                break
+            }
+        }
+        times 60 {
+            if any inzone MooShu/Interiors/MS_PageEvent_MobRoom {
+                any tp XYZ(-1820.491, 1652.510, 93.498)
+                call Load
+            } else {
+                break
+            }
+        }
+    }
+    call Check_If_Paused
+    call Check_If_On_Char_Screen
+
+    # Step 5 - Boss
+    if any inzone MooShu/Interiors/MS_PageEvent_BossRoom {
+        call Boss_Fight
+    }
+
+    # Step 6 - Exit
+    if any inzone MooShu/Interiors/MS_PageEvent_BossRoom {
+        tp XYZ(1465.004, -53.610, -30.000)
+        times 10 {
+            if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        sleep $SpeedDelay
+        sendkey X
+        sleep 1
+        times 600 {
+            if any inzone MooShu/Interiors/MS_PageEvent_BossRoom {
+                if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+                    sameany sendkey X
+                    sleep 1
+                } else {
+                    sleep 0.1
+                }
+            } else {
+                break
+            }
+        }
+        call Load
+    }
+    call Check_If_Paused
+    call Check_If_On_Char_Screen
+    sleep $SpeedDelay
+}

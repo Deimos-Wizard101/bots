@@ -1,0 +1,74 @@
+###deimos_expertmode
+# @name: Epic Jewel Farmer - EXPERTMODE Advisor Francy Fries Bot
+# @zone: Mirage/Interiors/MR_Z04_BaronsAudienceChamber
+# @author: Discord: ♱
+# @format: expertmode
+# @clients: >= 1
+
+block Delay {
+    sleep 2
+}
+
+block HealthMana {
+    while any healthbelow 90% and sameany inrange "Health" {
+        sameany entitytp Health
+        sleep 0.5
+    }
+
+    while any manabelow 90% and sameany inrange "Mana" {
+        sameany entitytp Mana
+        sleep 0.5
+    }
+}
+
+block Sigil {
+    until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        tp XYZ(2000.0, -2500.0, 2.524)
+        call Delay
+        minustp XYZ(0, 0, 1000.0)
+        call Delay
+    }
+
+    # Interaction & Loading
+    while windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sendkey X, 0.1
+    }
+
+    sleep 13
+    waitforfree
+    call Delay
+}
+
+block Combat {
+    until incombat {
+        tp XYZ(0, -2500.0, 2.524)
+    }
+
+    waitforcombat completion
+
+    call HealthMana
+    call Delay
+}
+
+block Exit {
+    if any inzone Mirage/Interiors/MR_Z04_BaronsAudienceChamber {
+        sameany tp XYZ(0, 450.0, 2.524)
+    }
+    
+    call Delay
+    waitforfree
+    call Delay
+}
+
+loop {
+    call Sigil
+
+    if not sameplace {
+        call Delay
+        call Exit
+        break
+    }
+
+    call Combat
+    call Exit
+}

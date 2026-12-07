@@ -1,0 +1,180 @@
+###deimos_expertmode
+# @name: Don Manzana
+# @zone: Novus/Interiors/NV_Z03_Safehouse
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 4
+
+block load {
+    if playercount 1 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+    } elif playercount 2 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p2 loading {
+                sleep 0.5
+                break
+            }
+        }
+    } elif playercount 3 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p2 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p3 loading {
+                sleep 0.5
+                break
+            }
+        }
+    } elif playercount 4 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p2 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p3 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p4 loading {
+                sleep 0.5
+                break
+            }
+        }
+    }
+}
+block popup {
+    times 10 {
+        except p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']  
+      }
+}
+
+block friendtp {
+    except p1 friendtp grace ghost
+    sleep 7
+    call popup
+    call load
+    call popup
+}
+
+# Sigil
+loop {
+    if p1 inzone Novus/Interiors/NV_Z03_Safehouse {
+        break
+    }
+    if p1 inzone Novus/NV_Z03_PuertoNuovo_VA {
+        p1 tp XYZ(-11149.0556640625, 21094.0703125, -1656.41455078125)
+    }
+    if p1 inzone Novus/NV_Z03_PuertoNuovo_VA {
+        p1 tp XYZ(-10686.8046875, 20972.142578125, -1656.412841796875)
+    }
+    while p1 windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+        p1 sendkey X, 0.1
+    }
+    sleep 2
+    call load
+}
+sleep 1
+
+# Teleport 
+if not playercount 1 {
+    if p1 inzone Novus/Interiors/NV_Z03_Safehouse {
+        call friendtp
+    }
+}
+
+# Sameplace Check
+if p1 inzone Novus/Interiors/NV_Z03_Safehouse {
+    if not sameplace {
+        loop {
+            if p1 inzone Novus/NV_Z03_PuertoNuovo_VA {
+                break
+            }
+            if p1 inzone Novus/Interiors/NV_Z03_Safehouse {
+                p1 tp XYZ(-86.22755432128906, -3795.781005859375, -86.0919189453125)
+            }
+            if p1 inzone Novus/Interiors/NV_Z03_Safehouse {
+                p1 tp XYZ(-167.2553253173828, -4374.5986328125, -86.13754272460938)
+                sleep 1
+            }
+        }
+        call load
+    }
+}
+
+# Dungeon 
+if inzone Novus/Interiors/NV_Z03_Safehouse {
+    if sameplace {
+       if playercount 1 {
+        while not p1 incombat {
+            p1 entitytp donmanzana
+        }
+        if p1 incombat {
+            p1 waitforcombat completion
+            sleep 1
+        }
+       }
+       if not playercount 1 {
+        while not except p1 incombat {
+            except p1 entitytp donmanzana
+       }
+       while except p1 incombat {
+        while not p1 incombat {
+            p1 entitytp donmanzana
+        }
+       }
+       if incombat {
+        waitforcombat completion
+        sleep 1
+       }
+       entitytp Mana 
+       sleep 0.5
+       entitytp Mana 
+       sleep 0.5
+       entitytp Health
+       sleep 0.5
+       }
+        loop {
+            if p1 inzone Novus/NV_Z03_PuertoNuovo_VA {
+                break
+            }
+            if p1 inzone Novus/Interiors/NV_Z03_Safehouse {
+                p1 tp XYZ(-86.22755432128906, -3795.781005859375, -86.0919189453125)
+            }
+            if p1 inzone Novus/Interiors/NV_Z03_Safehouse {
+                p1 tp XYZ(-167.2553253173828, -4374.5986328125, -86.13754272460938)
+                sleep 1
+            }
+        }
+        call load
+    }
+}

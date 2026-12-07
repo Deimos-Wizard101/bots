@@ -1,8 +1,18 @@
 {
   "zone": "Wallaru/WL_Z04_TheDreaming",
   "world": "Wallaru",
-  "count": 1,
+  "count": 8,
   "bots": [
+    {
+      "name": "Dreamwater inside Nightmare Dungeon",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Dreamwater inside Nightmare Dungeon.txt"
+    },
     {
       "name": "Freddie Kroaker",
       "zone": "Wallaru/WL_Z04_TheDreaming",
@@ -12,6 +22,66 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Wallaru/WL_Z04_TheDreaming/Freddie Kroaker.txt"
+    },
+    {
+      "name": "Freddie Kroaker - freddie",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Freddie Kroaker - freddie.txt"
+    },
+    {
+      "name": "Freddie Kroaker - freddy",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Freddie Kroaker - freddy.txt"
+    },
+    {
+      "name": "Nightmare (Not Full Afk)",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare (Not Full Afk).txt"
+    },
+    {
+      "name": "Nightmare Dream Water Bot Only",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare Dream Water Bot Only.txt"
+    },
+    {
+      "name": "Nightmare Standard Mode Dungeon Assist",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare Standard Mode Dungeon Assist - Nightmare Standard Mode.txt"
+    },
+    {
+      "name": "Nightmare Standard Mode Dungeon Assist",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare Standard Mode Dungeon Assist - message.txt"
     }
   ]
 }

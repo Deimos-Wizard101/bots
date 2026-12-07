@@ -1,0 +1,151 @@
+###deimos_expertmode
+# @name: Freddie Kroaker - freddy
+# @zone: Wallaru/WL_Z04_TheDreaming
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 1
+
+# set a marker on all clients near your sigil 
+# ensure the marker is not too close to your sigil
+block return {
+    until inzone Wallaru/WL_Z04_TheDreaming {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        sleep 3
+    }
+    waitforfree
+    sleep 2
+    waitforfree
+}
+
+#Bot 
+waitforfree 
+
+if inzone Wallaru/WL_Z04_TheDreaming {
+    tp XYZ(-146.2536163330078, 9694.322265625, -4.562408447265625)
+    sleep 1
+    tp XYZ(-216.52696228027344, 10013.681640625, -1.040191650390625)
+    times 5 {
+        if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break
+        }
+        sleep 1
+    }
+    while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+        sendkey X, 0.1
+    }
+    times 13 {
+        if p1 loading {
+            break
+        }
+        sleep 1
+    }
+    waitforfree
+    sleep 2
+}
+
+waitforfree
+
+if p1 inzone Wallaru/Interiors/WL_Z04_I05_FreddiesDomain {
+    if sameplace {
+        tp XYZ(-406.3508605957031, -3174.04345703125, -9.409515380859375)
+        sleep 1 
+        usepotion 25 5 
+        until incombat {
+            tp closestmob
+        }
+        waitforfree
+        sleep 2
+        waitforfree
+        if p1 inrange "CombatBonus_WispHealth" {
+            times 3 {
+                entitytp health
+                sleep 0.5
+            }
+        }
+        if p1 inrange "CombatBonus_WispMana" {
+            times 3 {
+                entitytp mana 
+                sleep 0.5
+            }
+        }
+        call return
+    } else {
+        call return
+    }
+}
+
+waitforfree
+
+if healthbelow 25% { 
+    waitforfree
+    sleep 3
+    waitforfree
+    if not windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] { 
+        until windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+            clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+            sleep 1 
+        }
+    }
+    sleep 4
+    waitforfree
+    sleep 2
+    waitforfree
+    print "Waiting for dorm button to be enabled"
+    times 30 {
+        if not windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+            until windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+                clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+                sleep 1 
+            }
+            sleep 4
+            break
+        }
+        sleep 1
+    }
+    waitforfree
+    sleep 2
+    waitforfree
+    until loading {
+        tp XYZ(-204.43948364257812, 4.139906406402588, 0.0)
+        sleep 2
+    }
+    waitforfree
+    sleep 2
+    waitforfree
+    until loading {
+        tp XYZ(43.72552490234375, -2206.103515625, -156.78280639648438)
+        sleep 2
+    }
+    waitforfree
+    sleep 2 
+    waitforfree
+    until hasxyz XYZ(-4417.534, 1020.835, 284.384) {
+        tp XYZ(-4417.534, 1020.835, 284.384)
+    }
+    times 10 {
+        if windowvisible ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] {
+            times 10 {
+                sendkey X, .1
+            }
+            break 
+        }
+        sleep 1
+    }
+    times 2 {
+        clickwindow ['WorldView', 'main', 'fillallpotions']
+        sleep 1
+        clickwindow ['WorldView', 'main', 'buyAction']
+        sleep 1
+        clickwindow ['WorldView', 'windowHUD', 'btnPotions']
+        sleep 1
+    }
+    clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    call return
+}
+
+waitforfree
+
+if not sameplace {
+    call return 
+}

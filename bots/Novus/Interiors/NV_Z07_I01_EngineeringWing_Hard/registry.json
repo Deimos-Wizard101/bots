@@ -1,0 +1,17 @@
+{
+  "zone": "Novus/Interiors/NV_Z07_I01_EngineeringWing_Hard",
+  "world": "Novus",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)",
+      "zone": "Novus/Interiors/NV_Z07_I01_EngineeringWing_Hard",
+      "world": "Novus",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/Novus/Interiors/NV_Z07_I01_EngineeringWing_Hard/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
+    }
+  ]
+}

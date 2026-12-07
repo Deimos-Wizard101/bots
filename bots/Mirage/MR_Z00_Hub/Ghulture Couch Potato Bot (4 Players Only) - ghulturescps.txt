@@ -1,0 +1,17 @@
+# @name: Ghulture Couch Potato Bot (4 Players Only)
+# @zone: Mirage/MR_Z00_Hub
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(6972.2900390625, -965.9996948242188, 60.263214111328125)
+sleep 3
+mass tp closestmob
+mass waitforcombat completion
+sleep 0.5
+mass tp XYZ(787.695556640625, -3168.778076171875, 0.052001953125)
+sleep 2
+mass entitytp Mana
+sleep 2
+mass entitytp Health
+sleep 1

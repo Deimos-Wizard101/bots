@@ -1,0 +1,13 @@
+# @name: Oyotomi
+# @zone: MooShu
+# @author: Discord: medicinals
+# @format: bot
+# @clients: == 1
+
+p1 tp XYZ(18962.119453125, 37309.4453125, -320.39959716796875)
+p1 waitforcombat completion
+p1 sendkey D 0.1
+p1 sendkey A 0.1
+p1 tp XYZ(18193.689453125, 29747.4453125, -320.39959716796875)
+sleep 1
+

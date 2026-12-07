@@ -1,0 +1,21 @@
+# @name: La Jefa Quetzal - La Jefa Quetzal - 4 PERSON
+# @zone: Azteca/AZ_Z07_TierraDeBrea
+# @author: Discord: medicinals
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(3065.048828125, 1670.805908203125, 1812.4730224609375)
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass waitforzonechange completion
+sleep 1
+mass tp closestmob
+mass waitforcombat completion
+mass entitytp Health
+sleep 0.5
+mass entitytp Mana
+sleep 1
+mass tp XYZ(8.170971870422363, 19.43130111694336, 100.199951171875)
+mass waitforzonechange completion
+sleep 2

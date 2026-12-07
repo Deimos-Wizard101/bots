@@ -1,0 +1,34 @@
+# @name: Scion of the Old One Team Up (Walking version)
+# @zone: Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber
+# @author: Discord: Small pasta dude
+# @format: bot
+# @clients: >= 1
+
+mass buypotions ifneeded
+
+# teleport to dungeon sigil
+mass teleport XYZ(4998.31396484375, 39.64358901977539, 2.0)
+sleep 1
+
+# entering team up
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+sleep 1
+mass clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 1
+mass waitforpath ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep 1
+mass clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+
+# wait for zone change to outside
+mass waitforzonechange to Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber
+sleep 1
+
+# start combat
+mass walkto XYZ(-67.33259582519531, 646.783203125, 7.5076904296875)
+mass waitforcombat completion
+sleep 1
+
+# wait for you to leave spirit plane
+mass walkto XYZ(21.604251861572266, 2900.355224609375, 7.507720947265625)
+mass waitforzonechange to Lemuria/Interiors/LM_Z00_I09_OldOnesComplex
+sleep 2

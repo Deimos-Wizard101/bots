@@ -94,14 +94,14 @@
       "path": "bots/Krokotopia/Level 1 - 25 Power Leveling Bot (Requires Carry Account).txt"
     },
     {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
+      "name": "Parchment",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: Mon",
       "format": "expertmode",
-      "clients": "== 4",
+      "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+      "path": "bots/Krokotopia/Parchment.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

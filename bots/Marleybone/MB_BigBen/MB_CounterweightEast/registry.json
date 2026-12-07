@@ -1,7 +1,7 @@
 {
   "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
   "world": "Marleybone",
-  "count": 6,
+  "count": 7,
   "bots": [
     {
       "name": "Counterweight East and West",
@@ -52,6 +52,16 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0 - Single Player.txt"
+    },
+    {
+      "name": "Old Smokey",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Old Smokey.txt"
     },
     {
       "name": "Scrap Iron Farm - Counterweight East",

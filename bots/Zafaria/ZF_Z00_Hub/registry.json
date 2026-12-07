@@ -1,7 +1,7 @@
 {
   "zone": "Zafaria/ZF_Z00_Hub",
   "world": "Zafaria",
-  "count": 18,
+  "count": 20,
   "bots": [
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
@@ -49,26 +49,6 @@
       "world": "Zafaria",
       "author": "Discord: lxghtend",
       "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - MirrorLakeMulti.txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - MirrorLakeSolo.txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
       "clients": ">= 1",
       "description": "",
       "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - optimizedmirage.txt"
@@ -92,6 +72,46 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) - Mirror Lake.txt"
+    },
+    {
+      "name": "Mirror Lake - cocaine stix",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake - cocaine stix.txt"
+    },
+    {
+      "name": "Mirror Lake - Mirror Lake",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake - Mirror Lake.txt"
+    },
+    {
+      "name": "Mirror Lake - MirrorLakeMulti",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake - MirrorLakeMulti.txt"
+    },
+    {
+      "name": "Mirror Lake - MirrorLakeSolo",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake - MirrorLakeSolo.txt"
     },
     {
       "name": "Mirror Lake Bot (Free Mega Snack)",

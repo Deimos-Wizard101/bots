@@ -4,14 +4,14 @@
   "count": 4,
   "bots": [
     {
-      "name": "Hierophant of Destruction",
+      "name": "Cantrip Chests - Darkmoor Cantrips Black Lagoon",
       "zone": "Darkmoor/DM_Z04_BlackLagoon",
       "world": "Darkmoor",
-      "author": "Discord: 라툴",
+      "author": "Discord: Haaris",
       "format": "expertmode",
-      "clients": "> 1",
+      "clients": "> 3",
       "description": "",
-      "path": "bots/Darkmoor/DM_Z04_BlackLagoon/Hierophant of Destruction.txt"
+      "path": "bots/Darkmoor/DM_Z04_BlackLagoon/Cantrip Chests - Darkmoor Cantrips Black Lagoon.txt"
     },
     {
       "name": "Hierophant of Destruction (Multi-Client)",

@@ -1,0 +1,70 @@
+###deimos_expertmode
+# @name: (EXPERTMODE)Troubled Warrior Couch Potato Farm
+# @zone: Grizzleheim/Interiors/GH_RedClaw_4Room
+# @author: Discord: def3c
+# @format: expertmode
+# @clients: == 1
+
+block load {
+    loop {
+        if not loading {
+            sleep 1
+            break
+        }
+    }
+}
+block refillMana {
+    log "Refill Mana"
+    while not p1 inzone Grizzleheim/GH_MainHub {
+    p1 sendkey END 0.1
+    }
+    call load
+    while not manaabove 90% {
+    p1 entitytp mana
+    sleep 0.5
+    }
+}
+block refillHealth {
+	log "Refill Health"
+	p1 tp XYZ(3908.349609375, 1642.6934814453125, 431.74951171875)
+	while not healthabove 80% {
+	p1 entitytp health
+	sleep 0.5
+	}
+}
+block searchForCombat {
+	log "Searching For Combat"
+	loop {
+    	if inzone Grizzleheim/GH_Hero { # if everyone is in the target zone, we exit the loop
+        break
+    	}
+    	if inzone Grizzleheim/GH_MainHub { # if still in the previous zone, tp away from zone wall
+        p1 tp XYZ(9466.931640625, 3819.51513671875, 556.0496826171875)
+    	}
+	if inzone Grizzleheim/GH_MainHub { # if still in the previous zone, tp back to zone wall
+       	p1 tp XYZ(10680.91796875, 3753.492431640625, 503.9217224121094)
+        sleep 1
+    	}
+	}
+	call load
+	print "Loading complete"
+	p1 tp XYZ(-633.6539916992188, 4828.91455078125, 502.15771484375)
+	sleep 4
+	p1 entitytp GH-Bear-Scout-1-R3
+	sleep 2
+	p1 waitforcombat completion
+	log "Combat Ended"
+	call refillHealth
+}
+block main {
+loop {
+if manabelow 20% {
+	call refillMana
+} else {
+	call searchForCombat
+	sleep 1
+}
+}
+}
+call main
+kill

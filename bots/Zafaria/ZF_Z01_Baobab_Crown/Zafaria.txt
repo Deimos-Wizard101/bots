@@ -1,0 +1,1250 @@
+###deimos_expertmode
+# @name: Zafaria
+# @zone: Zafaria/ZF_Z01_Baobab_Crown
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 2
+
+#Last Update: 10/09/2024
+
+#__________ SETTINGS __________
+
+block NoobAccount {
+	p1 friendtp CHANGENAME
+}
+
+block SpeedDelay {
+	sleep 1		# (Adjust to how fast you want the bot to go. (Times between (.1 - 2) are recommended)
+}
+
+#______________________________
+
+#Dialogue - ON /// Combat - (optional) /// Speedhack - (optional)
+
+#Begin in ravenwood. You should be on the quest "Dire news from abroad" however if you've already started zafaria, start where your quest helper directs you.
+#This assumes p1 is your main/hitter and p2 is the new account you're questing on
+
+#Whenever inside the darajani palace, the bot teleports you outside of the map when you have to leave. Just run the bot again and it'll correct itself 
+
+#You'll have to do the master drum puzzle in queen elissa dungeon. Once thats complete, use your hitter to do the next mob fight and after thats done, you can restart the script. 
+
+#______________________________ DONT TOUCH ANYTHING BELOW UNLESS YOU KNOW WHAT YOU'RE DOING ______________________________
+
+block exitpic { 
+	p1:p2 clickwindow ['WorldView', 'ClassPicture', 'exit']
+	p1:p2 clickwindow ['WorldView', 'ClassPicture', 'exit']
+	p1:p2 clickwindow ['WorldView', 'ClassPicture', 'exit']
+	sleep 1
+}
+
+block telemain {
+	if samezone {
+		call NoobAccount
+		sleep 3
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			print "Unable to teleport. Maybe a solo area?"
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+			sleep 2
+		} else {
+			while NOT p1:p2 sameplace {
+				sleep 1
+			}
+		}
+	} else {
+		call NoobAccount
+		sleep 3
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			print "Unable to teleport. Maybe a solo area?"
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+			sleep 2
+		} else {
+			p1 waitforzonechange completion
+			sleep 2
+		}
+	}
+}
+
+block sendmain {
+	if NOT p1 loading {
+		print "p1 going to friend"
+		call telemain
+		print "sendmain block completed"
+	} else {
+		print "p1 client is busy. Waiting to send main."
+		while p1 loading {
+			sleep 1
+		}
+	 	call telemain
+		print "sendmain block completed"
+	}
+}
+
+block heals {
+	entitytp Health
+	sleep 0.25
+	entitytp Health
+	sleep .25
+}
+
+block xkey {
+	if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+		if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+			print "Dungeon entrance. Calling hitter"
+			call sendmain
+			sendkey X, 0.5
+			sleep 20		
+		} else {
+			print "Regular X box"
+			p2 sendkey X, 0.5
+			while p2 hasdialogue {
+				p2 sendkey SPACEBAR, .1
+				P2 sendkey X, .1
+			}
+			call SpeedDelay
+			while p2 hasdialogue {
+				p2 sendkey SPACEBAR, .1
+				P2 sendkey X, .1
+			}
+			clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+		}	
+	} else {
+		sleep 2
+		if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+			print "Dungeon entrance. Calling hitter"
+			call sendmain
+			sendkey X, 0.5
+			sleep 20	
+		} else {
+			print "Regular X box"
+			p2 sendkey X, 0.5
+			while p2 hasdialogue {
+				p2 sendkey SPACEBAR, .1
+				P2 sendkey X, .1
+			}
+			call SpeedDelay
+			while p2 hasdialogue {
+				p2 sendkey SPACEBAR, .1
+				P2 sendkey X, .1
+			}
+			clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+		}
+	}	
+
+print "xkey block completed"
+}
+
+block zonec {
+	p2 waitforzonechange completion
+	sleep 2
+}
+
+block combat {
+	print "waiting for combat to complete"
+	p2 waitforcombat completion
+	sendkey D, 0.2
+	sendkey A, 0.2
+	print "Combat completed, attempting to heal"
+	call heals
+	print "combat block done"
+}
+
+block checkcombat {
+	if p2 incombat {
+	print "p2 is in combat. checking if main is in combat."
+		if NOT p1 incombat { 
+			print "main not in combat, calling for the hitter"
+			call sendmain
+			call combat
+			print "combat is complete. p1 going to hub"
+			p1 sendkey END, 0.25
+			print "check combat block done"	
+		 } else {
+			print "main in combat. waiting till combat is done."
+		}
+	}
+}
+
+#___________________________
+
+call checkcombat
+
+#__________ START __________
+
+if p2 tracking_goal "Talk To Sir Reginald Baxby in Golem Court" {
+p2 tp XYZ(73.41207885742188, 16.259143829345703, 0.0)
+sleep 1
+p2 tp XYZ(-244.56507873535156, 6.043273448944092, 0.0)
+call zonec
+p2 tp XYZ(63.56334686279297, -1186.7005615234375, -28.7860107421875)
+sleep 1
+p2 tp XYZ(47.6801643371582, -2198.575439453125, -155.66403198242188)
+call zonec
+p2 tp XYZ(-5791.14404296875, 2387.220703125, 229.00079345703125)
+sleep 1
+p2 tp XYZ(-6302.9833984375, 2709.90576171875, 229.00079345703125)
+call zonec
+p2 tp XYZ(-1556.136962890625, 1176.77001953125, 50.10000991821289)
+call xkey
+p2 clickwindow ['WorldView', 'ClassPicture', 'exit']
+sleep 2
+}
+
+if p2 inzone WizardCity/WC_Ravenwood_Teleporter {
+p2 tp XYZ(-10.33251953125, -62.010128021240234, 89.21310424804688)
+call xkey
+p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+call zonec
+} 
+
+while p2 tracking_goal "Go To Dormitory in Baobab Crown" {
+p2 tp XYZ(6788.79248046875, -2288.180419921875, 395.03466796875)
+call xkey
+}
+
+if p2 tracking_quest "Lost Your Way" {
+	while p2 tracking_goal "Talk To Kakenya Brokenfang in Baobab Crown" {
+		p2 tp XYZ(25.824121475219727, -1474.8450927734375, 85.83602905273438)
+		sleep 1
+		p2 tp XYZ(-43.41029357910156, -1919.4383544921875, 78.59628295898438)
+		call zonec
+		p2 tp XYZ(4938.296875, -327.8674011230469, -373.98529052734375)
+		call xkey
+	}
+}
+
+if p2 inzone Zafaria/ZF_Z03_Savannah {
+	if p2 tracking_goal "Explore Msizi Redband's hut in Savannah" {
+		p2 tp XYZ(24830.1953125, 2612.37451171875, 533.6986083984375)
+		sleep 1
+		p2 tp XYZ(25172.29296875, 2384.482421875, 567.9490966796875)
+		call zonec
+		p2 tp XYZ(-89.66011047363281, 245.09210205078125, 13.42999267578125)
+		sleep 2
+		p2 tp XYZ(-69.81918334960938, 752.5792236328125, 13.433563232421875)
+		call zonec 
+	}
+}  
+
+if p2 inzone Zafaria/ZF_Z03_Savannah {
+	while p2 tracking_goal "Repair Well in Savannah" {
+		p2 tp XYZ(18891.783203125, 5048.25732421875, 32.339508056640625)
+		sleep 2
+		call xkey
+	}
+}
+
+if p2 inzone Zafaria/ZF_Z03_Savannah {
+	if p2 tracking_quest "Open Cages" {
+		if p2 tracking_goal "Open Cage in Savannah" {
+			p2 tp XYZ(13935.4755859375, -2648.5615234375, 7.74261474609375)
+			sleep 2
+			call xkey
+			sleep 2
+			p2 tp XYZ(13825.2783203125, -1575.258544921875, 7.74261474609375)
+			sleep 2 
+			p2 tp XYZ(13944.166015625, -2596.737060546875, 7.74261474609375)
+			sleep 2
+			call xkey  
+		}
+	}
+} 
+
+if p2 inzone Zafaria/ZF_Z03_Savannah {
+	if p2 tracking_quest "Picket Fences" {
+		while p2 tracking_goal "Collect Bundle of Sticks in Savannah" {
+			p2 tp XYZ(21855.099609375, -8811.947265625, 7.742645263671875)
+			sleep 2
+			call xkey
+			p2 tp XYZ(22595.880859375, -8707.71484375, 7.74261474609375)
+			sleep 2
+			call xkey 
+			p2 tp XYZ(21858.509765625, -4458.77978515625, 7.74285888671875)
+			sleep 2
+			call xkey
+		}
+
+		while p2 tracking_goal "Repair Camp Fence in Savannah" {
+			p2 tp XYZ(23081.1171875, 4217.73828125, 541.5865478515625)
+			sleep 2
+			call xkey
+		} 
+	}
+} 
+
+#__________ Corrected quest in savannah __________
+if p2 inzone Zafaria/ZF_Z03_Savannah {
+
+	if p2 tracking_quest "Meddling Wizards" {
+		while p2 tracking_goal "Enter Tik-Tik's Hut in Savannah" {
+			p2 tp XYZ(23388.037109375, 2540.475341796875, 533.7195434570312)
+			sleep 2
+			call xkey
+		}
+	}
+	
+	if p2 tracking_quest "Lioness Sleeps Tonight" {
+		if p2 tracking_goal "Go To Queen's Cave in Savannah" {
+			p2 tp XYZ(-1811.2305908203125, 5660.474609375, 2.40557861328125)
+			sleep 2
+			call xkey
+		}
+	} 
+	
+	if p2 tracking_goal "Talk to Inyanga Whitestripes in Baobab Crossroads" {
+		p2 tp XYZ(27007.14453125, 3822.3720703125, 533.6978759765625)
+		sleep 1
+		p2 tp XYZ(27842.158203125, 4074.04736328125, 533.697998046875)
+		call zonec
+		p2 tp XYZ(2638.001953125, 1196.02294921875, -1197.0849609375)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Collect Bridge Slats in Savannah" {
+		p2 tp XYZ(1927.9542236328125, -3223.658447265625, 2.4056396484375)
+		sleep 2
+		call xkey
+		p2 tp XYZ(4223.337890625, -6005.67724609375, 2.405548095703125)
+		sleep 2
+		call xkey
+		p2 tp XYZ(4540.22265625, -2936.342529296875, 2.40557861328125)
+		sleep 2
+		call xkey
+	} 
+	if p2 tracking_quest "Top of The Rock" {
+		if p2 tracking_goal "Play Drum Near King's Cage in Savannah" {
+			p2 tp XYZ(3314.03173828125, 4154.1591796875, 298.5483093261719)
+			sleep 2
+			call xkey
+			tp XYZ(-157.30555725097656, -531.5325317382812, 0.949981689453125)
+			call combat     
+		} 
+	}
+
+	if p2 tracking_goal "Enter Captain Blackhoof's Hut in Savannah" {
+		p2 tp XYZ(24705.546875, 3169.417236328125, 533.6982421875)
+		sleep 1
+		p2 tp XYZ(24882.650390625, 3597.445556640625, 562.0616455078125)
+		call zonec
+		p2 tp XYZ(-414.0465087890625, -171.81089782714844, 29.585269927978516)
+		sleep 2
+		call xkey
+		p2 tp XYZ(175.65440368652344, -398.1766052246094, 14.687230110168457)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-414.0465087890625, -171.81089782714844, 29.585269927978516)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-49.45402526855469, 257.1647644042969, 14.687255859375)
+		sleep 1
+		p2 tp XYZ(-72.04828643798828, 638.097900390625, 14.687408447265625)
+		call zonec
+		p2 tp XYZ(27119.158203125, 3789.7900390625, 533.6978759765625)
+		sleep 1
+		p2 tp XYZ(27855.453125, 4031.775390625, 533.697998046875)
+		call zonec 
+		p2 tp XYZ(-713.0538940429688, 5866.32177734375, -654.5537109375)
+		sleep 2
+		call xkey
+	} 
+
+	while p2 tracking_goal "Collect Evil Magma Peas in Savannah" {
+		p2 tp XYZ(24224.359375, 1148.924072265625, 541.5865478515625)
+		sleep 2
+		call xkey
+		p2 tp XYZ(24732.474609375, 2767.043701171875, 533.6986083984375)
+		sleep 1
+	} 
+
+	if p2 tracking_goal "Talk to Hannibal Onetusk in Baobab Market" {
+		p2 sendkey END, 0.5
+		call zonec
+	} 
+}
+
+if p2 inzone Zafaria/Interiors/ZF_Z03_I03_Snaketongues_Hut {
+	if p2 tracking_quest "Meddling Wizards" {
+		while p2 tracking_goal "Exit Tik-Tik's Hut in Savannah" {
+			p2 tp XYZ(-179.0541534423828, 637.6065063476562, -156.43572998046875)
+			sleep 1
+			p2 tp XYZ(-320.2664489746094, 1359.666015625, -156.41159057617188)
+			call zonec
+		}
+		while p2 tracking_goal "Talk to Inyanga Whitestripes in Baobab Crossroads" {
+			p2 tp XYZ(27007.14453125, 3822.3720703125, 533.6978759765625)
+			sleep 1
+			p2 tp XYZ(27842.158203125, 4074.04736328125, 533.697998046875)
+			call zonec
+			p2 tp XYZ(2638.001953125, 1196.02294921875, -1197.0849609375)
+			sleep 2
+			call xkey
+		}   
+	}
+} 
+
+#__________ Corrected Quest in hub of zafaria __________
+if p2 inzone Zafaria/ZF_Z00_Hub {
+
+	#if p2 tracking_quest "Fruit of Life" { Dev note: Delete quotation if you ever need to be more specific
+		if p2 tracking_goal "Use Cauldron in Baobab Crossroads" {
+			p2 tp XYZ(3251.115234375, 1830.85693359375, -1077.6126708984375)
+			sleep 1
+			p2 tp XYZ(3625.35986328125, 2075.846435546875, -947.5778198242188)
+			call zonec
+			p2 tp XYZ(-43.76398849487305, 132.59906005859375, 14.11083984375)
+			sleep 2
+			call xkey 
+			p2 tp XYZ(-42.28893280029297, 328.1934814453125, 14.118255615234375)
+			sleep 1
+			p2 tp XYZ(-65.56634521484375, 681.982666015625, 14.100006103515625)
+			call zonec
+		}
+	#} Dev note: Delete quotation if you ever need to be more specific
+
+	if p2 tracking_goal "Talk to Sizani Sunrunner in Zamunda Outskirts" {
+		p2 tp XYZ(-163.50534057617188, 6069.52392578125, -700.7984619140625)
+		sleep 1
+		p2 tp XYZ(-694.1176147460938, 6707.2001953125, -682.87548828125) 
+		call zonec
+	}
+
+	if p2 tracking_goal "Light Candles in Baobab Crossroads" {
+		p2 tp XYZ(3321.291259765625, 1886.25732421875, -1057.701171875)
+		sleep 1
+		p2 tp XYZ(3626.5888671875, 2081.08935546875, -945.7716064453125)
+		call zonec
+		p2 tp XYZ(-15.908321380615234, -450.37994384765625, 14.100006103515625)
+		sleep 2
+		call xkey
+		p2 tp XYZ(9.187631607055664, 326.39288330078125, 14.1103515625)
+		sleep 1
+		p2 tp XYZ(5.7667412757873535, 667.1712036132812, 14.0999755859375)
+		call zonec
+	}   
+
+	if p2 tracking_goal "Defeat Morganthe in Mirror Lake" {
+		tp XYZ(3157.298828125, 2845.390380859375, -956.4193115234375)
+		sleep 2
+		call xkey
+
+# tse-tse 
+sleep 3
+tp XYZ(105.72852325439453, -257.8873596191406, -1573.1597900390625)
+sleep 3
+tp quest
+sleep 3
+call xkey
+sleep 3
+tp XYZ(226.3470458984375, 1093.3912353515625, -1615.2869873046875)
+call combat
+
+# spectal guardians
+sleep 2
+tp quest
+call zonec
+sleep 3
+tp quest
+sleep 2
+tp XYZ(-329.8608093261719, 10714.060546875, 285.84393310546875)
+call combat
+sleep 2
+waitforfree
+tp XYZ(129.99624633789062, 8741.3173828125, 285.8438415527344)
+sleep 12 # waiting for cutscene and portal to spawn lol
+tp XYZ(176.83462524414062, 8091.0908203125, 390.7663269042969) 
+
+# goliath bruisers
+call zonec
+sleep 1
+tp XYZ(147.34922790527344, -319.516845703125, -1551.51513671875)
+sleep 1
+waitforfree
+tp XYZ(253.66143798828125, 1212.709228515625, -1615.2869873046875)
+call combat
+
+# starburst spiders
+sleep 2
+tp XYZ(23.95944595336914, 4007.164794921875, -1615.300048828125)
+sleep 1
+waitforfree
+tp XYZ(53.41582107543945, 4611.87890625, -1615.300048828125)
+call combat
+sleep 1
+
+# exit
+sleep 1
+tp XYZ(-3078.343505859375, 1334.10791015625, -1486.080078125) 
+call zonec
+sleep 2
+}
+
+	if p2 tracking_goal "Talk To Merle Ambrose in The Commons" {
+		p2 tp XYZ(-115.0086669921875, 16.629344940185547, -709.6104736328125)
+		call xkey
+		p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		p2 waitforzonechange completion
+		sleep 2 
+		p2 tp XYZ(-12.372377395629883, -3238.9658203125, 244.02133178710938)
+		call zonec
+		p2 tp XYZ(-1.195801019668579, -2197.578125, -155.569091796875)
+		call zonec
+		p2 tp XYZ(-949.3932495117188, -2506.13916015625, 124.86578369140625)
+		call zonec
+		p2 tp quest
+		call xkey
+		p2 print Completed zafaria. Killing bot.
+		kill  
+	}
+} 
+
+#__________ Corrected quest in library __________
+if p2 inzone Zafaria/Interiors/ZF_Z01_I02_Library_Classroom {
+	
+	#if p2 tracking_quest "Book of Babalawo" { Dev Note: Delete if you need to be more specific
+		if p2 tracking_goal "Talk To Kiliman Copperleaf in Baobab Crown" {
+			p2 tp XYZ(-2718.029541015625, 0.044823288917541504, 471.7477111816406)
+			sleep 2
+			call xkey
+		}
+	#} Dev Note: Delete if you need to be more specific
+} 
+
+if p2 inzone Zafaria/Interiors/ZF_Z04_I02_Nemean_Rock_Cave {
+	if p2 tracking_goal "Save Johanna Crowflyer in Savannah" {
+		tp XYZ(-265.119873046875, 704.1412353515625, 1.532806396484375)
+		sleep 1
+		tp XYZ(-259.2608642578125, 1534.4766845703125, 92.2335205078125)
+		call zonec
+		sleep 30
+		tp XYZ(-656.8516845703125, -152.86077880859375, -8.5345458984375)
+		call combat
+	}
+} 
+
+if p2 inzone Zafaria/Interiors/ZF_Z04_I03_Top_of_the_Rock {
+	if p2 tracking_goal "Unlock Cage in Savannah" {
+		p2 tp XYZ(-2735.45654296875, 546.8612060546875, 120.28253173828125)
+		sleep 2
+		call xkey
+		sleep 6
+		call exitpic
+		p2 tp XYZ(-2849.10302734375, 1132.81201171875, 99.00103759765625)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-1163.6910400390625, 313.4770202636719, -8.385528564453125)
+		sleep 1
+		p2 tp XYZ(-2733.580078125, 1198.0560302734375, 108.39739990234375)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-1618.908203125, -441.0793762207031, 31.76055908203125)
+		sleep 1
+		p2 tp XYZ(-2107.560302734375, -582.4866333007812, 0.9737645983695984)
+		call zonec  
+	}
+}     
+
+#__________ Corrected quest in Zamunda Outskirts __________
+if p2 inzone Zafaria/ZF_Z05_Zamunda_Outskirts {
+	
+	if p2 tracking_goal "Examine Wagon in Zamunda Outskirts" {
+		p2 tp XYZ(-3420.32275390625, -1604.36962890625, 38.122772216796875)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Defeat Jackal Bandit and Collect Provisions in Zamunda" {
+		p2 tp XYZ(-7035.017578125, -2690.865234375, 8.752532958984375)
+		sleep 2
+		call xkey
+	} 
+
+	while p2 tracking_goal "Defeat Longdreamer Shamans and Collect Stone Talismans in Zamunda Outskirts" {
+		p2 tp XYZ(5584.50927734375, 1369.381591796875, 8.75201416015625)
+		sleep 1
+		p2 entitytp ZF-Elephant-Shaman-R10 
+		p2 entitytp ZF-Elephant-Shaman-R10
+		call combat
+	}
+}  
+  
+#__________ Corrected Quests in Zamunda __________
+if p2 inzone Zafaria/ZF_Z06_Zamunda {
+
+	if p2 tracking_goal "Return Shields to Shield Rack in Zamunda" {
+		p2 tp XYZ(-3697.24072265625, -4165.62548828125, 48.11480712890625)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Enter Barracks in Zamunda" {
+		p2 tp XYZ(2840.721923828125, -3599.347900390625, -20.65797996520996)
+		sleep 2
+		call xkey
+		tp XYZ(-205.4295654296875, -55.837860107421875, 5.33892822265625)
+		call combat 
+	} 
+	
+	if p2 tracking_goal "Go to Barracks in Zamunda" {
+		p2 tp XYZ(2840.721923828125, -3599.347900390625, -20.65797996520996)
+		sleep 2
+		call xkey
+		tp XYZ(-102.07792663574219, 29.052349090576172, 5.33892822265625)
+		call combat
+	}
+
+	if p2 tracking_goal "Find Hole-In-The-Wall in Zamunda" {
+		p2 tp XYZ(5456.40771484375, -3000.093994140625, 5.3131103515625)
+		sleep 2
+	}
+	
+	while p2 tracking_goal "Collect Pile of Wood in Zamunda" {
+		p2 tp XYZ(-2897.093017578125, -7405.03173828125, 5.313079833984375)
+		sleep 2
+		call xkey
+	}  
+
+	if p2 tracking_goal "Fix Hole in Wall in Zamunda" {		
+		p2 tp XYZ(5653.55029296875, -2838.671875, 5.313140869140625)
+		sleep 2
+		call xkey
+	} 	
+	
+	if p2 tracking_goal "Pick up Paint Cans in Zamunda" {
+		p2 tp XYZ(4158.1328125, -1599.6270751953125, -20.6580810546875)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Enter King's Court in Zamunda" {
+		p2 tp XYZ(-1117.3072509765625, -3025.5673828125, -20.658050537109375)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Catch Magician in Zamunda" {
+		p2 tp XYZ(3421.910888671875, -1847.6798095703125, -20.6580810546875)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Use Black Smoke Brazier in Zamunda" {
+		p2 tp XYZ(3939.300537109375, 5507.22900390625, -20.6580810546875)
+		sleep 2
+		call xkey
+		p2 tp XYZ(5968.22021484375, 3663.007568359375, -20.6580810546875)
+		sleep 2
+		call xkey
+		p2 tp XYZ(4176.71142578125, 3696.010986328125, -35.2685546875)
+		sleep 2
+		call xkey
+	}  
+
+	if p2 tracking_goal "Explore King's Tomb in King's Tomb" {
+		p2 tp XYZ(6930.10693359375, 6842.56494140625, 570.1556396484375)
+		sleep 1
+		p2 tp XYZ(7581.92236328125, 7530.9267578125, 568.5338134765625)
+		call zonec
+		p2 tp XYZ(-31.494251251220703, 1504.7784423828125, 1.12847900390625)
+		sleep 2
+		call xkey
+		tp XYZ(124.80205535888672, -3938.1474609375, 0.811309814453125)
+		call combat
+		sleep 1
+		tp quest
+		sleep 2
+		tp XYZ(-97.6186752319336, 920.5050048828125, 0.96221923828125)
+		call combat
+		sleep 10
+		tp XYZ(359.40252685546875, 1131.0960693359375, 0.982177734375)
+		call combat 
+	}  
+
+	if p2 tracking_goal "Defeat Evil Spirit in Zamunda" {
+		p2 tp XYZ(-1013.6226806640625, -3016.151611328125, -20.658050537109375)
+		sleep 2
+		call xkey
+	} 		
+} 
+
+#____________________
+
+if p2 inzone Zafaria/Interiors/ZF_Z06_I01_Barracks {
+	if p2 tracking_goal "Free Igoka Prisoner  in Zamunda" {
+		p2 tp XYZ(1430.1719970703125, -1694.0260009765625, -1.3552249670028687)
+		sleep 2
+		call xkey
+		p2 tp XYZ(753.2000122070312, -2228.732421875, 5.338836669921875)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-723.4796142578125, -2164.680419921875, 5.33880615234375)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-1282.3870849609375, -1619.3726806640625, 5.3388671875)
+		sleep 2
+		call xkey	
+	}
+}     
+
+if p2 inzone Zafaria/Interiors/ZF_Z06_I02_Kings_Court03 {
+	if p2 tracking_goal "Talk to Amahle Autumnrain in Zamunda" {
+		p2 tp XYZ(75.76749420166016, 387.45904541015625, -13.002288818359375)
+		sleep 1
+		p2 tp XYZ(13.970742225646973, -460.20263671875, 2.914794921875)
+		call zonec
+	}
+}   
+
+if p2 inzone Zafaria/Interiors/ZF_Z06_I03_Magicians_House {
+	if p2 tracking_goal "Talk to Amahle Autumnrain in Zamunda" {
+		p2 tp XYZ(-1291.827880859375, -1200.216796875, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(-1939.768310546875, -1189.349609375, 2.0)
+		call zonec
+	}
+}  
+
+if p2 inzone Zafaria/Interiors/ZF_Z06_I04_Kings_Tomb {
+	if p2 tracking_goal "Get Quagga Blade in King's Tomb" {
+		p2 tp XYZ(4.390897750854492, 3164.932861328125, 101.18850708007812)
+		sleep 2
+		call xkey
+		p2 tp XYZ(5.418741226196289, -4614.56103515625, 0.811309814453125)
+		sleep 1
+		p2 tp XYZ(8.105592727661133, -5396.5537109375, 0.811309814453125)
+		call zonec
+		p2 tp XYZ(3.533936023712158, -1016.0861206054688, 1.1358642578125)
+		sleep 1
+		p2 tp XYZ(3.5339365005493164, -1697.086181640625, 1.134033203125)
+		call zonec    
+	}
+}  
+
+if p2 inzone Zafaria/Interiors/ZF_Z06_I02_Kings_Court03 {
+	if p2 tracking_goal "Chop Down Poisonous Vine in Zamunda" {
+		p2 tp XYZ(947.9551391601562, 2629.12744140625, 29.08856201171875)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-1.3209229707717896, 3096.451904296875, 61.992618560791016)
+		sleep 2
+		call xkey
+		p2 tp XYZ(44.47172546386719, 81.29203796386719, -13.0023193359375)
+		sleep 1
+		p2 tp XYZ(-19.443845748901367, -469.15252685546875, 2.831878662109375)
+		call zonec
+	}
+} 
+
+#__________ Corrected Quest in Baobab Market __________
+if p2 inzone Zafaria/ZF_Z02_Baobab_Market {
+	
+	if p2 tracking_quest "Still Broke" {
+		p2 tp XYZ(9443.3916015625, -3337.852294921875, -287.480712890625)
+		sleep 2
+		p2 tp XYZ(8679.58203125, -4449.72119140625, 20.33592987060547)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Use Zafarian Queen in Baobab Market" {
+		p2 tp XYZ(9409.8525390625, -3303.604248046875, -287.4792785644531)
+		sleep 2
+		call xkey
+	} 
+} 
+
+#__________ Corrected Quests in Stone Town __________
+if p2 inzone Zafaria/ZF_Z07_Stone_Town {
+
+	if p2 tracking_goal "Talk to Aryanah Silvertusk in Darajani Palace" {
+		p2 tp XYZ(-3901.260009765625, 9363.4697265625, 178.84231567382812)
+		sleep 1
+		p2 tp XYZ(-4159.77685546875, 9613.0205078125, 260.36468505859375)
+		call zonec 
+		p2 tp XYZ(-13.826112747192383, 7250.27001953125, 97.7686767578125)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Talk to Hathi Irontrunk in Stone Town" {
+		p2 tp XYZ(-4111.89404296875, 2731.943359375, -146.46871948242188)
+		sleep 1
+		p2 tp XYZ(-4285.37109375, 2422.9501953125, -119.29281616210938)
+		call zonec
+	}  
+
+	if p2 tracking_goal "Talk to Lail Brighteyes in Stone Town" {
+		p2 tp XYZ(-1127.6611328125, 12877.0810546875, 9.90521240234375)
+		sleep 1
+		p2 tp XYZ(-1603.6822509765625, 13297.498046875, 9.968048095703125)
+		call zonec
+	}  
+
+	if p2 tracking_goal "Talk to Hathi Irontrunk in Darajani Palace" {
+		p2 tp XYZ(-4111.89404296875, 2731.943359375, -146.46871948242188)
+		sleep 1
+		p2 tp XYZ(-4285.37109375, 2422.9501953125, -119.29281616210938)
+		call zonec
+	}
+
+	if p2 tracking_goal "Free Lail Brighteyes in Stone Town" {
+		p2 tp XYZ(-1127.6611328125, 12877.0810546875, 9.90521240234375)
+		sleep 1
+		p2 tp XYZ(-1603.6822509765625, 13297.498046875, 9.968048095703125)
+		call zonec
+	} 
+}
+
+#____________________
+if p2 inzone Zafaria/Interiors/ZF_Z07_I02_War_Olyphants_Tower { 
+	if p2 tracking_goal "Talk to Rakstede Steelhorn in Stone Town" {
+		p2 tp XYZ(40.121524810791016, -840.2559814453125, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(44.54049301147461, -1202.7745361328125, 2.0)
+		call zonec
+	}  
+
+	if p2 tracking_goal "Talk to Aryanah Silvertusk in Darajani Palace" {
+		p2 tp XYZ(40.121524810791016, -840.2559814453125, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(44.54049301147461, -1202.7745361328125, 2.0)
+		call zonec
+	}
+
+	if p2 tracking_goal "Defeat Musuth Berserker and Collect Pen and Parchment in Stone Town" {
+		p2 tp XYZ(40.121524810791016, -840.2559814453125, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(44.54049301147461, -1202.7745361328125, 2.0)
+		call zonec
+	}
+
+	if p2 tracking_goal "Defeat Greyhorn Mercenary in Stone Town" {
+		p2 tp XYZ(40.121524810791016, -840.2559814453125, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(44.54049301147461, -1202.7745361328125, 2.0)
+		call zonec
+	}	
+
+	if p2 tracking_goal "Defeat Musuth Berserker and Collect A Clue in Stone Town" {
+		p2 tp XYZ(40.121524810791016, -840.2559814453125, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(44.54049301147461, -1202.7745361328125, 2.0)
+		call zonec
+	}
+
+	if p2 tracking_goal "Talk to Aziza Roughfoot in Stone Town" {
+		p2 tp XYZ(40.121524810791016, -840.2559814453125, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(44.54049301147461, -1202.7745361328125, 2.0)
+		call zonec
+	}
+	
+	if p2 tracking_goal "Find Councilor's House in Stone Town" {
+		p2 tp XYZ(40.121524810791016, -840.2559814453125, 1.999969482421875)
+		sleep 1
+		p2 tp XYZ(44.54049301147461, -1202.7745361328125, 2.0)
+		call zonec
+	}
+}   
+
+if p2 inzone Zafaria/Interiors/ZF_Z07_I03_Zoo {
+	if p2 tracking_goal "Talk to Aryanah Silvertusk in Darajani Palace" {
+		p2 tp XYZ(-2637.786865234375, 32.261390686035156, 3.45318603515625)
+		sleep 1
+		p2 tp XYZ(-3191.90869140625, -3.897873640060425, 3.45367431640625)
+		call zonec
+	}
+}   
+
+#__________ Corrected Quest in Waterfront __________
+if p2 inzone Zafaria/ZF_Z08_Waterfront {
+
+	if p2 tracking_goal "Enter Belloq's Tent in Waterfront" {
+		print "Enter Belloq tent"
+		p2 sendkey W, 0.5
+		sleep 1
+		p2 tp XYZ(2010.1253662109375, 1153.754638671875, -1197.0849609375)
+		sleep 2
+		p2 tp XYZ(6863.5361328125, 10145.0849609375, -67.836181640625)
+		print "Cheats: Attacks every round if he is not hit. 1:30 timer to setup your deck accordingly."
+		sleep 90 #1:30 timer so you can setup your deck 
+		call xkey
+		tp quest
+		call xkey
+		tp quest
+		call combat
+	}
+
+	if p2 tracking_goal "Enter Stone Town Barge in Waterfront" {
+		p2 tp XYZ(584.8117065429688, 1473.9820556640625, 189.43679809570312)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Use Sobaka's Boat in Waterfront" {
+		p2 tp XYZ(4257.359375, 244.54637145996094, 3.69140625)
+		sleep 3
+		p2 sendkey X, .5
+		call zonec
+	} 
+
+	if p2 tracking_goal "Use Cauldron in Waterfront" {
+		p2 tp XYZ(8047.39892578125, 3787.8662109375, -39.32122802734375)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Defeat Source of Corruption in Black Palace" {
+		p2 tp XYZ(-5356.1025390625, 7773.06689453125, 298.44549560546875)
+		sleep 2
+		p2 tp XYZ(-5968.05615234375, 8294.9697265625, 298.3055114746094)
+		print "Cheats: Cast a 90% shield on himself every round unless broken with Shatter or Steal Ward. 1:30 timer to setup your deck accordingly."
+		sleep 90 #timer so you can setup your deck
+		call xkey
+		tp XYZ(-9011.974609375, 3774.947509765625, -25.000213623046875)
+		call combat
+		tp XYZ(-3640.27685546875, -4399.06591796875, 0.0)
+		sleep 1
+		tp XYZ(-3661.183349609375, -5085.81298828125, 10.04571533203125)
+		sleep 2
+		sendkey ENTER, 0.5
+		call zonec  
+	} 
+
+	if p2 tracking_goal "Talk to Aryanah Silvertusk in Darajani Palace" {
+		p2 tp XYZ(4252.421875, 241.58270263671875, 3.691436767578125)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Collect Gazania Flower in Drum Jungle" {
+		p2 tp XYZ(6229.6953125, 1101.4173583984375, 3.69140625)
+		sleep 2
+		call xkey
+	}	
+}   
+
+#____________________
+
+if p2 inzone Zafaria/Interiors/ZF_Z08_I01_Stone_Town_Barge {
+	if p2 tracking_goal "Talk to Sobaka in Stone Town" {
+		p2 tp XYZ(-10.984319686889648, 2618.348388671875, 420.199951171875)
+		sleep 1
+		p2 tp XYZ(-2.8716769218444824, 2969.33056640625, 420.199951171875)
+		call zonec
+	}
+}   
+
+if p2 inzone Zafaria/Interiors/ZF_Z07_I01_Darajani_Palace {
+	if p2 tracking_goal "Talk to Hathi Irontrunk in Stone Town" {
+		p2 tp XYZ(10.94347858428955, 442.28668212890625, -5.68133544921875)
+		sleep 1
+		p2 tp XYZ(-3.1083083152770996, -55.59621810913086, -5.681396484375)
+		call zonec
+	}
+}   
+
+#__________ Corrected Quest in Drum Jungle __________
+if p2 inzone Zafaria/ZF_Z09_Drum_Jungle {
+	
+	if p2 tracking_goal "Locate Ogun Daggertooth in Drum Jungle" {
+		p2 tp XYZ(10018.33984375, -178.02932739257812, 740.738525390625)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Go To The Gorilla Throne in Drum Jungle" {
+		p2 tp XYZ(7299.59326171875, 2384.265625, 1211.3040771484375)
+		sleep 2
+	}
+
+	while p2 tracking_goal "Collect Gazania Flower in Drum Jungle" {
+		p2 tp XYZ(1242.292724609375, 250.1903839111328, 25.220245361328125)
+		sleep 2
+		call xkey 
+		p2 tp XYZ(4812.92041015625, 289.06854248046875, 709.69921875)
+		sleep 2
+		call xkey
+		p2 tp XYZ(5634.41748046875, 2527.370361328125, 278.0412902832031)
+		sleep 2
+		call xkey
+		p2 tp XYZ(4129.216796875, 1506.18115234375, 278.0412292480469)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Go To The Overseer's Tower in Drum Jungle" {
+		p2 tp XYZ(7110.0205078125, 11301.0615234375, 126.95559692382812)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Go To Elephant Barge in Drum Jungle" {
+		p2 tp XYZ(-2024.739013671875, 7834.65283203125, 258.5981140136719)
+		sleep 2
+		call xkey
+	} 	 
+
+	if p2 tracking_goal "Locate Oya Bloodstorm in Drum Jungle" {
+		p2 tp XYZ(10649.744140625, 12922.2490234375, -29.5916690826416)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Go To Ranzan's Jungle Clearing in Drum Jungle" {
+		p2 tp XYZ(9436.5068359375, 6437.30908203125, 128.45867919921875)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Defeat Ghadir Dreamdrinker in Drum Jungle" {
+		p2 tp XYZ(-3739.14892578125, 12757.41015625, 45.961429595947266)
+		sleep 2
+		call xkey
+	}    
+
+	if p2 tracking_goal "Go To Kallah Silverback's Shack in Drum Jungle" {
+		p2 tp XYZ(11048.14453125, 3310.241943359375, 1343.394287109375)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Fix Elephant Pedestal in Drum Jungle" {
+		p2 tp XYZ(13163.892578125, 10233.9189453125, -29.5916748046875)
+		sleep 2
+		call xkey
+	} 
+
+	if p2 tracking_goal "Defeat Goliath Ranzan in Drum Jungle" {
+		sendkey W, 0.5
+		sleep 1
+		tp XYZ(8863.775390625, 6928.28662109375, 128.458740234375)
+		sleep 1
+		tp XYZ(9508.27734375, 6550.630859375, 128.458740234375)
+		sleep 2
+		call xkey
+	}  
+}  
+
+#____________________
+if p2 inzone Zafaria/Interiors/ZF_Z09_I04_Overseers_Tower {
+	if p2 tracking_goal "Collect Eternal Flame in Drum Jungle" {
+		p2 tp XYZ(-5738.234375, -9.795952796936035, 267.75048828125)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-567.2367553710938, -12.110008239746094, 0.1505126953125)
+		sleep 1
+		p2 tp XYZ(-18.241607666015625, -15.701803207397461, 0.1505126953125)
+		call zonec 
+	}
+} 
+
+if p2 inzone Zafaria/Interiors/ZF_Z09_I03_Barge_from_Stone_Town {
+	if p2 tracking_goal "Destroy Ship Boiler in Drum Jungle" {
+		p2 tp XYZ(-3.887216091156006, -2647.560791015625, 210.19586181640625)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-7.305815696716309, 2561.79052734375, 420.199951171875)
+		sleep 1
+		p2 tp XYZ(-1.8191269636154175, 2979.7802734375, 420.199951171875)
+		call zonec 
+	}
+}  
+
+if p2 inzone Zafaria/Interiors/ZF_Z09_I01_Silverbacks_Shack {
+	if p2 tracking_goal "Talk To Koko Smokesign in Drum Jungle" {
+		p2 tp XYZ(-55.518890380859375, 816.3142700195312, 3.5228271484375)
+		sleep 1
+		p2 tp XYZ(-35.766605377197266, 1587.077880859375, 3.52301025390625)
+		call zonec
+	}
+}   
+
+#__________ Corrected Quests in Elephant Graveyard __________
+if p2 inzone Zafaria/ZF_Z10_Elephant_Graveyard {
+	
+	if p2 tracking_goal "Enter The Drum House in Elephant Graveyard" {
+		p2 tp XYZ(-6239.12744140625, -1751.033447265625, -75.0023193359375)
+		sleep 2 
+		p2 tp XYZ(-5857.25634765625, -1059.9500732421875, -74.77810668945312)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Collect Blue Calliantha Flower in Elephant Graveyard" {
+		p2 tp XYZ(3556.855712890625, -2875.881103515625, -87.74661254882812)
+		sleep 2
+		call xkey
+		p2 tp XYZ(5100.74609375, -5595.466796875, -77.62039184570312)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-3545.165283203125, -5037.86474609375, -87.59565734863281)
+		sleep 2
+		call xkey
+	}   
+
+	if p2 tracking_goal "Collect Blood Lily Flower in Elephant Graveyard" {
+		p2 tp XYZ(2081.348876953125, -2159.263427734375, -88.27096557617188)
+		sleep 2
+		call xkey
+		p2 tp XYZ(3714.649658203125, -4629.04345703125, -86.46337890625)
+		sleep 2
+		call xkey
+		p2 tp XYZ(6085.7236328125, -5917.564453125, -147.16961669921875)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-1903.766357421875, -2831.940185546875, -100.55575561523438)
+		sleep 2
+		call xkey
+	}  
+
+	if p2 tracking_goal "Use Brazier in Elephant Graveyard" {
+		p2 tp XYZ(769.16064453125, -6925.982421875, 32.982696533203125)
+		sleep 2
+		call xkey
+		p2 tp XYZ(-790.96826171875, -6917.11572265625, 33.02783203125)
+		sleep 2
+		call xkey
+	}   
+
+	if p2 tracking_goal "Use Grave Marker in Elephant Graveyard" {
+		p2 tp XYZ(-139.484619140625, -1549.505615234375, -68.39608764648438)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Find Ada Razorwhip in Elephant Graveyard" {
+		p2 tp XYZ(-2765.295654296875, 4361.88330078125, 638.0211181640625)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Enter Queen Elissa's Tomb in Elephant Graveyard" {
+		p2 tp XYZ(78.08650970458984, 3736.40576171875, 836.76123046875)
+		sleep 2
+		call xkey
+	} 
+}  
+
+if p2 inzone Zafaria/Interiors/ZF_Z10_I03_Drum_House {
+	if p2 tracking_goal "Collect Drum in Elephant Graveyard" {
+		p2 tp XYZ(-1708.1396484375, 1203.6292724609375, 5.601318359375)
+		sleep 2
+		call xkey
+		p2 tp XYZ(470.06427001953125, 2245.076904296875, 66.47164916992188)
+		sleep 2
+		call xkey
+		p2 tp XYZ(1399.3680419921875, 1342.59912109375, 43.26177978515625)
+		sleep 2
+		call xkey
+		p2 tp XYZ(1483.758056640625, -1026.503662109375, 4.650390625)
+		sleep 2
+		call xkey
+	}
+
+	if p2 tracking_goal "Talk To Queen Elissa in Elephant Graveyard" {
+		p2 tp XYZ(-19.341537475585938, -1287.163330078125, 3.080413818359375)
+		sleep 1
+		p2 tp XYZ(-31.545745849609375, -1751.115966796875, 4.650421142578125)
+		call zonec
+	}  
+}   
+
+if p2 inzone Zafaria/Interiors/ZF_Z10_I01_Little_Mausoleum {
+	if p2 tracking_goal "Find Murat Greyeyes in Elephant Graveyard" {
+		p2 tp XYZ(4.071081161499023, -425.89715576171875, -5.001007080078125)
+		sleep 1
+		p2 tp XYZ(57.28603744506836, 159.07757568359375, 0.2001953125)
+		call zonec
+		p2 tp XYZ(-2818.902099609375, 6764.1142578125, 637.8056030273438)
+		sleep 2
+		call xkey
+	}
+}   
+
+if p2 inzone Zafaria/Interiors/ZF_Z10_I04_Little_Mausoleum_02 {
+	if p2 tracking_goal "Find Gherruld in Elephant Graveyard" {
+		p2 tp XYZ(19.067577362060547, -233.21678161621094, 0.2001953125)
+		sleep 1
+		p2 tp XYZ(9.125640869140625, 149.75376892089844, 0.2001953125)
+		call zonec
+		p2 tp XYZ(3124.39013671875, 6749.18017578125, 637.9140625)
+		sleep 2
+		call xkey
+	}
+}   
+
+if p2 inzone Zafaria/Interiors/ZF_Z10_I05_Little_Mausoleum_03 {
+	if p2 tracking_goal "Find Dhakir Bloodthorn in Elephant Graveyard" {
+		p2 tp XYZ(3.57525634765625, -366.40802001953125, 0.200225830078125)
+		sleep 1
+		p2 tp XYZ(45.46677780151367, 152.32305908203125, 0.200225830078125)
+		call zonec
+		p2 tp XYZ(3081.391845703125, 4354.27734375, 637.8169555664062)
+		sleep 2
+		call xkey
+	}
+}
+
+if p2 inzone Zafaria/Interiors/ZF_Z10_I06_Little_Mausoleum_04 {
+	if p2 tracking_goal "Talk To Queen Elissa in Elephant Graveyard" {
+		p2 tp XYZ(18.726133346557617, -387.746826171875, 0.2001953125)
+		sleep 1
+		p2 tp XYZ(61.11609649658203, 159.57455444335938, 0.2001953125)
+		call zonec
+		p2 tp XYZ(-529.71630859375, -705.4498901367188, -32.708038330078125)
+		sleep 2
+		call xkey
+	}
+}
+
+if p2 inzone Zafaria/Interiors/ZF_Z10_I02_Didos_Mausoleum { 
+	if p2 tracking_goal "Master The Drum Puzzle in Elephant Graveyard" {
+		kill
+	}
+	
+	if p2 tracking_goal "Place the Ghostlight Bracelets on Pedestal in Elephant Graveyard" {
+		tp XYZ(-9844.3408203125, -451.8577575683594, 701.0233764648438)
+		sleep 2
+		call xkey
+		tp XYZ(-9758.3984375, 813.9542846679688, 701.0233764648438)
+		sleep 2
+		call xkey
+		tp XYZ(-9430.7138671875, -156.29934692382812, 701.0233764648438)
+		sleep 1
+		tp XYZ(-9961.984375, 383.3934326171875, 701.0233764648438)
+		sleep 2
+		call xkey
+		tp XYZ(-9891.826171875, -321.82354736328125, 701.0233764648438)
+		sleep 2
+		call xkey
+		tp XYZ(-6255.384765625, 3551.609619140625, -6.9307861328125)
+		call combat
+	}   
+	
+	if p2 tracking_goal "Talk To Vir Goodheart in Baobab Crown" {
+		p2 sendkey END, 0.5
+		call zonec
+	}   
+}  
+
+#__________ MAIN CODE __________
+
+while p2 loading {
+	sleep 1
+	print "P2 is busy. Resting..."
+}
+call checkcombat
+print "Teleporting to quest"
+p2 tp quest
+call checkcombat
+call xkey 
+call checkcombat
+clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+until NOT p2 hasdialogue {
+sleep .1
+}
+call exitpic
+call checkcombat
+
+#Thanks for using my Zafaria world bot! Ready for Avalon? Btw, don't forget to get your Waterworks gear!
+		   

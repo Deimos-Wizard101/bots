@@ -1,0 +1,17 @@
+{
+  "zone": "Novus/Interiors/NV_Z03_Safehouse",
+  "world": "Novus",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Don Manzana",
+      "zone": "Novus/Interiors/NV_Z03_Safehouse",
+      "world": "Novus",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Novus/Interiors/NV_Z03_Safehouse/Don Manzana.txt"
+    }
+  ]
+}

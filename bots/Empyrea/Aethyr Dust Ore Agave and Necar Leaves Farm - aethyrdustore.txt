@@ -1,0 +1,79 @@
+# @name: Aethyr Dust Ore Agave and Necar Leaves Farm - aethyrdustore
+# @zone: Empyrea
+# @author: Discord: medicinals
+# @format: bot
+# @clients: == 1
+
+#Must be run in nimbus (not citadel)
+# invisible mode and ghost realm to avoid report
+
+
+p1 tp XYZ(1725.749, -708.663, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+p1 tp XYZ(4735.581, 5070.400, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(1694.658, 765.772, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(-2523.925, 1187.974, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(4462.434, -844.648, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(4728.345, 5065.399, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(1634.579, 760.001, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(-2995.184, -648.364, 1.999)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(-1136.540, -819.128, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(2180.914, -5.803, 20.559)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(4840.819, -5082.721, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+
+
+p1 tp XYZ(4484.699, 807.628, 2.000)
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5

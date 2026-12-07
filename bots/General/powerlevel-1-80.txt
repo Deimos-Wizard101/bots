@@ -1,0 +1,2581 @@
+###deimos_expertmode
+# @name: powerlevel-1-80
+# @zone: General
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 4
+
+# Speedhack (OFF) // Combat (ON) // Dialogue (ON)
+# For a fresh start, please start the bot in Grizzleheim -> Vigrid Roughland
+# If bot crashes, start the bot at which ever dungeon you were last at. Check the CMD to see which dungeon was recently started or finished.
+# Must be running from source for this to run correctly.
+# Un-equip ALL houses. Your dorm (Wizard City) should be your home.
+
+# Last Dungeon = ["Last Dungeon"] /// <----- Type in the name of the last dungeon you were at to help keep track incase of a break.
+
+# Minimum Requirements: 1 MAX Level Character w/ Good Stats and a decent solo deck.
+# Recommended: 2 MAX Level characters (One hitter and one support/healer).
+# Noob account(s) should have heals/shields/support items.
+
+##################################################
+block Tele_To_Main {							 #
+	except p1 friendtp ClientP1CharacterName	 #		<----- All accounts need to be friends with the max/booster.
+}												 #
+##################################################
+
+block X_Key_Press {
+	times 10 {
+		sendkey X, .1
+	}
+	sleep 2
+}
+block Close_Menus {
+	clickwindow [ 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton' ]
+	clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+}
+block Broken_Quest {
+	if inzone Grizzleheim/Interiors/GH_RedClaw_T1 {
+		if p1 tracking_goal "open jail cell in frostholm" {
+			print "Manually fixing quest..."
+			tp XYZ(9582.9970703125, -3597.548583984375, -84.62347412109375)
+			call X_Key_Press
+			tp XYZ(8723.0859375, -3267.111083984375, -84.62347412109375)
+			call X_Key_Press
+			tp XYZ(7800.79638671875, -3666.939208984375, -84.62350463867188)
+			call X_Key_Press
+		}
+	}
+	if inzone WizardCity/WC_Streets/Interiors/WC_Sunken_City_T1 {
+		if p1 tracking_goal "talk to marla stinger in sunken city" {
+			print "Manually fixing quest..."
+			tp XYZ(9.694031715393066, 43175.5078125, 1001.6368408203125)
+		}
+	}
+	if inzone Krokotopia/KT_Krokosphinx/KT_Retreat {
+		until not p1 tracking_goal "free shackled slaves in emperor's retreat" {
+			print "Manually fixing quest..."
+			tp XYZ(16166.4501953125, 18057.259765625, -76.02278900146484)
+			call X_Key_Press
+			tp XYZ(16851.6875, 20650.44921875, -70.06314086914062)
+			call X_Key_Press
+			tp XYZ(13521.078125, 20920.140625, -70.06307983398438)
+			call X_Key_Press
+			tp XYZ(9469.9560546875, 18334.546875, -70.0631103515625)
+			call X_Key_Press
+		}
+	}
+	if inzone Krokotopia/KT_Tomb/KT_TempleOfStorms {
+		if p1 tracking_goal "pass test of aptitude puzzle in temple of storms" {
+			print "Manually fixing quest..."
+			times 10 {
+				tp XYZ(18318.478515625, 20917.791015625, -1000.0)
+				sleep .1
+				tp XYZ(0,100000,0)
+				sleep .1
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			until inzone Krokotopia/KT_Hub {
+				sendkey END, .1
+			}
+			sleep 10
+		}
+	}		
+	if inzone Marleybone/MB_BigBen/MB_BigBen {
+		if p1 tracking_goal "talk to travis pawman in big ben tower" {
+			print "Manually fixing quest..."
+			times 10 {
+				tp XYZ(89.9852066040039, -423.4084167480469, -279.1181945800781)
+				sleep .1
+				tp XYZ(0,100000,0)
+				sleep .1
+			}
+			p1 waitforcombat completion
+			times 2 { 
+				tp XYZ(6.015155792236328, -2242.12255859375, -269.4040222167969)
+			}
+			sleep 10
+		}
+	}
+	if inzone Marleybone/MB_ScotlandYard/MB_KatzLab {
+		if p1 tracking_goal "open locked door in katzenstein's lab" {
+			print "Manually fixing quest..."
+			tp XYZ(2602.727783203125, 11071.193359375, -229.99996948242188)
+			sleep 3
+			sendkey X, .1
+			sleep 2
+			tp XYZ(2667.722900390625, 12222.38671875, -230.0)
+			sleep 3
+			sendkey X, .1
+			sleep 2
+			tp XYZ(2636.32568359375, 10634.1630859375, -230.00003051757812)
+			sleep 3
+			sendkey X, .1
+			sleep 2
+			tp XYZ(2661.74609375, 11791.53125, -230.0)
+			sleep 3
+			sendkey X, .1
+			sleep 2
+		} elif p1 tracking_goal "open gate in katzenstein's lab" {
+			print "Manually fixing quest..."
+			tp XYZ(2626.825927734375, 10650.3759765625, -230.0000457763672)
+			call X_Key_Press
+			tp XYZ(2602.925537109375, 11089.611328125, -229.99996948242188)
+			sleep 2
+			call X_Key_Press
+			tp XYZ(2669.210205078125, 12252.8310546875, -229.9999542236328)
+			sleep 2
+			call X_Key_Press
+			tp XYZ(2664.32568359375, 11764.8291015625, -230.0)
+			sleep 2
+			call X_Key_Press
+		} elif p1 tracking_goal "collect crates in katzenstein's lab" {
+			print "Manually fixing quest..."
+			tp XYZ(-16926.1328125, 52420.4609375, -1049.9840087890625)
+			call X_Key_Press
+			tp XYZ(-15621.7138671875, 55413.5703125, -649.913818359375)
+			call X_Key_Press
+			tp XYZ(-13982.0830078125, 49949.9921875, -761.5347290039062)
+			call X_Key_Press
+		}
+	}
+	if inzone Marleybone/MB_Station/MB_Ironworks {
+		if p1 tracking_quest "purloin the plans" {
+			if p1 tracking_goal "talk to baxter in the ironworks" {
+				print "Manually fixing quest..."
+				tp quest
+				call X_Key_Press
+				tp XYZ(3286.989501953125, 15301.2255859375, -230.00003051757812)
+				sleep 3
+				sendkey X, .1
+				sleep 2
+				tp XYZ(4264.0498046875, 14783.095703125, -230.0)
+				sleep 3
+				sendkey X, .1
+				sleep 2
+				tp XYZ(2652.93701171875, 15613.9013671875, -230.00003051757812)
+				sleep 3
+				sendkey X, .1
+				sleep 2
+				tp XYZ(2905.853759765625, 14803.7509765625, -230.0) 
+				sleep 3
+				sendkey X, .1
+				sleep 2
+				tp XYZ(4996.615234375, 14762.572265625, -229.99998474121094) 
+				sleep 3
+				sendkey X, .1
+				sleep 2
+				tp XYZ(5040.93212890625, 15432.130859375, -229.99998474121094)
+				call X_Key_Press
+				tp XYZ(5143.02880859375, 15171.1220703125, -230.00001525878906)
+				sleep 3
+				walkto XYZ(6382.02685546875, 15174.947265625, -318.16632080078125)
+				sleep 5
+			}
+		}
+	}
+	if inzone MooShu/MS_War/MS_War_BattlefieldA {
+		print "Manually fixing quest..."
+		until not p1 tracking_goal "gather wood pile in crimson fields" {
+			entitytp MS_Woodpile
+			call X_Key_Press
+		}
+	}
+	if inzone MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace {
+		if p1 tracking_goal "defeat wavebringer in shirataki temple" {
+			print "Manually fixing quest..."
+			tp XYZ(42917.48046875, 3483.724609375, 395.7672119140625)
+			sleep 1
+			walkto XYZ(45481.6328125, 3543.01953125, 610.8084716796875) 
+			sleep 5
+			times 100 {
+				if not incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+					tp p1
+				} else {
+					break
+				}
+			}
+			times 2 {
+				tp XYZ(49557.2265625, 3559.131103515625, 1059.6011962890625)
+			}
+			times 100 {
+				if not loading {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 600 {
+				if loading {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			sleep 5
+			times 10 {
+				if not incombat {
+					tp XYZ(-243.42071533203125, -145.78843688964844, -147.78842163085938)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 100 {
+				if not incombat {
+					tp XYZ(79.92300415039062, 155.91954040527344, -147.7884063720703)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			until inzone MooShu/MS_Hub {
+				sendkey END, .1
+			}
+		}
+	}
+	if inzone MooShu/MS_Plague/Interiors/MS_Plague3_T1 {	
+		if p1 tracking_goal "use earth shrine in shirataki temple" {
+			print "Manually fixing quest..."
+			times 5 {
+				if NOT incombat {
+					tp XYZ(101.08999633789062, 62.89469909667969, -100.0)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+		}
+	}
+	if inzone MooShu/MS_Plague/Interiors/MS_Plague3_T2 {	
+		if p1 tracking_goal "use fire shrine in shirataki temple" {
+			print "Manually fixing quest..."
+			times 5 {
+				if NOT incombat {
+					tp XYZ(101.08999633789062, 62.89469909667969, -100.0)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+		}
+	}
+	if inzone MooShu/MS_Plague/Interiors/MS_Plague3_T4 {	
+		if p1 tracking_goal "use spirit shrine in shirataki temple" {
+			print "Manually fixing quest..."
+			times 5 {
+				if NOT incombat {
+					tp XYZ(101.08999633789062, 62.89469909667969, -100.0)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+		}
+	}
+	if inzone MooShu/MS_Plague/Interiors/MS_Plague3_T3 {	
+		if p1 tracking_goal "use air shrine in shirataki temple" {
+			print "Manually fixing quest..."
+			times 5 {
+				if NOT incombat {
+					tp XYZ(101.08999633789062, 62.89469909667969, -100.0)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+		}
+	}
+	if inzone MooShu/MS_Death/Interiors/MS_Death3_SpiritWorld {
+		if p1 tracking_goal "defeat kagemoosha in tree of life" {
+			print "Manually fixing quest..."
+			times 30 {
+				if not incombat {
+					tp XYZ(-137.23646545410156, 6309.25732421875, 6.103515625e-05)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 30 {
+				if not incombat {
+					tp XYZ(-137.23646545410156, 6309.25732421875, 6.103515625e-05)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			until inzone MooShu/MS_Hub {
+				sendkey END, .1
+			}
+		}
+	}
+	if inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_HallOfTime {
+		tp XYZ(-9.635833740234375, 225.29393005371094, 25.000030517578125)
+		call X_Key_Press
+	}
+	if inzone DragonSpire/DS_A2_Battle/DS_A2Z3_Detention {
+		block Find_And_Hunt_Bosses {
+			loop {
+				while p1 tracking_goal "defeat zora steelwielder in the labyrinth" {
+					tp XYZ(-2886.376220703125, -2576.621826171875, 30.00286865234375)
+					sleep 1
+					entitytp Warrior-Female-Skirt-Black-Boss-R8
+					sleep 1
+					if incombat {
+						sleep .1
+					}
+				}
+				while p1 tracking_goal "defeat devora shadowcrown in the labyrinth" {
+					tp XYZ(-7997.31884765625, 4418.96142578125, 30.0)
+					sleep 1
+					entitytp Wizard-Female-Band-Black-Boss-R8
+					sleep 1
+					if incombat {
+						sleep .1
+					}
+				}
+				while p1 tracking_goal "defeat andor bristleback in the labyrinth" {
+					tp XYZ(-7221.78173828125, -3063.015380859375, 40.00006103515625)
+					sleep 1
+					entitytp Wizard-Male-Cloak-Blue-Boss-R8
+					sleep 1
+					if incombat {
+						sleep .1
+					}
+				}
+				if p1 tracking_goal "talk to dmitri ironchains in the labyrinth" {
+					tp quest
+					call X_Key_Press
+					break
+				}
+			}
+		}
+		if p1 tracking_goal "defeat zora steelwielder in the labyrinth" {
+			call Find_And_Hunt_Bosses
+		} elif p1 tracking_goal "defeat devora shadowcrown in the labyrinth"  {
+			call Find_And_Hunt_Bosses
+		} elif p1 tracking_goal "defeat andor bristleback in the labyrinth" {
+			call Find_And_Hunt_Bosses
+		}
+	}	
+	if inzone Celestia/CL_Z04_Temple_Of_The_Stars {
+		if p1 tracking_goal "use energy shroud control in the stellarium" {
+			times 5 {
+				tp XYZ(0,100000,0)
+				sleep .1
+				tp XYZ(-175.5238800048828, 12552.1396484375, 530.0)
+				sleep .1
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			until not inzone Celestia/CL_Z04_Temple_Of_The_Stars { 
+				sendkey END, .1
+			}
+		}
+	}
+	if inzone Celestia/CL_Z11_Temple_Of_The_Sun {
+		if p1 tracking_goal "use sun stand in the chancel" {
+			times 3 {
+				tp XYZ(71.861328125, 24802.423828125, -1892.6943359375)
+			}
+			times 10 {
+				if NOT incombat {
+					tp XYZ(71.861328125, 24802.423828125, -1892.6943359375)
+					sleep .1
+					tp XYZ(0,100000,0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			until not inzone Celestia/CL_Z11_Temple_Of_The_Sun {
+				sendkey END, .1
+			}
+		}
+	}
+	if inzone Lemuria/Interiors/LM_Z06_GuestQuarters {
+		if p1 tracking_goal "defeat eye robot in sky city" {
+			times 10 {
+				if not incombat {
+					tp XYZ(0,100000,0)
+					sleep .1
+					tp XYZ(53.510162353515625, 2080.12646484375, -89.98768615722656)
+					sleep 1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 2 {
+				tp XYZ(-41.87618637084961, -468.473388671875, -3.691162109375)
+			}
+			sleep 10
+		}
+	}
+	if inzone Lemuria/Interiors/LM_Z06_WaterTreatment {
+		if p1 tracking_goal "defeat eye robot in sky city" {
+			times 10 {
+				if not incombat {
+					tp XYZ(0,100000,0)
+					sleep .1
+					tp XYZ(-387.40765380859375, -5507.96630859375, 20.0)
+					sleep 1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			times 2 {
+				tp XYZ(30.092288970947266, 2289.33447265625, 110.709716796875)
+			}
+			sleep 10
+		}
+	}		
+	if inzone Lemuria/Interiors/LM_Z06_GuardComplex {
+		if p1 tracking_goal "defeat cyber beast in sky city" {
+			times 10 {
+				if not incombat {
+					tp XYZ(0,100000,0)
+					sleep .1
+					tp XYZ(6723.85205078125, -16.676170349121094, 2.09765625)
+					entitytp LM_TRex_Cyborg_A_01
+					sleep 1
+				} else {
+					break
+				}
+			}
+			times 10000 {
+				if incombat {
+					sleep .1
+				} else {
+					break
+				}
+			}
+			until not inzone Lemuria/Interiors/LM_Z06_GuardComplex {
+				sendkey END, .1
+			}
+			sleep 10
+		}
+	}
+	if inzone Lemuria/Interiors/LM_Z07_Diner {
+		times 2 {
+			sendkey A, .2
+			sendkey W, 2
+		}
+	}
+	if inzone Lemuria/Interiors/LM_Z00_I10_BassChamber {
+		times 2 {
+			sendkey W, 2
+		}
+	}
+	if inzone Empyrea/Interiors/EM_Z07_PrivateWing {
+		times 2 {
+			if not inzone Empyrea/EM_Z07_NimbusCitadel {
+				tp quest
+				sleep 2
+			} else {
+				break
+			}
+		}
+		tp XYZ(24.603717803955078, 11531.6640625, 2.0526123046875)
+	}	
+	if inzone Novus/Interiors/NV_Z05_MatheusHouse {
+		times 2 {
+			sendkey W, 2
+		}
+	}
+	if inzone Wallaru/Interiors/WL_Z01_I10_DundarasTunnel {
+		if p1 tracking_goal "defeat kangaroo bushwhacker in hope springs" {
+			tp XYZ(-5323.220703125, 1582.897216796875, -502.3501281738281)
+		}
+		times 2 {
+			sendkey W, 2
+		}
+	}
+}
+block Return_To_World_Hub {
+	sleep 10
+	times 600 {
+		if not p1 loading {
+			sendkey END, .1
+		} else {
+			break
+		}
+	}
+	times 600 {
+		if p1 loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	sleep 10
+}
+block Travel_To_Ravenwood {
+	sleep 5
+	until p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+		clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+	}
+	sleep 6
+	if not p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+		print "P1 failed to enter dorm. Maybe a infinite loading error?"
+		kill
+	}
+	times 2 {
+		sendkey S, 1
+	}
+	times 600 {
+		if not p1 inzone WizardCity/WC_Ravenwood {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	sleep 5
+	if not p1 inzone WizardCity/WC_Ravenwood {
+		print "P1 failed to enter Ravenwood. Maybe a infinite loading error?"
+		kill
+	}
+}
+
+block Send_Noobs {
+	if not samezone {
+		call Tele_To_Main
+	} else {
+		except p1 tp p1
+	}
+	times 600 {
+		if not sameplace {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	sleep 5
+}
+block Heal {
+	times 4 {
+		entitytp heal
+		entitytp mana
+	}
+	tp XYZ(0,100000,0)
+}
+block Combat {
+	if p1 incombat {
+		print "Combat detected. Waiting until complete."
+		times 10000 {
+			if p1 incombat {
+				tp XYZ(0,100000,0)
+				sleep .1
+				if not samezone {
+					call Send_Noobs
+					tp quest
+				} else {
+					except p1 tp p1
+					tp quest
+				}
+				sleep .1
+			} else {
+				break
+			}
+		}
+		print "Attempting to heal."
+		call Heal
+		if p1 healthbelow 1% {
+			print "Unfortunately the booster died. Please restart the bot at the last dungeon you were at."
+			kill
+		}
+	}
+}
+block New_Zone {
+	times 600 {
+		if not loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	times 600 {
+		if loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	sleep 5
+}
+block P1_New_Zone {
+	times 600 {
+		if not p1 loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	times 600 {
+		if p1 loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	sleep 5
+}
+block Enter_Dungeon {
+	times 20 {
+		sendkey X, .1
+	}
+	call P1_New_Zone
+}		
+block Refill_Potions {
+	if p1 potioncountbelow 1 {
+		print "Refilling potions..."
+		p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]
+		sleep 1
+		call Travel_To_Ravenwood
+		p1 tp XYZ(8.778177261352539, -2193.68359375, -154.88131713867188)
+		call P1_New_Zone
+		p1 tp XYZ(-4402.3623046875, 1023.9221801757812, 229.00079345703125)
+		times 100 {
+			p1 sendkey X, .1
+			if p1 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+				break
+			}
+			sleep .1
+		}
+		if p1 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+			times 2 {
+				p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+				sleep 1
+				p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+				sleep 1
+				p1 usepotion
+				sleep 1
+			}
+		}
+		print "Potions refilled. Returning to previous location."
+		times 100 {
+			if p1 windowvisible [ 'WorldView', 'main', 'exit' ] {
+				p1 clickwindow [ 'WorldView', 'main', 'exit' ]
+				sleep .1
+			} else {
+				break
+			}
+		}
+		sleep 3
+		times 2 {
+			if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] { 
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+				break
+			} else {
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+			}
+		}
+		call P1_New_Zone
+	}
+}			
+block Dungeon_Handler {
+	call Close_Menus
+	if p1 healthbelow 50% {
+		p1 usepotion
+		call Refill_Potions
+		sleep 5
+	}
+	if not loading {
+		if not samezone {
+			print "Moving all clients to P1"
+			call Send_Noobs
+		} else {
+			tp p1
+		}
+	}
+	call Broken_Quest
+	tp XYZ(0,100000,0)
+	call Combat
+	print "Teleporting to quest"
+	if loading {
+		sleep 5
+	} else {
+		p1 tp quest
+		tp p1
+		times 20 {
+			if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				print "Pressing X..."
+				times 10 {
+					sendkey X, .1
+				}
+				break
+			} else {
+				sleep .1
+			}
+		}
+	}
+	call Combat
+}
+#####----- Hardcoded Dungeons -----#####
+block Counterweight_East {
+	call Send_Noobs
+	tp quest
+	call X_Key_Press
+	tp quest
+	call X_Key_Press
+	tp XYZ(-3079.977783203125, -244.76016235351562, 1100.0)
+	sleep 5
+	call Combat
+	tp quest
+	call X_Key_Press
+	tp XYZ(132.48922729492188, 2909.4453125, 2200.0)
+	sleep 5
+	call Combat
+	tp quest
+	call X_Key_Press
+	tp XYZ(2872.229736328125, -402.615234375, 3300.0)
+	sleep 5
+	call Combat
+	tp quest
+	call X_Key_Press
+	tp XYZ(3313.466796875, -1698.8861083984375, 3300.0)
+	sleep 2
+	walkto XYZ(-198.84994506835938, -1674.6763916015625, 4400.0419921875)
+	sleep 5
+	tp XYZ(262.68255615234375, -378.3329772949219, 4201.01123046875)
+	sleep 5
+	call Combat
+	times 2 {
+		tp XYZ(35.491973876953125, -5314.90771484375, 10.011322021484375)
+	}
+	call New_Zone
+}
+block Counterweight_West {
+	call Send_Noobs
+	tp quest
+	call X_Key_Press
+	tp quest
+	call X_Key_Press
+	tp XYZ(-2725.837646484375, -195.75421142578125, 1100.0)
+	sleep 5
+	call Combat
+	tp quest
+	call X_Key_Press
+	tp XYZ(-40.051910400390625, 3238.326416015625, 2200.0)
+	entitytp Golem-Clockwork-Elite-L37
+	sleep 5
+	call Combat
+	tp quest
+	call X_Key_Press
+	tp XYZ(2667.102783203125, -165.23812866210938, 3300.0)
+	entitytp Golem-Clockwork-Elite-L37
+	sleep 5
+	call Combat
+	tp quest
+	call X_Key_Press
+	tp XYZ(3428.029052734375, -1725.436279296875, 3300.0)
+	sleep 2
+	walkto XYZ(-284.8327331542969, -1633.531494140625, 4400.0419921875)
+	sleep 5
+	tp XYZ(279.9549865722656, -371.74481201171875, 4201.01123046875)
+	sleep 5
+	call Combat
+	times 2 {
+		tp XYZ(-0.539294958114624, -5115.51123046875, 9.991943359375)
+	}
+	call New_Zone
+}
+block The_Loremaster {
+	times 10 {
+		if not incombat {
+			tp XYZ(-157.27639770507812, -73.34246063232422, -3.0517578125e-05)
+			sleep .1
+			tp XYZ(0,100000,0)
+			sleep .1
+		} else {
+			break
+		}
+	}
+	times 10000 {
+		if incombat {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	call Heal
+	tp XYZ(14.438642501831055, 1620.24658203125, 0.0)
+	call New_Zone
+}
+#######################################	
+block First_Time_Run_Information {
+	times 20 {
+		print ""
+	}
+	print "Last Updated: 3/16/2025"
+	print "Please remember to keep track of the last dungeon you were at in the case of a break!"
+}
+call First_Time_Run_Information
+#####-----Order of Operations-----#####
+if p1 inzone Grizzleheim/GH_RedClaw {
+	print "Starting Frostholm dungeon"
+	until p1 hasxyz XYZ(-7434.80517578125, 25522.853515625, 1625.013427734375) {
+		p1 tp XYZ(-7434.80517578125, 25522.853515625, 1625.013427734375)
+	}
+	call Enter_Dungeon
+	if p1 inzone Grizzleheim/Interiors/GH_RedClaw_T1 {
+		until p1 inzone Grizzleheim/GH_RedClaw {
+			call Dungeon_Handler
+		}
+		print "Frostholm dungeon complete. Traveling to next dungeon."
+		call Travel_To_Ravenwood		# P1 will be in Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(11.778647422790527, -2191.561767578125, -154.5286865234375)
+		call P1_New_Zone
+		p1 tp XYZ(2653.54833984375, 5009.478515625, 2.51263427734375)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone WizardCity/WC_NightSide { 
+	print "Starting Nightside dungeon."
+	until p1 hasxyz XYZ(1945.65771484375, -477.16583251953125, -28.682342529296875) {
+		p1 tp XYZ(1945.65771484375, -477.16583251953125, -28.682342529296875)
+	}
+	call Enter_Dungeon
+	if p1 inzone WizardCity/WC_Streets/WC_Sunken_City {
+		until p1 inzone WizardCity/WC_NightSide {
+			call Dungeon_Handler
+		}
+		print "Sunken City dungeon complete. Traveling to next dungeon."
+		call Travel_To_Ravenwood		# P1 will be in Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(45.196563720703125, 2009.1380615234375, 88.30557250976562)
+		call P1_New_Zone
+		p1 tp XYZ(19.288225173950195, -66.34017181396484, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Krokotopia found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		if p1 inzone Krokotopia/KT_WorldTeleporter {
+			print "Successfully arrived in Krokotopia."
+		} else {
+			print "Unable to reach Krokotopia. Maybe a infinite loading error?"
+			kill
+		}
+		p1 tp XYZ(7.037225246429443, -2989.369140625, 627.594482421875)
+		call P1_New_Zone
+		p1 tp XYZ(-16.29053497314453, 8062.2890625, 496.3101806640625)
+		call P1_New_Zone
+		p1 tp XYZ(4493.4619140625, 7022.81640625, 950.0)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Krokotopia/KT_Pyramid/KT_PalaceOfFire {
+	print "Starting Throne Room of Fire dungeon"
+	until p1 hasxyz XYZ(2238.95654296875, -15007.7646484375, 2.12371826171875) {
+		p1 tp XYZ(2238.95654296875, -15007.7646484375, 2.12371826171875)
+	}
+	call Enter_Dungeon
+	if p1 inzone Krokotopia/KT_Pyramid/KT_ThroneRoom {
+		until p1 inzone Krokotopia/KT_Pyramid/KT_PalaceOfFire {
+			call Dungeon_Handler
+		}
+		print "Throne Room of Fire dungeon complete. Traveling to next dungeon."
+		call Return_To_World_Hub		
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(12267.5244140625, 3599.98583984375, 1208.144287109375)
+		call P1_New_Zone
+		p1 tp XYZ(15594.638671875, 3967.2451171875, 702.7192993164062)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Krokotopia/KT_Krokosphinx/KT_EntranceHall {
+	print "Starting The Vault of Ice dungeon"
+	until p1 hasxyz XYZ(8751.9453125, 17.213176727294922, 850.0484008789062) {
+		p1 tp XYZ(8751.9453125, 17.213176727294922, 850.0484008789062)
+	}
+	call Enter_Dungeon
+	if p1 inzone Krokotopia/KT_Krokosphinx/KT_Vault {
+		until p1 inzone Krokotopia/KT_Krokosphinx/KT_EntranceHall {
+			call Dungeon_Handler
+		}
+		print "The Vault of Ice dungeon complete. Traveling to next dungeon."
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(4653.642578125, 3695.5185546875, 0.0006103515625)
+		sleep 5
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "Emperor's Retreat" {
+		print "Starting Emperor's Retreat dungeon"
+		until p1 hasxyz XYZ(4606.5146484375, 3719.41064453125, 0.00054931640625) {
+			p1 tp XYZ(4606.5146484375, 3719.41064453125, 0.00054931640625)
+		}
+		call Enter_Dungeon
+		if p1 inzone Krokotopia/KT_Krokosphinx/KT_Retreat {
+			until p1 inzone Krokotopia/KT_Krokosphinx/KT_EntranceHall {
+				call Dungeon_Handler
+			}
+			print "Emperor's Retreat dungeon complete. Traveling to next dungeon."
+			call Return_To_World_Hub		
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-4226.08154296875, -1339.7794189453125, -35.35382080078125)
+			call X_Key_Press
+			p1 tp XYZ(-4567.70068359375, -2537.6767578125, -35.353607177734375)
+			call X_Key_Press
+			p1 tp XYZ(-3347.214111328125, -2866.70166015625, -35.35308837890625)
+			call X_Key_Press
+			p1 tp XYZ(-2616.095703125, -1339.37548828125, -118.53961181640625)
+			times 600 {
+				if not p1 loading {
+					p1 tp XYZ(0,100000,0)
+					sleep .1
+					p1 tp XYZ(-3285.524658203125, -1782.079345703125, -35.35174560546875)
+					sleep .1
+				} else {
+					break
+				}
+			}
+			sleep 10
+			p1 tp XYZ(-10663.4169921875, -8568.546875, -372.99908447265625)
+			call P1_New_Zone
+			sleep 10
+			p1 tp XYZ(1468.5308837890625, 7879.625, -994.4935913085938)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Krokotopia/KT_Tomb/KT_Barracks {
+	print "Starting Karanahn Palace dungeon"
+	until p1 hasxyz XYZ(-36839.0703125, 23996.20703125, 2.341461181640625) {
+		p1 tp XYZ(-36839.0703125, 23996.20703125, 2.341461181640625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Krokotopia/KT_Tomb/KT_KaranahnPalace {
+		until p1 inzone Krokotopia/KT_Tomb/KT_Barracks {
+			call Dungeon_Handler
+		}
+		print "Karanahn Palace dungeon complete. Traveling to next dungeon."
+		sleep 10		
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(1491.425048828125, 13.093694686889648, 107.0360107421875)
+		call P1_New_Zone 
+	}
+}
+#####-----#####
+if p1 inzone Krokotopia/KT_Tomb/KT_WellOfSpirits {
+	print "Starting Temple of Storms dungeon"
+	until p1 hasxyz XYZ(14.832067489624023, 6409.43359375, -506.45367431640625) {
+		p1 tp XYZ(14.832067489624023, 6409.43359375, -506.45367431640625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Krokotopia/KT_Tomb/KT_TempleOfStorms {
+		until p1 inzone Krokotopia/KT_Hub {
+			call Dungeon_Handler
+		}
+		print "Temple of Storms dungeon complete. Traveling to next dungeon."
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Marleybone found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(-13.144133567810059, -3681.126953125, -3.0517578125e-05)
+		call P1_New_Zone
+		p1 tp XYZ(-197.13290405273438, 9125.1982421875, -3.0517578125e-05)
+		call P1_New_Zone 
+	}
+}
+#####-----#####
+if p1 inzone Marleybone/MB_BigBen/MB_Museum {
+	print "Starting Counterweight East dungeon"
+	until p1 hasxyz XYZ(985.0751342773438, 5951.51220703125, 250.11993408203125) {
+		p1 tp XYZ(985.0751342773438, 5951.51220703125, 250.11993408203125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Marleybone/MB_BigBen/MB_CounterweightEast {
+		until p1 inzone Marleybone/MB_BigBen/MB_Museum {
+			call Counterweight_East
+		}
+		print "Counterweight East dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-915.2787475585938, 5973.15380859375, 250.13992309570312)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "counterweight west" {
+		print "Starting Counterweight West dungeon"
+		until p1 hasxyz XYZ(-915.2787475585938, 5973.15380859375, 250.13992309570312) {
+			p1 tp XYZ(-915.2787475585938, 5973.15380859375, 250.13992309570312)
+		}
+		call Enter_Dungeon
+		if p1 inzone Marleybone/MB_BigBen/MB_CounterweightWest {
+			until p1 inzone Marleybone/MB_BigBen/MB_Museum {
+				call Counterweight_West
+			}
+			print "Counterweight West dungeon complete. Traveling to next dungeon."
+			sleep 10	
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-16.102394104003906, 4515.3037109375, -350.0277099609375)
+			sleep 10
+		}
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "big ben" {
+		print "Starting Big Ben dungeon"
+		until p1 hasxyz XYZ(-16.102394104003906, 4515.3037109375, -350.0277099609375) {
+			p1 tp XYZ(-16.102394104003906, 4515.3037109375, -350.0277099609375)
+		}
+		call Enter_Dungeon
+		if p1 inzone Marleybone/MB_BigBen/MB_BigBen {
+			until p1 inzone Marleybone/MB_BigBen/MB_Museum {
+				call Dungeon_Handler
+			}
+			print "Big Ben dungeon complete. Traveling to next dungeon."
+			call Return_To_World_Hub	
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-9371.8349609375, 2310.4794921875, 0.000518798828125)
+			call P1_New_Zone
+			p1 tp XYZ(-0.5353858470916748, 2038.245361328125, 10.002655029296875)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Marleybone/MB_ScotlandYard/MB_Roof {
+	print "Starting Katzenstein's Lab dungeon"
+	until p1 hasxyz XYZ(-2211.787353515625, 2269.897705078125, -220.08303833007812) {
+		p1 tp XYZ(-2211.787353515625, 2269.897705078125, -220.08303833007812)
+	}
+	call Enter_Dungeon
+	if p1 inzone Marleybone/MB_ScotlandYard/MB_KatzLab {
+		until p1 inzone Marleybone/MB_ScotlandYard/MB_Roof {
+			call Dungeon_Handler
+		}
+		print "Katzenstein Lab dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(9550.4130859375, -7457.13916015625, 30.00042724609375)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Marleybone/MB_Station/MB_Station_Hub {
+	print "Starting The Ironworks dungeon"
+	until p1 hasxyz XYZ(-4495.8955078125, 8126.263671875, -113.55352783203125) {
+		p1 tp XYZ(-4495.8955078125, 8126.263671875, -113.55352783203125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Marleybone/MB_Station/MB_FlightToIronworks {
+		times 100 {
+			sendkey X, .1
+		}
+		until p1 inzone Marleybone/MB_Station/MB_Station_Hub {
+			call Dungeon_Handler
+		}
+		print "The Ironworks dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "MooShu found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(-5.157873153686523, -5221.85546875, 0.008514404296875)
+		call P1_New_Zone
+		p1 tp XYZ(3045.70068359375, 4029.80712890625, 1.100311279296875)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone MooShu/MS_War/MS_War_RuinedVillage_Hub {
+	print "Starting Crimson Fields dungeon"
+	until p1 hasxyz XYZ(-6925.54638671875, -27653.470703125, 79.59347534179688) {
+		p1 tp XYZ(-6925.54638671875, -27653.470703125, 79.59347534179688)
+	}
+	call Enter_Dungeon
+	if p1 inzone MooShu/MS_War/MS_War_BattlefieldA {
+		until p1 inzone MooShu/MS_War/MS_War_RuinedVillage_Hub {
+			call Dungeon_Handler
+		}
+		print "Crimson Fields dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(11762.4755859375, 13976.7626953125, 250.41513061523438)
+		call P1_New_Zone
+		p1 tp XYZ(-1873.46630859375, -1683.77587890625, 3.0517578125e-05)
+		call P1_New_Zone 
+	}
+}
+#####-----#####
+if p1 inzone MooShu/MS_Plague/MS_Plague_Hub_FarmVillage {
+	print "Starting Shirataki Temple dungeon"
+	until p1 hasxyz XYZ(-176.19821166992188, 15915.74609375, 702.0725708007812) {
+		p1 tp XYZ(-176.19821166992188, 15915.74609375, 702.0725708007812)
+	}
+	call Enter_Dungeon
+	if p1 inzone MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace {
+		until p1 inzone MooShu/MS_Hub {
+			call Dungeon_Handler
+		}
+		print "Shirataki Temple dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(11499.8642578125, -13040.0419921875, 53.887939453125)
+		call P1_New_Zone
+		p1 tp XYZ(-1766.7318115234375, -1650.9935302734375, 6.103515625e-05)
+		call P1_New_Zone 
+	}
+}
+#####-----#####
+if p1 inzone MooShu/MS_Death/MS_Death_Hub_RuinedTemple {
+	print "Starting Tree of Life dungeon"
+	until p1 hasxyz XYZ(22228.966796875, 16790.435546875, -337.1480407714844) {
+		p1 tp XYZ(22228.966796875, 16790.435546875, -337.1480407714844)
+	}
+	call Enter_Dungeon
+	if p1 inzone MooShu/MS_Death/MS_Death_Zone3_AncientTree {
+		until p1 inzone MooShu/MS_Hub {
+			call Dungeon_Handler
+		}
+		print "Tree of Life dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Dragonspyre found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(-1220.999755859375, 1256.400390625, -0.084259033203125)
+		until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library {
+			p1 sendkey X, .1
+		}
+		sleep 10
+		p1 tp XYZ(-3523.86474609375, 6400.32470703125, 651.6422729492188)
+		call P1_New_Zone 
+	}
+}
+#####-----#####
+if p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm {
+	print "Starting Hall of Time dungeon"
+	until p1 hasxyz XYZ(15.375544548034668, 5980.37353515625, 30.003143310546875) {
+		p1 tp XYZ(15.375544548034668, 5980.37353515625, 30.003143310546875)
+	}
+	call Enter_Dungeon
+	if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_HallOfTime {
+		until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm {
+			call Dungeon_Handler
+		}
+		print "Hall of Time dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-1285.291259765625, -1290.0203857421875, -0.09674072265625)
+		until p1 inzone DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis {
+			p1 sendkey X, .1
+		}
+		sleep 10
+	}
+}
+#####-----#####
+if p1 inzone DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis {
+	print "Starting The Labyrinth dungeon"
+	until p1 hasxyz XYZ(-7710.81298828125, 10132.3876953125, 200.0401611328125) {
+		p1 tp XYZ(-7710.81298828125, 10132.3876953125, 200.0401611328125)
+	}
+	call Enter_Dungeon
+	if p1 inzone DragonSpire/DS_A2_Battle/DS_A2Z3_Detention {
+		until p1 inzone DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis {
+			call Dungeon_Handler
+		}
+		print "The Labyrinth dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnGrizzleheim' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Grizzleheim found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnGrizzleheim' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(-2401.406982421875, -5141.18505859375, -280.3895263671875)
+		until p1 inzone Grizzleheim/GH_HFjord/GH_HFjord {
+			p1 sendkey X, .1
+		}
+		sleep 10
+	}
+}
+#####-----#####
+if p1 inzone Grizzleheim/GH_HFjord/GH_HFjord {
+	print "Starting Nastrond dungeon"
+	until p1 hasxyz XYZ(-12508.861328125, 10960.8291015625, -2400.0) {
+		p1 tp XYZ(-12508.861328125, 10960.8291015625, -2400.0)
+	}
+	call Enter_Dungeon
+	if p1 inzone Grizzleheim/GH_HFjord/GH_Nastrond {
+		until p1 inzone Grizzleheim/GH_HFjord/GH_HFjord {
+			call Dungeon_Handler
+		}
+		print "Nastrond dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Polaris found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(4908.677734375, -1863.684326171875, -109.61810302734375)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Polaris/PL_Z02_ForlornTaig {
+	print "Starting Madness Mountain dungeon"
+	until p1 hasxyz XYZ(4430.0244140625, -5059.513671875, 24.353363037109375) {
+		p1 tp XYZ(4430.0244140625, -5059.513671875, 24.353363037109375)
+	}
+	call Enter_Dungeon
+	if p1 inzone Polaris/Interiors/PL_Z02_MadnessMountian_A {
+		until p1 inzone Polaris/PL_Z02_ForlornTaig {
+			call Dungeon_Handler
+		}
+		print "Madness Mountain dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Celestia found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(-15.638385772705078, 9547.1484375, -899.699951171875)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Celestia/CL_Z03_District_Of_The_Stars {
+	print "Starting The Stellarium dungeon"
+	until p1 hasxyz XYZ(-33.882930755615234, 8677.607421875, 353.8575744628906) {
+		p1 tp XYZ(-33.882930755615234, 8677.607421875, 353.8575744628906)
+	}
+	call Enter_Dungeon
+	if p1 inzone Celestia/CL_Z04_Temple_Of_The_Stars {
+		until p1 inzone Celestia/CL_Hub {
+			call Dungeon_Handler
+		}
+		print "The Stellarium dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-703.5853271484375, 11093.7509765625, -899.699951171875)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 inzone Celestia/CL_Hub {
+	print "Starting The Portico dungeon"
+	until p1 hasxyz XYZ(-703.5853271484375, 11093.7509765625, -899.699951171875) {
+		p1 tp XYZ(-703.5853271484375, 11093.7509765625, -899.699951171875)
+	}
+	call Enter_Dungeon
+	if p1 inzone Celestia/CL_Z08_Temple_Of_The_Moon/MoonC1 {
+		until p1 inzone Celestia/CL_Hub {
+			call Dungeon_Handler
+		}
+		print "The Portico dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(720.1524658203125, 11097.2998046875, -899.699951171875)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "the chancel" {
+		print "Starting The Chancel dungeon"
+		until p1 hasxyz XYZ(643.5645751953125, 11087.2138671875, -899.699951171875) {
+			p1 tp XYZ(643.5645751953125, 11087.2138671875, -899.699951171875)
+		}
+		call Enter_Dungeon
+		if p1 inzone Celestia/CL_Z11_Temple_Of_The_Sun {
+			until p1 inzone Celestia/CL_Hub {
+				call Dungeon_Handler
+			}
+			print "The Chancel dungeon complete. Traveling to next dungeon."
+			call Travel_To_Ravenwood
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+			call P1_New_Zone 
+			p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+			call X_Key_Press
+			print "Going to first page of worlds..."
+			until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria' ] {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+			}
+			print "Lemuria found. Teleporting..."
+			times 2 {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria' ]
+			}
+			until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			}
+			call P1_New_Zone
+			p1 tp XYZ(52.456172943115234, -3059.408447265625, -664.03466796875)
+			call X_Key_Press
+			while not p1 windowdisabled [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ] {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+			}
+			times 2 {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1' ]
+			}
+			until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+			}
+			call P1_New_Zone
+			tp XYZ(0,100000,0)
+		}
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/LM_Z06_SkyCity {
+	print "Starting Guest Quarters dungeon"
+	until p1 hasxyz XYZ(-3231.228759765625, -1572.868896484375, 104.2183837890625) {
+		p1 tp XYZ(-3231.228759765625, -1572.868896484375, 104.2183837890625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z06_GuestQuarters {
+		until p1 inzone Lemuria/LM_Z06_SkyCity {
+			call Dungeon_Handler
+		}
+		print "Guest Quarters dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(2590.760498046875, -8780.6591796875, -50.20660400390625)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "water purification plant" {
+		print "Starting Water Purification Plant dungeon"
+		until p1 hasxyz XYZ(2590.760498046875, -8780.6591796875, -50.20660400390625) {
+			p1 tp XYZ(2590.760498046875, -8780.6591796875, -50.20660400390625)
+		}
+		call Enter_Dungeon
+		if p1 inzone Lemuria/Interiors/LM_Z06_WaterTreatment {
+			until p1 inzone Lemuria/LM_Z06_SkyCity {
+				call Dungeon_Handler
+			}
+			print "Water Purification Plant dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-5690.0224609375, -6697.7646484375, -62.65460205078125)
+			sleep 10
+		}
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "guard complex" {
+		print "Starting Guard Complex dungeon"
+		until p1 hasxyz XYZ(-5690.0224609375, -6697.7646484375, -62.65460205078125) {
+			p1 tp XYZ(-5690.0224609375, -6697.7646484375, -62.65460205078125)
+		}
+		call Enter_Dungeon
+		if p1 inzone Lemuria/Interiors/LM_Z06_GuardComplex {
+			until p1 inzone Lemuria/LM_Z00_Hub {
+				call Dungeon_Handler
+			}
+			print "Guard Complex dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-6441.75927734375, -6452.365234375, -428.2126159667969)
+			sleep 10
+			p1 tp XYZ(210.15530395507812, 17095.517578125, 978.962890625)
+			call P1_New_Zone
+			p1 tp XYZ(14136.9765625, -5207.29833984375, -2051.559814453125)
+			call P1_New_Zone
+			p1 tp XYZ(-1351.8343505859375, 1618.9288330078125, 1.0)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/Interiors/LM_Z07_TamarinCellar {
+	print "Starting Wellspring dungeon"
+	until p1 hasxyz XYZ(9.903076171875, -994.6340942382812, 1.0) {
+		p1 tp XYZ(9.903076171875, -994.6340942382812, 1.0)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z07_Wellspring {
+		until p1 inzone Lemuria/Interiors/LM_Z07_TamarinCellar {
+			call Dungeon_Handler
+		}
+		print "Wellspring dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(6.473631858825684, 1678.33251953125, 1.0)
+		call P1_New_Zone
+		p1 tp XYZ(-19.273359298706055, -1593.191162109375, 1.000030517578125)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/LM_Z07_Heap {
+	print "Starting Honeybee Diner dungeon"
+	until p1 hasxyz XYZ(1479.045654296875, -1394.73583984375, -1735.2735595703125) {
+		p1 tp XYZ(1479.045654296875, -1394.73583984375, -1735.2735595703125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z07_Diner {
+		until p1 inzone Lemuria/LM_Z07_Heap {
+			call Dungeon_Handler
+		}
+		print "Honeybee Diner dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(69.94927978515625, -2997.145751953125, -663.0426025390625)
+		call X_Key_Press
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2' ]
+		}
+		until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+		}
+		call P1_New_Zone
+		p1 tp XYZ(1156.5140380859375, -3861.44873046875, -293.34271240234375)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/Interiors/LM_Z03_CraneHouse {
+	print "Starting Solomon Crane House dungeon"
+	until p1 hasxyz XYZ(906.2612915039062, 19.334800720214844, 1.999481201171875) {
+		p1 tp XYZ(906.2612915039062, 19.334800720214844, 1.999481201171875)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z03_Basement {
+		until p1 inzone Lemuria/LM_Z03_NightForest {
+			call Dungeon_Handler
+		}
+		print "Solomon Crane House dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(69.94927978515625, -2997.145751953125, -663.0426025390625)
+		call X_Key_Press
+		times 100 {
+			if not p1 windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'pageCount'] contains "2/2" {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+		} else {
+				break
+			}
+		}
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0' ]
+		}
+		until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+		}
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/LM_Z05_Mandoria {
+	print "Starting Atrium dungeon"
+	until p1 hasxyz XYZ(5766.2587890625, 6033.49853515625, 288.22052001953125) {
+		p1 tp XYZ(5766.2587890625, 6033.49853515625, 288.22052001953125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z05_I01_Dungeon {
+		until p1 inzone Lemuria/LM_Z05_Mandoria {
+			call Dungeon_Handler
+		}
+		print "Atrium dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-7976.97802734375, -9422.2548828125, 2396.98974609375)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "tomb of he-mander" {
+		print "Starting Tomb of He-Mander dungeon"
+		until p1 hasxyz XYZ(-7976.97802734375, -9422.2548828125, 2396.98974609375) {
+			p1 tp XYZ(-7976.97802734375, -9422.2548828125, 2396.98974609375)
+		}
+		call Enter_Dungeon
+		if p1 inzone Lemuria/Interiors/LM_Z05_I04_Tomb {
+			until p1 inzone Lemuria/LM_Z05_Mandoria {
+				call Dungeon_Handler
+			}
+			print "Tomb of He-Mander dungeon complete. Traveling to next dungeon."	
+			call Return_To_World_Hub
+			#####----- Travel to next dungeon -----#####
+			sleep 10
+			p1 tp XYZ(-6451.9580078125, -6450.6298828125, -428.2126159667969)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/LM_Z01_WildLands {
+	print "Starting Temple of Truth dungeon"
+	until p1 hasxyz XYZ(5188.0, 14184.0, 500.8203125) {
+		p1 tp XYZ(5188.0, 14184.0, 500.8203125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z01_TempleofAnswers {
+		until p1 inzone Lemuria/LM_Z01_WildLands {
+			call Dungeon_Handler
+		}
+		print "Temple of Truth dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-8255.267578125, 3212.4404296875, 199.0369873046875)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/LM_Z02_UrsaiVillage {
+	print "Starting Volcano Path dungeon"
+	until p1 hasxyz XYZ(-7611.21044921875, -4655.654296875, 338.9411315917969) {
+		p1 tp XYZ(-7611.21044921875, -4655.654296875, 338.9411315917969)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z02_VolcanoClimb {
+		until p1 inzone Lemuria/LM_Z02_UrsaiVillage {
+			call Dungeon_Handler
+		}
+		print "Volcano Path dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-8594.4189453125, -4375.37109375, 335.4620666503906)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/Interiors/LM_Z02_VolcanoTop {
+	print "Starting Killawahoo dungeon"
+	until p1 hasxyz XYZ(1867.946044921875, 8.917741775512695, -171.7120361328125) {
+		p1 tp XYZ(1867.946044921875, 8.917741775512695, -171.7120361328125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z02_Volcano {
+		until p1 inzone Lemuria/Interiors/LM_Z02_VolcanoTop {
+			call Dungeon_Handler
+		}
+		print "Killawahoo dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(2.420508623123169, -5617.29052734375, -440.6199035644531)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Lemuria/Interiors/LM_Z00_I09_OldOnesComplex {
+	print "Starting Bass Chamber dungeon"
+	until p1 hasxyz XYZ(884.1452026367188, -1586.294677734375, 2.0) {
+		p1 tp XYZ(884.1452026367188, -1586.294677734375, 2.0)
+	}
+	call Enter_Dungeon
+	if p1 inzone Lemuria/Interiors/LM_Z00_I10_BassChamber {
+		until p1 inzone Lemuria/Interiors/LM_Z00_I09_OldOnesComplex {
+			call Dungeon_Handler
+		}
+		print "Bass Chamber dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(821.7188720703125, 1583.2542724609375, 2.0)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "treble chamber" {
+		print "Starting Treble Chamber dungeon"
+		until p1 hasxyz XYZ(821.7188720703125, 1583.2542724609375, 2.0) {
+			p1 tp XYZ(821.7188720703125, 1583.2542724609375, 2.0)
+		}
+		call Enter_Dungeon
+		if p1 inzone Lemuria/Interiors/LM_Z00_I11_TrebleChamber {
+			until p1 inzone Lemuria/Interiors/LM_Z00_I09_OldOnesComplex {
+				call Dungeon_Handler
+			}
+			print "Treble Chamber dungeon complete. Traveling to next dungeon."	
+			call Travel_To_Ravenwood
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+			call P1_New_Zone 
+			p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+			call X_Key_Press
+			print "Going to first page of worlds..."
+			until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea' ] {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+			}
+			print "Empyrea found. Teleporting..."
+			times 2 {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea' ]
+			}
+			until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			}
+			call P1_New_Zone
+			p1 tp XYZ(4701.283203125, -4160.83154296875, -19.18170166015625)
+			call X_Key_Press
+			times 100 {
+				if not p1 windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'pageCount'] contains "3/3" {
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+			} else {
+					break
+				}
+			}
+			times 2 {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0' ]
+			}
+			until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+			}
+			call P1_New_Zone
+			p1 tp XYZ(9426.087890625, -46.06303024291992, 1.999969482421875)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/EM_Z07_NimbusCitadel {
+	print "Starting Control Room dungeon"
+	until p1 hasxyz XYZ(1577.132080078125, 2244.098876953125, 1.00018310546875) {
+		p1 tp XYZ(1577.132080078125, 2244.098876953125, 1.00018310546875)
+	}
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z07_ControlRoom {
+		until p1 inzone Empyrea/EM_Z07_NimbusCitadel {
+			call Dungeon_Handler
+		}
+		print "Control Room dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(544.5451049804688, 2450.93359375, 1.0)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "private wing" {
+		print "Starting Private Wing dungeon"
+		until p1 hasxyz XYZ(544.5451049804688, 2450.93359375, 1.0) {
+			p1 tp XYZ(544.5451049804688, 2450.93359375, 1.0)
+		}
+		call Enter_Dungeon
+		if p1 inzone Empyrea/Interiors/EM_Z07_PrivateWing {
+			until p1 inzone Empyrea/EM_Z07_NimbusCitadel {
+				call Dungeon_Handler
+			}
+			print "Private Wing dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-553.893310546875, 2450.34423828125, 1.0)
+			sleep 10
+		}
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "audience chamber" {
+		print "Starting Audience Chamber dungeon"
+		until p1 hasxyz XYZ(-553.893310546875, 2450.34423828125, 1.0) {
+			p1 tp XYZ(544.5451049804688, 2450.93359375, 1.0)
+		}
+		call Enter_Dungeon
+		if p1 inzone Empyrea/Interiors/EM_Z07_AudienceChambers {
+			until p1 inzone Empyrea/EM_Z07_NimbusCitadel {
+				call Dungeon_Handler
+			}
+			print "Audience Chamber dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-4.047921180725098, -3378.96337890625, 1.00872802734375)
+			call P1_New_Zone 
+		}
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/EM_Z06_NimbusHanger {
+	print "Starting Aeroship dungeon"
+	until p1 hasxyz XYZ(-1915.0704345703125, 1256.456298828125, 2.0) {
+		p1 tp XYZ(-1915.0704345703125, 1256.456298828125, 2.0)
+	}
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z10_FieldPartyCrash {
+		until p1 inzone Empyrea/EM_Z10_PortAero {
+			call Dungeon_Handler
+		}
+		print "Aeroship dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(2200.818603515625, 120.81672668457031, -232.78958129882812)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/EM_Z08_SWAeroplains {
+	print "Starting Dark Cloud Base dungeon"
+	until p1 hasxyz XYZ(12372.20703125, -5477.23779296875, 84.32260131835938) {
+		p1 tp XYZ(12372.20703125, -5477.23779296875, 84.32260131835938)
+	}
+	except p1 tp XYZ(0,100000,0)
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z08_DarkCloudBase {
+		until p1 inzone Empyrea/EM_Z08_SWAeroplains {
+			call Dungeon_Handler
+		}
+		print "Dark Cloud Base dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(11890.5390625, 15019.9033203125, 145.75830078125)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/EM_Z09_NWAeroplains {
+	print "Starting Humongishfrog Battlefield dungeon"
+	until p1 hasxyz XYZ(458.3659362792969, 10541.4677734375, 84.32284545898438) {
+		p1 tp XYZ(458.3659362792969, 10541.4677734375, 84.32284545898438)
+	}
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z09_HumongishfrogBattlefield {
+		until p1 inzone Empyrea/EM_Z09_NWAeroplains {
+			call Dungeon_Handler
+		}
+		print "Humongishfrog Battlefield dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		sleep 10
+		p1 tp XYZ(7024.51708984375, -11021.6708984375, -13.75189208984375)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/EM_Z01_Jungle {
+	print "Starting Secret Tunnel dungeon"
+	until p1 hasxyz XYZ(7800.29736328125, 1832.7108154296875, -13.630584716796875) {
+		p1 tp XYZ(7800.29736328125, 1832.7108154296875, -13.630584716796875)
+	}
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z01_RaiderTunnels {
+		until p1 inzone Empyrea/EM_Z01_Jungle {
+			call Dungeon_Handler
+		}
+		print "Secret Tunnel dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		sleep 10
+		p1 tp XYZ(4679.3173828125, -4153.896484375, -19.18170166015625)
+		call X_Key_Press
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1' ]
+		}
+		until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+		}
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/EM_Z02_Zanadu {
+	print "Starting Beacon of Hope dungeon"
+	until p1 hasxyz XYZ(-13838.7392578125, -9.754091262817383, 761.843994140625) {
+		p1 tp XYZ(-13838.7392578125, -9.754091262817383, 761.843994140625)
+	}
+	sleep 2
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z02_BeaconHope {
+		until p1 inzone Empyrea/EM_Z02_Zanadu {
+			call Dungeon_Handler
+		}
+		print "Beacon of Hope dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-12288.9755859375, -5062.86328125, 1602.3941650390625)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "palace" {
+		print "Starting Palace dungeon"
+		until p1 hasxyz XYZ(-12288.9755859375, -5062.86328125, 1602.3941650390625) {
+			p1 tp XYZ(-12288.9755859375, -5062.86328125, 1602.3941650390625)
+		}
+		call Enter_Dungeon
+		if p1 inzone Empyrea/Interiors/EM_Z02_Palace {
+			until p1 inzone Empyrea/EM_Z02_Zanadu {
+				call Dungeon_Handler
+			}
+			print "Palace dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-10493.224609375, 5882.71728515625, 451.90570068359375)
+			sleep 10
+		}
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "aethyrium" {
+		print "Starting Aethyrium dungeon"
+		until p1 hasxyz XYZ(-10427.29296875, 5885.37353515625, 451.9056701660156) {
+			p1 tp XYZ(-10427.29296875, 5885.37353515625, 451.9056701660156)
+		}
+		call Enter_Dungeon
+		if p1 inzone Empyrea/Interiors/EM_Z02_Aethyrium {
+			until p1 inzone Empyrea/EM_Z02_Zanadu {
+				call Dungeon_Handler
+			}
+			print "Aethyrium dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(1461.6068115234375, -5.269894599914551, -9.1552734375e-05)
+			call P1_New_Zone 
+		}
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/Interiors/EM_Z02_Sewers {
+	print "Starting Charging Station dungeon"
+	until p1 hasxyz XYZ(-8284.201171875, 19718.939453125, -506.47119140625) {
+		p1 tp XYZ(-8284.201171875, 19718.939453125, -506.47119140625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z02_ChargingStation {
+		until p1 inzone Empyrea/Interiors/EM_Z02_Sewers {
+			call Dungeon_Handler
+		}
+		print "Charging Station dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		sleep 10
+		p1 tp XYZ(4679.3173828125, -4153.896484375, -19.18170166015625)
+		call X_Key_Press
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3' ]
+		}
+		until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+		}
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/EM_Z04_InnerAthanor {
+	print "Starting Steam Plant dungeon"
+	until p1 hasxyz XYZ(-16154.125, 14544.73046875, -699.0372314453125) {
+		p1 tp XYZ(-16154.125, 14544.73046875, -699.0372314453125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z04_SteamVentControl {
+		until p1 inzone Empyrea/EM_Z04_InnerAthanor {
+			call Dungeon_Handler
+		}
+		print "Steam Plant dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		sleep 10
+		p1 tp XYZ(4679.3173828125, -4153.896484375, -19.18170166015625)
+		call X_Key_Press
+		p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		sleep 1
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0' ]
+		}
+		until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+		}
+		call P1_New_Zone
+		p1 tp XYZ(-4815.3486328125, -4901.3916015625, -78.92648315429688)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Empyrea/Interiors/EM_Z05_NodoChord {
+	print "Starting Ink Gland dungeon"
+	until p1 hasxyz XYZ(-2944.434814453125, -3859.91552734375, -580.1110229492188) {
+		p1 tp XYZ(-2944.434814453125, -3859.91552734375, -580.1110229492188)
+	}
+	call Enter_Dungeon
+	if p1 inzone Empyrea/Interiors/EM_Z05_InkTubing {
+		until p1 inzone Empyrea/Interiors/EM_Z05_NodoChord {
+			call Dungeon_Handler
+		}
+		print "Ink Gland dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(2738.404296875, -2088.183349609375, -143.45001220703125)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "sepidious heart" {
+		print "Starting Sepidious Heart dungeon"
+		until p1 hasxyz XYZ(2738.404296875, -2088.183349609375, -143.45001220703125) {
+			p1 tp XYZ(2738.404296875, -2088.183349609375, -143.45001220703125)
+		}
+		call Enter_Dungeon
+		if p1 inzone Empyrea/Interiors/EM_Z05_HeartPath {
+			until p1 inzone Empyrea/Interiors/EM_Z05_NodoChord {
+				call Dungeon_Handler
+			}
+			print "Sepidious Heart dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(2667.727783203125, 3136.72119140625, -23.349029541015625)
+			sleep 10
+		}
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "right eye" {
+		print "Starting Right Eye dungeon"
+		until p1 hasxyz XYZ(2667.727783203125, 3136.72119140625, -23.349029541015625) {
+			p1 tp XYZ(2667.727783203125, 3136.72119140625, -23.349029541015625)
+		}
+		call Enter_Dungeon
+		if p1 inzone Empyrea/Interiors/EM_Z05_RightEyePath {
+			until p1 inzone Empyrea/Interiors/EM_Z05_NodoChord {
+				call Dungeon_Handler
+			}
+			print "Right Eye dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-2874.300537109375, 3079.7861328125, -23.349029541015625)
+			sleep 10
+		}
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "left eye" {
+		print "Starting Left Eye dungeon"
+		until p1 hasxyz XYZ(-2874.300537109375, 3079.7861328125, -23.349029541015625) {
+			p1 tp XYZ(-2874.300537109375, 3079.7861328125, -23.349029541015625)
+		}
+		call Enter_Dungeon
+		if p1 inzone Empyrea/Interiors/EM_Z05_LeftEyePath {
+			until p1 inzone Empyrea/Interiors/EM_Z05_NodoChord {
+				call Dungeon_Handler
+			}
+			print "Left Eye dungeon complete. Traveling to next dungeon."	
+			call Travel_To_Ravenwood
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+			call P1_New_Zone 
+			p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+			call X_Key_Press
+			print "Going to first page of worlds..."
+			until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage' ] {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+			}
+			print "Mirage found. Teleporting..."
+			times 2 {
+				p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage' ]
+			}
+			until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			}
+			call P1_New_Zone
+			p1 tp XYZ(16329.80078125, 166.2966766357422, 301.44940185546875)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Mirage/MR_Z01_AlkaliBarrows {
+	print "Starting Aggrobah dungeon"
+	until p1 hasxyz XYZ(-25468.703125, 12374.626953125, -1037.869873046875) {
+		p1 tp XYZ(-25468.703125, 12374.626953125, -1037.869873046875)
+	}
+	call Enter_Dungeon
+	if p1 inzone Mirage/Interiors/MR_Z01_OverlordsOssuary {
+		until p1 inzone Mirage/MR_Z01_AlkaliBarrows {
+			call Dungeon_Handler
+		}
+		print "Overlords Ossuary dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-10577.3642578125, -6491.5673828125, 80.846435546875)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Mirage/MR_Z02_Aggrobah {
+	print "Starting Four Points dungeon"
+	until p1 hasxyz XYZ(13889.7822265625, 2728.361083984375, -2051.7158203125) {
+		p1 tp XYZ(13889.7822265625, 2728.361083984375, -2051.7158203125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Mirage/Interiors/MR_Z02_FourPoints {
+		until p1 inzone Mirage/MR_Z02_Aggrobah {
+			call Dungeon_Handler
+		}
+		print "Four Points dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Azteca found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(1.8719122409820557, 9743.0126953125, 276.0054626464844)
+		call P1_New_Zone
+		p1 tp XYZ(-5284.3271484375, 7369.2822265625, 98.945556640625)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Azteca/AZ_Z02_Cenote {
+	print "Starting Deepest Mine dungeon"
+	until p1 hasxyz XYZ(-8125.4765625, -1392.3861083984375, 0.0) {
+		p1 tp XYZ(-8125.4765625, -1392.3861083984375, 0.0)
+	}
+	call Enter_Dungeon
+	if p1 inzone Azteca/Interiors/AZ_Z02_Mine01 {
+		until p1 inzone Azteca/AZ_Z02_Cenote {
+			call Dungeon_Handler
+		}
+		print "Deepest Mine dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-4925.2392578125, 7696.75634765625, 337.08349609375)
+		call X_Key_Press
+		call P1_New_Zone
+		p1 tp XYZ(-5069.95263671875, -5590.59912109375, 1173.0419921875)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Azteca/AZ_Z08_PitchBlackLake {
+	print "Starting Pyramid of Mother Moon dungeon"
+	until p1 hasxyz XYZ(-4339.18701171875, -6194.8955078125, -1.451812744140625) {
+		p1 tp XYZ(-4339.18701171875, -6194.8955078125, -1.451812744140625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Azteca/Interiors/AZ_Z08_PyramidMotherMoon_Room01 {
+		until p1 inzone Azteca/AZ_Z08_PitchBlackLake {
+			call Dungeon_Handler
+		}
+		print "Pyramid of Mother Moon dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Novus found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+		p1 tp XYZ(-15864.93359375, -2574.978271484375, 3355.55078125)
+		call X_Key_Press
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Novus/NV_Z03_PuertoNuovo_VA {
+	print "Starting Cliffside Nest dungeon"
+	until p1 hasxyz XYZ(-14945.9052734375, 15639.7431640625, -2062.539794921875) {
+		p1 tp XYZ(-14945.9052734375, 15639.7431640625, -2062.539794921875)
+	}
+	call Enter_Dungeon
+	if p1 inzone Novus/Interiors/NV_Z03_CliffsideNest {
+		until p1 inzone Novus/NV_Z03_PuertoNuovo_VA {
+			call Dungeon_Handler
+		}
+		print "Cliffside Nest dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-17237.92578125, 26585.36328125, -2061.953125)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "saboteur cave" {
+		print "Starting Saboteur Cave dungeon"
+		until p1 hasxyz XYZ(-17237.92578125, 26585.36328125, -2061.953125) {
+			p1 tp XYZ(-17237.92578125, 26585.36328125, -2061.953125)
+		}
+		call Enter_Dungeon
+		if p1 inzone Novus/Interiors/NV_Z03_SabotuerCave {
+			until p1 inzone Novus/NV_Z03_PuertoNuovo_VA {
+				call Dungeon_Handler
+			}
+			print "Saboteur Cave dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-19671.685546875, 19158.337890625, -1607.5118408203125)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Novus/NV_Z03_PuertoNuovo_MQ {
+	print "Starting Monquistan Fortress dungeon"
+	until p1 hasxyz XYZ(-25844.51953125, 16056.232421875, -1968.9000244140625) {
+		p1 tp XYZ(-25844.51953125, 16056.232421875, -1968.9000244140625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Novus/Interiors/NV_Z03_FortressInt {
+		until p1 inzone Novus/NV_Z03_PuertoNuovo_MQ {
+			call Dungeon_Handler
+		}
+		print "Monquistan Fortress dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-16901.357421875, 845.1444702148438, 3546.834716796875)
+		call X_Key_Press
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Novus/NV_Z05_LaVilleRose {
+	print "Starting Cabal Base dungeon"
+	until p1 hasxyz XYZ(-4183.2353515625, 18588.376953125, 288.2548828125) {
+		p1 tp XYZ(-4183.2353515625, 18588.376953125, 288.2548828125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Novus/Interiors/NV_Z05_CabalBase {
+		until p1 inzone Novus/NV_Z05_LaVilleRose {
+			call Dungeon_Handler
+		}
+		print "Cabal Base dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(441.7283935546875, 19434.0, 288.2548828125)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "melee" {
+		print "Starting Cafe Melee dungeon"
+		until p1 hasxyz XYZ(441.7283935546875, 19434.0, 288.2548828125) {
+			p1 tp XYZ(441.7283935546875, 19434.0, 288.2548828125)
+		}
+		call Enter_Dungeon
+		if p1 inzone Novus/Interiors/NV_Z05_CafeMelee {
+			until p1 inzone Novus/NV_Z05_LaVilleRose {
+				call Dungeon_Handler
+			}
+			print "Cafe Melee dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(6779.3583984375, 12537.125, 244.56973266601562)
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "matheus' house" {
+		print "Starting Matheus' House dungeon"
+		until p1 hasxyz XYZ(6779.3583984375, 12537.125, 244.56973266601562) {
+			p1 tp XYZ(6779.3583984375, 12537.125, 244.56973266601562)
+		}
+		call Enter_Dungeon
+		if p1 inzone Novus/Interiors/NV_Z05_MatheusHouse {
+			until p1 inzone Novus/NV_Z05_LaVilleRose {
+				call Dungeon_Handler
+			}
+			print "Matheus House dungeon complete. Traveling to next dungeon."	
+			call Return_To_World_Hub
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-15717.935546875, 2288.951904296875, 3305.00439453125)
+			call X_Key_Press
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Novus/NV_Z02_StoneOfHeaven {
+	print "Starting Lower Passage dungeon"
+	until p1 hasxyz XYZ(4982.53515625, -13243.2783203125, -287.0074768066406) {
+		p1 tp XYZ(4982.53515625, -13243.2783203125, -287.0074768066406)
+	}
+	call Enter_Dungeon
+	if p1 inzone Novus/Interiors/NV_Z02_LowerPassage {
+		until p1 inzone Novus/NV_Z02_StoneOfHeaven {
+			call Dungeon_Handler
+		}
+		print "Lower Passage dungeon complete. Traveling to next dungeon."	
+		call Travel_To_Ravenwood
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(39.17646026611328, 1873.455078125, 71.15496826171875)
+		call P1_New_Zone 
+		p1 tp XYZ(32.19519805908203, -59.320030212402344, 89.213134765625)
+		call X_Key_Press
+		print "Going to first page of worlds..."
+		until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		}
+		print "Wallaru found. Teleporting..."
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru' ]
+		}
+		until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+		}
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Wallaru/WL_Z01_Hub {
+	print "Starting Bank dungeon"
+	until p1 hasxyz XYZ(1432.7294921875, 11519.044921875, 35.80889892578125) {
+		p1 tp XYZ(1432.7294921875, 11519.044921875, 35.80889892578125)
+	}
+	call Enter_Dungeon
+	if p1 inzone Wallaru/Interiors/WL_Z01_I01_Bank {
+		until p1 inzone Wallaru/WL_Z01_Hub {
+			call Dungeon_Handler
+		}
+		print "Bank dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-7207.423828125, 17380.95703125, 2.0)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "dundara'stunnel" {
+		print "Starting Dundara's Tunnel dungeon"
+		until p1 hasxyz XYZ(-7207.423828125, 17380.95703125, 2.0) {
+			p1 tp XYZ(-7207.423828125, 17380.95703125, 2.0)
+		}
+		call Enter_Dungeon
+		if p1 inzone Wallaru/Interiors/WL_Z01_I10_DundarasTunnel {
+			until p1 inzone Wallaru/WL_Z01_Hub {
+				call Dungeon_Handler
+			}
+			print "Dundara's Tunnel dungeon complete. Traveling to next dungeon."	
+			sleep 10
+			#####----- Travel to next dungeon -----#####
+			p1 tp XYZ(-7710.05517578125, 18507.4375, 2.0)
+			call X_Key_Press
+			call P1_New_Zone
+		}
+	}
+}
+#####-----#####
+if p1 inzone Wallaru/WL_Z03_Kingsland {
+	print "Starting Lost King's Mine dungeon"
+	until p1 hasxyz XYZ(-353.2723083496094, 678.1412353515625, 2.489837646484375) {
+		p1 tp XYZ(-353.2723083496094, 678.1412353515625, 2.489837646484375)
+	}
+	call Enter_Dungeon
+	if p1 inzone Wallaru/Interiors/WL_Z03_I02_WallabyCave {
+		until p1 inzone Wallaru/WL_Z03_Kingsland {
+			call Dungeon_Handler
+		}
+		print "Lost King's Mine dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(2960.130126953125, 17359.818359375, 1323.3701171875)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Wallaru/WL_Z02_Outback {
+	print "Starting Rebel Mine dungeon"
+	until p1 hasxyz XYZ(16935.865234375, -7669.53076171875, 154.21609497070312) {
+		p1 tp XYZ(16935.865234375, -7669.53076171875, 154.21609497070312)
+	}
+	call Enter_Dungeon
+	if p1 inzone Wallaru/Interiors/WL_Z02_I02_RebelMine {
+		until p1 inzone Wallaru/WL_Z02_Outback {
+			call Dungeon_Handler
+		}
+		print "Rebel Mine dungeon complete. Traveling to next dungeon."	
+		call Return_To_World_Hub
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(2998.0673828125, 15675.3095703125, 2.0)
+		call X_Key_Press
+		p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+		sleep 1
+		times 2 {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0' ]
+		}
+		until not p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ] {
+			p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton' ]
+		}
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Wallaru/WL_Z07_EucalyptusForest {
+	print "Starting Pink Lake dungeon"
+	until p1 hasxyz XYZ(-1372.6591796875, 4514.50732421875, 713.87353515625) {
+		p1 tp XYZ(-1372.6591796875, 4514.50732421875, 713.87353515625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Wallaru/Interiors/WL_Z07_PinkLake {
+		until p1 inzone Wallaru/WL_Z07_EucalyptusForest {
+			call Dungeon_Handler
+		}
+		print "Pink Lake dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(-1681.0791015625, 10935.013671875, 1319.00927734375)
+		call P1_New_Zone
+	}
+}
+#####-----#####
+if p1 inzone Wallaru/WL_Z04_TheDreaming {
+	print "Starting Sandiago's Dream dungeon"
+	until p1 hasxyz XYZ(1563.6202392578125, 1663.6502685546875, -1.040191650390625) {
+		p1 tp XYZ(1563.6202392578125, 1663.6502685546875, -1.040191650390625)
+	}
+	call Enter_Dungeon
+	if p1 inzone Wallaru/Interiors/WL_Z04_I02_SandiagosDream {
+		until p1 inzone Wallaru/WL_Z04_TheDreaming {
+			call Dungeon_Handler
+		}
+		print "Sandiago's Dream dungeon complete. Traveling to next dungeon."	
+		sleep 10
+		#####----- Travel to next dungeon -----#####
+		p1 tp XYZ(1597.1873779296875, 6469.43017578125, -1.040191650390625)
+		sleep 10
+	}
+}
+#####-----#####
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+	if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "furryosa's dream" {
+		print "Starting Furryosa's Dream dungeon"
+		until p1 hasxyz XYZ(1597.1873779296875, 6469.43017578125, -1.040191650390625) {
+			p1 tp XYZ(1597.1873779296875, 6469.43017578125, -1.040191650390625)
+		}
+		call Enter_Dungeon
+		if p1 inzone Wallaru/Interiors/WL_Z04_I04_FurryosasDream {
+			until p1 inzone Wallaru/WL_Z04_TheDreaming {
+				call Dungeon_Handler
+			}
+			print "Furryosa's Dream dungeon complete. Congratluations! Bot has completed."	
+			print "Your character(s) are now level: "
+			if playercount 2 {
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'StatsPageBG' ] {
+					p2 sendkey C, .1
+				}
+				print "You account(s) are now level: "
+				p2 print windowtext [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'CharLevel' ]
+			} elif playercount 3 {
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'StatsPageBG' ] {
+					p2 sendkey C, .1
+				}
+				p2 print windowtext [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'CharLevel' ]
+				until p3 windowvisible [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'StatsPageBG' ] {
+					p3 sendkey C, .1
+				}
+				print "You account(s) are now level: "
+				p3 print windowtext [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'CharLevel' ]
+			} elif playercount 4 {
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'StatsPageBG' ] {
+					p2 sendkey C, .1
+				}
+				p2 print windowtext [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'CharLevel' ]
+				until p3 windowvisible [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'StatsPageBG' ] {
+					p3 sendkey C, .1
+				}
+				print "You account(s) are now level: "
+				p3 print windowtext [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'CharLevel' ]
+				until p4 windowvisible [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'StatsPageBG' ] {
+					p4 sendkey C, .1
+				}
+				print "You account(s) are now level: "
+				p4 print windowtext [ 'WorldView', 'DeckConfiguration', '', 'ControlSprite', 'CharLevel' ]
+			}
+			kill
+		}
+	}
+}

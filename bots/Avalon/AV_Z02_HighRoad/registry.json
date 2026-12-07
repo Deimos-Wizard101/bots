@@ -1,8 +1,28 @@
 {
   "zone": "Avalon/AV_Z02_HighRoad",
   "world": "Avalon",
-  "count": 4,
+  "count": 6,
   "bots": [
+    {
+      "name": "Avalon - [SOLO] Jabberwock Farming",
+      "zone": "Avalon/AV_Z02_HighRoad",
+      "world": "Avalon",
+      "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Avalon/AV_Z02_HighRoad/Avalon - [SOLO] Jabberwock Farming.txt"
+    },
+    {
+      "name": "Jabberwock",
+      "zone": "Avalon/AV_Z02_HighRoad",
+      "world": "Avalon",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Avalon/AV_Z02_HighRoad/Jabberwock.txt"
+    },
     {
       "name": "Jabberwock (rewrite)",
       "zone": "Avalon/AV_Z02_HighRoad",

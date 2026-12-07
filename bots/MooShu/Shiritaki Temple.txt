@@ -1,0 +1,168 @@
+# @name: Shiritaki Temple
+# @zone: MooShu
+# @author: Discord: medicinals
+# @format: bot
+# @clients: >= 1
+
+#Shirataki Temple
+#Start in Shoshun Village
+
+#Sigil
+mass tp XYZ(-200.06838989257812, 15870.2724609375, 702.072509765625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 7
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#Enter Shoji
+mass tp XYZ(10990.2138671875, -15193.115234375, 153.52267456054688)
+mass waitforzonechange completion
+sleep 1
+
+#Combat
+#Pulls Shoji first
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#Exit
+mass tp XYZ(-12.865976333618164, -1837.07421875, -0.001007080078125)
+mass waitforzonechange completion
+sleep 1
+
+#Din Ho
+mass tp quest
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Enter Haru
+mass tp XYZ(25017.48828125, 41960.09375, 295.141845703125)
+mass waitforzonechange completion
+sleep 1
+
+#Combat
+#Pulls Haru fourth spot
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#Exit
+mass tp XYZ(2932.30419921875, 10.755875587463379, 30.0)
+mass waitforzonechange completion
+sleep 1
+
+#Gate
+mass tp XYZ(43362.9609375, 3502.214111328125, 394.9700012207031)
+sleep 2
+
+#Din Ho
+mass tp XYZ(41915.19140625, 3342.544921875, 393.8655090332031)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Enter Fire Shrine
+mass tp quest
+mass waitforzonechange completion
+sleep 1
+
+#Combat
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#Fire Shrine
+mass tp XYZ(158.9954833984375, 1269.9140625, -56.37786865234375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+
+#Exit
+mass tp XYZ(-21.449583053588867, -1836.5953369140625, -0.001007080078125)
+mass waitforzonechange completion
+sleep 1
+
+#Enter Air Shrine
+mass tp XYZ(4006.19384765625, 22254.955078125, 153.52230834960938)
+mass waitforzonechange completion
+sleep 1
+
+#Combat
+#Pulls randomly
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#Air Shrine
+mass tp XYZ(188.02520751953125, 1348.2857666015625, -4.5523681640625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Exit
+mass tp XYZ(-31.971996307373047, -1842.1416015625, -0.001007080078125)
+mass waitforzonechange completion
+sleep 1
+
+#Enter Earth Shrine
+mass tp XYZ(11037.3359375, 22228.748046875, 153.522216796875)
+mass waitforzonechange completion
+sleep 1
+
+#Combat
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#Earth Shrine
+mass tp XYZ(108.6902847290039, 1236.158447265625, -78.69940185546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Exit
+mass tp XYZ(41.74833297729492, -1842.9278564453125, -0.001007080078125)
+mass waitforzonechange completion
+sleep 1
+
+#Enter Spirit Shrine
+mass tp XYZ(-4308.2724609375, 14031.765625, 153.52224731445312)
+mass waitforzonechange completion
+sleep 1
+
+#Combat
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#Spirit Shrine
+mass tp XYZ(1.2945363521575928, 1364.818115234375, 3.0517578125e-05)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Exit
+mass tp XYZ(-31.99966812133789, -1842.1416015625, -0.001007080078125)
+mass waitforzonechange completion
+sleep 1
+
+#Wavebringer Spawn
+mass tp XYZ(42786.56640625, 3460.2763671875, 393.87109375)
+sleep 1
+mass walkto XYZ(44387.234375, 3525.391357421875, 488.9080810546875)
+sleep 2
+
+#Wavebringer Combat
+mass tp closestmob
+mass waitforcombat completion
+sleep 1 
+
+#Exit Instance
+mass tp XYZ(-3359.79541015625, 146.2299041748047, 42.56201171875) 
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 1 

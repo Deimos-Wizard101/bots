@@ -1,0 +1,336 @@
+###deimos_expertmode
+# @name: Portal of Peril - Grand Tourney
+# @zone: MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 1
+
+# True by default; set to False if you are using only one client
+setvar multi_client = True
+
+block Delay {
+    sleep 2
+}
+
+
+block Load {
+    # Wait for loading screen to appear
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    # Wait for loading screen to finish
+    while any loading {
+        sleep 0.1
+    }
+
+    # Verify UI is ready by checking EasyChat tooltip
+    until windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+        sleep 0.1
+    }
+
+    # Hover over spellbook to reset cursor state
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block Sigil {
+    # Skip if not in Wizard City Hub
+    if not inzone WizardCity/WC_Hub {
+        print "Error: Not in Wizard City Commons. Go to Commons before running."
+        kill
+    }
+
+    # Teleport to sigil and retry until Team-Up button appears
+    times 5 {
+        tp XYZ(-5720.0, -250.0, 229.0)
+        call Delay
+        call Delay
+
+        # Abort if player lacks credits to enter
+        if any windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "Not Enough Credits" {
+            print anyplayerlist
+            print "Error: Insufficient credits to enter."
+            kill
+        }
+
+        if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break
+        } else {
+            # Drop down and retry if button not visible
+            minustp XYZ(0, 0, 500.0)
+            call Delay
+        }
+    }
+
+    # Abort if sigil not found after retries
+    if not windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+        print "Error: Sigil not detected. Reload instance or change realm."
+        kill
+    }
+
+    # Press X to queue at sigil
+    while windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+        sendkey X
+    }
+
+    # Wait for instance to load
+    sleep 8
+    call Load
+}
+
+block Reset {
+    # Exit Grand Tourney instance if still inside
+    if any inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01 {
+        # Teleport all players to exit point
+        times 3 {
+            sameany tp XYZ(-1000.0, 450.0, 7.607)
+            sleep 0.5
+        }
+
+        call Load
+    }
+
+    # Return to Commons if not in Wizard City hub
+    if not inzone WizardCity/WC_Hub {
+        # Wait for go commons button cooldown
+        while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton', 'txtGoHomeTimer'] {
+            sleep 1
+        }
+
+        # Click go commons button
+        times 3 {
+            clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+            sleep 0.5
+        }
+
+        call Load
+    }
+}
+
+block GrandTourney {
+    # Wait for intro dialogue
+    waitforfree
+    call Delay
+
+    # Challenge Sir Lyonel
+    tp XYZ(-767.559, -1929.206, 58.108)
+    call Delay
+    waitforfree
+    call Delay
+
+    # Defeat Sir Lyonel LaughingStorm
+    minustp XYZ(0, 0, 500.0)
+    call Delay
+
+    if multi_client = True {
+        until except p1 incombat {
+            except p1 entitytp ME-GTAV01-DeerKnight-150
+            call Delay
+        }
+    }
+
+    until p1 incombat {
+        p1 entitytp ME-GTAV01-DeerKnight-150
+        call Delay
+    }
+
+    waitforcombat completion
+    call Delay
+    minustp XYZ(0, 0, 500.0)
+    call Delay
+
+    # Talk to Sir Lyonel LaughingStorm
+    p1 tp XYZ(-1350.0, -3350.0, 7.607)
+    call Load
+
+    p1 tp XYZ(-2822.216, 428.278, 42.955)
+    call Delay
+    call Delay
+
+    while not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 minustp XYZ(0, 0, 500.0)
+        call Delay
+        p1 tp XYZ(-2822.216, 428.278, 42.955)
+        call Delay
+        call Delay
+    }
+
+    while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 sendkey X
+    }
+
+    call Delay
+    waitforfree
+    call Delay
+
+    # Challenge Lady Tanselle
+    p1 tp XYZ(-2800.0, -750.0, 2.2)
+    call Load
+
+    # Defeat Lady Tanselle
+    if multi_client = True {
+        until except p1 incombat {
+            except p1 entitytp ME-GTAV01-FoxKnight-150
+            call Delay
+        }
+    }
+
+    until p1 incombat {
+        p1 entitytp ME-GTAV01-FoxKnight-150
+        call Delay
+    }
+
+    waitforcombat completion
+    call Delay
+    minustp XYZ(0, 0, 500.0)
+    call Delay
+
+    # Talk to Lady Tanselle DreamingStar
+    p1 tp XYZ(-2200.0, -3000.0, 7.607)
+    call Load
+
+    p1 tp XYZ(36.648, 453.222, 20.628)
+    call Delay
+    call Delay
+
+    while not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 minustp XYZ(0, 0, 500.0)
+        call Delay
+        p1 tp XYZ(36.648, 453.222, 20.628)
+        call Delay
+        call Delay
+    }
+
+    while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 sendkey X
+    }
+
+    call Delay
+    waitforfree
+    call Delay
+
+    # Challenge Sir Dunc
+    p1 tp XYZ(0, -750.0, 2.2)
+    call Load
+
+    # Defeat Sir Dunc
+    if multi_client = True {
+        until except p1 incombat {
+            except p1 entitytp ME-GTAV01-BadgerKnight-150
+            call Delay
+        }
+    }
+
+    until p1 incombat {
+        p1 entitytp ME-GTAV01-BadgerKnight-150
+        call Delay
+    }
+
+    waitforcombat completion
+    call Delay
+    minustp XYZ(0, 0, 500.0)
+    call Delay
+
+    # Talk to Sir Dunc
+    p1 tp XYZ(-450.0, -3400.0, -13.423)
+    call Load
+
+    p1 tp XYZ(-5602.222, 383.988, 58.825)
+    call Delay
+    call Delay
+
+    while not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 minustp XYZ(0, 0, 500.0)
+        call Delay
+        p1 tp XYZ(-5602.222, 383.988, 58.825)
+        call Delay
+        call Delay
+    }
+
+    while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 sendkey X
+    }
+
+    call Delay
+    waitforfree
+    call Delay
+
+    # Challenge Sir Steffan
+    p1 tp XYZ(-5600.0, -800.0, 2.2)
+    call Load
+
+    # Defeat Sir Steffan
+    if multi_client = True {
+        until except p1 incombat {
+            except p1 entitytp ME-GTAV01-DogKnight-150
+            call Delay
+        }
+    }
+
+    until p1 incombat {
+        p1 entitytp ME-GTAV01-DogKnight-150
+        call Delay
+    }
+
+    waitforcombat completion
+    call Delay
+    minustp XYZ(0, 0, 500.0)
+    call Delay
+
+    # Talk to Sir Claudas D'Agrodolce
+    p1 tp XYZ(600.0, -1400.0, 7.607)
+    call Load
+
+    p1 tp XYZ(-8401.697, 110.666, 21.783)
+    call Delay
+    call Delay
+
+    while not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 minustp XYZ(0, 0, 500.0)
+        call Delay
+        p1 tp XYZ(-8401.697, 110.666, 21.783)
+        call Delay
+        call Delay
+    }
+
+    while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 sendkey X
+    }
+
+    call Delay
+    waitforfree
+    call Delay
+
+    # Challenge Sir Claudas D'Agrodolce
+    p1 tp XYZ(-8400.0, -800.0, 2.2)
+    call Load
+
+    # Defeat Sir Claudas D'Agrodolce
+    if multi_client = True {
+        until except p1 incombat {
+            except p1 entitytp ME-GTAV01-WyrmBoss-150
+            call Delay
+        }
+    }
+
+    until p1 incombat {
+        p1 entitytp ME-GTAV01-WyrmBoss-150
+        call Delay
+    }
+
+    waitforcombat completion
+    call Delay
+    waitforfree
+    call Delay
+}
+
+loop {
+    call Sigil
+    call GrandTourney
+    call Reset
+}

@@ -1,0 +1,17 @@
+{
+  "zone": "Krokotopia/Interiors/KT_SkeletonKeyWood_Landing_1330",
+  "world": "Krokotopia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Krokotopia",
+      "zone": "Krokotopia/Interiors/KT_SkeletonKeyWood_Landing_1330",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Krokotopia/Interiors/KT_SkeletonKeyWood_Landing_1330/Krokotopia.txt"
+    }
+  ]
+}

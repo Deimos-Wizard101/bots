@@ -1,0 +1,27 @@
+{
+  "zone": "Azteca/AZ_Z07_TierraDeBrea",
+  "world": "Azteca",
+  "count": 2,
+  "bots": [
+    {
+      "name": "La Jefa Quetzal - La Jefa Quetzal - 2 PERSON",
+      "zone": "Azteca/AZ_Z07_TierraDeBrea",
+      "world": "Azteca",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z07_TierraDeBrea/La Jefa Quetzal - La Jefa Quetzal - 2 PERSON.txt"
+    },
+    {
+      "name": "La Jefa Quetzal - La Jefa Quetzal - 4 PERSON",
+      "zone": "Azteca/AZ_Z07_TierraDeBrea",
+      "world": "Azteca",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z07_TierraDeBrea/La Jefa Quetzal - La Jefa Quetzal - 4 PERSON.txt"
+    }
+  ]
+}

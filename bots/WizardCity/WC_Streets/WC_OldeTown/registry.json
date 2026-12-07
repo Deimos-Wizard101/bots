@@ -1,8 +1,18 @@
 {
   "zone": "WizardCity/WC_Streets/WC_OldeTown",
   "world": "WizardCity",
-  "count": 4,
+  "count": 5,
   "bots": [
+    {
+      "name": "Foulgaze",
+      "zone": "WizardCity/WC_Streets/WC_OldeTown",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_OldeTown/Foulgaze (2).txt"
+    },
     {
       "name": "Foulgaze",
       "zone": "WizardCity/WC_Streets/WC_OldeTown",
@@ -34,14 +44,14 @@
       "path": "bots/WizardCity/WC_Streets/WC_OldeTown/PublishTest1.txt"
     },
     {
-      "name": "teamup kiosk bot",
+      "name": "Wizard City Telegraph BOX",
       "zone": "WizardCity/WC_Streets/WC_OldeTown",
       "world": "WizardCity",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 2",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_OldeTown/teamup kiosk bot.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_OldeTown/Wizard City Telegraph BOX.txt"
     }
   ]
 }

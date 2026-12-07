@@ -1,7 +1,7 @@
 {
   "zone": "Azteca",
   "world": "Azteca",
-  "count": 12,
+  "count": 11,
   "bots": [
     {
       "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
@@ -14,16 +14,6 @@
       "path": "bots/Azteca/(EXPERTMODE) ARC 2 Main Quest Tree Bots - AztecaMainQuestTreeP2-Client.txt"
     },
     {
-      "name": "(EXPERTMODE) Axantho Crab LVL95+ Jewel Farming Bot",
-      "zone": "Azteca",
-      "world": "Azteca",
-      "author": "Discord: Cloudy",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Azteca/(EXPERTMODE) Axantho Crab LVL95+ Jewel Farming Bot.txt"
-    },
-    {
       "name": "(EXPERTMODE) Pierce Jewel Farm",
       "zone": "Azteca",
       "world": "Azteca",
@@ -32,6 +22,16 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Azteca/(EXPERTMODE) Pierce Jewel Farm.txt"
+    },
+    {
+      "name": "Azteca",
+      "zone": "Azteca",
+      "world": "Azteca",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "description": "",
+      "path": "bots/Azteca/Azteca.txt"
     },
     {
       "name": "Azteca Eloise Bellflower Quest",
@@ -82,16 +82,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/Potent TrapSharpen Blade TC Farming Bot.txt"
-    },
-    {
-      "name": "The Lost Pages - Azteca Bone Dragon Mount",
-      "zone": "Azteca",
-      "world": "Azteca",
-      "author": "Discord: Cheeto",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Azteca/The Lost Pages - Azteca Bone Dragon Mount - The Lost Pages - Bone Dragon Farmer p1-4 updated.txt"
     },
     {
       "name": "The Lost Pages - Azteca Bone Dragon Mount",

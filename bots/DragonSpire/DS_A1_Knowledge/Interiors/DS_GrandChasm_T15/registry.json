@@ -1,0 +1,17 @@
+{
+  "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T15",
+  "world": "DragonSpire",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Vault 1933",
+      "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T15",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T15/Vault 1933.txt"
+    }
+  ]
+}

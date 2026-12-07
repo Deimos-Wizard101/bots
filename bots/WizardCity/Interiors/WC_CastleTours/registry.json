@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity/Interiors/WC_CastleTours",
   "world": "WizardCity",
-  "count": 4,
+  "count": 17,
   "bots": [
     {
       "name": "Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm",
@@ -42,6 +42,136 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise - GotoZekeandEloise.txt"
+    },
+    {
+      "name": "TTS Arc 1",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 1. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Arc 1.txt"
+    },
+    {
+      "name": "TTS Arc 2",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 2. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Arc 2.txt"
+    },
+    {
+      "name": "TTS Arc 3",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 3. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Arc 3.txt"
+    },
+    {
+      "name": "TTS Arc 4",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 4. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Arc 4.txt"
+    },
+    {
+      "name": "TTS Arc 5",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 5. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Arc 5.txt"
+    },
+    {
+      "name": "TTS Boosters (Arc 1)",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 1. This version handles multiple boosters and 1 quester. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Boosters Arc 1.txt"
+    },
+    {
+      "name": "TTS Boosters (Arc 2)",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 2. This version handles multiple boosters and 1 quester. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Boosters Arc 2.txt"
+    },
+    {
+      "name": "TTS Boosters (Arc 3)",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 3. This version handles multiple boosters and 1 quester. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Boosters Arc 3.txt"
+    },
+    {
+      "name": "TTS Boosters (Arc 4)",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 4. This version handles multiple boosters and 1 quester. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Boosters Arc 4.txt"
+    },
+    {
+      "name": "TTS Boosters (Arc 5)",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of Arc 5. This version handles multiple boosters and 1 quester. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Boosters Arc 5.txt"
+    },
+    {
+      "name": "TTS Boosters (Side-Worlds)",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of side worlds. This version handles multiple boosters and 1 quester. Combat/Dialogue should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Boosters Side-Worlds.txt"
+    },
+    {
+      "name": "TTS Side Worlds",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "A complete auto quester for the entirety of all Side Worlds. Combat/Dialogue/Accept Side Quests should be enabled. Un-equip all homes before running.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Through the Spiral (Mega Quester) - TTS Side Worlds.txt"
+    },
+    {
+      "name": "Wizard City",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Wizard City.txt"
     }
   ]
 }

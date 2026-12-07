@@ -1,0 +1,20 @@
+# @name: Achaelos
+# @zone: Celestia/CL_Z10_Kingdom_Of_The_Crabs
+# @author: Discord: Ta'Den
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(-15439.325, -1844.809, -1122.268)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass tp XYZ(-2180.374, 335.829, 25.230)
+mass waitforcombat completion
+sleep 1
+log "Exit instance"
+mass tp XYZ(-98.702, 103.646, -67.401)
+mass waitforzonechange completion
+sleep 2

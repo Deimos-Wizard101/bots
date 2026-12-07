@@ -1,8 +1,18 @@
 {
   "zone": "Darkmoor/DM_Z01_Graveholm",
   "world": "Darkmoor",
-  "count": 3,
+  "count": 4,
   "bots": [
+    {
+      "name": "Cantrip Chests - Darkmoor Cantrips Graveholm",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: Haaris",
+      "format": "expertmode",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Cantrip Chests - Darkmoor Cantrips Graveholm.txt"
+    },
     {
       "name": "Sanderson Sister Bot",
       "zone": "Darkmoor/DM_Z01_Graveholm",

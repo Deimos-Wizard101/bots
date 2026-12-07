@@ -1,8 +1,18 @@
 {
   "zone": "WizardCity/WC_Ravenwood",
   "world": "WizardCity",
-  "count": 1,
+  "count": 2,
   "bots": [
+    {
+      "name": "Krampus Event Farming (Key)",
+      "zone": "WizardCity/WC_Ravenwood",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Ravenwood/Krampus Event Farming (Key).txt"
+    },
     {
       "name": "Wiz City Gardening Quest",
       "zone": "WizardCity/WC_Ravenwood",

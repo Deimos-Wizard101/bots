@@ -1,0 +1,17 @@
+{
+  "zone": "Zafaria/ZF_Z01_Baobab_Crown",
+  "world": "Zafaria",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Zafaria",
+      "zone": "Zafaria/ZF_Z01_Baobab_Crown",
+      "world": "Zafaria",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z01_Baobab_Crown/Zafaria.txt"
+    }
+  ]
+}

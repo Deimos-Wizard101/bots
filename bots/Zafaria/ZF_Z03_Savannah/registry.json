@@ -1,8 +1,18 @@
 {
   "zone": "Zafaria/ZF_Z03_Savannah",
   "world": "Zafaria",
-  "count": 1,
+  "count": 2,
   "bots": [
+    {
+      "name": "Iklaw Warrior Bot",
+      "zone": "Zafaria/ZF_Z03_Savannah",
+      "world": "Zafaria",
+      "author": "Discord: S〽ojo",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z03_Savannah/Iklaw Warrior Bot.txt"
+    },
     {
       "name": "SAVANNAH GARDEN(BLACK LOTUS,MANDRAKES, MIST WOOD, ETC.))",
       "zone": "Zafaria/ZF_Z03_Savannah",

@@ -1,0 +1,83 @@
+# @name: Graveholm Retriever Chest Bot
+# @zone: G14_DM
+# @author: Discord: Benjamin
+# @format: bot
+# @clients: >= 1
+
+#If utilizing on multiple clients, start them in different realms
+
+#Enjoy
+
+#Tracker
+print Beginning TP Loop
+
+# Path_Wood_Chest_01 nodes (80-89)
+mass tp XYZ(6387.617, -3077.78, 31.99951)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(-980.936, -9443.221, 32)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(994.9099, -16156.24, 32)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(-9208.809, 6873.082, 31.99994)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(-12659.79, 6265.324, 32.00024)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(13291.78, 8675.531, 2.000122)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(10613.29, 4895.691, 2.000244)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(2260.933, 87.55023, 272)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(-2266.579, 102.5376, 272)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+mass tp XYZ(1108.84, 2077.207, 271.9999)
+sleep 2.5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 2.5
+
+#Tracker
+print Replenishing Happiness
+
+#Replenish Happiness
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+
+#Tracker
+print Happiness Replenished

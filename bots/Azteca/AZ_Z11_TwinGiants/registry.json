@@ -1,8 +1,28 @@
 {
   "zone": "Azteca/AZ_Z11_TwinGiants",
   "world": "Azteca",
-  "count": 4,
+  "count": 6,
   "bots": [
+    {
+      "name": "The Lost Pages - Azteca Bone Dragon Mount - The Lost Pages - Bone Dragon Farmer p1-4",
+      "zone": "Azteca/AZ_Z11_TwinGiants",
+      "world": "Azteca",
+      "author": "Discord: Cheeto",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/The Lost Pages - Azteca Bone Dragon Mount - The Lost Pages - Bone Dragon Farmer p1-4.txt"
+    },
+    {
+      "name": "The Lost Pages - Azteca Bone Dragon Mount - The Lost Pages - Bone Dragon Farmer p1-4 updated",
+      "zone": "Azteca/AZ_Z11_TwinGiants",
+      "world": "Azteca",
+      "author": "Discord: Cheeto",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/The Lost Pages - Azteca Bone Dragon Mount - The Lost Pages - Bone Dragon Farmer p1-4 updated.txt"
+    },
     {
       "name": "XIBALBA - 2 Versions",
       "zone": "Azteca/AZ_Z11_TwinGiants",

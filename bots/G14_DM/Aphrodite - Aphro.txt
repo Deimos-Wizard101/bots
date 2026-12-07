@@ -1,0 +1,208 @@
+# @name: Aphrodite - Aphro
+# @zone: G14_DM
+# @author: Discord: medicinals
+# @format: bot
+# @clients: > 4
+
+#ENTER
+mass tp XYZ(-41.751983642578125, 2077.70654296875, 0.699981689453125)
+sleep 1
+mass walkto XYZ(-20.854585647583008, 2470.150146484375, 0.699981689453125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+#GOTO
+sleep 1
+mass tp XYZ(-2913.41064453125, -20.972049713134766, 0.519561767578125)
+mass waitforfree
+mass walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+
+#CHANGEHERE
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+p4 sendkey X, 1
+
+#ENTER
+mass tp XYZ(-2056.244140625, -165.72988891601562, 0.51959228515625)
+sleep 2
+p1 walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+sleep 1
+p2 walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+sleep 1
+p3 walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+sleep 8
+
+#INSIDE
+mass tp XYZ(-7.8744378089904785, 238.86366271972656, -72.82421875)
+sleep 2
+p1 tp XYZ(-91.77253723144531, 1613.305908203125, -72.82424926757812)
+sleep 1
+mass tp XYZ(-91.77253723144531, 1613.305908203125, -72.82424926757812)
+mass waitforcombat completion
+sleep 1
+
+
+##CHEST
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p1 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 1
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p2 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X, 1
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p3 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 sendkey X, 1
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p4 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 sendkey X, 1
+
+#EXIT
+mass tp XYZ(-19.70758056640625, 240.41775512695312, -72.82418823242188)
+sleep 1
+mass walkto XYZ(-38.97565460205078, -668.3782348632812, -28.255828857421875)
+mass waitforzonechange completion
+sleep 1
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass tp XYZ(-43.29523468017578, -2703.290283203125, 0.51947021484375)
+sleep 1
+mass sendkey END, 1
+mass waitforzonechange completion
+sleep 1
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+
+#BACKTOSIGIL
+mass tp #ENTER
+mass tp XYZ(-41.751983642578125, 2077.70654296875, 0.699981689453125)
+sleep 1
+mass walkto XYZ(-20.854585647583008, 2470.150146484375, 0.699981689453125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+#GOTO
+sleep 1
+mass tp XYZ(-2913.41064453125, -20.972049713134766, 0.519561767578125)
+mass waitforfree
+mass walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+
+#CHANGEHERE
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+p4 sendkey X, 1
+
+#ENTER
+mass tp XYZ(-2721.0986328125, -12.340771675109863, 0.51959228515625)
+sleep 2
+p1 walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+p1 waitforzonechange completion
+p2 walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+p2 waitforzonechange completion
+p3 walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+p3 waitforzonechange completion
+p4 walkto XYZ(-3374.600341796875, 9.223125457763672, 0.519561767578125)
+p4 waitforzonechange completion
+
+
+#INSIDE
+mass tp XYZ(-7.8744378089904785, 238.86366271972656, -72.82421875)
+sleep 2
+p1 tp XYZ(-91.77253723144531, 1613.305908203125, -72.82424926757812)
+sleep 1
+mass tp XYZ(-91.77253723144531, 1613.305908203125, -72.82424926757812)
+mass waitforcombat completion
+sleep 1
+
+
+##CHEST
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p1 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 1
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p2 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X, 1
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p3 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 sendkey X, 1
+mass tp XYZ(57.76099395751953, 1478.8876953125, -72.82420349121094)
+sleep 1
+p4 walkto XYZ(-15.079384803771973, 2000.010009765625, -72.82423400878906)
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 sendkey X, 1
+
+#EXIT
+mass tp XYZ(-19.70758056640625, 240.41775512695312, -72.82418823242188)
+sleep 1
+mass walkto XYZ(-38.97565460205078, -668.3782348632812, -28.255828857421875)
+mass waitforzonechange completion
+sleep 1
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass entitytp Health
+mass tp XYZ(-43.29523468017578, -2703.290283203125, 0.51947021484375)
+sleep 1
+mass sendkey END, 1
+mass waitforzonechange completion
+sleep 1
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+mass entitytp Mana
+
+#BACKTOSIGIL
+mass tp XYZ(-4355.82958984375, -2028.9736328125, -134.59364318847656)
+sleep 1
+p1 walkto XYZ(-4349.205078125, -1648.031005859375, -127.67268371582031)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 1
+p1 waitforzonechange completion
+p2 walkto XYZ(-4349.205078125, -1648.031005859375, -127.67268371582031)
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X, 1
+p2 waitforzonechange completion
+p3 walkto XYZ(-4349.205078125, -1648.031005859375, -127.67268371582031)
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 sendkey X, 1
+p3 waitforzonechange completion
+p4 walkto XYZ(-4349.205078125, -1648.031005859375, -127.67268371582031)
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 sendkey X, 1
+p4 waitforzonechange completion
+sleep 1

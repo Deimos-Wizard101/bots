@@ -1,0 +1,28 @@
+# @name: Monquistan Embassay
+# @zone: Wallaru
+# @author: Discord: medicinals
+# @format: bot
+# @clients: >= 1
+
+#########################################
+#		Made by FSC		#
+#########################################
+
+#MonquistanEmbassy
+mass tp XYZ(5603.74560546875, 13749.8935546875, 35.805267333984375)
+mass usepotion 30 15
+mass buypotions ifneeded
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange Wallaru/Interiors/WL_Z01_I05_MonquistanEmbassy
+mass tp closestmob
+mass tp closetmob
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-2.5158019065856934, -1092.5643310546875, -1.244049072265625)
+mass walkto XYZ(-21.89763069152832, -1338.432861328125, 0.0)
+mass waitforzonechange Wallaru/WL_Z01_Hub
+sleep 5

@@ -1,7 +1,7 @@
 {
   "zone": "Empyrea/EM_Z16_Husk",
   "world": "Empyrea",
-  "count": 3,
+  "count": 4,
   "bots": [
     {
       "name": "(EXPERTMODE) Elemental Forest Arc 3 Spellements",
@@ -22,6 +22,16 @@
       "clients": "> 3",
       "description": "",
       "path": "bots/Empyrea/EM_Z16_Husk/Arc 3 Spellement Farmer EXPERTMODE.txt"
+    },
+    {
+      "name": "Elemental Grove - Elemental Forest 3",
+      "zone": "Empyrea/EM_Z16_Husk",
+      "world": "Empyrea",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z16_Husk/Elemental Grove - Elemental Forest 3.txt"
     },
     {
       "name": "Titan's trident(standard)",

@@ -1,0 +1,287 @@
+###deimos_expertmode
+# @name: CM Sanderson
+# @zone: Darkmoor
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 4
+
+# set multi_client to True if you are using multi client; this makes p1 hitter and last in combat 
+# run with all client(s) together and p1 directly on top of the sigil
+# for enter, fight, and exit; buys and uses potions, grabs wisps if they are there. 
+# relies on tp closestmob. if you are not within range, add a teleport in the code. its within block combat. 
+
+setvar multi_client = True 
+# False by default; Caps matter for True and False 
+
+block load {
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+        sleep 0.1 
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+
+block recall_marker {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+}
+
+block remove_marker {
+    sleep 1
+    cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    sleep 0.5
+    while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 1
+        any cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        sleep 3
+    }
+    sleep 0.1 
+}
+
+
+block sigil {
+    while p1 inrange "Teleport Semi Circle 4 Player Generic" { 
+        usepotion 40 5 
+        sleep 0.1 
+        minustp XYZ(0, 0, 800)
+        sleep 1 
+        plustp XYZ(0, 0, 800)
+        sendkey A, 0.1 
+        times 5 {
+            if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground']  {
+                break
+            } else {
+                sleep 1 
+            }
+        }
+	sleep 1
+	
+        times 5 {
+            
+	    clickwindow ['WorldView', 'NPCRangeWin', 'sigilModeToggleButton']
+	    sleep 0.75
+            sendkey X
+            sleep 1 
+        }
+        call load
+    }
+}
+
+block fallback {
+    while not sameplace {
+        sleep 2
+        call recall_marker 
+        call load 
+    }
+}
+
+block exit {
+    while not inrange "Teleport Semi Circle 4 Player Generic" {
+        sleep 2
+        call recall_marker
+        call load 
+    }
+}
+
+block combat {
+    if sameplace {
+        if not inrange "Teleport Semi Circle 4 Player Generic" {
+            usepotion 20 5 
+            sleep 0.1 
+            times 10 {
+                if incombat {
+                    break
+                } else {
+                    # add the teleport in range of mob here if it is needed gamers 
+                    if multi_client = True {
+                        p1 tp closestmob
+			
+                    }
+		    sleep .5	
+                    p2 tp closestmob
+                    sleep .5	
+                    p3 tp closestmob
+		    sleep .5
+		    p4 tp closestmob
+                    times 2 {
+                        if incombat {
+                            break
+                        } else {
+                            sleep 1
+                        }
+                    }
+                }
+            }
+            if incombat {
+                waitforcombat completion 
+                sleep 1 
+            }
+                       }
+	    entitytp Health
+	    entitytp Health
+            entitytp Health
+            sleep 0.75
+	    entitytp Mana
+            entitytp Mana
+            call exit 
+        }
+    }
+
+block potion {
+if p1 healthbelow 40% {
+     p1 usepotion
+}
+if p2 healthbelow 40% {
+     p2 usepotion
+}
+if p3 healthbelow 40% {
+     p3 usepotion
+}
+if p4 healthbelow 40% {
+     p4 usepotion
+ }
+
+if p1 potioncountbelow 25% {
+    print "P1 needs more potions!"
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p1 waitforzonechange completion
+    sleep 1
+    p1 walkto XYZ(2129.105, 26.392, -0.002)
+    p1 waitforzonechange completion
+    sleep 1
+    p1 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p1 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p1 sendkey X, 1
+    p1 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p1 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p1 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p1 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p1 waitforzonechange completion
+    sleep 1
+
+}
+if p2 potioncountbelow 25% {
+    print "P2 needs more potions!"
+    p2 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p2 waitforzonechange completion
+    sleep 1
+    p2 walkto XYZ(2129.105, 26.392, -0.002)
+    p2 waitforzonechange completion
+    sleep 1
+    p2 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p2 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p2 sendkey X, 1
+    p2 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p2 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p2 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p2 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p2 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p2 waitforzonechange completion
+    sleep 1
+
+}
+if p3 potioncountbelow 25% {
+    print "P3 needs more potions!"
+    p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p3 waitforzonechange completion
+    sleep 1
+    p3 walkto XYZ(2129.105, 26.392, -0.002)
+    p3 waitforzonechange completion
+    sleep 1
+    p3 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p3 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p3 sendkey X, 1
+    p3 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p3 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p3 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p3 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p3 waitforzonechange completion
+    sleep 1
+
+}
+if p4 potioncountbelow 25% {
+    print "P4 needs more potions!"
+    p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p4 waitforzonechange completion
+    sleep 1
+    p4 walkto XYZ(2129.105, 26.392, -0.002)
+    p4 waitforzonechange completion
+    sleep 1
+    p4 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p4 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p4 sendkey X, 1
+    p4 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p4 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p4 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p4 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p4 waitforzonechange completion
+    sleep 1
+
+}
+}
+
+
+
+# Bot 
+# One time setup 
+if multi_client = True {
+    if samezone {
+        except p1 tp p1 
+        sleep 1
+    }
+    if not sameplace {
+        print please put all clients in the same realm and zone, make sure p1 is atop the sigil. 
+        kill 
+    }
+}
+call remove_marker 
+sleep 1
+while any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+    any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    sleep 2
+}
+# Main loop
+loop {
+    call potion
+    call sigil 
+    call fallback 
+    call combat 
+}

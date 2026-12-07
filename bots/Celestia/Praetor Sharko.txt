@@ -1,0 +1,18 @@
+# @name: Praetor Sharko
+# @zone: Celestia
+# @author: Discord: Ta'Den
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(-8585.099, 29364.625, -93.413)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass tp XYZ(-134.436, 2933.638, 67.399)
+mass waitforcombat completion
+sleep 1
+log "Exit instance"
+mass tp XYZ(-82.750, 807.698, 67.510)
+mass waitforzonechange completion
+sleep 2

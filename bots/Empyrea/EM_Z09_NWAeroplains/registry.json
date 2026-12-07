@@ -1,7 +1,7 @@
 {
   "zone": "Empyrea/EM_Z09_NWAeroplains",
   "world": "Empyrea",
-  "count": 4,
+  "count": 5,
   "bots": [
     {
       "name": "Storage-Based Gold Farming Bot",
@@ -12,6 +12,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Empyrea/EM_Z09_NWAeroplains/Storage-Based Gold Farming Bot.txt"
+    },
+    {
+      "name": "Voltergeist",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: JOHNNY",
+      "format": "expertmode",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist.txt"
     },
     {
       "name": "Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets)",

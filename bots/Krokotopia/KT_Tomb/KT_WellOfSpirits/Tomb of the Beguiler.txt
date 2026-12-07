@@ -1,0 +1,123 @@
+# @name: Tomb of the Beguiler
+# @zone: Krokotopia/KT_Tomb/KT_WellOfSpirits
+# @author: Discord: funkyarmadillo
+# @format: bot
+# @clients: >= 1
+
+# Go to Krokotopia/KT_Tomb/KT_WellOfSpirits
+# Enable Dialogue and Combat
+
+# walk to Tomb of the Beguiler dungeon sigil
+mass tp XYZ(-2494.190673828125, 6663.59326171875, 0.0)
+wait 0.5
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# wait for zone change
+mass waitforzonechange Krokotopia/KT_Tomb/Interiors/KT_Crypt06_Map00_Storm
+wait 0.5
+
+# talk to quest giver
+mass tp XYZ(-23.726850509643555, -11.814421653747559, 0.045623779296875)
+wait 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# fight Serket Spider
+mass tp XYZ(12471.171875, 12005.4580078125, -3.0517578125e-05)
+mass waitforcombat completion
+wait 1
+
+# fight Serket Gaurdian
+mass tp XYZ(6148.37451171875, 17156.802734375, 0.001495361328125)
+mass waitforcombat completion
+wait 1
+
+# access next floor
+mass tp XYZ(6031.6826171875, 18683.283203125, 0.0205078125)
+mass waitforzonechange
+wait 1
+
+# talk to quest giver
+mass tp XYZ(48027.82421875, 770.169921875, 0.152984619140625)
+wait 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# fight Ata Karanahn
+mass tp XYZ(41989.92578125, 12639.037109375, -0.0001220703125)
+mass waitforcombat completion
+wait 1
+
+# talk to quest giver
+mass tp XYZ(40825.6484375, 13154.216796875, -0.0001220703125)
+wait 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# fight Atsu Karanahn
+mass tp XYZ(30918.609375, 119.26747131347656, 0.000823974609375)
+mass waitforcombat completion
+wait 1
+
+# talk to quest giver
+mass tp XYZ(29591.537109375, -789.8789672851562, 0.06915283203125)
+wait 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# go to next floor
+mass tp XYZ(29618.220703125, -14.3936462402344, 0.09893798828125)
+mass waitforzonechange
+wait 1
+
+# talk to quest giver
+mass tp XYZ(-31012.052734375, 1096.8740234375, 0.037872314453125)
+wait 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# fight Warden Abasi
+mass tp XYZ(-43023.51171875, 18184.396484375, -0.000152587890625)
+mass waitforcombat completion
+wait 1
+
+# talk to quest giver
+mass tp XYZ(-43189.5703125, 23745.09375, 0.056640625)
+wait 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# go to next floor
+mass tp XYZ(-42970.5234375, 24389.7734375, 0.09063720703125)
+mass waitforzonechange
+wait 1
+
+# fight Ngozi the Beguiler
+mass tp XYZ(-39.652252197265625, 46712.55078125, -222.0225067138672)
+mass waitforcombat completion
+wait 1
+
+# talk to quest giver
+mass tp XYZ(-166.11814880371094, 47865.71484375, -222.0225067138672)
+wait 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+wait 1
+
+# exit
+mass tp XYZ(-131.31199645996094, 50204.50390625, 99.99996948242188)
+
+# stop the bot
+kill

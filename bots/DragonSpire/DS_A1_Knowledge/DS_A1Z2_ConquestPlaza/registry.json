@@ -1,7 +1,7 @@
 {
   "zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
   "world": "DragonSpire",
-  "count": 1,
+  "count": 3,
   "bots": [
     {
       "name": "Earth Elemental Farming",
@@ -12,6 +12,26 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza/Earth Elemental Farming.txt"
+    },
+    {
+      "name": "Sea Lord - sealord",
+      "zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza/Sea Lord - sealord.txt"
+    },
+    {
+      "name": "Sea Lord - sealordspelles",
+      "zone": "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza/Sea Lord - sealordspelles.txt"
     }
   ]
 }

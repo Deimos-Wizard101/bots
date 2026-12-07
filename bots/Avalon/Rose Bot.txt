@@ -1,0 +1,91 @@
+# @name: Rose Bot
+# @zone: Avalon
+# @author: Discord: medicinals
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(-1605.047607421875, 6693.30517578125, -34.884002685546875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 1"
+mass tp XYZ(861.5137329101562, 6773.0712890625, -34.957000732421875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 2"
+mass tp XYZ(7920.3984375, 4858.33984375, 38.797088623046875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 3"
+mass tp XYZ(781.2767333984375, -2224.71875, -301.8123779296875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 4"
+mass tp XYZ(2611.723876953125, 757.8485717773438, -553.7337036132812)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 5"
+mass tp XYZ(4447.93017578125, 3163.82373046875, -550.0228271484375)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 6"
+mass tp XYZ(7845.63916015625, 1568.4810791015625, -348.239990234375)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 7"
+mass tp XYZ(1571.3519287109375, -6989.81982421875, -301.79962158203125)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 8"
+mass tp XYZ(4119.123046875, -2049.786865234375, -550.0623779296875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 9"
+mass tp XYZ(1416.8468017578125, 2506.81103515625, -549.347412109375)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 10"
+mass tp XYZ(865.1929931640625, 478.47369384765625, -556.041259765625)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 11"
+mass tp XYZ(10046.8330078125, 2941.787109375, -348.2399597167969)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 12"
+mass tp XYZ(11187.8916015625, 552.094482421875, -348.2399597167969)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 13"
+mass tp XYZ(-2477.6748046875, -6185.43115234375, -301.6702880859375)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 14"
+mass tp XYZ(-1370.5867919921875, -4809.28955078125, -301.8123779296875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 15"
+mass tp XYZ(8458.580078125, 416.9667663574219, -348.23992919921875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 16"
+mass tp XYZ(6311.9619140625, 353.7249450683594, -492.37396240234375)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 17"
+mass tp XYZ(6108.16796875, -2640.552001953125, -550.142822265625)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 18"
+mass tp XYZ(2371.122314453125, -880.5401611328125, -552.7015991210938)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 19"
+mass tp XYZ(5579.05615234375, 247.67987060546875, -550.0623779296875)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 20"
+mass tp XYZ(2765.848388671875, -98.37519836425781, -552.6063842773438)
+sleep 1
+mass sendkey X, 0.1
+print "Checked Location 21"
+print "RESTARTING"

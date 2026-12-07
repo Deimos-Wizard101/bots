@@ -1,0 +1,24 @@
+# @name: Halfang - VestGoldBot
+# @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
+# @author: Discord: medicinals
+# @format: bot
+# @clients: > 1
+
+mass usepotion 25, 15
+mass buypotions ifneeded
+mass waitforFree
+#Start in vestrilund, then run bot
+p1 tp XYZ(-12016.65625, -12094.7509765625, 615.3770751953125)
+sleep 1
+p1 sendkey X, 0.5
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange from Grizzleheim/GH_HFjord/GH_Vestrilund
+sleep 1
+p1 tp closestmob
+sleep 1
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(-234.93287658691406, -1803.413818359375, 1.93682861328125)
+p1 waitforzonechange Grizzleheim/GH_HFjord/GH_Vestrilund
+sleep 1.5

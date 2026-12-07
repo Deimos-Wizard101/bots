@@ -1,0 +1,592 @@
+# @name: Shells and Black Lotus Reagent
+# @zone: Celestia
+# @author: Discord: medicinals
+# @format: bot
+# @clients: >= 1
+
+#Run in Celestia Base Camp
+#Intended for one client
+
+#Shells
+mass tp XYZ(-4309.73291015625, 11241.83984375, -1087.9654541015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3740.424072265625, 14627.1396484375, -859.9344482421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4094.068115234375, 13713.73046875, -1080.673095703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3586.489990234375, 14553.66015625, -1045.1138916015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3247.56005859375, 4109.958984375, -1099.699951171875)
+sleep 1
+mass sendkey X, 0.1
+
+#Floating Lands
+mass tp XYZ(-6680.556640625, 8178.2939453125, -808.591552734375)
+mass waitforzonechange completion
+sleep 5
+
+#Black Lotus
+mass tp XYZ(-5720.93798828125, -1954.81396484375, 0.800018310546875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-2696.173095703125, 1577.157958984375, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(7202.21484375, 5168.3740234375, -20.606719970703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24082.439453125, 20093.94921875, -903.2171630859375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24299.830078125, 26774.3203125, -886.4417724609375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(79.3115234375, 11186.8095703125, -102.46453857421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-8567.5419921875, 20687.099609375, -382.5744323730469)
+sleep 1
+mass sendkey X, 0.1
+
+#Mistwood
+mass tp XYZ(3528.412109375, 12666.6396484375, -87.97500610351562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(6440.0, 6300.0, 0.0)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3812.8359375, 14547.5703125, 460.1026306152344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(2331.31005859375, 15757.6201171875, 40.944000244140625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1360.095947265625, -2366.297119140625, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+#Red Mandrakes
+mass tp XYZ(-5626.47900390625, 22514.3203125, -330.3365173339844)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-19769.669921875, 12983.8701171875, -399.1993103027344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-27452.0390625, 18076.119140625, -899.1992797851562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1049.7099609375, 19002.080078125, 54.40435791015625)
+sleep 1
+mass sendkey X, 0.1
+
+#Scrap Iron
+mass tp XYZ(-357.773193359375, -5072.7412109375, -499.20001220703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(1255.4659423828125, 25737.859375, -308.06365966796875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4967.31298828125, -5744.56298828125, -504.3519592285156)
+sleep 1
+mass sendkey X, 0.1
+
+#Chests
+mass tp XYZ(5693.662109375, 25669.474609375, -181.79843139648438)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(4923.529296875, 4878.626953125, 0.800079345703125)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(-13749.123046875, 23354.255859375, -399.1993103027344)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+
+#Base Camp
+mass tp XYZ(6676.59814453125, -6683.1279296875, -250.05502319335938)
+mass waitforzonechange completion
+sleep 5
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Diego
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+
+#Go To Diego 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 7
+
+#Shells
+mass tp XYZ(-4309.73291015625, 11241.83984375, -1087.9654541015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3740.424072265625, 14627.1396484375, -859.9344482421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4094.068115234375, 13713.73046875, -1080.673095703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3586.489990234375, 14553.66015625, -1045.1138916015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3247.56005859375, 4109.958984375, -1099.699951171875)
+sleep 1
+mass sendkey X, 0.1
+
+#Floating Lands
+mass tp XYZ(-6680.556640625, 8178.2939453125, -808.591552734375)
+mass waitforzonechange completion
+sleep 5
+
+#Black Lotus
+mass tp XYZ(-5720.93798828125, -1954.81396484375, 0.800018310546875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-2696.173095703125, 1577.157958984375, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(7202.21484375, 5168.3740234375, -20.606719970703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24082.439453125, 20093.94921875, -903.2171630859375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24299.830078125, 26774.3203125, -886.4417724609375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(79.3115234375, 11186.8095703125, -102.46453857421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-8567.5419921875, 20687.099609375, -382.5744323730469)
+sleep 1
+mass sendkey X, 0.1
+
+#Mistwood
+mass tp XYZ(3528.412109375, 12666.6396484375, -87.97500610351562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(6440.0, 6300.0, 0.0)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3812.8359375, 14547.5703125, 460.1026306152344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(2331.31005859375, 15757.6201171875, 40.944000244140625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1360.095947265625, -2366.297119140625, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+#Red Mandrakes
+mass tp XYZ(-5626.47900390625, 22514.3203125, -330.3365173339844)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-19769.669921875, 12983.8701171875, -399.1993103027344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-27452.0390625, 18076.119140625, -899.1992797851562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1049.7099609375, 19002.080078125, 54.40435791015625)
+sleep 1
+mass sendkey X, 0.1
+
+#Scrap Iron
+mass tp XYZ(-357.773193359375, -5072.7412109375, -499.20001220703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(1255.4659423828125, 25737.859375, -308.06365966796875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4967.31298828125, -5744.56298828125, -504.3519592285156)
+sleep 1
+mass sendkey X, 0.1
+
+#Chests
+mass tp XYZ(5693.662109375, 25669.474609375, -181.79843139648438)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(4923.529296875, 4878.626953125, 0.800079345703125)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(-13749.123046875, 23354.255859375, -399.1993103027344)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+
+#Base Camp
+mass tp XYZ(6676.59814453125, -6683.1279296875, -250.05502319335938)
+mass waitforzonechange completion
+sleep 5
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Drake
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+
+#Go To Drake 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 7
+
+#Shells
+mass tp XYZ(-4309.73291015625, 11241.83984375, -1087.9654541015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3740.424072265625, 14627.1396484375, -859.9344482421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4094.068115234375, 13713.73046875, -1080.673095703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3586.489990234375, 14553.66015625, -1045.1138916015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3247.56005859375, 4109.958984375, -1099.699951171875)
+sleep 1
+mass sendkey X, 0.1
+
+#Floating Lands
+mass tp XYZ(-6680.556640625, 8178.2939453125, -808.591552734375)
+mass waitforzonechange completion
+sleep 5
+
+#Black Lotus
+mass tp XYZ(-5720.93798828125, -1954.81396484375, 0.800018310546875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-2696.173095703125, 1577.157958984375, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(7202.21484375, 5168.3740234375, -20.606719970703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24082.439453125, 20093.94921875, -903.2171630859375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24299.830078125, 26774.3203125, -886.4417724609375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(79.3115234375, 11186.8095703125, -102.46453857421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-8567.5419921875, 20687.099609375, -382.5744323730469)
+sleep 1
+mass sendkey X, 0.1
+
+#Mistwood
+mass tp XYZ(3528.412109375, 12666.6396484375, -87.97500610351562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(6440.0, 6300.0, 0.0)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3812.8359375, 14547.5703125, 460.1026306152344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(2331.31005859375, 15757.6201171875, 40.944000244140625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1360.095947265625, -2366.297119140625, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+#Red Mandrakes
+mass tp XYZ(-5626.47900390625, 22514.3203125, -330.3365173339844)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-19769.669921875, 12983.8701171875, -399.1993103027344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-27452.0390625, 18076.119140625, -899.1992797851562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1049.7099609375, 19002.080078125, 54.40435791015625)
+sleep 1
+mass sendkey X, 0.1
+
+#Scrap Iron
+mass tp XYZ(-357.773193359375, -5072.7412109375, -499.20001220703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(1255.4659423828125, 25737.859375, -308.06365966796875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4967.31298828125, -5744.56298828125, -504.3519592285156)
+sleep 1
+mass sendkey X, 0.1
+
+#Chests
+mass tp XYZ(5693.662109375, 25669.474609375, -181.79843139648438)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(4923.529296875, 4878.626953125, 0.800079345703125)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(-13749.123046875, 23354.255859375, -399.1993103027344)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+
+#Base Camp
+mass tp XYZ(6676.59814453125, -6683.1279296875, -250.05502319335938)
+mass waitforzonechange completion
+sleep 5
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Dryad
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+
+#Go To Dryad 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 7
+
+#Shells
+mass tp XYZ(-4309.73291015625, 11241.83984375, -1087.9654541015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3740.424072265625, 14627.1396484375, -859.9344482421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4094.068115234375, 13713.73046875, -1080.673095703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3586.489990234375, 14553.66015625, -1045.1138916015625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(3247.56005859375, 4109.958984375, -1099.699951171875)
+sleep 1
+mass sendkey X, 0.1
+
+#Floating Lands
+mass tp XYZ(-6680.556640625, 8178.2939453125, -808.591552734375)
+mass waitforzonechange completion
+sleep 5
+
+#Black Lotus
+mass tp XYZ(-5720.93798828125, -1954.81396484375, 0.800018310546875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-2696.173095703125, 1577.157958984375, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(7202.21484375, 5168.3740234375, -20.606719970703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24082.439453125, 20093.94921875, -903.2171630859375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-24299.830078125, 26774.3203125, -886.4417724609375)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(79.3115234375, 11186.8095703125, -102.46453857421875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-8567.5419921875, 20687.099609375, -382.5744323730469)
+sleep 1
+mass sendkey X, 0.1
+
+#Mistwood
+mass tp XYZ(3528.412109375, 12666.6396484375, -87.97500610351562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(6440.0, 6300.0, 0.0)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-3812.8359375, 14547.5703125, 460.1026306152344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(2331.31005859375, 15757.6201171875, 40.944000244140625)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1360.095947265625, -2366.297119140625, 0.79998779296875)
+sleep 1
+mass sendkey X, 0.1
+
+#Red Mandrakes
+mass tp XYZ(-5626.47900390625, 22514.3203125, -330.3365173339844)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-19769.669921875, 12983.8701171875, -399.1993103027344)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-27452.0390625, 18076.119140625, -899.1992797851562)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(-1049.7099609375, 19002.080078125, 54.40435791015625)
+sleep 1
+mass sendkey X, 0.1
+
+#Scrap Iron
+mass tp XYZ(-357.773193359375, -5072.7412109375, -499.20001220703125)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(1255.4659423828125, 25737.859375, -308.06365966796875)
+sleep 1
+mass sendkey X, 0.1
+
+mass tp XYZ(4967.31298828125, -5744.56298828125, -504.3519592285156)
+sleep 1
+mass sendkey X, 0.1
+
+#Chests
+mass tp XYZ(5693.662109375, 25669.474609375, -181.79843139648438)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(4923.529296875, 4878.626953125, 0.800079345703125)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+mass tp XYZ(-13749.123046875, 23354.255859375, -399.1993103027344)
+mass entitytp CL-Chest-Common-001 
+sleep 1
+mass sendkey X, 0.1
+
+#Base Camp
+mass tp XYZ(6676.59814453125, -6683.1279296875, -250.05502319335938)
+mass waitforzonechange completion
+sleep 5
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Dworgyn
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+
+#Go To Dworgyn 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 7

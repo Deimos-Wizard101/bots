@@ -1,17 +1,47 @@
 {
   "zone": "G14_DM",
   "world": "G14_DM",
-  "count": 2,
+  "count": 5,
   "bots": [
     {
-      "name": "Healing IV Reagent Farmers (Multi-client compatible)",
+      "name": "Aphrodite - Aphro",
       "zone": "G14_DM",
       "world": "G14_DM",
-      "author": "Discord: mapby",
-      "format": "expertmode",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/G14_DM/Aphrodite - Aphro.txt"
+    },
+    {
+      "name": "Aphrodite - Aphrodite",
+      "zone": "G14_DM",
+      "world": "G14_DM",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/G14_DM/Aphrodite - Aphrodite.txt"
+    },
+    {
+      "name": "Aphrodite - Aphrodite 1",
+      "zone": "G14_DM",
+      "world": "G14_DM",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/G14_DM/Aphrodite - Aphrodite 1.txt"
+    },
+    {
+      "name": "Graveholm Retriever Chest Bot",
+      "zone": "G14_DM",
+      "world": "G14_DM",
+      "author": "Discord: Benjamin",
+      "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/G14_DM/Healing IV Reagent Farmers (Multi-client compatible) - Graveyard Reagents.txt"
+      "path": "bots/G14_DM/Graveholm Retriever Chest Bot.txt"
     },
     {
       "name": "Von Shane Amulets lv 100 farm",

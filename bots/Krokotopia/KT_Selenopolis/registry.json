@@ -1,0 +1,47 @@
+{
+  "zone": "Krokotopia/KT_Selenopolis",
+  "world": "Krokotopia",
+  "count": 4,
+  "bots": [
+    {
+      "name": "Fastest Manual Cantrip Chest Selenopolis",
+      "zone": "Krokotopia/KT_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Selenopolis/Fastest Manual Cantrip Chest Selenopolis.txt"
+    },
+    {
+      "name": "Forgotten Tomb Retriever Chest Bot",
+      "zone": "Krokotopia/KT_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: Benjamin",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Selenopolis/Forgotten Tomb Retriever Chest Bot.txt"
+    },
+    {
+      "name": "Selenopolis Cantrip Chest Bot",
+      "zone": "Krokotopia/KT_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Selenopolis/Selenopolis Cantrip Chest Bot.txt"
+    },
+    {
+      "name": "Simple Vivarium Manual Chest Location Bot",
+      "zone": "Krokotopia/KT_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Selenopolis/Simple Vivarium Manual Chest Location Bot.txt"
+    }
+  ]
+}

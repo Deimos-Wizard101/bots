@@ -1,0 +1,235 @@
+###deimos_expertmode
+# @name: Sea Lord - sealord
+# @zone: DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 4
+
+# put all clients in plaza of conquest 
+# set a marker on all clients in the same spot in plaza of conquest 
+
+block return {
+    times 10 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    sleep 2 
+    if loading {
+        waitforfree
+        sleep 2
+    }
+}
+
+block exceptscale {
+    until except p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        except p1 entitytp scaling
+        sleep 3
+        except p1 sendkey A, 0.5
+        except p1 sendkey W, 2
+    }
+    if except p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "scales" {
+        while not except p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+            except p1 sendkey X, 0.1
+        }
+    }
+    if playercountabove 1 {
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercountabove 2 {
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercountabove 3 {
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+    }
+}
+
+block farming {
+    times 75 {
+        times 10 {
+            if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                break
+            }
+            if not windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            tp XYZ(-2572.303955078125, 4963.98583984375, -549.9923095703125)
+            sleep 1 
+            tp XYZ(-2870.765380859375, 4410.9619140625, -549.9963989257812)
+            sleep 2
+            }
+        }
+        times 10 {
+            sendkey X, 0.1
+        }
+
+        if inrange "Kraken-Boss-R8" {
+            until except p1 incombat {
+                except p1 entitytp Kraken-Boss-R8
+            }
+            until p1 incombat {
+                p1 entitytp Kraken-Boss-R8
+            }
+            if incombat {
+                waitforcombat completion
+                sleep 2
+                sendkey D, 0.5 
+                sendkey A, 0.5
+            }
+            if inzone DragonSpire/DS_Hub_Cathedral {
+                usepotion 10 10
+                entitytp mana 
+                sleep 0.5
+                entitytp mana 
+                sleep 0.5
+                break
+            }
+            if p1 health 0 {
+                usepotion 10 10
+                entitytp mana 
+                sleep 0.5
+                entitytp mana 
+                sleep 0.5
+                break
+            }
+            entitytp mana 
+            sleep 0.5 
+            entitytp health 
+            sleep 1
+            tp XYZ(-2783.716552734375, 5154.72802734375, -549.9898681640625)
+        }
+    }
+    while not except p1 windowvisible ['WorldView', 'DeckConfiguration'] {
+        except p1 sendkey B, 0.1 
+        sleep 1
+    }
+    if except p1 windowvisible ['WorldView', 'DeckConfiguration'] {
+        times 3 {
+           except p1 clickwindow ['WorldView', 'DeckConfiguration', 'Inventory']
+        }
+    }
+    if except p1 windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir'] {
+        times 3 {
+            except p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+        }
+    }
+    if except p1 windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1'] {
+        except p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+    }
+    if except p1 windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item'] {
+        except p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']
+    }
+    sleep 1 
+    if except p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+        times 2 {
+            except p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        }
+    }
+    sleep 1 
+    except p1 sendkey B, 0.1
+}
+
+if inzone DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza {
+    until loading {
+        sendkey END, 0.1
+    }
+    if loading {
+        waitforfree
+        sleep 2
+    }
+}
+
+if inzone DragonSpire/DS_Hub_Cathedral {
+    until loading {
+        tp XYZ(-10.95444107055664, -54.173240661621094, -0.04150390625)
+        sleep 1 
+        tp XYZ(1142.470703125, -1164.078125, -0.0584716796875)
+        sleep 3
+        times 5 {
+            sendkey X, 0.1
+        }
+    }
+    if loading {
+        waitforfree
+        sleep 2
+    }
+}
+
+if inzone DragonSpire/DS_A3_Kings/DS_A3Hub_Academy {
+    until loading {
+        tp XYZ(-3859.364013671875, 10078.4111328125, 1998.844970703125)
+        sleep 1 
+        tp XYZ(-5245.1142578125, 10093.1298828125, 1998.800048828125)
+        sleep 3 
+        times 5 {
+            sendkey X, 0.1
+        }
+    }
+    if loading {
+        waitforfree
+        sleep 2 
+    }
+}
+
+if inzone DragonSpire/DS_A3_Kings/DS_A3_FlightPath {
+    times 5 {
+        sendkey X, 0.1
+    }
+    times 10 {
+        if loading {
+            break
+        }
+        sleep 1
+    }
+    if loading {
+        waitforfree
+        sleep 2
+    }
+}
+
+if inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+    if sameplace {
+        tp XYZ(-60.83607482910156, 5285.80029296875, 0.0)
+        sleep 1 
+        tp XYZ(-10.094036102294922, 6039.12841796875, 100.0)
+        sleep 3 
+        times 5 {
+            sendkey X, 0.1
+        }
+        times 20 {
+            if loading {
+                break
+            }
+            sleep 1
+        }
+        if loading {
+            waitforfree
+            sleep 2
+        }
+    } else {
+        call return
+    }
+}
+
+if inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano1_2 {
+    sleep 1
+    call exceptscale 
+    sleep 1 
+    call return 
+}
+
+sleep 1 
+
+if sameplace {
+    if inzone DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza {
+        if p2 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            tp XYZ(-2783.716552734375, 5154.72802734375, -549.9898681640625)
+            sleep 2
+            call farming
+            sleep 2
+        }
+    }
+} else {
+    call return 
+}

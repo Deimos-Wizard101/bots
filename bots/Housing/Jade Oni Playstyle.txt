@@ -1,0 +1,1342 @@
+###deimos_expertmode
+# @name: Jade Oni Playstyle
+# @zone: Housing
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 5
+
+##Instructions:
+#Must have 5 clients, run similar way to PoP Voyage Bot. Go see that if you dont know how to set up housing tours glitch.
+#Since its harder dungeons, you will want to baby sit this. It should handle everything fine, but this should be used as a support not a full AFK.
+#Edit blocks below depending on what dungeon, and how much HP you need going into it
+############EDIT THESE BLOCKS##################
+
+block PotionMotion { 
+if any manabelow 10% {
+	any usepotion
+}
+if any healthbelow 30% {
+	any usepotion
+}
+}
+
+block Entity {
+p1 entitytp BR_MS_DeathOni_A_50
+sleep 0.3
+p2 entitytp BR_MS_DeathOni_A_50
+sleep 0.3
+p3 entitytp BR_MS_DeathOni_A_50
+sleep 0.3
+p4 entitytp BR_MS_DeathOni_A_50
+}
+
+block Delay {
+    sleep 2
+}
+
+########## DO NOT TOUCH #############
+block Load {
+    # Wait for loading screen to appear
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    # Wait for loading screen to finish
+    while any loading {
+        sleep 0.1
+    }
+
+    # Verify UI is ready by checking EasyChat tooltip
+    until windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+        sleep 0.1
+    }
+
+    # Hover over spellbook to reset cursor state
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block Refill {
+if p1:p2:p3 potioncount 0% {
+p1:p2:p3 tp XYZ(-4396.086, 1004.538, 229.000)
+call Delay 
+p1:p2:p3 sendkey X, 1
+call Delay
+p1:p2:p3 clickwindow ['WorldView', 'main', 'fillallpotions']
+call Delay
+p1:p2:p3 clickwindow ['WorldView', 'main', 'buyAction']
+call Delay
+p1:p2:p3 clickwindow ['WorldView', 'main', 'exit']
+call Load
+}
+}
+
+block Refill2 {
+if p4 potioncount 0% {
+p4 tp XYZ(-4396.086, 1004.538, 229.000)
+call Delay 
+p4 sendkey X, 1
+call Delay
+p4 clickwindow ['WorldView', 'main', 'fillallpotions']
+call Delay
+p4 clickwindow ['WorldView', 'main', 'buyAction']
+call Delay
+p4 clickwindow ['WorldView', 'main', 'exit']
+call Load
+}
+}
+
+block Spinner {
+	call Load
+	p5 tp XYZ(140.129, -177.396, 0.199)
+	sleep 1
+	p5 minustp XYZ(0, 0, 500.0)
+	sleep 0.5
+	p5 tp XYZ(140.129, -177.396, 0.199)
+	call Delay
+	if p5 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+	until p5 windowvisible ['WorldView', 'CastleToursMainWindow', 'ButtonLayout2', 'AddCastleButton'] {
+p5 sendkey X, 1
+}
+}
+until p5 windowvisible ['WorldView', 'CastleToursSelectTopCastle', 'Line0', 'OwnerButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'CastleToursMainWindow', 'ButtonLayout2', 'FavoriteCastlesButton']
+}
+until p5 windowvisible ['WorldView', 'windowHUD', 'AddToFavoriteButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'CastleToursSelectTopCastle', 'Line1', 'HouseButton']
+}
+}
+
+block Respawn {
+p1:p2:p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+call Delay
+call Load
+call Refill
+p1:p2:p3 tp XYZ(3589.609, -2267.162, 2.566)
+call Load
+p1:p2:p3 tp XYZ(140.129, -177.396, 0.199)
+call Delay
+p1:p2:p3 minustp XYZ(0, 0, 500.0)
+	sleep 0.5
+	p1:p2:p3 tp XYZ(140.129, -177.396, 0.199)
+	call Delay
+if p1:p2:p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+	until p1:p2:p3 windowvisible ['WorldView', 'CastleToursMainWindow', 'ButtonLayout2', 'AddCastleButton'] {
+p1:p2:p3 sendkey X, 1
+}
+}
+
+until p1:p2:p3 windowvisible ['WorldView', 'CastleToursSelectTopCastle', 'Line0', 'OwnerButton'] {
+call Delay
+p1:p2:p3 clickwindow ['WorldView', 'CastleToursMainWindow', 'ButtonLayout2', 'FavoriteCastlesButton']
+}
+until p1:p2:p3 windowvisible ['WorldView', 'windowHUD', 'AddToFavoriteButton'] {
+call Delay
+p1:p2:p3 clickwindow ['WorldView', 'CastleToursSelectTopCastle', 'Line1', 'HouseButton']
+}
+call Delay
+call Load
+if p1:p2:p3 sameplace {
+sleep 60
+p1:p2:p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton']
+call Delay
+call Load
+p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+call Delay
+call Load
+call Refill2
+p4 tp XYZ(3589.609, -2267.162, 2.566)
+call Load
+p4 tp XYZ(140.129, -177.396, 0.199)
+sleep 1
+p4 minustp XYZ(0, 0, 500.0)
+	sleep 0.5
+	p4 tp XYZ(140.129, -177.396, 0.199)
+	call Delay
+if p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+	until p4 windowvisible ['WorldView', 'CastleToursMainWindow', 'ButtonLayout2', 'AddCastleButton'] {
+p4 sendkey X, 1
+}
+}
+
+until p4 windowvisible ['WorldView', 'CastleToursSelectTopCastle', 'Line0', 'OwnerButton'] {
+call Delay
+p4 clickwindow ['WorldView', 'CastleToursMainWindow', 'ButtonLayout2', 'FavoriteCastlesButton']
+}
+until p4 windowvisible ['WorldView', 'windowHUD', 'AddToFavoriteButton'] {
+call Delay
+p4 clickwindow ['WorldView', 'CastleToursSelectTopCastle', 'Line1', 'HouseButton']
+}
+}
+call Delay
+call Load
+sleep 60
+p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton']
+call Delay
+call Load
+}
+
+block Reset {
+p5 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton', 'txtGoHomeTimer']
+call Delay
+call Load
+}
+
+block Combat {
+call Load
+call Entity
+p1:p2:p3:p4 waitforcombat completion
+call Load
+call PotionMotion
+}
+
+block Balestrom {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Banshee {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Bartleby {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Bernie { 
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Blossom { 
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Centaur { 
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+
+block Diego {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Drake {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Dryad {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Dworgyn {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Falmea {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Ghoul {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Greyrose {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Helephant {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Humongofrog {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Imp {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Ivan {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Kelvin {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Kraken {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Leprechaun {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Lincoin {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Orthrus {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Phoenix {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Pixie {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Satyr {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Scarecrow {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Seraph {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Stormzilla {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Sunbird {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Torrence {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Troll {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Unicorn {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Vampire {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Wraith {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+block Wu {
+if p5 windowvisible ['WorldView', 'windowHUD', 'btnSpellbook'] {
+call Delay
+p5 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0'] 
+}
+if p5 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+call Delay
+p5 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+}
+
+
+#####BOT#######
+print "Starting Bot. You will want to babysit"
+call Combat
+call Balestrom
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Banshee
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Bartleby
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Bernie
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Blossom
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Centaur
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Diego
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Drake
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Dryad
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Dworgyn
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Falmea
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Ghoul
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Greyrose
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Helephant
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Humongofrog
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Imp
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Ivan
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Kelvin
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Kraken
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Leprechaun
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Lincoin
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Orthrus
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Phoenix
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Pixie
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Satyr
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Scarecrow
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Seraph
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Stormzilla
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Sunbird
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Torrence
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Troll
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Unicorn
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Vampire
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Wraith
+call Spinner
+call Respawn
+call Reset
+call Combat
+call Wu
+call Spinner
+call Respawn
+call Reset

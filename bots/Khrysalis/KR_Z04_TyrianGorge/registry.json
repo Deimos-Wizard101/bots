@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/KR_Z04_TyrianGorge",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Tyrian Gorge Retriever Bot",
+      "zone": "Khrysalis/KR_Z04_TyrianGorge",
+      "world": "Khrysalis",
+      "author": "Discord: Benjamin",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z04_TyrianGorge/Tyrian Gorge Retriever Bot.txt"
+    }
+  ]
+}

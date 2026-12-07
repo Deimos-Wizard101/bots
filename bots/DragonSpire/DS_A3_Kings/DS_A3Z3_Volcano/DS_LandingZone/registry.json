@@ -1,8 +1,28 @@
 {
   "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone",
   "world": "DragonSpire",
-  "count": 1,
+  "count": 3,
   "bots": [
+    {
+      "name": "Deckathalon Dragon's Maw Brandon Tc",
+      "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone",
+      "world": "DragonSpire",
+      "author": "Discord: jz♡",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone/Deckathalon Dragon's Maw Brandon Tc.txt"
+    },
+    {
+      "name": "Gurtok",
+      "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone/Gurtok.txt"
+    },
     {
       "name": "Malistaire Bot (2-4 Players)",
       "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone",

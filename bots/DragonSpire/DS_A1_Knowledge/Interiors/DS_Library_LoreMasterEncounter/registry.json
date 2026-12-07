@@ -1,0 +1,27 @@
+{
+  "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter",
+  "world": "DragonSpire",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Loremaster - lore",
+      "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter/Loremaster - lore.txt"
+    },
+    {
+      "name": "Loremaster - loremastertcfarmer",
+      "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter/Loremaster - loremastertcfarmer.txt"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "zone": "Marleybone/MB_ScotlandYard/MB_KnightsCourt",
+  "world": "Marleybone",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
+      "zone": "Marleybone/MB_ScotlandYard/MB_KnightsCourt",
+      "world": "Marleybone",
+      "author": "Discord: Kuriisa",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_KnightsCourt/Jacques the Scratcher. (Rank 1-4 Spellements) - Jacques the Scratcher.txt"
+    },
+    {
+      "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
+      "zone": "Marleybone/MB_ScotlandYard/MB_KnightsCourt",
+      "world": "Marleybone",
+      "author": "Discord: Kuriisa",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_KnightsCourt/Jacques the Scratcher. (Rank 1-4 Spellements) - Jacques.txt"
+    }
+  ]
+}

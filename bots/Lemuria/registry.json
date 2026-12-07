@@ -1,7 +1,7 @@
 {
   "zone": "Lemuria",
   "world": "Lemuria",
-  "count": 8,
+  "count": 7,
   "bots": [
     {
       "name": "Bantam (Arc 3 apellements)",
@@ -12,6 +12,16 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Lemuria/Bantam (Arc 3 apellements).txt"
+    },
+    {
+      "name": "Lemuria",
+      "zone": "Lemuria",
+      "world": "Lemuria",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Lemuria/Lemuria.txt"
     },
     {
       "name": "Lemuria Zeke Bot",
@@ -34,34 +44,14 @@
       "path": "bots/Lemuria/Lemuria ZekeEloise Bot.txt"
     },
     {
-      "name": "Scion of the Old One (Team Up)",
+      "name": "Old One Artifacts",
       "zone": "Lemuria",
       "world": "Lemuria",
-      "author": "Discord: Wade",
+      "author": "Discord: medicinals",
       "format": "bot",
-      "clients": "== 1",
+      "clients": "> 1",
       "description": "",
-      "path": "bots/Lemuria/Scion of the Old One (Team Up).txt"
-    },
-    {
-      "name": "Scion of The Old One Farming (Merciless Wands + Merciless Hats)",
-      "zone": "Lemuria",
-      "world": "Lemuria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/Lemuria/Scion of The Old One Farming (Merciless Wands + Merciless Hats).txt"
-    },
-    {
-      "name": "Scion of the Old One Team Up (Walking version)",
-      "zone": "Lemuria",
-      "world": "Lemuria",
-      "author": "Discord: Small pasta dude",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Lemuria/Scion of the Old One Team Up (Walking version).txt"
+      "path": "bots/Lemuria/Old One Artifacts.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

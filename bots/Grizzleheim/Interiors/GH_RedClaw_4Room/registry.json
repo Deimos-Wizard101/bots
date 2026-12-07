@@ -1,0 +1,27 @@
+{
+  "zone": "Grizzleheim/Interiors/GH_RedClaw_4Room",
+  "world": "Grizzleheim",
+  "count": 2,
+  "bots": [
+    {
+      "name": "(EXPERTMODE)Troubled Warrior Couch Potato Farm",
+      "zone": "Grizzleheim/Interiors/GH_RedClaw_4Room",
+      "world": "Grizzleheim",
+      "author": "Discord: def3c",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Grizzleheim/Interiors/GH_RedClaw_4Room/(EXPERTMODE)Troubled Warrior Couch Potato Farm.txt"
+    },
+    {
+      "name": "Troubled Warriors",
+      "zone": "Grizzleheim/Interiors/GH_RedClaw_4Room",
+      "world": "Grizzleheim",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Grizzleheim/Interiors/GH_RedClaw_4Room/Troubled Warriors.txt"
+    }
+  ]
+}

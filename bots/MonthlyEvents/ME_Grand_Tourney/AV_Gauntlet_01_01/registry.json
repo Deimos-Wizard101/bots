@@ -1,0 +1,17 @@
+{
+  "zone": "MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01",
+  "world": "MonthlyEvents",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Portal of Peril - Grand Tourney",
+      "zone": "MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01",
+      "world": "MonthlyEvents",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01/Portal of Peril - Grand Tourney.txt"
+    }
+  ]
+}

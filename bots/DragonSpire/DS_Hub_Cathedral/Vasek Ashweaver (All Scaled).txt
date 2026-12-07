@@ -1,0 +1,254 @@
+###deimos_expertmode
+# @name: Vasek Ashweaver (All Scaled)
+# @zone: DragonSpire/DS_Hub_Cathedral
+# @author: Discord: 라툴
+# @format: expertmode
+# @clients: > 1
+
+# Rank 2-6 Spirit Spellements
+# EVERYONE takes the Scales of Knowledge
+# Start in The Basilica
+# Combat ON / Dialogue ON
+# Change P1NAME to P1's name
+
+############################################################
+######################### SETTINGS #########################
+############################################################
+
+block Delay {
+    print "Calling Delay"
+    sleep 2                                 # <-- Change delay according to your latency
+}
+
+block TeleportToP1 {
+    print "Teleporting to P1"
+
+    except p1 friendtp P1NAME               # <-- Change P1NAME to P1's name
+    except p1 waitforzonechange completion
+}
+
+############################################################
+
+block P1GoToBasilica {
+    print "P1 Going to Basilica"
+
+    until p1 inzone DragonSpire/DS_Hub_Cathedral {
+        p1 sendkey END, 0.1
+        p1 sendkey END, 0.1
+        p1 sendkey END, 0.1
+        p1 waitforzonechange completion
+    }
+}
+
+block P1GoToGreatSpyre {
+    print "P1 Going to The Great Spyre"
+
+    until p1 inzone DragonSpire/DS_Hub_Cathedral {
+        call P1GoToBasilica
+        call Delay
+    }
+
+    until p1 inzone DragonSpire/DS_A3_Kings/DS_A3Hub_Academy {
+        print "P1 Going to Dragonspyre Academy"
+
+        until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 tp XYZ(-500.0, -250.0, 0)
+            p1 walkto XYZ(1250.0, -1250.0, -0.092)
+            call Delay
+        }
+
+        while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 sendkey X, 0.1
+        }
+
+        p1 waitforzonechange completion
+        call Delay
+    }
+
+    until p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+        print "P1 Going to Dragon's Roost"
+
+        until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 tp XYZ(-4750.0, 10150.0, 1998.831)
+            p1 walkto XYZ(-5000.0, 10150.0, 1998.8)
+            call Delay
+        }
+
+        while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 sendkey X, 0.1
+        }
+
+        call Delay
+        p1 waitforfree
+
+        while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 sendkey X, 0.1
+        }
+    }
+
+    until p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano1_2 {
+        print "P1 Entering The Great Spyre"
+
+        until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 tp XYZ(0, 5400.0, 0)
+            p1 walkto XYZ(0, 6200.0, 100.0)
+            call Delay
+        }
+
+        while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 sendkey X, 0.1
+        }
+
+        p1 waitforzonechange completion
+        call Delay
+    }
+}
+
+block ApplyScaleOfKnowledge {
+    print "Going to Apply Scale of Knowledge"
+
+    call P1GoToGreatSpyre
+    call TeleportToP1
+    call Delay
+
+    until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass tp XYZ(50.0, -35.0, -274.892)
+        mass walkto XYZ(20.0, 400.0, -274.891)
+        call Delay
+    }
+
+    while mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass sendkey X, 0.1
+    }
+
+    while mass windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+        mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+        call Delay
+    }
+}
+
+block CheckScaleOfKnowledge {
+    print "Checking Scales of Knowledge Status"
+
+    if mass windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+        return
+    }
+
+    call ApplyScaleOfKnowledge
+    call Delay
+}
+
+block P1GoToGrandChasm {
+    print "P1 Going to The Grand Chasm"
+
+    until p1 inzone DragonSpire/DS_Hub_Cathedral {
+        call P1GoToBasilica
+        call Delay
+    }
+
+    until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library {
+        print "Going to The Atheneum"
+
+        until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 tp XYZ(-500.0, -250.0, 0)
+            p1 walkto XYZ(-1200.0, 1250.0, -0.079)
+            call Delay
+        }
+
+        while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 sendkey X, 0.1
+        }
+
+        p1 waitforzonechange completion
+        call Delay
+    }
+
+    until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm {
+        print "Going to The Grand Chasm"
+
+        p1 tp XYZ(-2700.0, 6400.0, 582.966)
+        p1 walkto XYZ(-3600.0, 6400.0, 663.609)
+
+        p1 waitforzonechange completion
+        call Delay
+    }
+}
+
+block GoToVault1933 {
+    print "Going to Vault 1933"
+
+    if mass inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T15 {
+        mass tp XYZ(0, 1300.0, 0)
+        mass walkto XYZ(0, 1750.0, 0)
+        mass waitforzonechange completion
+        call Delay
+    }
+
+    if not mass inzone DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm {
+        call P1GoToGrandChasm
+        call TeleportToP1
+        call Delay
+    }
+
+    until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass tp XYZ(7500.0, -6850.0, -1050.253)
+        mass walkto XYZ(8300.0, -6850.0, -916.797)
+        call Delay
+    }
+
+    while mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass sendkey X, 0.1
+    }
+
+    mass waitforzonechange completion
+    call Delay
+}
+
+block HealthMana {
+    while any healthbelow 100% and any inrange "CombatBonus_WispHealth" {
+        sameany entitytp Health
+        sleep 0.5
+    }
+
+    while any manabelow 100% and any inrange "CombatBonus_WispMana" {
+        sameany entitytp Mana
+        sleep 0.5
+    }
+}
+
+block Combat {
+    print "Entering Combat"
+
+    if not playercount 1 {
+        until except p1 incombat {
+            except p1 entitytp DS-StandIn-VasekAshweaver
+            sleep 0.5
+        }
+    }
+
+    until p1 incombat {
+        p1 entitytp DS-StandIn-VasekAshweaver
+        sleep 0.5
+    }
+
+    mass waitforcombat completion
+    call Delay
+
+    call HealthMana
+    call Delay
+}
+
+block Main {
+    print "=== START OF ITERATION ==="
+
+    mass buypotions ifneeded
+    mass usepotion 20 5
+
+    call CheckScaleOfKnowledge
+    call GoToVault1933
+    call Combat
+
+    print "=== END OF ITERATION ==="
+}
+
+call Main

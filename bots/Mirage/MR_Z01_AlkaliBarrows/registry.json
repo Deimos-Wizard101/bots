@@ -1,0 +1,17 @@
+{
+  "zone": "Mirage/MR_Z01_AlkaliBarrows",
+  "world": "Mirage",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Forbidden Vault-Easy Amber Farm Mirage",
+      "zone": "Mirage/MR_Z01_AlkaliBarrows",
+      "world": "Mirage",
+      "author": "Discord: t0xicw1zard",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Mirage/MR_Z01_AlkaliBarrows/Forbidden Vault-Easy Amber Farm Mirage.txt"
+    }
+  ]
+}
