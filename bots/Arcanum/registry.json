@@ -1,0 +1,37 @@
+{
+  "zone": "Arcanum",
+  "world": "Arcanum",
+  "count": 3,
+  "bots": [
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "Arcanum, WizardCity",
+      "world": "Arcanum",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - Buypotions.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "Arcanum, WizardCity",
+      "world": "Arcanum",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - universal sigil template EXPERTMODE.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "Arcanum, WizardCity",
+      "world": "Arcanum",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - universal sigil template.txt"
+    }
+  ]
+}

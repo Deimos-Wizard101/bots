@@ -1,0 +1,235 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Lorcan
+# @zone: Khrysalis
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: == 4
+
+block return {
+    times 10 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+        waitforzonechange completion
+        waitforfree
+        sleep 2
+    }
+}
+
+block scaleall {
+    until windowvisible ['WorldView', 'NPCRangeWin'] {
+        entitytp scaling
+        sleep 3
+        sendkey A, 0.5
+        sendkey W, 2
+    }
+    if windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "scales" {
+        while not windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+            sendkey X, 0.1
+        }
+    }
+    if playercount 1 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 0.5
+    } elif playercount 2 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercount 3 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercount 4 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+    }
+}
+
+block exceptscale {
+    while not except p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        except p1 entitytp scaling
+        sleep 3
+        except p1 sendkey A, 0.5
+        except p1 sendkey W, 2
+    }
+    if except p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "scales" {
+        while not except p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+            except p1 sendkey X, 0.1
+        }
+    }
+    if playercountabove 1 {
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercountabove 2 {
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercountabove 3 {
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+    }
+}
+
+block farming {
+    times 50 {
+        if inzone Khrysalis/Interiors/KR_Z11_I07_MagiHouseMain {
+            until hasxyz XYZ(-1551.435546875, -917.7230834960938, 7.109832763671875) {
+                tp XYZ(-1108.688232421875, -688.4279174804688, 7.109832763671875)
+                sleep 1 
+                tp XYZ(-1551.435546875, -917.7230834960938, 7.109832763671875)
+                sleep 0.5
+            }
+            if hasxyz XYZ(-1551.435546875, -917.7230834960938, 7.109832763671875) {
+                times 5 {
+                if windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+                    break
+                }
+                sleep 1 
+                }
+                while windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+                    sendkey X, 0.1
+                }
+                waitforzonechange completion
+                waitforfree
+                sleep 2
+            }
+        }
+
+        if sameplace {
+            if inzone Khrysalis/Interiors/KR_Z11_I12_MagiHouseChamb05 {
+                while not incombat {
+                    entitytp KR_Spider_Mage_Lorcan_Bossfight
+                }
+                if incombat {
+                    waitforcombat completion
+                    sleep 1 
+                }
+                entitytp mana 
+                sleep 0.5
+                entitytp health 
+                sleep 0.5
+                until hasxyz XYZ(-2.723449945449829, 2053.759521484375, -60.018218994140625) {
+                    tp XYZ(-2.723449945449829, 2053.759521484375, -60.018218994140625)
+                }
+                if hasxyz XYZ(-2.723449945449829, 2053.759521484375, -60.018218994140625) {
+                    waitforzonechange completion
+                    waitforfree
+                    sleep 2
+                }
+            }
+        } else {
+            call return
+        }
+    }
+    while not windowvisible ['WorldView', 'DeckConfiguration'] {
+        sendkey B, 0.1 
+        sleep 1
+    }
+    if windowvisible ['WorldView', 'DeckConfiguration'] {
+        times 3 {
+            clickwindow ['WorldView', 'DeckConfiguration', 'Inventory']
+        }
+    }
+    if windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir'] {
+        times 3 {
+            clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+        }
+    }
+    if windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1'] {
+        clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+    }
+    if windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item'] {
+        clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']
+    }
+    sleep 1 
+    if windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+        times 2 {
+            clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        }
+    }
+    sleep 1 
+    sendkey B, 0.1
+}
+
+if inzone Khrysalis/Interiors/KR_Z11_I07_MagiHouseMain {
+    until hasxyz XYZ(-22.946178436279297, 2045.8380126953125, 7.109832763671875) {
+        tp XYZ(-22.946178436279297, 2045.8380126953125, 7.109832763671875)
+    }
+    if hasxyz XYZ(-22.946178436279297, 2045.8380126953125, 7.109832763671875) {
+        waitforzonechange completion
+        waitforfree
+        sleep 2
+    }
+}
+
+if sameplace {
+    if inzone Khrysalis/KR_Z12_ShadowPalace {
+        until hasxyz XYZ(-78.91000366210938, -9917.0126953125, 266.9032897949219) {
+            tp XYZ(-78.91000366210938, -9917.0126953125, 266.9032897949219)
+        }
+        if hasxyz XYZ(-78.91000366210938, -9917.0126953125, 266.9032897949219) {
+            waitforzonechange completion
+            waitforfree
+            sleep 2
+        }
+    }
+} else {
+    call return
+}
+
+if sameplace {
+    if inzone Khrysalis/Interiors/KR_Z12_I02_Entry {
+        until hasxyz XYZ(19.325124740600586, -2407.2314453125, 9.1552734375e-05) {
+            tp XYZ(-12.787433624267578, -2964.91015625, 0.000213623046875)
+            sleep 1
+            tp XYZ(19.325124740600586, -2407.2314453125, 9.1552734375e-05)
+            sleep 0.5
+        }
+        if hasxyz XYZ(19.325124740600586, -2407.2314453125, 9.1552734375e-05) {
+            times 5 {
+            if windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+                break
+            }
+            sleep 1
+            }
+            while windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+                sendkey X, 0.1
+            }
+            waitforzonechange completion
+            waitforfree
+            sleep 2 
+        }
+    }
+} else {
+    call return
+}
+
+if sameplace {
+    if inzone Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom {
+        call scaleall
+        # call exceptscale 
+        sleep 1 
+        call return 
+    }
+} else {
+    call return
+}
+
+if sameplace {
+    if inzone Khrysalis/Interiors/KR_Z11_I07_MagiHouseMain {
+        if p2 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            call farming
+        }
+    }
+} else {
+    call return
+}

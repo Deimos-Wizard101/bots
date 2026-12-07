@@ -1,0 +1,373 @@
+###deimos_expertmode
+# @name: Portal of Peril Credit, Team-Up & Sigil
+# @zone: WizardCity, MonthlyEvents
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: == 1
+
+#DIALOGUE & COMBAT (ENABLED).
+#SUPPORTS P1 ONLY.
+#UTILIZES TEAM-UP.
+#START ANYWHERE.
+#DORMS EQUIPPED.
+#(Recommended) USE SIGIL GROUP FOR SLOT PREFERENCE.
+
+
+
+
+
+loadplaystyle `
+any<aoe>[epic] | any<damage>[epic] @ enemy
+`
+
+
+
+
+
+block load {
+             p1 waitforzonechange completion
+
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+
+
+block potion {
+
+#GO TO COMMONS
+if not p1 inzone WizardCity/WC_Hub {
+                                     while not p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+                                                                                                         p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+                                                                                                         sleep .1
+ }
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+}
+
+if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+ times 2 {
+           p1 tp XYZ(-203.839, 4.139, 0.000)
+ }
+                                                             call load
+ times 2 { 
+           p1 tp XYZ(14.533, -2207.150, -156.894)
+ }
+                                                             call load
+}
+
+
+
+#HILDA BREWER
+if p1 healthbelow 50% {
+     p1 usepotion
+}
+
+if p1 manabelow 20% {
+     p1 usepotion
+}
+
+#REFILL
+if p1 potioncount 0 {
+
+while not p1 hasxyz XYZ(-4082.491, 1232.919, 229.000) {
+ times 2 {
+                                                        p1 tp XYZ(-4082.491, 1232.919, 229.000)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, .1
+p1 sendkey X, .1
+
+#INTERACT
+p1 waitforpath ['WorldView', 'main', 'fillallpotions']
+p1 clickwindow ['WorldView', 'main', 'fillallpotions']
+
+#BUY
+p1 clickwindow ['WorldView', 'main', 'buyAction']
+
+#CLOSE
+p1 clickwindow ['WorldView', 'main', 'exit']
+
+}
+
+}
+
+
+
+
+
+block credit {
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'MonthlyGauntletClaimCreditsButton'] {
+    p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'MonthlyGauntletClaimCreditsButton']
+
+} elif p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+        p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+} 
+
+until p1 windowvisible ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton'] {
+                                                                                                                   restartbot
+}
+
+if p1 windowvisible ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton'] {
+    p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamSize4CheckBox']
+     p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+}
+
+}
+
+
+
+
+
+block pop {
+
+#GO TO PORTAL OF PERIL
+if not p1 inzone WizardCity/WC_Hub {
+                                     while not p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+                                                                                                         p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+                                                                                                         sleep .1
+ }
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+}
+
+if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+ times 2 {
+           p1 tp XYZ(-203.839, 4.139, 0.000)
+ }
+                                                             call load
+ times 2 { 
+           p1 tp XYZ(14.533, -2207.150, -156.894)
+ }
+                                                             call load
+}
+
+
+call potion
+
+
+#POP SIGILS
+while not p1 hasxyz XYZ(-5601.666, -325.692, 234.260) {
+ times 2 {
+                                                        p1 tp XYZ(-5601.666, -325.692, 234.260)
+ }
+}
+
+call credit
+call load
+
+
+
+
+
+#DIALOGUE BERNARDO DONDI
+while not p1 hasxyz XYZ(-637.348, -2164.410, 221.697) {
+ times 2 {
+                                                        p1 tp XYZ(-637.348, -2164.410, 221.697)
+ }
+}
+
+times 30 {
+           if not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                                   sleep .1
+
+} elif p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                        exitloop
+ } 
+}
+
+p1 sendkey X
+p1 sendkey X, .1
+p1 sendkey X, .1
+sleep 1.5
+
+
+
+#EXPLORE TOWER
+while not p1 hasxyz XYZ(-14.275, -7007.601, 221.697) {
+ times 2 {
+                                                       p1 tp XYZ(-14.275, -7007.601, 221.697)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_GreatClock/ME_GreatClock_Room_01 {
+                                                                        sleep .25
+}
+
+
+
+
+
+#FIGHT
+while not p1 inrange "Player Object" {
+                                       sleep .01
+}
+
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(21.631, -383.546, 0.000)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+#TO FLOOR1
+while not p1 hasxyz XYZ(1815.717, -173.646, 0.000) {
+ times 2 {
+                                                     p1 tp XYZ(1815.717, -173.646, 0.000)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_GreatClock/ME_GreatClock_Room_03 {
+                                                                        sleep .25
+}
+
+
+
+
+
+#DIALOGUE1 POSITION
+while not p1 hasxyz XYZ(1298.624, 12.265, 1.674) {
+ times 2 {
+                                                   p1 tp XYZ(1298.624, 12.265, 1.674)
+ }
+}
+
+
+
+#FIGHT1
+while not p1 inrange "Player Object" {
+                                       sleep .01
+}
+
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(272.871, 337.982, 1.898)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+#WAIT FOR THEM
+while not p1 tracking_goal "Explore Tower in 3rd Floor" {
+                                                          sleep .01
+}
+
+
+
+#TO FLOOR2
+while not p1 hasxyz XYZ(111.122, 2031.651, 3.009) {
+ times 2 {
+                                                    p1 tp XYZ(111.122, 2031.651, 3.009)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_GreatClock/ME_GreatClock_Room_04 {
+                                                                        sleep .25
+}
+
+
+
+
+
+#FIGHT2
+while not p1 inrange "Player Object" {
+                                       sleep .01
+}
+
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(-586.534, 63.894, 0.000)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+#TO BOSS FLOOR
+while not p1 hasxyz XYZ(1801.937, -70.115, 0.000) {
+ times 2 {
+                                                    p1 tp XYZ(1801.937, -70.115, 0.000)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_GreatClock/ME_GreatClock_Room_05 {
+                                                                        sleep .25
+}
+
+
+
+
+
+#DIALOGUE4 POSITION
+while not p1 hasxyz XYZ(74.502, -1151.122, 2.000) {
+                                                    p1 tp XYZ(74.502, -1151.122, 2.000)
+}
+
+
+
+#BOSS
+loadplaystyle `
+{1} any<aura>
+{2} any<blade>[sharp] @ self
+any<damage>[epic] @ boss | any<aoe>[epic]
+`
+
+while not p1 inrange "Player Object" {
+                                       sleep .01
+}
+
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(44.227, -500.154, 2.000)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+
+
+#BACK TO COMMONS
+while not p1 inzone WizardCity/WC_Hub {
+                                        p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+                                        sleep .1
+}
+
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+
+
+#####START HERE#####
+call pop

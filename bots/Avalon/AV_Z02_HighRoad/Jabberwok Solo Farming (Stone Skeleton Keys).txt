@@ -1,0 +1,24 @@
+# @name: Jabberwok Solo Farming (Stone Skeleton Keys)
+# @zone: Avalon/AV_Z02_HighRoad
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+
+mass buypotions ifneeded 
+mass usepotion 5 3
+mass tp XYZ(3061.59619140625, 9543.828125, 190.18820190429688)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.5
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-347.2413024902344, 1758.4849853515625, -70.86587524414062)
+sleep 2
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(-47.781768798828125, -3197.272705078125, -26.297515869140625)
+mass waitforzonechange completion
+sleep 3

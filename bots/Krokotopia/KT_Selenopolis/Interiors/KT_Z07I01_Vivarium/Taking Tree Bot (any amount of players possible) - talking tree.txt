@@ -1,0 +1,28 @@
+# @name: Taking Tree Bot (any amount of players possible)
+# @zone: Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: > 1
+
+
+
+mass tp XYZ(26203.16796875, 2620.953369140625, 0.023681640625)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.5
+mass waitforzonechange completion
+sleep 0.5
+p1 tp XYZ(8.67974853515625, -213.450927734375, -222.02252197265625)
+sleep 0.5
+mass tp XYZ(14.355145454406738, -335.369384765625, -80.91328430175781)
+mass waitforcombat completion
+mass tp XYZ(-47.01367950439453, -2859.373046875, 17.9185791015625)
+sleep 0.5
+mass walkto XYZ(-20.605371475219727, -3893.248291015625, 1.444366455078125)
+mass waitforzonechange completion
+sleep 0.5
+

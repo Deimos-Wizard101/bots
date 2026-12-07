@@ -1,0 +1,98 @@
+# @name: PERILOUS ACCURSED PLAY EVENT (FOR 4 CLIENTS)
+# @zone: WizardCity/WC_Hub
+# @author: Discord: vinse.e
+# @format: bot
+# @clients: > 4
+
+#PerilousACCURSEDPLAYe.event
+
+mass tp XYZ(-5768.46044921875, -304.4999694824219, 229.00082397460938)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass waitforzonechange completion
+sleep 2
+mass waitforfree
+sleep 2
+mass tp XYZ(222.89328002929688, 919.878662109375, 0.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-11.269635200500488, 1264.529541015625, 0.0)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(-11.269635200500488, 1264.529541015625, 0.0)
+mass waitforfree
+sleep 3
+mass tp XYZ(-8.736827850341797, -822.1403198242188, -82.79241943359375)
+sleep 2
+mass tp XYZ(-15.636699676513672, -2050.6435546875, -351.0332336425781)
+sleep 20
+mass tp XYZ(100.8114013671875, -2999.215576171875, -250.50259399414062)
+sleep 1
+mass waitforcombat completion
+sleep 1
+p1 tp XYZ(-47.16514205932617, 110.72745513916016, -2.6978759765625)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(-47.16514205932617, 110.72745513916016, -2.6978759765625)
+mass waitforfree
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-1209.876953125, 943.9716186523438, 3.0517578125e-05)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(-1209.876953125, 943.9716186523438, 3.0517578125e-05)
+mass waitforfree
+sleep 3
+mass tp XYZ(6.3838629722595215, -1864.8638916015625, 82.50900268554688)
+sleep 2
+mass tp XYZ(74.81092834472656, -345.449951171875, 0.499908447265625)
+sleep 2
+mass waitforcombat completion
+sleep 1
+p1 tp XYZ(-25.809288024902344, -2386.84228515625, 82.50900268554688)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(-25.809288024902344, -2386.84228515625, 82.50900268554688)
+mass waitforfree
+sleep 2
+p1 tp XYZ(-253.44180297851562, 1141.597412109375, 3.0517578125e-05)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+p1 tp XYZ(22.78384017944336, 1282.5760498046875, 3.0517578125e-05)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(22.78384017944336, 1282.5760498046875, 3.0517578125e-05)
+mass waitforfree
+sleep 2
+mass tp XYZ(-31.059688568115234, -1645.3388671875, -288.3707580566406)
+sleep 3
+mass tp XYZ(396.04010009765625, -3371.44921875, -250.50254821777344)
+sleep 1
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(21.08938980102539, 72.82478332519531, -2.702362060546875)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(21.08938980102539, 72.82478332519531, -2.702362060546875)
+mass waitforfree
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(2.8416004180908203, -60.30686950683594, 0.0)
+sleep 1
+mass waitforfree
+sleep 2
+
+
+
+
+
+

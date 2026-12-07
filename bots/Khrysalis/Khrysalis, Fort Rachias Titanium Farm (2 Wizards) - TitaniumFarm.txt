@@ -1,0 +1,24 @@
+# @name: Khrysalis, Fort Rachias Titanium Farm (2 Wizards)
+# @zone: Khrysalis
+# @author: Discord: V
+# @format: bot
+# @clients: > 2
+
+mass waitforfree
+sleep 0.3
+p1 teleport XYZ(-2092.706787109375, 132.35719299316406, 1000.2093505859375) # teleport to Safe Area
+p2 teleport XYZ(-2092.706787109375, 132.35719299316406, 1000.2093505859375) # teleport to Safe Area
+mass buypotions ifneeded
+mass usepotion 40 20
+mass sendkey A, 0.3
+sleep 3
+p1 tp closestmob
+sleep 1.5
+p2 tp p1
+sleep 0.3
+p2 tp p1
+sleep 0.3
+p2 tp p1
+mass waitforcombat completion
+sleep 0.3
+mass teleport XYZ(-2092.706787109375, 132.35719299316406, 1000.2093505859375) # teleport to Safe Area

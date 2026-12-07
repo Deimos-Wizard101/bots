@@ -1,0 +1,17 @@
+{
+  "zone": "Empyrea/EM_Z03_OuterAthanor",
+  "world": "Empyrea",
+  "count": 1,
+  "bots": [
+    {
+      "name": "1933 Vault Spellmental Farming Bot",
+      "zone": "Empyrea/EM_Z03_OuterAthanor",
+      "world": "Empyrea",
+      "author": "Discord: Peep",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z03_OuterAthanor/1933 Vault Spellmental Farming Bot.txt"
+    }
+  ]
+}

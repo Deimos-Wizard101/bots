@@ -1,0 +1,17 @@
+{
+  "zone": "Polaris/PL_Z04_UrvilleStation",
+  "world": "Polaris",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Polaris Cantrips Chest (AUTOMATIC) - Urville Station",
+      "zone": "Polaris/PL_Z04_UrvilleStation",
+      "world": "Polaris",
+      "author": "Discord: StevenDB",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/Polaris/PL_Z04_UrvilleStation/Polaris Cantrips Chest (AUTOMATIC) - Urville Station.txt"
+    }
+  ]
+}

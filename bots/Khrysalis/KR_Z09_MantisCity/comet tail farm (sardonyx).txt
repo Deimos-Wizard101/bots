@@ -1,0 +1,75 @@
+# @name: comet tail farm (sardonyx)
+# @zone: Khrysalis/KR_Z09_MantisCity
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: > 1
+
+sleep 3
+p1 tp XYZ(2600.150390625, -6127.9697265625, 20.00048828125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5630.42724609375, -6603.7880859375, 300.0000915527344)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5964.5400390625, -4155.25341796875, 300.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9252.85546875, -2711.495361328125, 19.99993896484375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8480.0126953125, 2771.905029296875, -175.53106689453125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4951.724609375, -674.0597534179688, -264.4416809082031)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(343.16888427734375, -1017.9698486328125, -318.2611083984375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(142.1296844482422, 2947.129150390625, 3.0517578125e-05)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7992.0478515625, -6636.67041015625, 519.9998779296875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2046.2435302734375, -4263.89453125, 0.0)
+sleep 2
+p1 tp XYZ(7689.11376953125, 8671.5966796875, 399.9999694824219)
+mass waitforzonechange completion
+sleep 3
+p1 tp XYZ(14376.1904296875, -16994.650390625, -472.6136779785156)
+mass waitforzonechange completion
+sleep 3
+p1 tp XYZ(5093.64453125, 892.8444213867188, -293.8653259277344)
+print 'preparing to relog and re run'
+sleep 8
+
+#relog
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

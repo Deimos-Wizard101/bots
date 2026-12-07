@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_AR_Dormroom",
+  "world": "Housing_AR_Dormroom",
+  "count": 1,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Quality of Life",
+      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+    }
+  ]
+}

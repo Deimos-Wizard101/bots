@@ -1,0 +1,37 @@
+{
+  "zone": "Darkmoor/DM_Z01_Graveholm",
+  "world": "Darkmoor",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Sanderson Sister Bot",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: NolimitJay🛅",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot - Sister Sanderson Sigil.txt"
+    },
+    {
+      "name": "Sanderson Sister Bot",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: NolimitJay🛅",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot - sanderon sister teamup.txt"
+    },
+    {
+      "name": "Sanderson Sister Bot",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: NolimitJay🛅",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot - sanderson sister teamup.txt"
+    }
+  ]
+}

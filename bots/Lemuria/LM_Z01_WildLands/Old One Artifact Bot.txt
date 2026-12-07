@@ -1,0 +1,458 @@
+# @name: Old One Artifact Bot
+# @zone: Lemuria/LM_Z01_WildLands
+# @author: Discord: Joe Cowdome
+# @format: bot
+# @clients: > 1
+
+#Run in Wildlands
+
+#Wildland Artifacts
+p1 tp XYZ(500.055908203125, 1860.876953125, 135.130126953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8096.12890625, 4245.166015625, 369.9806823730469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 XYZ(2744.823974609375, 2575.0126953125, 290.7453308105469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(7441.880859375, -5495.81103515625, 382.7735290527344)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Wildland Chests
+p1 tp XYZ(-1505.7249755859375, 12350.1201171875, 501.55621337890625)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5766.56494140625, -6634.86279296875, 372.1116027832031)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5605.125, -1758.886962890625, 135.630615234375)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5588.115234375, 482.3453674316406, 301.71221923828125)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Village
+p1 tp XYZ(-8199.6884765625, 3400.457763671875, 228.61141967773438)
+p1 waitforzonechange completion
+sleep 2
+
+#Village Artifacts
+p1 tp XYZ(-3990.43896484375, -3726.301025390625, 313.3309020996094)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8299.1337890625, -2783.533935546875, 405.1797180175781)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(1001.7559814453125, -5725.81591796875, 224.47442626953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-4572.93115234375, -2650.73095703125, 391.5009460449219)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Village Chests
+p1 tp XYZ(-2971.97412109375, -3941.031982421875, 336.481201171875)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-2723.9140625, -710.3839111328125, 75.74899291992188)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(2062.110107421875, -5347.47802734375, 342.9371032714844)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5399.4609375, -1105.27294921875, 335.340087890625)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Wildlands
+p1 tp XYZ(-373.7095642089844, 2947.855224609375, 114.82366943359375)
+p1 waitforzonechange completion
+sleep 2
+
+#Open Settings
+p1 sendkey ESC, 0.1
+
+#Click Realms Tab
+p1 waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Wait 
+sleep 30
+
+#Click Realms Right Arrow
+p1 waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Diego
+p1 waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+
+#Go To Diego 
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 5
+print arrived in realm diego
+
+#Wildland Artifacts
+p1 tp XYZ(500.055908203125, 1860.876953125, 135.130126953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8096.12890625, 4245.166015625, 369.9806823730469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 XYZ(2744.823974609375, 2575.0126953125, 290.7453308105469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(7441.880859375, -5495.81103515625, 382.7735290527344)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Wildland Chests
+p1 tp XYZ(-1505.7249755859375, 12350.1201171875, 501.55621337890625)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5766.56494140625, -6634.86279296875, 372.1116027832031)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5605.125, -1758.886962890625, 135.630615234375)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5588.115234375, 482.3453674316406, 301.71221923828125)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Village
+p1 tp XYZ(-8199.6884765625, 3400.457763671875, 228.61141967773438)
+p1 waitforzonechange completion
+sleep 2
+
+#Village Artifacts
+p1 tp XYZ(-3990.43896484375, -3726.301025390625, 313.3309020996094)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8299.1337890625, -2783.533935546875, 405.1797180175781)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(1001.7559814453125, -5725.81591796875, 224.47442626953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-4572.93115234375, -2650.73095703125, 391.5009460449219)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Village Chests
+p1 tp XYZ(-2971.97412109375, -3941.031982421875, 336.481201171875)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-2723.9140625, -710.3839111328125, 75.74899291992188)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(2062.110107421875, -5347.47802734375, 342.9371032714844)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5399.4609375, -1105.27294921875, 335.340087890625)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Wildlands
+p1 tp XYZ(-373.7095642089844, 2947.855224609375, 114.82366943359375)
+p1 waitforzonechange completion
+sleep 2
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Wait
+sleep 25
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Drake
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+
+#Go To Drake 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5
+
+#Wildland Artifacts
+p1 tp XYZ(500.055908203125, 1860.876953125, 135.130126953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8096.12890625, 4245.166015625, 369.9806823730469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 XYZ(2744.823974609375, 2575.0126953125, 290.7453308105469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(7441.880859375, -5495.81103515625, 382.7735290527344)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Wildland Chests
+p1 tp XYZ(-1505.7249755859375, 12350.1201171875, 501.55621337890625)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5766.56494140625, -6634.86279296875, 372.1116027832031)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5605.125, -1758.886962890625, 135.630615234375)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5588.115234375, 482.3453674316406, 301.71221923828125)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Village
+p1 tp XYZ(-8199.6884765625, 3400.457763671875, 228.61141967773438)
+p1 waitforzonechange completion
+sleep 2
+
+#Village Artifacts
+p1 tp XYZ(-3990.43896484375, -3726.301025390625, 313.3309020996094)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8299.1337890625, -2783.533935546875, 405.1797180175781)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(1001.7559814453125, -5725.81591796875, 224.47442626953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-4572.93115234375, -2650.73095703125, 391.5009460449219)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Village Chests
+p1 tp XYZ(-2971.97412109375, -3941.031982421875, 336.481201171875)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-2723.9140625, -710.3839111328125, 75.74899291992188)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(2062.110107421875, -5347.47802734375, 342.9371032714844)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5399.4609375, -1105.27294921875, 335.340087890625)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Wildlands
+p1 tp XYZ(-373.7095642089844, 2947.855224609375, 114.82366943359375)
+p1 waitforzonechange completion
+sleep 2
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Wait
+sleep 25
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Dryad
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+
+#Go To Dryad 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5
+
+#Wildland Artifacts
+p1 tp XYZ(500.055908203125, 1860.876953125, 135.130126953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8096.12890625, 4245.166015625, 369.9806823730469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 XYZ(2744.823974609375, 2575.0126953125, 290.7453308105469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(7441.880859375, -5495.81103515625, 382.7735290527344)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Wildland Chests
+p1 tp XYZ(-1505.7249755859375, 12350.1201171875, 501.55621337890625)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5766.56494140625, -6634.86279296875, 372.1116027832031)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5605.125, -1758.886962890625, 135.630615234375)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5588.115234375, 482.3453674316406, 301.71221923828125)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Village
+p1 tp XYZ(-8199.6884765625, 3400.457763671875, 228.61141967773438)
+p1 waitforzonechange completion
+sleep 2
+
+#Village Artifacts
+p1 tp XYZ(-3990.43896484375, -3726.301025390625, 313.3309020996094)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8299.1337890625, -2783.533935546875, 405.1797180175781)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(1001.7559814453125, -5725.81591796875, 224.47442626953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-4572.93115234375, -2650.73095703125, 391.5009460449219)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Village Chests
+p1 tp XYZ(-2971.97412109375, -3941.031982421875, 336.481201171875)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-2723.9140625, -710.3839111328125, 75.74899291992188)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(2062.110107421875, -5347.47802734375, 342.9371032714844)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5399.4609375, -1105.27294921875, 335.340087890625)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Wildlands
+p1 tp XYZ(-373.7095642089844, 2947.855224609375, 114.82366943359375)
+p1 waitforzonechange completion
+sleep 2
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Wait
+sleep 25
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Dworgyn
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+
+#Go To Dworgyn 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5
+
+#Wildland Artifacts
+p1 tp XYZ(500.055908203125, 1860.876953125, 135.130126953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8096.12890625, 4245.166015625, 369.9806823730469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 XYZ(2744.823974609375, 2575.0126953125, 290.7453308105469)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(7441.880859375, -5495.81103515625, 382.7735290527344)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Wildland Chests
+p1 tp XYZ(-1505.7249755859375, 12350.1201171875, 501.55621337890625)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5766.56494140625, -6634.86279296875, 372.1116027832031)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5605.125, -1758.886962890625, 135.630615234375)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(5588.115234375, 482.3453674316406, 301.71221923828125)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Village
+p1 tp XYZ(-8199.6884765625, 3400.457763671875, 228.61141967773438)
+p1 waitforzonechange completion
+sleep 2
+
+#Village Artifacts
+p1 tp XYZ(-3990.43896484375, -3726.301025390625, 313.3309020996094)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-8299.1337890625, -2783.533935546875, 405.1797180175781)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(1001.7559814453125, -5725.81591796875, 224.47442626953125)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-4572.93115234375, -2650.73095703125, 391.5009460449219)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Village Chests
+p1 tp XYZ(-2971.97412109375, -3941.031982421875, 336.481201171875)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-2723.9140625, -710.3839111328125, 75.74899291992188)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(2062.110107421875, -5347.47802734375, 342.9371032714844)
+sleep 0.5
+p1 sendkey X, 0.1
+p1 tp XYZ(-5399.4609375, -1105.27294921875, 335.340087890625)
+sleep 0.5
+p1 sendkey X, 0.1
+
+#Go to Wildlands
+p1 tp XYZ(-373.7095642089844, 2947.855224609375, 114.82366943359375)
+p1 waitforzonechange completion
+sleep 2
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Wait
+sleep 25
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Falmea
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+
+#Go To Falmea 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5

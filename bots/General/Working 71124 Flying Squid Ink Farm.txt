@@ -1,0 +1,49 @@
+# @name: Working 71124 Flying Squid Ink Farm
+# @zone: General
+# @author: Discord: ruin 🌸
+# @format: bot
+# @clients: > 1
+
+#tp to sigil and enter
+sleep 2
+p1 tp XYZ(7654.341796875, 1858.2601318359375, -11.87530517578125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass waitforzonechange completion
+
+#tp up for dialogue
+sleep 2
+p1 tp XYZ(128.07467651367188, -181.23007202148438, 0.1949462890625)
+
+#tp to first fight
+sleep 2
+p1 tp XYZ(1329.4669189453125, -3785.533935546875, 0.19554449617862701)
+sleep 2
+p1 waitforcombat completion
+sleep 2
+
+#tp for 2nd dialogue pop
+p1 tp XYZ(5250.20166015625, -4138.6826171875, 0.19500732421875)
+sleep 2
+
+#tp to second fight
+p1 tp XYZ(6650.57568359375, -4120.90380859375, 0.1949462890625)
+sleep 2
+p1 waitforcombat completion
+sleep 2
+
+#relog and re run
+mass sendkey ESC, .01
+Sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 1.1
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 1.1
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 2

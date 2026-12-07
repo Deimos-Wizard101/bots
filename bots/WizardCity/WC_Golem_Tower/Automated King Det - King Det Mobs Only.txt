@@ -1,0 +1,67 @@
+# @name: Automated King Det
+# @zone: WizardCity/WC_Golem_Tower
+# @author: Discord: Funnybunny
+# @format: bot
+# @clients: > 1
+
+# Change P1Name to the name of your Main Hitter on P1
+# Under Wizard101 Settings Make sure double click to Teleport is Off
+# Make sure Combat and Dialogue are on 
+# Start Bot in the Commons
+
+#    The Commons
+p1 tp XYZ( -6300, 2670, 229)
+p1 waitforzonechange completion
+sleep 2
+
+# Golem Court
+p1 tp XYZ(-3573, 1931, 50)
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+
+#    Entering Dungeon 
+p1 waitforfree 
+p1 tp XYZ(12998, -15124, 107)  # Teleport to the entrance
+log "ENTRANCE"
+sleep 1
+p1 walkto XYZ(13002, -15426, 180) # Walk to Sigil
+
+log "WAITING FOR DUNGEON"
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+
+except p1 friendtp P1Name  
+except p1 waitforfree
+sleep 2
+
+#    Fights 
+
+log "FIRST FIGHT"
+mass walkto XYZ(14, -4846, 539)  # Walk to 1st Dialogue
+sleep 1
+except p1 tp XYZ(-41, -3414, 539) # Support Teleport to 1st Fight
+p1 tp XYZ(-41, -3414, 539) #Hitter Teleport to 1st Fight
+mass waitforcombat completion # Wait for Fight to End
+sleep 1
+mass sendkey A, 0.3 
+sleep 0.1
+mass sendkey D, 0.3
+sleep 12
+
+log "SECOND FIGHT"
+mass tp XYZ(-287, -1571, 539) # Teleport to 2nd Dialogue
+sleep 1
+except p1 tp XYZ(83, -199, 0) #Support Teleport to 2nd Fight
+sleep 4
+p1 tp XYZ(83, -199, 0) Hitter Teleport to 2nd Fight
+mass waitforcombat completion # Wait for Fight to End
+sleep 1
+
+#    To the Commons 
+p1 sendkey END, 0.1
+p1 waitforzonechange completion
+sleep 1

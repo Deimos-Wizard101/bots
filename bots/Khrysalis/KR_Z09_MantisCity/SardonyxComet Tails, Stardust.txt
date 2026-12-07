@@ -1,0 +1,546 @@
+# @name: SardonyxComet Tails, Stardust
+# @zone: Khrysalis/KR_Z09_MantisCity
+# @author: Discord: Job application
+# @format: bot
+# @clients: > 1
+
+sleep 3
+p1 tp XYZ(1524.249, -2855.891, 19.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1493.245, -6314.935, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1  tp XYZ(3983.454, -6797.607, 300.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2475.139, -7312.207, -188.799)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(857.779, -8469.719, -188.799)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-736.007, -6548.131, 520.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-9060.042, -6239.534, 413.115)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-8650.238, -8583.877, 76.101)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7479.983, -3829.083, 399.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2028.287, -3183.289, 419.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2331.523, -630.114, -379.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2948.390, 93.158, -365.565)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5425.370, 2477.886, -398.603)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(8044.793, 2769.426, -211.392)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8966.166, -646.449, -67.186)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8024.669, -2146.578, 19.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(6680.618, 393.216, -177.787)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-5813.079, 695.854, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-6072.050, 3606.629, 0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4422.504, 6611.808, 56.058)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2378.232, 5967.824, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-18.967, 3552.884, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2039.343, 5122.462, 400.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5333.570, 7760.187, 432.769)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8318.408, 7904.354, 362.949)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(8321.162, 5472.041, 367.940)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3515.581, 2314.592, -379.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Diego
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+
+#Go To Diego 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+sleep 2
+p1 tp XYZ(1524.249, -2855.891, 19.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1493.245, -6314.935, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1  tp XYZ(3983.454, -6797.607, 300.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2475.139, -7312.207, -188.799)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(857.779, -8469.719, -188.799)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-736.007, -6548.131, 520.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-9060.042, -6239.534, 413.115)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-8650.238, -8583.877, 76.101)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7479.983, -3829.083, 399.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2028.287, -3183.289, 419.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2331.523, -630.114, -379.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2948.390, 93.158, -365.565)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5425.370, 2477.886, -398.603)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(8044.793, 2769.426, -211.392)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8966.166, -646.449, -67.186)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8024.669, -2146.578, 19.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(6680.618, 393.216, -177.787)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-5813.079, 695.854, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-6072.050, 3606.629, 0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4422.504, 6611.808, 56.058)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2378.232, 5967.824, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-18.967, 3552.884, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2039.343, 5122.462, 400.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5333.570, 7760.187, 432.769)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8318.408, 7904.354, 362.949)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(8321.162, 5472.041, 367.940)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3515.581, 2314.592, -379.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Dworgyn
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+
+#Go To Dworgyn 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+sleep 2
+p1 tp XYZ(1524.249, -2855.891, 19.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1493.245, -6314.935, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1  tp XYZ(3983.454, -6797.607, 300.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2475.139, -7312.207, -188.799)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(857.779, -8469.719, -188.799)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-736.007, -6548.131, 520.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-9060.042, -6239.534, 413.115)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-8650.238, -8583.877, 76.101)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7479.983, -3829.083, 399.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2028.287, -3183.289, 419.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2331.523, -630.114, -379.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2948.390, 93.158, -365.565)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5425.370, 2477.886, -398.603)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(8044.793, 2769.426, -211.392)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8966.166, -646.449, -67.186)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8024.669, -2146.578, 19.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(6680.618, 393.216, -177.787)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-5813.079, 695.854, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-6072.050, 3606.629, 0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4422.504, 6611.808, 56.058)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2378.232, 5967.824, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(-18.967, 3552.884, -0.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2039.343, 5122.462, 400.000)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5333.570, 7760.187, 432.769)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(8318.408, 7904.354, 362.949)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1 
+p1 tp XYZ(8321.162, 5472.041, 367.940)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3515.581, 2314.592, -379.999)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Falmea
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+
+#Go To Falmea 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8

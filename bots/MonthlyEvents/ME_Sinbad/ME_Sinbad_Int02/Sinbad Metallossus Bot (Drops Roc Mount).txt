@@ -1,0 +1,43 @@
+# @name: Sinbad Metallossus Bot (Drops Roc Mount)
+# @zone: MonthlyEvents/ME_Sinbad/ME_Sinbad_Int02
+# @author: Discord: Joe Cowdome
+# @format: bot
+# @clients: > 4
+
+mass buypotions ifneeded
+sleep 2
+mass usepotion 40, 15
+sleep 2
+p4 sendkey HOME
+p4 waitforzonechange completion
+sleep 2
+p4 teleport XYZ(-40, -5466, 16)
+p1 friendtp (p4 name)
+p2 friendtp (p4 name)
+p3 friendtp (p4 name)
+sleep 7
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass teleport XYZ(2015, -5887, -2052)
+mass waitfordialogue
+sleep 3
+mass teleport XYZ(3648, -6073, -2052)
+sleep 3
+mass sendkey X, 0.4
+mass sendkey X, 0.4
+mass waitfordialogue
+sleep 39
+mass walkto XYZ(3811, -2349, -1905)
+sleep 10
+p1 teleport XYZ(1042, 4794, -3531)
+sleep 1
+p2 teleport XYZ(1042, 4794, -3531)
+sleep 1
+p3 teleport XYZ(1042, 4794, -3531)
+sleep 1
+p4 teleport XYZ(1042, 4794, -3531)
+mass waitforcombat completion
+sleep 2
+mass usepotion 40, 15
+sleep 2

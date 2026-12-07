@@ -1,0 +1,54 @@
+# @name: Malistaire Skip AFK bot (Dragonspyre 1 - 4)
+# @zone: DragonSpire
+# @author: Discord: Geeked
+# @format: bot
+# @clients: >= 1
+
+mass usepotion 20,10
+sleep 2
+mass friendtp Mariah Moon
+sleep 8
+mass sendkey X, 0.3
+sleep 20
+mass tp XYZ(3769.5952148375, 11490.771484375, -403.51519775390625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-844.6585693359375, -10517.546875, -2404.23779296875)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-1376.6143798828125, -82.77426147460938, -5362.43408203125)
+sleep 1
+mass walkto XYZ(-1385.417236328125, 5543.33056640625, -5777.4228515625)
+sleep 3
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+sleep 25
+mass walkto XYZ(-10.952378273010254, 5505.12060546875, -5777.42333984375)
+mass waitforfree
+sleep 3
+mass tp XYZ(3505.955322265625, 9273.076171875, 4734.29833984375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(591.5687255859375, 33.80082321166992, -2.628753662109375)
+mass waitforzonechange completion 
+sleep 1
+mass tp XYZ(-989.2362670898438, 1280.56689453125, 4734.236328125)
+sleep 2
+mass sendkey X, 0.5
+sleep 1
+mass tp XYZ(-1386.6668701171875, 11579.4345703125, 4734.21142578125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1476.91552734375, 8813.9052734375, 410.40386962890625)
+mass waitforfree
+sleep 1
+mass tp closestmob
+mass waitforcombat completion
+sleep 6
+mass walkto XYZ(-303.786865234375, 8846.314453125, 410.4037780761719)
+sleep 1
+mass walkto XYZ(-1516.8345947265625, 8489.4443359375, 626.3646240234375)
+sleep 15
+mass walkto XYZ(-3046.940185546875, 7378.11376953125, 626.3649291992188)
+mass waitforcombat completion
+sleep 20

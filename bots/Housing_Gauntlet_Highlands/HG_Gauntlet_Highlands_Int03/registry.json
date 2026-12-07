@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03",
+  "world": "Housing_Gauntlet_Highlands",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Unforgiven Dead Gauntlet bot (4 players)",
+      "zone": "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03",
+      "world": "Housing_Gauntlet_Highlands",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03/Unforgiven Dead Gauntlet bot (4 players).txt"
+    }
+  ]
+}

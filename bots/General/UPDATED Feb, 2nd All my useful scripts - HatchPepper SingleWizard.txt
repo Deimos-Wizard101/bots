@@ -1,0 +1,48 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+block dungeon {
+    mass tp XYZ(3815.999, -11567.999, 3738.932)
+
+    until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sleep 0.1
+    }
+
+    mass sendkey X, 0.2
+    waitforzonechange completion
+
+    mass tp XYZ(-681.249, -768.806, -500.000)
+
+    if mass windowvisible ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton'] {
+        times 3 {
+            mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+        }
+        sleep 2
+        mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+        mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+        mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+        mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+        mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard3'] #YOU CAN CHANGE 'chkSnackCard4' FROM 0 - 4 TO USE ANY OF THE 5 SNACK SLOTS
+        mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard3']  #YOU CAN CHANGE 'chkSnackCard4' FROM 0 - 4 TO USE ANY OF THE 5 SNACK SLOTS
+        mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+        mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+        mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+    }
+    mass teleport XYZ(-198.759, -245.290, -31.413)
+
+    while mass windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+        mass sendkey ENTER, 0.1
+    }
+    waitforzonechange completion
+}
+
+loop {
+    call dungeon
+    until mass windowtext ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton', 'PetPowerCooldownText'] contains "0" {
+        sleep 0.1
+    }
+}

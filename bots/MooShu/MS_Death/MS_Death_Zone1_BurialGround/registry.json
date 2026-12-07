@@ -1,0 +1,17 @@
+{
+  "zone": "MooShu/MS_Death/MS_Death_Zone1_BurialGround",
+  "world": "MooShu",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Mooshu Lost-Pages Under Level 50 For Rewards",
+      "zone": "MooShu/MS_Death/MS_Death_Zone1_BurialGround",
+      "world": "MooShu",
+      "author": "Discord: Reo420 [18+]",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Farms the MooShu Lost Pages event on loop (Mirror -> Sigil -> Mobs -> Boss -> Exit).",
+      "path": "bots/MooShu/MS_Death/MS_Death_Zone1_BurialGround/Lost Pages Mooshu Declan Under level 50.txt"
+    }
+  ]
+}

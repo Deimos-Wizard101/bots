@@ -1,0 +1,122 @@
+# @name: Azoth Scout Bots
+# @zone: General
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: >= 1
+
+#Begin in Commons
+#If utilizing on multiple clients, start them in different realms
+#Enjoy
+
+#Tracker
+print Beginning TP Loop
+
+#Pavilion Water
+mass tp XYZ(7087.17529296875, -1306.1717529296875, 2.566131591796875)
+mass entitytp flax
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp mushroom
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Commons Fountain
+mass tp XYZ(4036.273681640625, 349.5735168457031, -67.2681884765625)
+mass entitytp flax
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp mushroom
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Carousel
+mass tp XYZ(-4019.81103515625, 1574.9822998046875, 229.00082397460938) 
+mass entitytp flax
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp mushroom
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Lake
+mass tp XYZ(1916.5521240234375, 44.85554122924805, 2.351593017578125)
+mass entitytp flax
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp mushroom
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Tracker
+print Replenishing Happiness
+
+#Replenish Happiness
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+
+#Tracker
+print Happiness Replenished 
+

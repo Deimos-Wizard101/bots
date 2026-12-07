@@ -1,0 +1,27 @@
+{
+  "zone": "WizardCity/WC_Streets/WC_Catacombs",
+  "world": "WizardCity",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Whispering Spelucher",
+      "zone": "WizardCity/WC_Streets/WC_Catacombs",
+      "world": "WizardCity",
+      "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher - Whispering Spelucher 2p tp in.txt"
+    },
+    {
+      "name": "Whispering Spelucher",
+      "zone": "WizardCity/WC_Streets/WC_Catacombs",
+      "world": "WizardCity",
+      "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher - Whispering Spelucher.txt"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+# @name: Zafaria Zeke Bot
+# @zone: Zafaria
+# @author: Discord: GᛟdOfTheAccᛟrd
+# @format: bot
+# @clients: == 1
+
+#7_zafaria_zeke
+#Go to baobab crown and get quest from zeke then run bot.
+#1 Unavoidable Boss Fight (easy Solo, 2 Blades 1 7pip AOE)
+#Must Have Completed The Queen's Side Quest "Stone Age" In Stone Town
+
+p1 sendkey END, 0.5
+p1 waitforzonechange completion
+
+
+#Baobab Market Sock Monkey
+p1 tp XYZ(9016.7822265625, 1691.61474609375, -853.4017333984375)
+p1 waitforzonechange completion
+p1 tp XYZ(5395.9765625, -3980.410888671875, 20.86053466796875)
+sleep 3
+p1 tp XYZ(-7559.0654296875, 603.025146484375, 409.6799621582031)
+p1 waitforzonechange completion
+sleep 1
+
+
+#Savannah Sock Monkey
+p1 tp XYZ(-1634.14697265625, 3716.51611328125, -888.869873046875)
+p1 waitforzonechange completion
+p1 tp XYZ(-1311.0859375, 2308.712158203125, 2.405609130859375)
+sleep 3
+p1 tp XYZ(27864.451171875, 3913.041748046875, 533.6978759765625)
+p1 waitforzonechange completion
+sleep 1
+
+#Zamunda Outskirts Sock Monkey
+p1 tp XYZ(-402.1426696777344, 6268.31640625, -721.1304931640625)
+p1 walkto XYZ(-756.364501953125, 6749.64404296875, -679.499267578125)
+p1 waitforzonechange completion
+p1 tp XYZ(7522.9990234375, -952.2214965820312, 22.155792236328125)
+sleep 3
+
+#Zamunda Sock Monkey
+p1 tp XYZ(-4947.923828125, 2750.238037109375, 8.752593994140625)
+p1 walkto XYZ(-4914.7041015625, 3422.82275390625, 8.752593994140625)
+p1 waitforzonechange completion
+p1 tp XYZ(3184.88427734375, -1978.8538818359375, -20.6580810546875)
+sleep 1
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+p1 tp XYZ(-1746.670654296875, 1461.3873291015625, 12.78448486328125)
+sleep 3
+p1 tp XYZ(-1934.981689453125, -1136.6884765625, 2.0)
+p1 waitforzonechange completion
+p1 tp XYZ(-1209.488037109375, -7293.80322265625, -20.65802001953125)
+p1 walkto XYZ(-1165.87939453125, -8196.353515625, 11.701812744140625)
+p1 waitforzonechange completion
+p1 tp XYZ(-4329.08984375, -8283.04296875, 41.190582275390625)
+p1 walkto XYZ(-4528.40185546875, -9439.59375, 69.052001953125)
+p1 waitforzonechange completion
+sleep 3
+
+#Stone Town Sock Monkey
+p1 tp XYZ(487.86346435546875, 1454.5543212890625, -1067.354248046875)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-5357.58984375, 8337.78125, 257.969970703125)
+sleep 3
+
+#Waterfront Sock Monkey
+p1 tp XYZ(559.2515869140625, 98.46002197265625, -474.3571472167969)
+sleep 1
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(4622.3154296875, 8549.66796875, -67.919677734375)
+sleep 1
+p1 walkto XYZ(4356.134765625, 8506.28125, -42.197174072265625)
+p1 waitforzonechange completion
+p1 tp XYZ(-5129.5927734375, 175.09173583984375, 320.5379943847656)
+sleep 3
+p1 tp XYZ(-309.2845153808594, 56.2023811340332, -2.000030517578125)
+p1 walkto XYZ(451.85662841796875, -46.388389587402344, -2.000030517578125)
+p1 waitforzonechange completion
+
+#Elephant Graveyard Sock Monkey
+p1 sendkey END, 0.5
+p1 waitforzonechange completion
+p1 tp XYZ(205.3037109375, 861.0538940429688, -977.65869140625)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-6577.93115234375, 2121.22021484375, -9.076812744140625)
+sleep 3
+
+#Go turn in quest
+p1 tp XYZ(1188.48388671875, -7779.4990234375, 27.80792236328125)
+sleep 1
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(4186.48681640625, 5635.27587890625, -8.683929443359375)
+p1 walkto XYZ(3543.251708984375, 6114.140625, 158.23641967773438)
+p1 waitforzonechange completion
+p1 tp XYZ(6155.70166015625, 1201.0013427734375, 209.43307495117188)
+sleep 1
+p1 sendkey X, 0.5
+
+kill

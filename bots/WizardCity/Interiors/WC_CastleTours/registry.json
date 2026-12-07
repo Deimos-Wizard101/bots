@@ -1,0 +1,47 @@
+{
+  "zone": "WizardCity/Interiors/WC_CastleTours",
+  "world": "WizardCity",
+  "count": 4,
+  "bots": [
+    {
+      "name": "Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Tranzmuter (Luke)",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm - SpiralSceneBot.txt"
+    },
+    {
+      "name": "Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Tranzmuter (Luke)",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm - SpiralSceneHouseTourBot.txt"
+    },
+    {
+      "name": "The ULTIMATE Training Point Bot Zeke Eloise",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise - BLVDGRIZZLEANDWYSTERIA.txt"
+    },
+    {
+      "name": "The ULTIMATE Training Point Bot Zeke Eloise",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise - GotoZekeandEloise.txt"
+    }
+  ]
+}

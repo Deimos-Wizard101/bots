@@ -1,0 +1,17 @@
+{
+  "zone": "Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04",
+  "world": "Grizzleheim",
+  "count": 1,
+  "bots": [
+    {
+      "name": "halfang bristlecrown sigil bot script",
+      "zone": "Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04",
+      "world": "Grizzleheim",
+      "author": "Discord: DIRTYxNACHO",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04/halfang bristlecrown sigil bot script.txt"
+    }
+  ]
+}

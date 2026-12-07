@@ -1,0 +1,27 @@
+{
+  "zone": "MooShu/MS_Catmandu",
+  "world": "MooShu",
+  "count": 2,
+  "bots": [
+    {
+      "name": "!!! IMPROVED !!! Polygon Farm [Catmandu]",
+      "zone": "MooShu/MS_Catmandu",
+      "world": "MooShu",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Catmandu/!!! IMPROVED !!! Polygon Farm [Catmandu] - polygonfarmerimproved.txt"
+    },
+    {
+      "name": "!!! IMPROVED !!! Polygon Farm [Catmandu]",
+      "zone": "MooShu/MS_Catmandu",
+      "world": "MooShu",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Catmandu/!!! IMPROVED !!! Polygon Farm [Catmandu] - polygonfarmerimprovednowwithazoth.txt"
+    }
+  ]
+}

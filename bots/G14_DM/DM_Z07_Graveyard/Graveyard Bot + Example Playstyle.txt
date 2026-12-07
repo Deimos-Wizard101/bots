@@ -1,0 +1,87 @@
+# @name: Graveyard Bot + Example Playstyle
+# @zone: G14_DM/DM_Z07_Graveyard
+# @author: Discord: ĒÐ
+# @format: bot
+# @clients: > 1
+
+except p1 tp p1
+sleep 5
+mass tp XYZ(0.9779069423675537, 2014.5875244140625, 0.699981689453125)
+sleep 5
+mass walkto XYZ(18.769075393676758, 2502.30322265625, 0.699981689453125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+#insidegate
+mass walkto XYZ(0.02954096719622612, -2481.53564453125, 0.519500732421875)
+sleep 4
+mass walkto XYZ(-1.0019681453704834, -1561.1361083984375, 0.519561767578125)
+sleep 1
+p1 walkto XYZ(-2.350192070007324, -358.1363525390625, 0.51959228515625)
+sleep 1.5
+mass walkto XYZ(-36.026, 201.830, 154.666)
+mass waitforcombat completion
+sleep 2
+mass entitytp health
+sleep 3
+mass entitytp health
+sleep 3
+#afterfirstfight
+mass tp XYZ(22.9982852935791, 2377.57373046875, 0.519683837890625)
+sleep 2
+except p1 walkto XYZ(-13.857662200927734, 3115.859375, 0.519683837890625)
+except p1 waitforzonechange completion
+sleep 7
+p1 walkto XYZ(-13.857662200927734, 3115.859375, 0.519683837890625)
+p1 waitforzonechange completion
+sleep 5
+p1 tp XYZ(22.997102737426758, 1594.115234375, 130.70013427734375)
+sleep 5
+p1 walkto XYZ(46.03886413574219, 194.02603149414062, 0.0)
+sleep 2
+mass tp XYZ(-10.265, 312.501, 94.355)
+sleep 2
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(-88.247, 2293.856, 200.940)
+sleep 4
+except p1 walkto XYZ(-17.564096450805664, 3050.433837890625, 200.97866821289062)
+except p1 waitforzonechange completion
+sleep 8
+p1 walkto XYZ(-17.564096450805664, 3050.433837890625, 200.97866821289062)
+p1 waitforzonechange completion
+sleep 4
+#malistaire
+mass walkto XYZ(22.17571449279785, -2032.061767578125, 3.0517578125e-05)
+sleep 15
+mass tp XYZ(-48.8780403137207, -508.722412109375, 0.0)
+mass waitforcombat completion
+sleep 1.2
+mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+mass waitforzonechange completion
+sleep 2
+mass entitytp health
+sleep 3
+mass entitytp health
+sleep 6
+p1 tp XYZ(-4446.46728515625, -1673.7833251953125, -122.98287963867188)
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 7
+sleep 2
+#P1NAMEGOESHERE
+except p1 friendtp ...
+sleep 5
+mass usepotion 30 15
+
+
+
+

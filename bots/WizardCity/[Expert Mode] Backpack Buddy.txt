@@ -1,0 +1,92 @@
+###deimos_expertmode
+# @name: [Expert Mode] Backpack Buddy
+# @zone: WizardCity
+# @author: Discord: Mr.Fluff
+# @format: expertmode
+# @clients: == 1
+
+# Important! Set Backpack Buddy in the Bazzar to sell waht you want it to sell as this modual only sells based on that setting
+
+block Backpack_Buddy {
+    print "[Fluff_Bot] Backpack Buddy"
+	print "[Fluff_Bot] Returning to dorm"
+	until inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+		clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+		sleep 2
+	}
+    waitforfree
+	print "[Fluff_Bot] Teleporting to Ravenwood"
+	until inzone WizardCity/WC_Ravenwood {
+		tp XYZ(-200.331, -17.754, 0.000)
+		sleep 2
+	}
+    waitforfree
+	print "[Fluff_Bot] Teleporting to WC_Hub"
+	until inzone WizardCity/WC_Hub {
+		tp XYZ(52.298, -2203.369, -156.441)
+		sleep 2
+	}
+    waitforfree
+	print "[Fluff_Bot] Teleporting to WC_Shop_Area"
+	until inzone WizardCity/WC_Shop_Area {
+		tp XYZ(1377.677, -3764.270, -27.992)
+		sleep 2
+	}
+    waitforfree
+	print "[Fluff_Bot] Teleporting to WC_OldeTown"
+	until inzone WizardCity/WC_Streets/WC_OldeTown {
+		tp XYZ(-6283.726, -3192.412, -29.625)
+		sleep 2
+	}
+    waitforfree
+	print "[Fluff_Bot] Teleporting to WC_OldeTown_AuctionHouse"
+	until inzone WizardCity/WC_Streets/Interiors/WC_OldeTown_AuctionHouse {
+		tp XYZ(-1697.784, 2277.124, -272.944)
+		sleep 2
+	}
+    waitforfree
+    loop {
+        tp XYZ(131.398, 379.328, 2.179)
+        if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            sendkey X, 0.1
+            sleep 2
+            break
+        }
+    }
+    waitforfree
+    clickwindow ['WorldView', 'BazaarMainWindow', 'BackpackBuddyButton']
+    sleep 2
+    clickwindow ['WorldView', 'BackpackBuddyWindow', 'BackpackBuddySellButton']
+    sleep 2
+    clickwindow ['WorldView', 'BackpackBuddyWindow', 'BackpackBuddySellButton']
+    sleep 2
+    clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+    print "[Fluff_Bot] Waiting for sell to compleete"
+    while windowvisible ['WorldView', 'BackpackBuddyWindow'] {
+        sleep 2
+    }
+	print "[Fluff_Bot] Returning to dorm"
+	until inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+		clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+		sleep 2
+	}
+    waitforfree
+}
+
+# if bag is full and players are Rich stop bot
+print "[Fluff_Bot] Checking bagcount & Gold"
+if bagcount 100% {
+    if gold 100% {
+        # remove the # before kill to kill the bot if Bag is full & max Gold
+        print "[Fluff_Bot] Gold Full"
+        # kill
+    }
+    print "[Fluff_Bot] Bag Full"
+    # kill
+    call Mass_Sell
+    if gold 100% {
+        # remove the # before kill to kill the bot After Selling And Gold is Max
+        print "[Fluff_Bot] Gold Full"
+        # kill
+    }
+}

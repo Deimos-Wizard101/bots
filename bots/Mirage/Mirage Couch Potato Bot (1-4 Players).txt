@@ -1,0 +1,15 @@
+# @name: Mirage Couch Potato Bot (1-4 Players)
+# @zone: Mirage
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+# use a potion if client falls below 25% health or 20% mana
+mass usepotion 25 20
+mass teleport XYZ(7807.55615234375, -548.7058715820312, 60.263275146484375) # teleport to ghulture
+mass waitforcombat completion
+sleep 0.3
+mass sendkey A, 0.3
+sleep 0.3
+mass teleport XYZ(8161.09521484375, -526.105712890625, 60.26324462890625) # reset to ghulture pos make faster combat
+

@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/Interiors/KR_Z12_I03_Galleries",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Kravenly only galleries bot",
+      "zone": "Khrysalis/Interiors/KR_Z12_I03_Galleries",
+      "world": "Khrysalis",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Khrysalis/Interiors/KR_Z12_I03_Galleries/Kravenly only galleries bot.txt"
+    }
+  ]
+}

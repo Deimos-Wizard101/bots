@@ -1,0 +1,27 @@
+# @name: Zarathax bot and playstyle for Void raid keys
+# @zone: General
+# @author: Discord: Thedoctor147
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(16532.8046875, -14587.0205078125, 933.8435668945312)
+sleep 3
+mass sendkey X, 1
+mass sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-71.18876647949219, 452.34027099609375, 0.123504638671875)
+sleep 2
+mass tp XYZ(-71.18876647949219, 452.34027099609375, 0.123504638671875)
+mass waitforcombat completion
+mass sendkey W, 1
+mass sendkey S, 1
+sleep 1
+mass sendkey W, 1
+mass sendkey S, 1
+sleep 2
+mass tp XYZ(-9.665544509887695, 1383.3851318359375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 3

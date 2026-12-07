@@ -1,0 +1,236 @@
+###deimos_expertmode
+# @name: Spellements Rank 2-6 (Boss Farming)
+# @zone: DragonSpire
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: > 4
+
+#DIALOGUE & COMBAT (ENABLED).
+#START P4 IN 'THE GRAND CHASM'. P1, P2, P3 ANYWHERE IN DRAGONSPYRE.
+#CHANGE "FRIENDNAME" TO HITTERNAME BELOW.
+#'DBCLICK GO TO FRIEND' SETTING (NO).
+
+
+
+loadplaystyle `
+Feint @ boss | Phoenix[Epic] @ boss | FrostBeetleFire[Epic] @ boss
+`
+
+
+
+block friend {
+p1:p2:p3 friendtp FRIENDNAME
+}
+
+
+
+#P1, P2, P3
+block load {
+p1:p2:p3 waitforzonechange completion
+
+while not p1:p2:p3 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            p1:p2:p3 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block scale {
+#GO TO SCALE
+if not p1:p2:p3 inzone DragonSpire/DS_Hub_Cathedral {
+p1:p2:p3 sendkey END, 0.1
+call load
+}
+
+
+
+p1:p2:p3 tp XYZ(1218.593, -1201.449, -0.074)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3 sendkey X
+p1:p2:p3 sendkey X, 0.1
+p1:p2:p3 sendkey X, 0.1
+call load
+
+p1:p2:p3 tp XYZ(-5416.082, 10067.001, 1998.800)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3 sendkey X
+p1:p2:p3 sendkey X, 0.1
+p1:p2:p3 sendkey X, 0.1
+call load
+
+while p1:p2:p3 inzone DragonSpire/DS_A3_Kings/DS_A3_FlightPath {
+                                                                p1:p2:p3 sendkey X, 0.1
+                                                                sleep .5
+}
+
+while not p1:p2:p3 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+                                                                                  sleep .5
+}
+
+while p1:p2:p3 loading {
+                  sleep .5
+}
+
+while not p1:p2:p3 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            p1:p2:p3 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+ }
+
+if p1:p2:p3 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+                                                                     p1:p2:p3 tp XYZ(-35.025, 6065.250, 100.000)
+                                                                     p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                                     p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                                     p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                                     p1:p2:p3 sendkey X
+                                                                     p1:p2:p3 sendkey X, 0.1
+                                                                     p1:p2:p3 sendkey X, 0.1
+         p1:p2:p3 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+                                                                     call load
+}
+
+#SCALE
+if any windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] { 
+        p1:p2:p3 sendkey B, 0.1
+        p1:p2:p3 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+        p1:p2:p3 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+        p1:p2:p3 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+        p1:p2:p3 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        p1:p2:p3 sendkey B, 0.1
+}
+sleep 1
+
+p1 tp XYZ(66.900, 503.128, -274.890)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+p2 tp XYZ(66.900, 503.128, -274.890)
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X
+p2 sendkey X, 0.1
+p2 sendkey X, 0.1
+p2 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+p3 tp XYZ(66.900, 503.128, -274.890)
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 sendkey X
+p3 sendkey X, 0.1
+p3 sendkey X, 0.1
+p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+
+call friend
+call load
+}
+
+
+
+
+block dungeon {
+#POTIONS
+p1:p2:p3:p4 buypotions ifneeded
+
+if p1 healthbelow 20% {
+     p1 usepotion
+}
+if p2 healthbelow 20% {
+     p2 usepotion
+}
+if p3 healthbelow 20% {
+     p3 usepotion
+}
+if p4 healthbelow 20% {
+     p4 usepotion
+}
+
+if p1 manabelow 3% {
+     p1 usepotion
+}
+if p2 manabelow 3% {
+     p2 usepotion
+}
+if p3 manabelow 3% {
+     p3 usepotion
+}
+if p4 manabelow 3% {
+     p4 usepotion
+}
+
+
+
+
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(8086.546, -6864.115, -916.777) {
+                                                                 p1:p2:p3:p4 tp XYZ(8086.546, -6864.115, -916.777)
+} 
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+times 10 {
+mass sendkey X
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+}
+sleep 5
+mass sendkey X
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1:p2:p3:p4 waitforzonechange completion
+
+
+
+#FIGHT
+while not p1:p2:p3:p4 incombat {
+                  p1:p2:p3 tp XYZ(-25.571, 306.325, 0.000)
+                  p4 tp XYZ(-25.571, 306.325, 0.000)
+}
+
+while p1:p2:p3:p4 incombat {
+                            p1:p2:p3:p4 waitforcombat completion
+}
+
+
+
+
+
+#EXIT
+while not any hasxyz XYZ(-31.193, 1777.644, 0.000) {
+                                                    times 2 {
+                                                    p1:p2:p3:p4 tp XYZ(-31.193, 1777.644, 0.000)
+ }
+}
+
+p1:p2:p3:p4 tp XYZ(-31.193, 1777.644, 0.000)
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm {
+                                                                             sleep .5
+}
+
+}
+
+
+
+
+
+###STARTS HERE###
+call scale
+
+times 110 {
+          call dungeon
+}

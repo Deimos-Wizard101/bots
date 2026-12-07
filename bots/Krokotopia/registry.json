@@ -1,0 +1,127 @@
+{
+  "zone": "Krokotopia",
+  "world": "Krokotopia",
+  "count": 12,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Krokotopia/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Krokotopia Main Quest Tree.txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) - Power Leveling 1-25 - Lxghtend.txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) - Power Leveling 1-25 V1.4 - Lxghtend.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - KrokotopiaMainQuestTreeALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Krokotopia/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - KrokotopiaMainQuestTreeP1-Client.txt"
+    },
+    {
+      "name": "Full Auto Krokotopia Beetle Collector",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: Peep",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Krokotopia/Full Auto Krokotopia Beetle Collector.txt"
+    },
+    {
+      "name": "Krokotopia Zeke Bot",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: Funnybunny",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/Krokotopia Zeke Bot - Krok Zeke.txt"
+    },
+    {
+      "name": "Krokotopia Zeke Bot",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: Funnybunny",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/Krokotopia Zeke Bot - krok zeke (2).txt"
+    },
+    {
+      "name": "Level 1 - 25 Power Leveling Bot (Requires Carry Account)",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: tap",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Krokotopia/Level 1 - 25 Power Leveling Bot (Requires Carry Account).txt"
+    },
+    {
+      "name": "(EXPERTMODE) Quality of Life",
+      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

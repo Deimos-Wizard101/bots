@@ -1,0 +1,27 @@
+{
+  "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
+  "world": "Marleybone",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Barkingham Rooftops",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
+      "world": "Marleybone",
+      "author": "Discord: TruckstopJuggla",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops - barkingham.txt"
+    },
+    {
+      "name": "Barkingham Rooftops",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
+      "world": "Marleybone",
+      "author": "Discord: TruckstopJuggla",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops - rooftoper.txt"
+    }
+  ]
+}

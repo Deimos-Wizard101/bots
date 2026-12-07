@@ -1,0 +1,215 @@
+###deimos_expertmode
+# @name: Trial of the Spheres Bot (Level Scaled)
+# @zone: Celestia/CL_Hub
+# @author: Discord: ChubbleBlubber
+# @format: expertmode
+# @clients: >= 1
+
+###speedhack OFF, dialogue ON, and combat playstyle NEEDED
+
+###sigil
+mass tp XYZ(0.338, 15422.746, -1049.699)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+###first room
+mass tp XYZ(-25.158, -3674.242, 0.000)
+sleep 0.5
+mass tp XYZ(-2324.076, -4540.225, 0.000)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass walkto XYZ(-2800.467, -5163.651, 0.000)
+sleep 0.5 
+mass tp XYZ(-3391.346, -4738.398, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(-4026.883, -4397.697, -0.000)
+sleep 0.5
+mass tp XYZ(-3614.520, -3601.388, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+
+###second puzzle
+mass tp XYZ(-3355.197, 1086.700, 0.000)
+sleep 0.5
+mass tp XYZ(-3673.804, 1879.493, 13.904)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(-4192.641, 2669.115, 0.000)
+sleep 0.5
+mass tp XYZ(-4899.079, 2224.823, 18.099)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 3
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(-5703.602, 1966.166, 0.000)
+sleep 0.5
+mass tp XYZ(-5261.649, 1079.639, 18.099)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass sendkey X, 0.1
+sleep 0.5
+
+###third puzzle
+mass tp XYZ(1708.220, -2815.989, 0.000)
+sleep 0.5
+mass tp XYZ(1234.204, -3356.611, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(1256.193, -4318.858, 0.000)
+sleep 0.5
+mass tp XYZ(2846.945, -4911.640, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(3670.641, -4850.095, 0.000)
+sleep 0.5
+mass tp XYZ(3863.802, -4116.070, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(3741.983, -3038.177, 0.000)
+sleep 0.5
+mass tp XYZ(2848.123, -2186.778, -0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 6
+mass tp XYZ(13.081, 3849.008, 0.000)
+mass waitforzonechange completion
+
+#second room
+mass tp XYZ(3.720, 31.740, 0.000)
+mass waitforcombat completion
+sleep 1
+mass entitytp Mana
+sleep 0.5
+mass entitytp Health
+sleep 0.5
+mass tp XYZ(28.373, 1800.355, 0.000)
+mass waitforzonechange completion
+
+###third room
+mass tp XYZ(30.229, 3600.911, 1036.116)
+sleep 0.5
+mass entitytp CL-Moon-Boss-R10
+mass waitforcombat completion
+mass tp XYZ(-6.201, 8564.293, 1036.116)
+mass waitforzonechange completion
+
+###fourth room
+mass tp XYZ(-3754.993, 3110.178, 539.999)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-3123.154, -3764.679, 539.999)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(3793.693, -3120.688, 539.999)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(3132.096, 3755.088, 539.999)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+
+###chests and statues
+mass tp XYZ(2163.085, 1956.056, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(723.876, 776.455, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-2188.819, -1974.338, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(-747.091, -723.546, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-1970.080, 2191.361, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(-753.054, 729.302, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(1944.691, -2209.887, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass walkto XYZ(733.562, -765.154, 0.000)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(6.063, -0.655, 0.000)
+mass waitforzonechange completion
+
+###final room!
+mass entitytp CL-Sun-Boss-R10
+mass waitforcombat completion
+sleep 2
+mass sendkey END, 0.1
+mass waitforzonechange completion

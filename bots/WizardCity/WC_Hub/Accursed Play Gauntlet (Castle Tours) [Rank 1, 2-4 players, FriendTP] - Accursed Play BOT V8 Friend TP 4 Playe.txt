@@ -1,0 +1,117 @@
+# @name: Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP]
+# @zone: WizardCity/WC_Hub
+# @author: Discord: WizPrincess
+# @format: bot
+# @clients: > 1
+
+#TP to Character
+sleep 2
+mass friendtp christina death
+mass waitforpath ['WorldView', 'NPCRangeWin']
+sleep 5
+mass sendkey X, 0.3
+sleep 0.3
+mass sendkey X, 0.3
+sleep 0.3
+mass sendkey X, 0.3
+sleep 0.3
+mass waitforzone Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int01
+sleep 4
+
+#TP TO PICK UP MAIN QUEST & BEGIN DUNGEON
+mass tp XYZ(200.2763671875, 875.3825073242188, 0.0)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+
+#TELEPORT TO ENTER MAIN THEATRE
+mass tp XYZ(2.4011754989624023, 1290.532958984375, 3.0517578125e-05)
+mass waitforzonechange to Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int02
+sleep 3
+
+#walking to pick up voice dialgoue before fight
+mass walkto XYZ(-8.970821380615234, -799.341064453125, -77.28900146484375)
+sleep 3
+mass walkto XYZ(-8.970821380615234, -1770.1416015625, -319.7712707519531)
+sleep 3
+mass waitfordialogue completion
+sleep 20
+
+#FIRST FIGHT WITH WIZARDS
+p1 tp closestmob
+sleep 3
+mass tp closestmob
+mass waitforcombat completion
+sleep 3
+
+#teleport after battle to continue quest
+mass tp XYZ(-55.12726974487305, 113.3589859008789, -2.667266845703125)
+mass waitforzonechange to Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int01
+sleep 4
+
+mass walkto XYZ(81.34815216064453, 843.5100708007812, 0.0)
+sleep 3
+mass sendkey X, 0.3
+sleep 3
+
+
+#teleport into next room with second mob fight
+mass tp XYZ(-1186.8360595703125, 1001.652587890625, 0.0)
+mass waitforzonechange to Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int03
+sleep 4
+
+#CONTINUE QUEST
+mass tp XYZ(-17.013458251953125, -1729.083740234375, 82.498779296875)
+sleep 2
+
+#SECOND MOB FIGHT
+p1 tp closestmob
+sleep 3
+mass tp closestmob
+mass waitforcombat completion
+sleep 4
+
+#teleport to leave after the fight
+mass tp XYZ(-5.400809288024902, -2313.641357421875, 82.50900268554688)
+mass waitforzonechange to Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int01
+sleep 4
+
+#PUT ORB ON TO ENTER BLACK PORTAL
+mass tp XYZ(-235.34519958496094, 1117.676025390625, 3.0517578125e-05)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitfordialogue completion
+sleep 7
+
+#TELEPORT INTO PORTAL ZONE CHANGE
+mass tp XYZ(-52.38563919067383, 1288.135498046875, -6.103515625e-05)
+mass waitforzonechange to Housing_Gauntlet_Theater/Gauntlet_01/TheaterGauntlet_G01_Int04
+sleep 4
+
+#CONTINUE QUEST LINE
+mass tp XYZ(8.970000267028809, -1524.1602783203125, -258.0868835449219)
+sleep 2
+
+#FINAL BOSS FIGHT
+p1 tp closestmob
+sleep 2
+mass tp closestmob
+mass waitforcombat completion
+sleep 4
+
+#RELOG
+mass sendkey ESC, .01
+sleep 1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 0.1
+mass sendkey ENTER, 0.1
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 0.1
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 10

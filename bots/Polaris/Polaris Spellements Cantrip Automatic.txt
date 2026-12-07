@@ -1,0 +1,934 @@
+###deimos_expertmode
+# @name: Polaris Spellements Cantrip Automatic
+# @zone: Polaris
+# @author: Discord: syrup
+# @format: expertmode
+# @clients: > 4
+
+#Last Update 3/13/2025
+#credits to syrup ramon kamarj mon
+# START IN Walruskberg
+# PUT TEXT IN CENTER OF SCREEN 
+# REALM MUST BE IN ANY REALM ON PAGE 3 Helephant - Leprechaun
+
+
+block open_settings {
+    # open settings
+    until mass windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage'] {
+        mass sendkey ESC, 0.1
+        sleep 0.25
+    }
+}
+
+block click_realms {
+    # click realm tab
+    if mass windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+        sleep 0.25
+    }
+}
+
+block first_page {
+    # first page of realms
+    if mass windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtAreaPage'] {
+        until mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtAreaPage'] contains "1" {
+            mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnAreaLeft']
+            sleep 0.25
+        }
+    }
+}
+
+###deimos_expertmode 
+# loading block to replace waitforzonechange completion
+block p1_load {
+    loop {
+        if not p1 loading {
+            sleep 1
+            break
+        }
+    }
+    print p1 loaded
+}
+block p2_load {
+    loop {
+        if not p2 loading {
+            sleep 1
+            break
+        }
+    }
+    print p2 loaded
+}
+block p3_load {
+    loop {
+        if not p3 loading {
+            sleep 1
+            break
+        }
+    }
+    print p3 loaded
+}
+block p4_load {
+    loop {
+        if not p4 loading {
+            sleep 1
+            break
+        }
+    }
+    print p4 loaded
+}
+block load_stall {
+    block p1_stall {
+        times 5 {
+            if p1 loading {
+                print p1 loading
+                break
+            }
+            sleep 1
+        }
+    }
+    block p2_stall {
+        times 5 {
+            if p2 loading {
+                print p2 loading
+                break
+            }
+            sleep 1
+        }
+    }
+    block p3_stall {
+        times 5 {
+            if p3 loading {
+                print p3 loading
+                break
+            }
+            sleep 1
+        }
+    }
+    block p4_stall {
+        times 5 {
+            if p4 loading {
+                print p4 loading
+                break
+            }
+            sleep 1
+        }
+    }
+    call p1_stall
+    if playercountabove 1 {
+        call p2_stall
+    }
+    if playercountabove 2 {
+        call p3_stall
+    }
+    if playercountabove 3 {
+        call p4_stall
+    }
+}
+block load {
+    call load_stall
+    call p1_load 
+    if playercountabove 1 {
+        call p2_load
+    }
+    if playercountabove 2 {
+        call p3_load
+    }
+    if playercountabove 3 {
+        call p4_load
+    }
+}
+
+block name_search {
+    # seek the name of the desired realm
+    # change "REALMNAME" to the name of the realm you desire to traverse to
+
+	if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Helephant" { 
+	
+		if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1', 'txtRealm1Name'] contains "Humongofrog" {
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+			while mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+				sleep 1.5
+			}
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+			call load 
+		}
+	}
+	elif mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains  "Humongofrog" {
+
+		 if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2', 'txtRealm2Name'] contains "Imp" {
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+			while mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+				sleep 1.5
+			}
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+			call load 
+		}
+	} 
+	elif mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Imp" {
+		
+		if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3', 'txtRealm3Name'] contains "Ivan" {
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+			while mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+				sleep 1.5
+			}
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+		#	call load 
+		}
+	} 
+	elif mass windowtext  ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Ivan" {
+	
+		if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4', 'txtRealm4Name'] contains "Kelvin" {
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+			while mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+				sleep 1.5
+			}
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+			call load 
+		}
+	} 
+	elif mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Kelvin" {
+	
+		if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5', 'txtRealm5Name'] contains "Kraken" {
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+			while mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+				sleep 1.5
+			}
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+			call load 
+			}
+		}
+	elif mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Kraken" {
+		
+		 if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6', 'txtRealm6Name'] contains "Leprechaun" {
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+			while mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+				sleep 1.5
+			}
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+			call load 
+		}
+        }
+	
+		elif mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Leprechaun" {
+			
+			 if mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0', 'txtRealm0Name'] contains "Helephant" {
+				mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+				while mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+					sleep 1.5
+				}
+				mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+				call load 
+			}
+			}
+		
+
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] 
+      #  call load
+	
+	
+}
+block realmseeker {
+    call open_settings
+    call click_realms
+    call first_page
+    loop {
+        if mass windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] {
+            break
+        } elif mass loading {
+            break
+        }
+        call name_search
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+    }
+}
+
+
+
+block Error_Message {
+	print "Error. Moving clients back to hub"
+	until inzone Polaris/PL_Z00_Walruskberg {
+		sendkey END, .1
+	}
+}
+
+block Check_Correct_Area {
+	### Check P1
+	until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p1 sendkey ESC, .1
+	}
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton' ]
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndAreaPanel', 'btnArea0' ]
+	sleep .5
+	if NOT p1 windowdisabled [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ] {
+		until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ] { 
+			p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ]
+		}
+		sleep 2
+		while NOT p1 windowvisible [ 'WorldView', 'windowHUD', 'spriteHealthBkg', 'HealthGlobeRect' ] {
+			sleep 4
+		}
+	} else {
+		until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton' ] {
+			p1 sendkey ESC, .1
+		}
+	}
+	### Check P2
+	until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p2 sendkey ESC, .1
+	}
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton' ]
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndAreaPanel', 'btnArea0' ]
+	sleep .5
+	if NOT p2 windowdisabled [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ] {
+		until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ] { 
+			p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ]
+		}
+		sleep 2
+		while NOT p2 windowvisible [ 'WorldView', 'windowHUD', 'spriteHealthBkg', 'HealthGlobeRect' ] {
+			sleep 4
+		}
+	} else {
+		until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton' ] {
+			p2 sendkey ESC, .1
+		}
+	}
+	### Check P3
+	until p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p3 sendkey ESC, .1
+	}
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton' ]
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndAreaPanel', 'btnArea0' ]
+	sleep .5
+	if NOT p3 windowdisabled [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ] {
+		until NOT p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ] { 
+			p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToArea' ]
+		}
+		sleep 2
+		while NOT p3 windowvisible [ 'WorldView', 'windowHUD', 'spriteHealthBkg', 'HealthGlobeRect' ] {
+			sleep 4
+		}
+	} else {
+		until NOT p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton' ] {
+			p3 sendkey ESC, .1
+		}
+	}
+}
+
+block P1_Cast_Magic_Touch_At_Cantrip {
+	until p1 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p1 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep 1
+		} else {
+			sleep 1
+			break
+		}
+	}
+	times 2 {
+		#p1 clickwindow [ 'WorldView', 'WizardChatBox', 'chatContainer', 'chatLogContainer', 'chatLogInnerContainer' ]
+		p1 click 639 429
+	}
+	sleep 6
+}
+block P2_Cast_Magic_Touch_At_Cantrip {
+	until p2 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p2 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep 1
+		} else {
+			sleep 1
+			break
+		}
+	}
+	times 2 {
+		#p2 clickwindow [ 'WorldView', 'WizardChatBox', 'chatContainer', 'chatLogContainer', 'chatLogInnerContainer' ]
+		p2 click 639 429
+	}
+	sleep 6
+}
+block P3_Cast_Magic_Touch_At_Cantrip {
+	until p3 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p3 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep 1
+		} else {
+			sleep 1
+			break
+		}
+	}
+	times 2 {
+		#p3 clickwindow [ 'WorldView', 'WizardChatBox', 'chatContainer', 'chatLogContainer', 'chatLogInnerContainer' ]
+		p3 click 639 429
+	}
+	sleep 6
+}
+
+block P1_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "Checking if cantrip chest is active..."
+		if p1 inrange "PL-Chest-Ritual-002" {
+			print "Cantrip chest detected. Casting Magic Touch"
+			p1 entitytp PL-Chest-Ritual-002
+			call P1_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+block P2_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "Checking if cantrip chest is active..."
+		if p2 inrange "PL-Chest-Ritual-002" {
+			print "Cantrip chest detected. Casting Magic Touch"
+			p2 entitytp PL-Chest-Ritual-002
+			call P2_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+block P3_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "Checking if cantrip chest is active..."
+		if p3 inrange "PL-Chest-Ritual-002" {
+			print "Cantrip chest detected. Casting Magic Touch"
+			p3 entitytp PL-Chest-Ritual-002
+			call P3_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block Travel_To_Cantrip_Locations {
+	block Check_Energy {
+		block No_Energy_Message {
+			print "Not all characters have enough energy. Killing bot"
+			kill
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+	}	
+	if NOT inzone Polaris/PL_Z00_Walruskberg {
+		print "Moving all clients back to hub."
+		until inzone Polaris/PL_Z00_Walruskberg {
+			sendkey END, .1
+		}
+	} else {
+    	if NOT playercount 3 {
+			print "ONLY 3 clients with cantrips must be connected."
+			kill
+		} else {
+			times 1 {
+				tp XYZ(3949.89501953125, -1859.571533203125, -114.956787109375)
+                sleep 1
+                walkto XYZ(4750.89501953125, -1859.8990478515625, -112.25131225585938)
+            
+			}
+	
+			times 30 {
+				if NOT inzone Polaris/PL_Z02_ForlornTaig {
+					sleep 1
+				} else {
+					break
+				}
+			}
+			if NOT inzone Polaris/PL_Z02_ForlornTaig {
+				until inzone Polaris/PL_Z00_Walruskberg {
+					sendkey END, .1
+				}
+			}
+                    
+
+			#<-----> Location 1 <----->#
+			while inzone Polaris/PL_Z02_ForlornTaig {
+				until p1 hasxyz XYZ(1278.64794921875, -21677.630859375, 1123.1036376953125) {
+					p1 tp XYZ(1278.64794921875, -21677.630859375, 1123.1036376953125)
+				}
+				times 2 {
+					p1 turncam 3.17
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(1278.64794921875, -21677.630859375, 1123.1036376953125) {
+					p2 tp XYZ(1278.64794921875, -21677.630859375, 1123.1036376953125)
+				}
+				times 2 {
+					p2 turncam 3.17
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(1278.64794921875, -21677.630859375, 1123.1036376953125) {
+					p3 tp XYZ(1278.64794921875, -21677.630859375, 1123.1036376953125)
+				}
+				times 2 {
+					p3 turncam 3.17
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+				}
+                			#<-----> Location 2 <----->#
+				until p1 hasxyz XYZ(10957.509765625, -6766.86376953125, 504.26373291015625) {
+					p1 tp XYZ(10957.509765625, -6766.86376953125, 504.26373291015625)
+				}
+				times 2 {
+					p1 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(10957.509765625, -6766.86376953125, 504.26373291015625) {
+					p2 tp XYZ(10957.509765625, -6766.86376953125, 504.26373291015625)
+				}
+				times 2 {
+					p2 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(10957.509765625, -6766.86376953125, 504.26373291015625) {
+					p3 tp XYZ(10957.509765625, -6766.86376953125, 504.26373291015625)
+				}
+				times 2 {
+					p3 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+				}
+                			#<-----> Location 3 <----->#
+			
+				until p1 hasxyz XYZ(-8165.3359375, -17066.609375, 806.6505126953125) {
+					p1 tp XYZ(-8165.3359375, -17066.609375, 806.6505126953125) 
+				}
+				times 2 {
+					p1 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(-8165.3359375, -17066.609375, 806.6505126953125)  {
+					p2 tp XYZ(-8165.3359375, -17066.609375, 806.6505126953125) 
+				}
+				times 2 {
+					p2 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(-8165.3359375, -17066.609375, 806.6505126953125)  {
+					p3 tp XYZ(-8165.3359375, -17066.609375, 806.6505126953125) 
+				}
+				times 2 {
+					p3 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+				}
+                                			#<-----> Location 4 <----->#
+		
+				until p1 hasxyz XYZ(13753.66015625, 482.6278076171875, 530.84521484375) {
+					p1 tp XYZ(13753.66015625, 482.6278076171875, 530.84521484375)
+				}
+				times 2 {
+					p1 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(13753.66015625, 482.6278076171875, 530.84521484375)  {
+					p2 tp XYZ(13753.66015625, 482.6278076171875, 530.84521484375)
+				}
+				times 2 {
+					p2 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(13753.66015625, 482.6278076171875, 530.84521484375)  {
+					p3 tp XYZ(13753.66015625, 482.6278076171875, 530.84521484375)
+				}
+				times 2 {
+					p3 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+				}
+                                                			#<-----> Location 5 <----->#
+				until p1 hasxyz XYZ(9695.7265625, -100.41239929199219, 383.53759765625) {
+					p1 tp XYZ(9695.7265625, -100.41239929199219, 383.53759765625)
+				}
+				times 2 {
+					p1 turncam 2.7
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(9695.7265625, -100.41239929199219, 383.53759765625)  {
+					p2 tp XYZ(9695.7265625, -100.41239929199219, 383.53759765625)
+				}
+				times 2 {
+					p2 turncam 2.7
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(9695.7265625, -100.41239929199219, 383.53759765625)  {
+					p3 tp XYZ(9695.7265625, -100.41239929199219, 383.53759765625)
+				}
+				times 2 {
+					p3 turncam 2.7
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+				}
+                                                                			#<-----> Location 6 <----->#
+	
+				until p1 hasxyz XYZ(14303.7900390625, -8205.65234375, -63.16154479980469) {
+					p1 tp XYZ(14303.7900390625, -8205.65234375, -63.16154479980469)
+				}
+				times 2 {
+					p1 turncam 3.25
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(14303.7900390625, -8205.65234375, -63.16154479980469)  {
+					p2 tp XYZ(14303.7900390625, -8205.65234375, -63.16154479980469)
+				}
+				times 2 {
+					p2 turncam 3.25
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(14303.7900390625, -8205.65234375, -63.16154479980469) {
+					p3 tp XYZ(14303.7900390625, -8205.65234375, -63.16154479980469)
+				}
+				times 2 {
+					p3 turncam 3.25
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+				}
+                                                                                			#<-----> Location 7 <----->#
+				until p1 hasxyz XYZ(175, -25802, 1470) {
+					p1 tp XYZ(175, -25802, 1470)
+				}
+				times 2 {
+					p1 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(175, -25802, 1470) {
+					p2 tp XYZ(175, -25802, 1470)
+				}
+				times 2 {
+					p2 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(175, -25802, 1470){
+					p3 tp XYZ(175, -25802, 1470)
+				}
+				times 2 {
+					p3 turncam 1
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+				}
+                                                                                                			#<-----> Location 8 <----->#
+	
+				until p1 hasxyz XYZ(12822.330078125, -12839.8896484375, -1.8447265625) {
+					p1 tp XYZ(12822.330078125, -12839.8896484375, -1.8447265625)
+				}
+				times 2 {
+					p1 turncam .02
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(0,100000,0) { 
+					p1 tp XYZ(0,100000,0)
+                    }
+				until p2 hasxyz XYZ(12822.330078125, -12839.8896484375, -1.8447265625)  {
+					p2 tp XYZ(12822.330078125, -12839.8896484375, -1.8447265625)
+				}
+				times 2 {
+					p2 turncam .02
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(0,100000,0) { 
+					p2 tp XYZ(0,100000,0)
+				}
+				until p3 hasxyz XYZ(12822.330078125, -12839.8896484375, -1.8447265625) {
+					p3 tp XYZ(12822.330078125, -12839.8896484375, -1.8447265625)
+				}
+				times 2 {
+					p3 turncam .02
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(0,100000,0) { 
+					p3 tp XYZ(0,100000,0)
+                }
+				print "Farmed locations. Waiting 5 seconds before looping locations..."
+                call realmseeker 
+				sleep 5
+              
+			}
+		}
+	}
+}
+    
+block Check_Screen_Resolution {
+	### Check P1 settings
+	until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p1 sendkey ESC, .1
+	}
+	sleep 1
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ]
+	sleep .5
+	if NOT p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+		loop {
+			p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft' ]
+			if p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+				break
+			}
+		}
+	}
+	if NOT p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {  
+		loop {
+			p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft' ]
+			if p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {
+				break
+			}
+		}
+	}
+	sleep 1
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+	### Check P2 settings
+	until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p2 sendkey ESC, .1
+	}
+	sleep 1
+	p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ]
+	sleep .5
+	if NOT p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+		loop {
+			p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft' ]
+			if p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+				break
+			}
+		}
+	}
+	if NOT p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {  
+		loop {
+			p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft' ]
+			if p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {
+				break
+			}
+		}
+	}
+	sleep 1
+	p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+	### Check P3 settings
+	until p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p3 sendkey ESC, .1
+	}
+	sleep 1
+	p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ]
+	sleep .5
+	if NOT p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+		loop {
+			p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft' ]
+			if p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+				break
+			}
+		}
+	}
+	if NOT p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {  
+		loop {
+			p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft' ]
+			if p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {
+				break
+			}
+		}
+	}
+	sleep 1
+	p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+}
+
+if NOT playercount 3 {
+	print "3 clients with cantrips required."
+	kill
+} else {
+	call Check_Screen_Resolution
+	sleep 1
+    	if NOT inzone Polaris/PL_Z00_Walruskbergb {
+		print "Moving all clients to hub before starting"
+		until inzone Polaris/PL_Z00_Walruskberg {
+			sendkey END, .1
+		}
+	}
+	call Travel_To_Cantrip_Locations
+}

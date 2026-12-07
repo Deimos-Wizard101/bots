@@ -1,0 +1,13 @@
+# @name: Wiz Addiction Solver
+# @zone: General
+# @author: Discord: jack
+# @format: bot
+# @clients: >= 1
+
+print i will save you all from your addiction 
+mass sendkey ESC, 0.1
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+
+mass waitforpath ['WorldView', 'mainWindow', 'btnExit']
+mass clickwindow ['WorldView', 'mainWindow', 'btnExit']

@@ -1,0 +1,85 @@
+# @name: Empyrea Zeke Bot
+# @zone: Empyrea
+# @author: Discord: AWM
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(3724.22412109375, 1205.79541015625, -60.652679443359375)
+sleep 2
+
+mass tp XYZ(6931.48388671875, -10907.896484375, -12.435882568359375)
+mass waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep 2
+mass tp XYZ(-4370.86669921875, -2790.553955078125, -10.006317138671875)
+sleep 2
+
+mass tp XYZ(-1650.3621826171875, -12145.8095703125, 1656.6328125)
+mass waitforzonechange to Empyrea/EM_Z00_Aeriel_HUB
+
+mass tp XYZ(4694.46044921875, -4236.6435546875, -29.499359130859375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+
+mass tp XYZ(-12011.8203125, -6898.9443359375, 1602.32958984375)
+sleep 2
+
+mass tp XYZ(1446.8953857421875, -58.52315139770508, -9.1552734375e-05)
+mass waitforzonechange to Empyrea/Interiors/EM_Z02_Sewers
+
+mass tp XYZ(-9071.0029296875, -7757.779296875, -1355.0570068359375)
+sleep 2
+
+mass sendkey END, 0.3
+mass waitforzonechange from Empyrea/Interiors/EM_Z02_Sewers
+
+mass tp XYZ(4694.46044921875, -4236.6435546875, -29.499359130859375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange to Empyrea/EM_Z03_OuterAthanor
+
+mass tp XYZ(12236.0498046875, -2345.09912109375, 901.0015869140625)
+sleep 2
+
+mass tp XYZ(-98.0038070678711, -1673.65966796875, 54.553253173828125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange from Empyrea/EM_Z03_OuterAthanorx
+sleep 2
+mass tp XYZ(-15417.5615234375, 2977.37890625, 0.96282958984375)
+sleep 2
+
+mass tp XYZ(228.36172485351562, 40.22046661376953, -24.037261962890625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange to Empyrea/EM_Z05_Sepidious
+
+mass tp XYZ(-2849.09521484375, -2338.36181640625, -63.532073974609375)
+sleep 5
+
+mass sendkey END, 0.3
+mass waitforzonechange from Empyrea/EM_Z05_Sepidious
+
+mass tp XYZ(-8826.7548828125, -6224.20458984375, -32.615631103515625)
+sleep 2
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+kill

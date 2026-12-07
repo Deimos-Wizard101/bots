@@ -1,0 +1,148 @@
+###deimos_expertmode
+# @name: Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm
+# @zone: WizardCity/Interiors/WC_CastleTours
+# @author: Discord: Tranzmuter (Luke)
+# @format: expertmode
+# @clients: == 1
+
+block go_to_castle_tours {
+    #"going back to castle tours"
+    p1 clickwindow [ 'WorldView', 'windowHUD', 'windowForTopRowButtons', 'ClassEventButton' ]
+    sleep 1
+    p1 clickwindow [ 'WorldView', 'ClassProjectLaunchWindow', 'EventButton3' ]
+    sleep 1
+    p1 clickwindow [ 'WorldView', 'ClassProjectWindow', 'ButtonLayout', 'TeleportButton' ]
+    p1 waitforzonechange completion
+    #"back at castle tours"
+}
+
+block move_to_castle_tours_npc {
+    # move to correct NPC
+    if not p1 windowvisible [ 'WorldView', 'NPCRangeWin' ] {
+        #"moving to NPC"
+        p1 walkto XYZ(127.14363098144531, -128.985107421875, 0.199981689453125)
+        sleep 3
+    } elif not p1 windowtext [ 'WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle' ] contains "CASTLE TOURS" {
+        #"moving to NPC"
+        p1 walkto XYZ(127.14363098144531, -128.985107421875, 0.199981689453125)
+        sleep 3
+    }
+}
+
+block visit_random_dorm {
+    #"lets visit first random dorm"
+    call move_to_castle_tours_npc
+    p1 sendkey X, 0.2
+    sleep 1.5
+    p1 clickwindow [ 'WorldView', 'CastleToursMainWindow', 'VisitCastleButton' ]
+    sleep 0.5
+    p1 clickwindow [ 'WorldView', 'CastleToursVisitCastleWindow', 'RandomButton' ]
+    sleep 0.5
+    p1 clickwindow [ 'WorldView', 'CastleToursSelectTypeWindow', 'NextPageButton' ]
+    sleep 0.5
+    p1 clickwindow [ 'WorldView', 'CastleToursSelectTypeWindow', 'TopLayout2', 'DormButton' ]
+    sleep 0.5
+    p1 waitforzonechange completion
+}
+
+block rate_visited_dorm {
+    print "visiting a random dorm"
+    until not p1 windowvisible [ 'WorldView', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton' ] {
+        p1 clickwindow [ 'WorldView', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton' ]
+        sleep 3
+    }
+    #"check for inside window"
+    p1 clickwindow [ 'WorldView', 'windowHUD', 'TeleportToStartButton' ]
+    sleep 3
+    if p1 windowvisible [ 'WorldView', 'TeleportToStartWindow' ] {
+        #"visiting inside"
+        p1 clickwindow [ 'WorldView', 'TeleportToStartWindow', 'TeleportInsideButton' ]
+        sleep 10
+    }
+    #"open dorm rating window"
+    until p1 windowvisible [ 'WorldView', 'CastleToursRatingWindow' ] {
+        p1 clickwindow [ 'WorldView', 'windowHUD', 'OpenCastleRatingWindow' ]
+        sleep 5
+    }
+    #"perform dorm rating"
+    p1 clickwindow [ 'WorldView', 'CastleToursRatingWindow', 'Star3Button' ]
+    sleep 1
+    #"close dorm rating window"
+    until not p1 windowvisible [ 'WorldView', 'CastleToursRatingWindow', 'RateButton'] {
+        p1 clickwindow [ 'WorldView', 'CastleToursRatingWindow', 'RateButton']
+        sleep 2
+    }
+    print "RANDOM DORM VISITED x1"
+}
+
+block visit_another_random_dorm {
+    #"visit another random dorm"
+    times 3 {
+        if not p1 loading {
+            p1 clickwindow [ 'WorldView', 'windowHUD', 'VisitAnotherCastleButton' ]
+            sleep 1
+        } else {
+            break
+        }
+    }
+    p1 waitforzonechange completion
+    sleep 3
+}
+
+block visit_top_rated_dorm {
+    #"lets visit 1st top rated dorm"
+    call move_to_castle_tours_npc
+    p1 sendkey X, 0.2
+    sleep 1.5
+    p1 clickwindow [ 'WorldView', 'CastleToursMainWindow', 'VisitCastleButton' ]
+    sleep 0.5
+    p1 clickwindow [ 'WorldView', 'CastleToursVisitCastleWindow', 'TopRatedButton' ]
+    sleep 0.5
+    p1 clickwindow [ 'WorldView', 'CastleToursSelectTypeWindow', 'NextPageButton' ]
+    sleep 0.5
+    p1 clickwindow [ 'WorldView', 'CastleToursSelectTypeWindow', 'TopLayout2', 'DormButton' ]
+    sleep 0.5
+
+    # go to top rated dorm 1st house
+    p1 clickwindow [ 'WorldView', 'CastleToursSelectTopCastle', 'Line1', 'HouseButton' ]
+    p1 waitforzonechange completion
+}
+
+#### IT STARTS HERE ####
+
+times 3 {
+    if not p1 inzone WizardCity/Interiors/WC_CastleTours {
+        call go_to_castle_tours
+        sleep 6
+    } else {
+        call visit_random_dorm
+        break
+    }
+}
+
+# first 4 random dorms
+times 4 {
+    call rate_visited_dorm
+    call visit_another_random_dorm
+}
+# the 5th random Dorm
+call rate_visited_dorm
+call go_to_castle_tours
+
+print "----------------------"
+print "RANDOM DORM VISITED x5"
+print "----------------------"
+
+times 5 {
+    call visit_top_rated_dorm
+    call go_to_castle_tours
+    print "TOP RATED DORM VISITED x1"
+}
+
+print "-------------------------"
+print "TOP RATED DORM VISITED x5"
+print "-------------------------"
+
+print "COMPLETED ALL EVENT DORM VISITING TASKS"
+
+kill

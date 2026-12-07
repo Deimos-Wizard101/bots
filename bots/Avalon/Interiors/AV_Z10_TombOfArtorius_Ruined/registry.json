@@ -1,0 +1,17 @@
+{
+  "zone": "Avalon/Interiors/AV_Z10_TombOfArtorius_Ruined",
+  "world": "Avalon",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Spellucher",
+      "zone": "Avalon/Interiors/AV_Z10_TombOfArtorius_Ruined",
+      "world": "Avalon",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Avalon/Interiors/AV_Z10_TombOfArtorius_Ruined/Spellucher.txt"
+    }
+  ]
+}

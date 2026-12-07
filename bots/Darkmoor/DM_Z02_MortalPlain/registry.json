@@ -1,0 +1,37 @@
+{
+  "zone": "Darkmoor/DM_Z02_MortalPlain",
+  "world": "Darkmoor",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Darkmoor cantrip bots",
+      "zone": "Darkmoor/DM_Z02_MortalPlain",
+      "world": "Darkmoor",
+      "author": "Discord: Haaris",
+      "format": "expertmode",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z02_MortalPlain/Darkmoor cantrip bots.txt"
+    },
+    {
+      "name": "Ichor bots Darkmoor",
+      "zone": "Darkmoor/DM_Z02_MortalPlain",
+      "world": "Darkmoor",
+      "author": "Discord: Haaris",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z02_MortalPlain/Ichor bots Darkmoor - Ichor farm Mortal Plain.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "Darkmoor/DM_Z02_MortalPlain",
+      "world": "Darkmoor",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z02_MortalPlain/UPDATED Feb, 2nd All my useful scripts - universal realmhop reagent multi.txt"
+    }
+  ]
+}

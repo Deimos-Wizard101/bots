@@ -1,0 +1,168 @@
+###deimos_expertmode
+# @name: FoolProofPeppers_Counterweight_East Version 1.0
+# @zone: Marleybone/MB_BigBen/MB_Museum_XTRA_C04
+# @author: Discord: Apollo
+# @format: expertmode
+# @clients: >= 1
+
+# FoolProofPeppers_Counterweight_East Version 1.0
+# Works with up to 7 wizards! (for optimal timing, 6 wizards:peppers, 4 wizards:azoth)
+# Setup
+# STASH YOUR MEGASNACKS IN BANK OR ON WIZARD NOT PARTICIPATING!
+# Replace Wizard 1-7 in "Wizard Blocks" with character names ( must be exact )
+# Head to royal museum in marleybone on all wizards participating 
+# Equip your pepper pets and make sure your participating wizards have a stack of feed snacks in slot 1
+# Exit to character selection and run!
+# Thank you for choosing FoolProofPeppers
+
+block quit {
+    until windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+        sendkey ESC, 0.1
+        }
+    until windowvisible ['MessageBoxModalWindow', 'messageBoxBG'] {
+        clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton' ]
+        sleep 1
+        }
+    any clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    sleep 0.1
+    waitforfree
+    until windowvisible [ 'WorldView', 'mainWindow', 'btnOptions' ] {
+        sleep 0.1
+    }
+    sleep 0.5
+    clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+}
+
+block pet {
+
+if not windowvisible ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton', 'PetPowerCooldownText'] and windowvisible ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']  {
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+        sleep 3
+        waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+        waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+        waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+        clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+        waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+        clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+    call quit
+        }
+    else {
+    call quit
+    }
+}
+
+block dungeon {
+    until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sleep 1
+        tp XYZ(981.884, 5952.365, 250.120)
+    }
+    while windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sendkey X 0.1
+    }
+    waitforzonechange completion
+    tp XYZ(-12.494, -3576.323, 0.000)
+sleep 2
+call pet
+}
+    
+block WizardOne {
+ until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZARD" {
+    clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+    times 6 { 
+    sendkey TAB 
+    }
+    clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+    sendkey TAB
+}
+    sendkey ENTER
+waitforzonechange completion
+call dungeon
+}
+block WizardTwo {
+ until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZARD" {
+    clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+    times 6 { 
+    sendkey TAB 
+    }
+    clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+    sendkey TAB
+}
+    sendkey ENTER
+waitforzonechange completion
+call dungeon
+}
+block WizardThree {
+ until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZARD" {
+    clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+    times 6 { 
+    sendkey TAB 
+    }
+    clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+    sendkey TAB
+}
+    sendkey ENTER
+waitforzonechange completion
+call dungeon
+}
+block WizardFour {
+ until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZARD" {
+    clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+    times 6 { 
+    sendkey TAB 
+    }
+    clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+    sendkey TAB
+}
+    sendkey ENTER
+waitforzonechange completion
+call dungeon
+}
+block WizardFive {
+ until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZARD" {
+    clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+    times 6 { 
+    sendkey TAB 
+    }
+    clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+    sendkey TAB
+}
+    sendkey ENTER
+waitforzonechange completion
+call dungeon
+}
+block WizardSix {
+ until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZARD" {
+    clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+    times 6 { 
+    sendkey TAB 
+    }
+    clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+    sendkey TAB
+}
+    sendkey ENTER
+waitforzonechange completion
+call dungeon
+}
+block WizardSeven {
+ until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZARD" {
+    clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+    times 6 { 
+    sendkey TAB 
+    }
+    clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+    sendkey TAB
+}
+    sendkey ENTER
+waitforzonechange completion
+call dungeon
+}
+call WizardOne
+call WizardTwo
+call WizardThree
+call WizardFour
+call WizardFive
+call WizardSix
+call WizardSeven

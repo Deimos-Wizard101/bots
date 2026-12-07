@@ -1,0 +1,17 @@
+{
+  "zone": "Grizzleheim/GH_MainHub",
+  "world": "Grizzleheim",
+  "count": 1,
+  "bots": [
+    {
+      "name": "[Expert Mode] Halfang Bristlecrown Gold Farm With Auto Backpack Buddy",
+      "zone": "Grizzleheim/GH_MainHub",
+      "world": "Grizzleheim",
+      "author": "Discord: Mr.Fluff",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_MainHub/[Expert Mode] Halfang Bristlecrown Gold Farm With Auto Backpack Buddy.txt"
+    }
+  ]
+}

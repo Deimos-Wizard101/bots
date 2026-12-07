@@ -1,0 +1,57 @@
+{
+  "zone": "Wallaru/WL_Z05_Wobbegong_JT",
+  "world": "Wallaru",
+  "count": 5,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Crash",
+      "zone": "Wallaru/WL_Z05_Wobbegong_JT",
+      "world": "Wallaru",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash - crash 2.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Crash",
+      "zone": "Wallaru/WL_Z05_Wobbegong_JT",
+      "world": "Wallaru",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash - crash.txt"
+    },
+    {
+      "name": "crash bot",
+      "zone": "Wallaru/WL_Z05_Wobbegong_JT",
+      "world": "Wallaru",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/crash bot - Crash the Bandit Coot bot teamup not tested.txt"
+    },
+    {
+      "name": "crash bot",
+      "zone": "Wallaru/WL_Z05_Wobbegong_JT",
+      "world": "Wallaru",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/crash bot - Crash the Bandit Coot bot.txt"
+    },
+    {
+      "name": "Crash The Bandit Coot (sigil)",
+      "zone": "Wallaru/WL_Z05_Wobbegong_JT",
+      "world": "Wallaru",
+      "author": "Discord: ĒÐ",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/Crash The Bandit Coot (sigil).txt"
+    }
+  ]
+}

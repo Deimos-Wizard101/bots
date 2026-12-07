@@ -1,0 +1,17 @@
+{
+  "zone": "Marleybone/MB_Station/MB_HydePark",
+  "world": "Marleybone",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Cattail farm (simple)",
+      "zone": "Marleybone/MB_Station/MB_HydePark",
+      "world": "Marleybone",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_Station/MB_HydePark/Cattail farm (simple).txt"
+    }
+  ]
+}

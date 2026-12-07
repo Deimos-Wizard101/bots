@@ -1,0 +1,27 @@
+# @name: Dueling Space [Dasein] (1-4 players, BOSS ONLY)
+# @zone: Novus/NV_Z06_NucleusGallery
+# @author: Discord: Emily
+# @format: bot
+# @clients: > 1
+
+# 1 Start in Nucleus Gallery (Novus)
+# 2 Turn on auto-dialogue
+# 3 Turn on auto-combat
+
+# Buy Potions
+print 'Buying and using potions if needed'
+p1 buypotions ifneeded
+mass usepotion 20 15
+# Tp to sigil
+print 'Teleporting to Sigil'
+
+mass tp XYZ(-321.852294921875, -5768.44970703125, -0.999908447265625)
+mass sendkey X, 0.5
+mass waitforzonechange completion
+
+mass tp XYZ(25.338420867919922, -2816.586669921875, 0.472381591796875)
+mass waitforcombat completion
+sleep 3
+p1 goto XYZ(-27.393924713134766, -15008.443359375, -17.183319091796875)
+p1 waitforzonechange Novus/NV_Z06_NucleusGallery
+sleep 5

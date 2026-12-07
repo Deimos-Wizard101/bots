@@ -1,0 +1,25 @@
+# @name: Forbidden Vault-Easy Amber Farm Mirage
+# @zone: Mirage
+# @author: Discord: t0xicw1zard
+# @format: bot
+# @clients: > 1
+
+mass buypotions ifneeded
+mass usepotion 50, 15
+
+mass tp XYZ(-21644.330078125, -2737.74609375, -2694.25341796875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+p1 tp XYZ(506.4389343261719, 195.98683166503906, -148.92486572265625)
+sleep 3
+except p1 tp XYZ(506.4389343261719, 195.98683166503906, -148.92486572265625)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(2731.51416015625, -6581.64453125, 757.9490356445312)
+mass waitforzonechange completion
+sleep 1

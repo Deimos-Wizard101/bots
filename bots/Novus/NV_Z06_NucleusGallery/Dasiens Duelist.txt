@@ -1,0 +1,28 @@
+# @name: Dasiens Duelist
+# @zone: Novus/NV_Z06_NucleusGallery
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: > 1
+
+mass usepotion 70, 15
+mass buypotions ifneeded
+sleep 3
+
+mass tp XYZ(-251.81150817871094, -5841.60693359375, -0.99993896484375)
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+
+except p1 friendtp Luke
+except p1 waitforzonechange completion
+sleep 2
+
+p1 tp XYZ(-42.13167953491211, -3045.80712890625, 0.47235107421875)
+except p1 tp p1 
+mass waitforcombat completion
+sleep 2
+
+mass tp XYZ(-23.547515869140625, -187.15367126464844, 0.472381591796875)
+mass waitforzonechange completion
+sleep 3

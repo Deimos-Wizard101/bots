@@ -1,0 +1,19 @@
+# @name: Elemental Spellement Farm (Boris Blackrock)
+# @zone: General
+# @author: Discord: Wade
+# @format: bot
+# @clients: > 1
+
+mass tp XYZ(-96.37274169921875, 11890.3955078125, -570.326416015625)
+sleep 5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp closestmob
+sleep 2
+p1 waitforcombat completion
+p1 entitytp Mana
+sleep 1
+p1 entitytp Health
+sleep 1

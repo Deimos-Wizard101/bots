@@ -1,0 +1,47 @@
+{
+  "zone": "G14_HS/HS_Z01_ZigazagUpper",
+  "world": "G14_HS",
+  "count": 4,
+  "bots": [
+    {
+      "name": "4p House of Scales Bot [Ammit + Bellosh] (DESYNC FIX)",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: dandy",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/4p House of Scales Bot [Ammit + Bellosh] (DESYNC FIX).txt"
+    },
+    {
+      "name": "House of scales (team up)",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of scales (team up).txt"
+    },
+    {
+      "name": "House of Scales - Sigil - Uses TP",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: A$CE",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP - House Scales Key Boss.txt"
+    },
+    {
+      "name": "House of Scales - Sigil - Uses TP",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: A$CE",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP - house of scales.txt"
+    }
+  ]
+}

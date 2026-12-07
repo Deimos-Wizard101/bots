@@ -1,0 +1,67 @@
+{
+  "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+  "world": "Marleybone",
+  "count": 6,
+  "bots": [
+    {
+      "name": "Counterweight East and West",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+      "world": "Marleybone",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West - Bellows.txt"
+    },
+    {
+      "name": "Counterweight East and West",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+      "world": "Marleybone",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West - counterweight eastbot 1player.txt"
+    },
+    {
+      "name": "Counterweight East Farm",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+      "world": "Marleybone",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East Farm.txt"
+    },
+    {
+      "name": "Counterweight East Reagents",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+      "world": "Marleybone",
+      "author": "Discord: Dan",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East Reagents.txt"
+    },
+    {
+      "name": "FoolProofPeppers_Counterweight_East Version 1.0",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+      "world": "Marleybone",
+      "author": "Discord: Apollo",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0 - Single Player.txt"
+    },
+    {
+      "name": "Scrap Iron Farm - Counterweight East",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
+      "world": "Marleybone",
+      "author": "Discord: Pat",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Scrap Iron Farm - Counterweight East.txt"
+    }
+  ]
+}

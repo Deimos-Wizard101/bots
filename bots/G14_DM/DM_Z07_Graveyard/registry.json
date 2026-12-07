@@ -1,0 +1,37 @@
+{
+  "zone": "G14_DM/DM_Z07_Graveyard",
+  "world": "G14_DM",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Graveyard (4PLAYER) (FULL DUNGEON)",
+      "zone": "G14_DM/DM_Z07_Graveyard",
+      "world": "G14_DM",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/G14_DM/DM_Z07_Graveyard/Graveyard (4PLAYER) (FULL DUNGEON).txt"
+    },
+    {
+      "name": "Graveyard Bot + Example Playstyle",
+      "zone": "G14_DM/DM_Z07_Graveyard",
+      "world": "G14_DM",
+      "author": "Discord: ĒÐ",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/G14_DM/DM_Z07_Graveyard/Graveyard Bot + Example Playstyle.txt"
+    },
+    {
+      "name": "Yevgeny Bot",
+      "zone": "G14_DM/DM_Z07_Graveyard",
+      "world": "G14_DM",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/G14_DM/DM_Z07_Graveyard/Yevgeny Bot.txt"
+    }
+  ]
+}

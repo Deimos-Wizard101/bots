@@ -1,0 +1,31 @@
+# @name: Troubled Warrior Farm
+# @zone: Grizzleheim/GH_Hero
+# @author: Discord: Punchappy4
+# @format: bot
+# @clients: > 4
+
+#Start in Savarstaad pass.
+
+
+#buying potions
+mass buypotions ifneeded
+sleep 1
+
+#using potions
+mass usepotion 20, 15 
+sleep 1
+
+#teleporting to bears
+mass tp XYZ(-2824.0, 2568.0, 493.125244140625)
+sleep 10 # this is to make sure the immunity timer runs out
+
+#fight
+p1 tp closestmob
+sleep 1
+p2:p3:p4 tp p1
+mass waitforcombat completion
+sleep 1
+
+#reset (to avoid combat when buying potions/returning to mark)
+mass tp XYZ(-2824.0, 2568.0, 493.125244140625)
+sleep 1

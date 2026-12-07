@@ -1,0 +1,103 @@
+# @name: Malistaire Bot (2-4 Players)
+# @zone: DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: > 1
+
+#be in dragon's roost
+except p1 friendtp Scot
+except p1 waitforzonechange DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone
+sleep 0.5
+
+#getting potions if needed
+mass tp XYZ(-136.6459503173828, 3993.505859375, 3.0517578125e-05)
+sleep 0.5
+mass buypotions ifneeded
+mass usepotion 35 22
+sleep 0.5
+
+#entering dungeon
+mass tp XYZ(-2.759120464324951, 6193.62646484375, 100.00009155273438)
+sleep 0.5
+mass waitforwindow ["WorldView", "NPCRangeWin"]
+sleep 1
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 0.5
+
+#first area
+p1 tp XYZ(3768.559814453125, 11442.9541015625, -403.5149230957031)
+mass waitforzonechange completion
+sleep 0.5
+
+#second area
+p1 tp XYZ(-806.5829467773438, -10545.9638671875, -2404.20166015625)
+mass waitforzonechange completion
+sleep 0.5
+
+#third area / to the elevator / to the next area
+mass tp XYZ(-1348.5521240234375, 5290.943359375, -5777.42578125)
+mass waitforwindow ["WorldView", "NPCRangeWin"]
+sleep 0.5
+mass sendkey X, 0.1
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass sendkey X, 0.1
+sleep 23
+p1 walkto XYZ(-16.026836395263672, 339.4161071777344, -14.573486328125)
+p1 waitforzonechange completion
+except p1 walkto XYZ(-16.026836395263672, 339.4161071777344, -14.573486328125)
+except p1 waitforzonechange completion
+sleep 0.5
+
+#collecting crystal stand
+p1 tp XYZ(-964.9464111328125, 1202.3487548828125, 4734.19970703125)
+p1 waitforwindow ["WorldView", "NPCRangeWin"]
+sleep 0.5
+p1 sendkey X, 0.1
+sleep 1
+
+#crown of fire
+p1 tp XYZ(-1434.0169677734375, 11612.623046875, 4734.2099609375)
+mass waitforzonechange completion
+sleep 0.5
+
+#pre-malistaire fight
+p1 tp XYZ(1290.888427734375, 7809.01123046875, 410.4040832519531)
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+
+#initiating cutscene
+mass tp XYZ(-247.50787353515625, 9136.1962890625, 410.4037780761719)
+sleep 4
+mass walkto XYZ(-1510.701416015625, 8939.0498046875, 626.3646240234375)
+sleep 0.5
+
+# "got put into an unskippable cutscene" ~ notfaj
+sleep 4
+
+#malistaire fight
+p1 tp XYZ(-2895.43115234375, 7623.95751953125, 626.3648681640625)
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 0.5
+
+# "got put into an unskippable cutscene" ~ notfaj
+sleep 14
+
+#going back to dragon roost
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+p1 waitforzonechange completion
+sleep 0.5
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+sleep 1

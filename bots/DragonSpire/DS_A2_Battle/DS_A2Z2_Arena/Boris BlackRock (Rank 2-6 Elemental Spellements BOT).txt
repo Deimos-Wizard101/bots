@@ -1,0 +1,41 @@
+###deimos_expertmode
+# @name: Boris BlackRock (Rank 2-6 Elemental Spellements BOT)
+# @zone: DragonSpire/DS_A2_Battle/DS_A2Z2_Arena
+# @author: Discord: Twenty8Wins
+# @format: expertmode
+# @clients: > 2
+
+while any inzone DragonSpire/DS_A2_Battle/DS_A2Z2_Arena {
+    # TP to crystal that spawns boss
+    any tp XYZ(165.664, 11981.972, -570.326)
+    sleep 0.1
+    any sendkey X
+
+    # Allow time for boss to spawn
+    waitforfree
+    sleep 1
+
+    # Enter combat if boss is in range ; You can change p1 and p2 around below! In this script: p1 is the one who casts feint so that my high level p2 can hit
+    if sameany inrange "Colossus-Obsidian-Boss-R8" {
+        while not sameany incombat {
+            p1 entitytp Colossus-Obsidian-Boss-R8
+            sleep 2
+            p2 entitytp Colossus-Obsidian-Boss-R8
+        }
+
+        waitforfree
+        sleep 2
+        
+        # After combat, pick up wisps if nearby
+        if sameany inrange "wisp" {
+            times 3 {
+                sameany entitytp wisp
+                sleep 0.5
+            }
+        }
+    }
+
+    # Let the loop restart when back in zone
+    waitforfree
+    sleep 2
+}

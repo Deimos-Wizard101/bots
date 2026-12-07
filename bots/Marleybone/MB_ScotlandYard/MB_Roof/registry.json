@@ -1,0 +1,67 @@
+{
+  "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+  "world": "Marleybone",
+  "count": 6,
+  "bots": [
+    {
+      "name": "Clanker Stitch Farmer (Katzenstein's Lab)",
+      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+      "world": "Marleybone",
+      "author": "Discord: Raising Kaine's",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Clanker Stitch Farmer (Katzenstein's Lab).txt"
+    },
+    {
+      "name": "Katz bot",
+      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+      "world": "Marleybone",
+      "author": "Discord: Funnybunny",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Katz bot.txt"
+    },
+    {
+      "name": "Scrap Iron",
+      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+      "world": "Marleybone",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Scrap Iron.txt"
+    },
+    {
+      "name": "Smogger",
+      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+      "world": "Marleybone",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Smogger.txt"
+    },
+    {
+      "name": "smogger",
+      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+      "world": "Marleybone",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/smogger (2).txt"
+    },
+    {
+      "name": "Smogger + Katzenstein Autofarmer (Logout Version)",
+      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+      "world": "Marleybone",
+      "author": "Discord: FanaticFroggie",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Smogger + Katzenstein Autofarmer (Logout Version).txt"
+    }
+  ]
+}

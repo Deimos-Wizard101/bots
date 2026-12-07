@@ -1,8 +1,268 @@
 {
   "zone": "General",
   "world": "General",
-  "count": 1,
+  "count": 85,
   "bots": [
+    {
+      "name": "4 player jade oni respawn",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: clammy",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/4 player jade oni respawn.txt"
+    },
+    {
+      "name": "Admiral Dynt bot for Lord of the Squall tc's & amber (4p)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Admiral Dynt bot for Lord of the Squall tc's & amber (4p).txt"
+    },
+    {
+      "name": "Antique Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Thedoctor147",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Antique Bot.txt"
+    },
+    {
+      "name": "ARC 1 Boss Cantrip Farm (Seperate)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - JadeOni.txt"
+    },
+    {
+      "name": "ARC 1 Boss Cantrip Farm (Seperate)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Krokopatra.txt"
+    },
+    {
+      "name": "ARC 1 Boss Cantrip Farm (Seperate)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Malistare.txt"
+    },
+    {
+      "name": "ARC 1 Boss Cantrip Farm (Seperate)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Meowiarty.txt"
+    },
+    {
+      "name": "ARC 1 Boss Cantrip Farm (Seperate)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Nightshade.txt"
+    },
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) - saltmeadow cantrip.txt"
+    },
+    {
+      "name": "Astraeus Farming (No Level Scaling) - Silver Trumpet Vines, Sunstone, Sandstone, Sea Dragon Pet)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Xal'ath",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Astraeus Farming (No Level Scaling) - Silver Trumpet Vines, Sunstone, Sandstone, Sea Drago.txt"
+    },
+    {
+      "name": "Auto Combat Short-term Fix Bot (Gold Farming)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Auto Combat Short-term Fix Bot (Gold Farming).txt"
+    },
+    {
+      "name": "Azoth Commons with Walking",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Azoth Commons with Walking - Azoth Commons Walking.txt"
+    },
+    {
+      "name": "Azoth Commons with Walking",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Azoth Commons with Walking - Azoth Commons v2.1.txt"
+    },
+    {
+      "name": "Azoth Scout Bots",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Azoth Scout Bots.txt"
+    },
+    {
+      "name": "baba yaga (2+ players) for morganthe triangle jewel",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Pluto",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/baba yaga (2+ players) for morganthe triangle jewel.txt"
+    },
+    {
+      "name": "Baba yaga bot (4 players)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Baba yaga bot (4 players).txt"
+    },
+    {
+      "name": "Balor Soothsayers Gate",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: GᛟdOfTheAccᛟrd",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Balor Soothsayers Gate.txt"
+    },
+    {
+      "name": "Brandon farming with Playstyle",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Devin",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Brandon farming with Playstyle.txt"
+    },
+    {
+      "name": "Coding Template for Expertmode",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Coding Template for Expertmode.txt"
+    },
+    {
+      "name": "Crash The Bandit Coot teamup Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: inactive (read bio)",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Crash The Bandit Coot teamup Bot.txt"
+    },
+    {
+      "name": "Do-Daga spellements farm(1-5) elemental",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: trevor",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/General/Do-Daga spellements farm(1-5) elemental.txt"
+    },
+    {
+      "name": "Dream Stone Reagent Auto Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: GROOVE",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Dream Stone Reagent Auto Bot - dreamstone.txt"
+    },
+    {
+      "name": "Dream Stone Reagent Auto Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: GROOVE",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Dream Stone Reagent Auto Bot - fixed dreamstone mass.txt"
+    },
+    {
+      "name": "Dream Stone Reagent Auto Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: GROOVE",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Dream Stone Reagent Auto Bot - message.txt"
+    },
+    {
+      "name": "Elemental Spellement Farm (Boris Blackrock)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Wade",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/Elemental Spellement Farm (Boris Blackrock).txt"
+    },
+    {
+      "name": "EXPERTMODE universal sigil farmer",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/EXPERTMODE universal sigil farmer.txt"
+    },
     {
       "name": "Fantastic Fight Fest - Team Up Badges.txt",
       "zone": "General",
@@ -12,6 +272,586 @@
       "clients": "==1",
       "description": "Special Event: Fantastic Fight Fest for Team Up Badges.",
       "path": "bots/General/Fantastic Fight Fest - Team Up Badges.txt"
+    },
+    {
+      "name": "Farm Any Mob",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/Farm Any Mob.txt"
+    },
+    {
+      "name": "FARM ANY MOB (ANTI SUS)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: 𝓜𝓮𝓭𝓲𝓬𝓪𝓵",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/FARM ANY MOB (ANTI SUS).txt"
+    },
+    {
+      "name": "Final Boss (Fleets) Bot wPlaystyle and Deck",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Final Boss (Fleets) Bot wPlaystyle and Deck.txt"
+    },
+    {
+      "name": "Forbidden Library Gauntlet",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Forbidden Library Gauntlet.txt"
+    },
+    {
+      "name": "Forbidden Library Gauntlet FINAL BOSS ONLY",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/Forbidden Library Gauntlet FINAL BOSS ONLY.txt"
+    },
+    {
+      "name": "Grizz + Wintertusk Zeke Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: DylanLD",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Grizz + Wintertusk Zeke Bot - Wintertusk.txt"
+    },
+    {
+      "name": "Grizz + Wintertusk Zeke Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: DylanLD",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Grizz + Wintertusk Zeke Bot - grizz zeke.txt"
+    },
+    {
+      "name": "Headless Horse Pumpkin Search ONLY",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: FadeOutcast",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Headless Horse Pumpkin Search ONLY.txt"
+    },
+    {
+      "name": "Hexster and Cursegiver bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Thedoctor147",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Hexster and Cursegiver bot.txt"
+    },
+    {
+      "name": "Improved Lorcan Bots",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1.txt"
+    },
+    {
+      "name": "Improved Lorcan Bots",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1p2.txt"
+    },
+    {
+      "name": "Improved Lorcan Bots",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1p2p3.txt"
+    },
+    {
+      "name": "Jade Oni Scaled Simplifed",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Nicotine",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Jade Oni Scaled Simplifed.txt"
+    },
+    {
+      "name": "Loch and Key wand Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Loch and Key wand Bot.txt"
+    },
+    {
+      "name": "lore team up",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/lore team up.txt"
+    },
+    {
+      "name": "MOB AUTO farming",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/MOB AUTO farming.txt"
+    },
+    {
+      "name": "mobfarmer",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/mobfarmer.txt"
+    },
+    {
+      "name": "Mt. Olympus 4 wizards",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: funkyarmadillo",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Mt. Olympus 4 wizards.txt"
+    },
+    {
+      "name": "Mt. Olympus Gear Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: GᛟdOfTheAccᛟrd",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/General/Mt. Olympus Gear Bot.txt"
+    },
+    {
+      "name": "New Asrik Bot (Single Player)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Xicor",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/New Asrik Bot (Single Player).txt"
+    },
+    {
+      "name": "NEW Universal Sigil Farmer",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/NEW Universal Sigil Farmer.txt"
+    },
+    {
+      "name": "Night Mire bot (1-4 players) 4 highly recommended",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/Night Mire bot (1-4 players) 4 highly recommended.txt"
+    },
+    {
+      "name": "Nosferabbit Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Kawhi",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Nosferabbit Bot.txt"
+    },
+    {
+      "name": "One Client Zarathaz Scaling Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Thedoctor147",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/One Client Zarathaz Scaling Bot - Zarathax repeat no pot.txt"
+    },
+    {
+      "name": "One Client Zarathaz Scaling Bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Thedoctor147",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/One Client Zarathaz Scaling Bot - Zarathax.txt"
+    },
+    {
+      "name": "parchment afk bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Aj71479",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/parchment afk bot.txt"
+    },
+    {
+      "name": "PERILOUS CLOCK EVENT BOT",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/General/PERILOUS CLOCK EVENT BOT - PERILOUSCLOACKe.eVent2clients.txt"
+    },
+    {
+      "name": "PERILOUS CLOCK EVENT BOT",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/PERILOUS CLOCK EVENT BOT - PerilousCLOCKe.eVent.txt"
+    },
+    {
+      "name": "PERILOUS CLOCK EVENT BOT (for 4 clients)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/PERILOUS CLOCK EVENT BOT (for 4 clients).txt"
+    },
+    {
+      "name": "PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: vinse.e",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS).txt"
+    },
+    {
+      "name": "Perilous Voyage Event BOT (FOR 4 ACCOUNTS)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Perilous Voyage Event BOT (FOR 4 ACCOUNTS).txt"
+    },
+    {
+      "name": "Pet Training",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Pet Training.txt"
+    },
+    {
+      "name": "Player Detection + pseudo random realm hop",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Player Detection + pseudo random realm hop.txt"
+    },
+    {
+      "name": "Portal of Peril (Perilous Cup)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Portal of Peril (Perilous Cup).txt"
+    },
+    {
+      "name": "Rabbit hole",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Senny Sattori",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Rabbit hole.txt"
+    },
+    {
+      "name": "Reagent collector (Includes Realm Hopper) + Works for Multiple clients at the same time",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/General/Reagent collector (Includes Realm Hopper) + Works for Multiple clients at the same time.txt"
+    },
+    {
+      "name": "Rocc mount farmer (3% power pip) [Sinbad gauntlet]",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Nenad",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Rocc mount farmer (3% power pip) [Sinbad gauntlet].txt"
+    },
+    {
+      "name": "Seeds lock or unlock in backpack",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Seeds lock or unlock in backpack.txt"
+    },
+    {
+      "name": "shirakati temple chest farm (pet talent)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/shirakati temple chest farm (pet talent).txt"
+    },
+    {
+      "name": "Street Mob Bot (Anything Bot)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: dandy",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/Street Mob Bot (Anything Bot).txt"
+    },
+    {
+      "name": "Thieves Den (gold farm + 6% pierce jewels)",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Thieves Den (gold farm + 6% pierce jewels).txt"
+    },
+    {
+      "name": "Universal Dungeon Farmer",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/General/Universal Dungeon Farmer.txt"
+    },
+    {
+      "name": "Universal Reagent Collector",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Universal Reagent Collector - Universal Reagent Index Realmhopper.txt"
+    },
+    {
+      "name": "Universal Reagent Collector",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/Universal Reagent Collector - Universal Reagent.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - HatchPepper SingleWizard.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - Realmhopper.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - WhirlyBurly.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - breadcrumbs.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - universal mob farmer.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - universal reagent.txt"
+    },
+    {
+      "name": "uwe bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: zoumaldo",
+      "format": "expertmode",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/General/uwe bot.txt"
+    },
+    {
+      "name": "Wandering Mob Farmer",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Timothy - A5 - 1944334 - 1178 lb",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Wandering Mob Farmer.txt"
+    },
+    {
+      "name": "whirlyburly bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/General/whirlyburly bot - whirlyburly.txt"
+    },
+    {
+      "name": "whirlyburly bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/General/whirlyburly bot - whirlyburlyrevised.txt"
+    },
+    {
+      "name": "WhirlyBurly Win Farm",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/WhirlyBurly Win Farm.txt"
+    },
+    {
+      "name": "Wiz Addiction Solver",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: jack",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Wiz Addiction Solver.txt"
+    },
+    {
+      "name": "Working 71124 Flying Squid Ink Farm",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: ruin 🌸",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/General/Working 71124 Flying Squid Ink Farm.txt"
+    },
+    {
+      "name": "Zarathax bot and playstyle for Void raid keys",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Thedoctor147",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/Zarathax bot and playstyle for Void raid keys.txt"
     }
   ]
 }

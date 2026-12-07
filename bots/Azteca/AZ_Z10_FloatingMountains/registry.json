@@ -1,0 +1,57 @@
+{
+  "zone": "Azteca/AZ_Z10_FloatingMountains",
+  "world": "Azteca",
+  "count": 5,
+  "bots": [
+    {
+      "name": "Baba Yaga 4p Scald Incin bot",
+      "zone": "Azteca/AZ_Z10_FloatingMountains",
+      "world": "Azteca",
+      "author": "Discord: FriedChicken935",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Baba Yaga 4p Scald Incin bot.txt"
+    },
+    {
+      "name": "Hatch Pepper Farm",
+      "zone": "Azteca/AZ_Z10_FloatingMountains",
+      "world": "Azteca",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - HatchPepper.txt"
+    },
+    {
+      "name": "Hatch Pepper Farm",
+      "zone": "Azteca/AZ_Z10_FloatingMountains",
+      "world": "Azteca",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - Multiclient MultiWizard HatchPepper.txt"
+    },
+    {
+      "name": "Hatch Pepper Farm",
+      "zone": "Azteca/AZ_Z10_FloatingMountains",
+      "world": "Azteca",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - message.txt"
+    },
+    {
+      "name": "Tutorial Character Creation Bot",
+      "zone": "Azteca/AZ_Z10_FloatingMountains",
+      "world": "Azteca",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Tutorial Character Creation Bot.txt"
+    }
+  ]
+}

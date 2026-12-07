@@ -1,0 +1,14 @@
+# @name: Boris Blackrock afk
+# @zone: DragonSpire/DS_A2_Battle/DS_A2Z2_Arena
+# @author: Discord: Aj71479
+# @format: bot
+# @clients: > 1
+
+mass buypotions ifneeded
+mass usepotion 25 22
+p1 walkto XYZ(182.17086791992188, 11970.71875, -570.326416015625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp closestmob
+p1 waitforcombat completion

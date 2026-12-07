@@ -1,0 +1,47 @@
+{
+  "zone": "Khrysalis/KR_Z09_MantisCity",
+  "world": "Khrysalis",
+  "count": 4,
+  "bots": [
+    {
+      "name": "comet tail farm (sardonyx)",
+      "zone": "Khrysalis/KR_Z09_MantisCity",
+      "world": "Khrysalis",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z09_MantisCity/comet tail farm (sardonyx).txt"
+    },
+    {
+      "name": "Khrys Part One and Two Zeke Bot",
+      "zone": "Khrysalis/KR_Z09_MantisCity",
+      "world": "Khrysalis",
+      "author": "Discord: DooF",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z09_MantisCity/Khrys Part One and Two Zeke Bot - Khrys part two.txt"
+    },
+    {
+      "name": "SardonyxComet Tails, Stardust",
+      "zone": "Khrysalis/KR_Z09_MantisCity",
+      "world": "Khrysalis",
+      "author": "Discord: Job application",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z09_MantisCity/SardonyxComet Tails, Stardust.txt"
+    },
+    {
+      "name": "Soothsayer Gate Balor bot",
+      "zone": "Khrysalis/KR_Z09_MantisCity",
+      "world": "Khrysalis",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z09_MantisCity/Soothsayer Gate Balor bot.txt"
+    }
+  ]
+}

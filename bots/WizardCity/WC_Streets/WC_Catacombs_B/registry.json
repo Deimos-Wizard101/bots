@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/WC_Streets/WC_Catacombs_B",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Renegade Druid Skip Bot",
+      "zone": "WizardCity/WC_Streets/WC_Catacombs_B",
+      "world": "WizardCity",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_Catacombs_B/Renegade Druid Skip Bot.txt"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# @name: Loremaster Bot
+# @zone: DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: > 2
+
+# BEFORE YOU CONTINUE, ENABLE AUTO COMBAT
+
+# use a potion if client falls below 50% health or 15% mana
+mass usepotion 50 15
+
+# teleport to loremaster sigil
+mass teleport XYZ(-3201.828369140625, 474.34375, 0.000579833984375)
+sleep 0.2 
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+
+# wait for zone change to loremaster dungeon
+mass waitforzonechange DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior
+
+# teleport all to closest mob 
+p1 tp closestmob
+sleep 1.0
+
+# teleport all other clients to p1's location
+except p1 tp p1
+
+# wait for combat to finish
+mass waitforcombat completion
+
+# walk all clients to the door
+p1 walkto XYZ(98.41183471679688, 1783.664306640625, 0.0)
+p2 walkto XYZ(-49.55619812011719, 1723.143798828125, 0.0)
+
+# wait for you to leave loremaster den
+mass waitforzonechange from DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter

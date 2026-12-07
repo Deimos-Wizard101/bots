@@ -1,0 +1,179 @@
+###deimos_expertmode
+# @name: Stone Skeleton Keys (Bane Wyrm)
+# @zone: Avalon
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: == 4
+
+#COMBAT (ON).
+#START ANYWHERE IN AVALON.
+#SUPPORTS P1 TO P4.
+#USE SIGIL GROUP.
+
+
+
+loadplaystyle `
+"Feint Mass - Amulet" | "Feint"["Potent Trap"] @ boss | "Feint" @ boss | "Tempest"["Epic"]
+`
+
+
+
+
+
+block load {
+             p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+          times 10 {
+                     p1:p2:p3:p4 sendkey X, .1
+}
+
+sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, .1
+
+}
+
+
+
+
+
+block sigil {
+#POTION
+p1:p2:p3:p4 buypotions ifneeded
+p1:p2:p3:p4 waitforfree
+
+if p1 healthbelow 40% {
+     p1 usepotion
+}
+if p2 healthbelow 40% {
+     p2 usepotion
+}
+if p3 healthbelow 40% {
+     p3 usepotion
+}
+if p4 healthbelow 40% {
+     p4 usepotion
+}
+
+if p1 manabelow 5% {
+     p1 usepotion
+}
+if p2 manabelow 5% {
+     p2 usepotion
+}
+if p3 manabelow 5% {
+     p3 usepotion
+}
+if p4 manabelow 5% {
+     p4 usepotion
+}
+
+
+
+#CALIBURN
+if not p1:p2:p3:p4 inzone Avalon/AV_Z00_Hub {
+                                              until p1:p2:p3:p4 inzone Avalon/AV_Z00_Hub {
+                                                                                           p1:p2:p3:p4 sendkey END, .1
+                                                                                           p1:p2:p3:p4 waitforfree
+ }
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(-6075.943, 3383.237, -393.403) {
+ times 2 {
+                                                                  p1:p2:p3:p4 tp XYZ(-6075.943, 3383.237, -393.403)
+ }
+}
+
+ p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p1:p2:p3:p4 sendkey X, .1
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+ call x
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone Avalon/Interiors/AV_Z00_FairyCircle_Cave {
+                                                                        sleep .25
+}
+
+
+
+#FIGHT
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1 tp XYZ(-224.745, -526.171, 1.819)  
+                                 sleep .25                             
+                                 p2 tp XYZ(-224.745, -526.171, 1.819)
+                                 p3 tp XYZ(-224.745, -526.171, 1.819)
+                                 p4 tp XYZ(-224.745, -526.171, 1.819)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+
+
+#WISP
+if any manabelow 50% {  
+   times 2 {
+                      p1:p2:p3:p4 entitytp health
+                      p1:p2:p3:p4 entitytp mana
+ }
+} elif any healthbelow 70% {
+    times 2 {
+                            p1:p2:p3:p4 entitytp health
+                            p1:p2:p3:p4 entitytp mana
+ }
+}
+
+
+
+#EXIT
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+while not p1:p2:p3:p4 hasxyz XYZ(-202.643, -1833.706, 14.420) {
+ times 2 {
+                                                                p1:p2:p3:p4 tp XYZ(-202.643, -1833.706, 14.420)
+ }
+}
+
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone Avalon/AV_Z00_Hub {
+                                                 sleep .25
+}
+
+}
+
+
+
+
+
+#####START HERE#####
+call sigil

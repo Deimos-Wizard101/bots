@@ -1,0 +1,17 @@
+{
+  "zone": "Novus/NV_Z03_PuertoNuovo_MQ",
+  "world": "Novus",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Don Manzana (DMG PinsAeon Decks) 4p",
+      "zone": "Novus/NV_Z03_PuertoNuovo_MQ",
+      "world": "Novus",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Novus/NV_Z03_PuertoNuovo_MQ/Don Manzana (DMG PinsAeon Decks) 4p.txt"
+    }
+  ]
+}

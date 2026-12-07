@@ -1,0 +1,227 @@
+###deimos_expertmode
+# @name: Dance game bot
+# @zone: WizardCity/WC_Streets/Interiors/WC_PET_Park
+# @author: Discord: Haaris
+# @format: expertmode
+# @clients: == 1
+
+# Dance Game Pet Training Script With Talent Checker and Pet Age Checker
+
+###################################################################################
+#                            TALENT CONFIGURATION                                 #
+###################################################################################
+# Change TALENTNAME to names of talents you don't class as fails in between the quotation marks
+# e.g. "storm-dealer", "spell-proof", "storm trap"
+# e.g. "hex", "trained", "hex trained" could all be used for hex trained
+# Putting "storm" will allow storm-dealer, storm-giver, storm-boon, storm trap
+
+# If you want to filter talents change to True
+setvar TalentCheck = False
+
+block Talent_Check {
+    if p1 windowvisible ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', '', 'txtName'] {
+        loop {
+            if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', '', 'txtName'] contains "TALENTNAME" {
+                break
+            }
+            if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', '', 'txtName'] contains "TALENTNAME" {
+                break
+            }
+            if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', '', 'txtName'] contains "TALENTNAME" {
+                break
+            }
+            if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', '', 'txtName'] contains "TALENTNAME" {
+                break
+            }
+            if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', '', 'txtName'] contains "TALENTNAME" {
+                break
+            }
+            print "Skill Issue Occurred"
+            kill
+        }
+    }
+}
+###################################################################################
+#                            PET AGE CONFIGURATION                                #
+###################################################################################
+
+# If you want it to STOP training at a specific age, set that to True
+
+setvar Teen = False
+setvar Adult = False
+setvar Ancient = False
+setvar Epic = False
+setvar Mega = False
+setvar Ultra = True
+
+
+# If you want to modify which snack is fed, ctrl f for chkSnackCard0 and modify as instructed
+
+block p1_Sleep {
+    sleep .5
+}
+
+###################################################################################
+#                            DO NOT TOUCH BELOW                                   #
+###################################################################################
+
+block p1_Reset {
+    p1 minustp XYZ(0, 0, 800)
+    call p1_Sleep
+    p1 plustp XYZ(0, 0, 800)
+    call p1_Sleep
+}
+
+block Level_Check {
+    if p1 windowvisible ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'txtAnnounceText'] {
+        if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'txtAnnounceText'] contains "teen" {
+            print "Pet leveled to Teen"
+            if Teen = True {
+                kill
+                }
+            }
+        if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'txtAnnounceText'] contains "adult" {
+            print "Pet leveled to Adult"
+            if Adult = True {
+                kill
+            }
+        }
+        if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'txtAnnounceText'] contains "ancient" {
+            print "Pet leveled to Ancient"
+            if Ancient = True {
+                kill
+            }
+        }
+        if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'txtAnnounceText'] contains "epic" {
+            print "Pet leveled to "Epic"
+            if Epic = True {
+                kill
+            }
+        }
+        if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'txtAnnounceText'] contains "mega" {
+            print "Pet leveled to Mega"
+            if Mega = True {
+                kill
+            }
+        }
+        if p1 windowtext ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'txtAnnounceText'] contains "ultra" {
+            print "Pet leveled to Ultra"
+            if Ultra = True {
+                kill
+            }
+        }             
+    }
+}
+
+block Dance_Game {
+    loop {
+        if p1 inzone WizardCity/WC_Streets/Interiors/WC_PET_Park {
+            until p1 hasxyz XYZ(-4487.999, -1095.999, -6.769) {
+                p1 tp XYZ(-4487.999, -1095.999, -6.769)
+            }
+            call p1_Sleep
+        } else {
+	    print "Please move p1 to Pet Pavilion before starting"
+	    kill
+	}
+        times 10 {
+	    if p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] "dance game" {
+                break
+	    }
+	    call p1_Sleep
+	}
+        times 20 {
+            if p1 windowvisible ['WorldView', 'PetGameTracks', 'wndBkgTracks', 'wndTracks', 'btnTrack0'] {
+		if not p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] "dance game" {
+                    break
+		}
+            }
+            if p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] "dance game" {
+                p1 sendkey X, 0.5
+                call p1_Sleep
+            } else {
+	        call p1_Reset
+            }
+	}
+        call p1_Sleep
+        setvar Skipped = False
+        if p1 windowvisible ['WorldView', 'PetGameTracks', 'btnBuyEnergy'] {
+            print "Out of energy"
+            p1 clickwindow ['WorldView', 'PetGameTracks', 'btnBack']
+	    kill
+        } else {
+            times 10 {
+                if p1 windowvisible ['WorldView', 'PetGameTracks', 'SkipGameButton'] {
+                    p1 clickwindow ['WorldView', 'PetGameTracks', 'SkipGameButton']
+                    call p1_Sleep
+                    setvar Skipped = True
+                    break
+                }
+            }
+            if not p1 windowvisible ['WorldView', 'PetGameTracks', 'SkipGameButton'] {
+                if Skipped = False {
+                    print "Did not detect Skip Game Button"
+                    kill
+                }
+            }
+        }
+        call p1_Sleep
+        # Change the number 0 in 'chkSnackCard0' to choose the snack slot, 0-4
+        until p1 windowvisible ['WorldView', '', 'PetGameRewards', 'btnPlayAgain'] {
+            p1 clickwindow ['WorldView', '', 'PetGameRewards', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+            call p1_Sleep
+            p1 clickwindow ['WorldView', '', 'PetGameRewards', 'btnNext']
+            call p1_Sleep
+        }
+        print "Clicked Snack"
+        print "Clicked Feed pet"
+        times 3 {
+            if p1 windowvisible ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'btnPetLevelClose'] {
+                if TalentCheck = True {
+                    call Talent_Check
+                }
+                call Level_Check
+                until not p1 windowvisible ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'btnPetLevelClose'] {
+	            p1 clickwindow ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'btnPetLevelClose']
+                }
+                print "Closed levelup Window"
+                break
+            }
+            call p1_Sleep
+        }
+        call p1_Sleep
+        if p1 windowvisible ['WorldView', '', 'PetGameRewards', 'btnBack'] {
+            until not p1 windowvisible ['WorldView', '', 'PetGameRewards', 'btnBack'] {
+                p1 clickwindow ['WorldView', '', 'PetGameRewards', 'btnBack']
+                break
+            }
+            print "Pressed finish"
+        }
+    }
+}
+
+if TalentCheck = True {
+    print "Talents will be verified before progressing"
+} else {
+    print "Talents will not be verified before progressing"
+}
+if Teen = True {
+    print "Training will stop at Teen"
+}
+if Adult = True {
+    print "Training will stop at Adult"
+}
+if Ancient = True {
+    print "Training will stop at Ancient"
+}
+if Epic = True {
+    print "Training will stop at Epic"
+}
+if Mega = True {
+    print "Training will stop at Mega"
+}
+if Ultra = True {
+    print "Training will stop at Ultra by default."
+}
+
+call Dance_Game

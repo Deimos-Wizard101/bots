@@ -1,0 +1,27 @@
+{
+  "zone": "Karamelle/KM_Z04_Sweetzburg",
+  "world": "Karamelle",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Malistaire Skip AFK (Credits @Geeked)",
+      "zone": "Karamelle/KM_Z04_Sweetzburg",
+      "world": "Karamelle",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Karamelle/KM_Z04_Sweetzburg/Malistaire Skip AFK (Credits @Geeked).txt"
+    },
+    {
+      "name": "Pretzel Sticks",
+      "zone": "Karamelle/KM_Z04_Sweetzburg",
+      "world": "Karamelle",
+      "author": "Discord: Brooke",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Karamelle/KM_Z04_Sweetzburg/Pretzel Sticks.txt"
+    }
+  ]
+}

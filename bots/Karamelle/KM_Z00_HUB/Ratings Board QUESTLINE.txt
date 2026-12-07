@@ -1,0 +1,380 @@
+# @name: Ratings Board QUESTLINE
+# @zone: Karamelle/KM_Z00_HUB
+# @author: Discord: lxghtend
+# @format: bot
+# @clients: >= 1
+
+# Good Will Stunting
+mass waitforfree
+mass tp XYZ(-898.5892333984375, 4115.66748046875, 9.844757080078125)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree 
+sleep 1
+mass tp XYZ(-50.248130798339844, 2832.71142578125, -6.56884765625)
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree 
+sleep 1
+mass tp XYZ(5888.8759765625, -1811.15380859375, 9.847442626953125)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(4810.81884765625, -7995.26611328125, -229.90521240234375)
+mass waitforcombat completion
+mass tp XYZ(-2209.302001953125, 485.21533203125, 156.45828247070312)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-113.50051879882812, 2893.237548828125, -6.56884765625)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 0.1
+
+# My Stars And Gobblers!
+sleep 3
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree 
+mass tp XYZ(-3016.823486328125, 5016.67626953125, 9.844390869140625)
+sleep 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(-6.66655158996582, 997.06787109375, -0.092803955078125)
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree 
+sleep 1
+mass tp XYZ(-47.49964141845703, 1585.771240234375, -0.092803955078125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-46.123695373535156, 2860.140380859375, -6.56884765625)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+
+# GOING2NIBBLEHEIM
+sleep 2
+mass tp XYZ(-215.39649963378906, -10420.94140625, -356.18408203125)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 2
+
+# Coming Down in the World
+mass tp XYZ(-5269.41650390625, 2811.240234375, 16.50390625)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-2904.226318359375, 1999.2021484375, 880.5355224609375)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+mass tp XYZ(10.868432998657227, -4395.69677734375, 2.0)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-864.9869384765625, 4010.669677734375, 16.723602294921875)
+sleep 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(-367.635009765625, 1230.3487548828125, 0.857879638671875)
+sleep 1
+mass sendkey SPACEBAR, 1
+sleep 1
+mass tp XYZ(-134.43893432617188, -21.92289924621582, 0.85791015625)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-439.6769714355469, 2411.437255859375, 0.837646484375)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-5272.67138671875, 2844.32958984375, 16.50390625)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-2661.000244140625, 1988.7406005859375, 880.5355224609375)
+sleep 3
+mass sendkey SPACEBAR, 1
+sleep 1
+mass tp XYZ(-2165.164794921875, 2989.719482421875, 880.5355224609375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey SPACEBAR, 1
+
+# Burgo-Disaster
+sleep 3
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+mass tp XYZ(-17.7622013092041, -4399.0185546875, 2.0)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-6216.353515625, -1480.60302734375, 1051.5367431640625)
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(607.7191772460938, -2223.415283203125, 26.31622314453125)
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(965.8060913085938, -4658.35205078125, 6.61993408203125)
+mass waitforcombat completion
+mass tp XYZ(-71.65274047851562, -2697.398681640625, 1.70440673828125)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+
+# Hightails from the Crypt
+sleep 2
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree 
+mass tp XYZ(-3839.9404296875, -11227.1201171875, -546.1812744140625)
+sleep 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(6587.55615234375, -2328.93896484375, -0.0093994140625)
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(6880.33740234375, -3861.285400390625, -0.0093994140625)
+mass waitforcombat completion 
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(6259.291015625, -1150.8372802734375, 55.107269287109375)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(731.9443359375, -910.7006225585938, 6.6199951171875)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-5275.7119140625, 2818.236083984375, 14.999910354614258)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-2917.602294921875, 1939.062255859375, 880.5355224609375)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+
+#GOING2SWEETZBURG
+mass tp XYZ(-15.06624698638916, -4398.36572265625, 2.0)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(2327.248779296875, -7416.97265625, 16.5040283203125)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 2
+
+# The Show You Know
+mass tp XYZ(53.155296325683594, -3115.795166015625, 17.496429443359375)
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(-181.68231201171875, -5076.248046875, 17.499908447265625)
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(-666.9276733398438, 11.527573585510254, -1.6563720703125)
+sleep 2
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(2525.911865234375, -402.3912353515625, -1.65643310546875)
+sleep 2
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(3109.475341796875, -262.9192810058594, -1.6563720703125)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-1255.758544921875, -287.2606506347656, -1.656402587890625)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(66.75801849365234, -3007.59033203125, 17.49609375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+
+#GOING2GUTENSTADT
+mass tp XYZ(544.0523681640625, -1770.5699462890625, 17.49945068359375)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 2
+
+# Guten-Free
+mass tp XYZ(4520.91796875, 1903.1708984375, 2.7796630859375)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+sleep 10 #unskippable diologue
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(4706.234375, 1025.12890625, 20.880096435546875)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-868.7484741210938, 4208.72900390625, 9.8447265625)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+
+#Sturm Und Ratings
+sleep 3
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(3107.796142578125, -1683.242919921875, 9.8475341796875)
+sleep 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(54.999237060546875, -46.39122009277344, 1.514984130859375)
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(225.50343322753906, 583.53857421875, 1.4658203125)
+mass waitforcombat completion
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 2
+mass tp XYZ(-22.696533203125, 3265.27587890625, 1.51513671875)
+sleep 2
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+mass tp XYZ(342.7300720214844, 4912.63427734375, 1.465057373046875)
+mass waitforcombat completion
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+mass tp XYZ(16.104236602783203, 6833.85302734375, 1.516143798828125)
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+mass tp XYZ(177.55477905273438, 7893.1552734375, 1.466705322265625)
+mass waitforcombat completion
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+mass tp XYZ(-568.5272216796875, 9362.7333984375, 1.51397705078125)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(3901.8896484375, -1308.380615234375, -6.56683349609375)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass sendkey SPACEBAR, 1
+mass waitforfree
+sleep 2
+kill

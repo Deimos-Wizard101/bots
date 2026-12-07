@@ -1,0 +1,781 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Grizzleheim Main Quest Tree
+# @zone: Grizzleheim
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 1
+
+#Last Update: 09/27/2024
+
+#__________ SETTINGS __________
+
+block NoobAccount {
+	p1 friendtp CHANGENAME
+}
+
+#______________________________
+
+#Dialogue - ON /// Combat - (optional) /// Speedhack - (optional)
+
+#Begin in Grizzleheim after starting the main quest of grizzle from bjorn. You should be on the quest "I'm With The Band". If you've already started grizzleheim, just go to your nearest quest point and run the bot.
+
+#The bot does separate each part of grizzleheim. Once you finish a section, start the next main quest and run the bot and it'll continue on. 
+
+#______________________________ DONT TOUCH ANYTHING BELOW UNLESS YOU KNOW WHAT YOU'RE DOING ______________________________
+
+block telemain {
+	if samezone {
+		call NoobAccount
+		sleep 3
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			print "Unable to teleport. Maybe a solo area?"
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+			sleep 2
+		} else {
+		sleep 10
+		}
+	} else {
+		call NoobAccount
+		sleep 3
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			print "Unable to teleport. Maybe a solo area?"
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+			sleep 2
+		} else {
+			while p1 loading {
+				sleep 2
+			}
+		}
+	}
+}
+
+block sendmain {
+	sleep .1
+}
+
+block heals {
+	entitytp Health
+	sleep 0.50
+	entitytp Mana
+	sleep 0.50
+}
+
+block xkey {
+	if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+		if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+			print "Dungeon entrance. Calling hitter"
+			call sendmain
+			sendkey X, 0.5
+			sleep 20		
+		} else {
+			print "Regular X box"
+			p1 sendkey X, 0.5
+			sleep 2
+		}	
+	} else {
+		sleep 2
+		if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+			print "Dungeon entrance. Calling hitter"
+			call sendmain
+			sendkey X, 0.5
+			sleep 20	
+		} else {
+			print "Regular X box"
+			p1 sendkey X, 0.5
+			sleep 2
+		}
+	}	
+
+print "xkey block completed"
+}
+
+block zonec {
+	p1 waitforzonechange completion
+	sleep 2
+}
+
+block combat {
+	print "waiting for combat to complete"
+	p1 waitforcombat completion
+	sendkey D, 0.2
+	sendkey A, 0.2
+	print "Combat completed, attempting to heal"
+	call heals
+	print "combat block done"
+}
+
+block checkcombat {
+	if p1 incombat {
+	print "p1 is in combat. checking if main is in combat."
+		if NOT p1 incombat { 
+			print "main not in combat, calling for the hitter"
+			call sendmain
+			call combat
+			print "combat is complete. p1 going to hub"
+			p1 sendkey END, 0.5
+			print "check combat block done"	
+		 } else {
+			print "main in combat. waiting till combat is done."
+		}
+	}
+}
+
+#_______________________________________________
+
+
+
+#____________________ Random Zones
+
+if p1 inzone Grizzleheim/Interiors/GH_Hero_T2 {
+	if p1 tracking_goal "Talk To Einar Thunderhammer in Savarstaad Pass" {
+		p1 tp XYZ(-774.5406494140625, 668.5037841796875, 3.0517578125e-05)
+		call xkey
+	}
+}
+
+if p1 inzone Grizzleheim/Interiors/GH_Hero_T4 {
+	if p1 tracking_goal "Talk To Hagen Shieldbreaker in Savarstaad Pass" {
+		p1 tp XYZ(36.34428024291992, -2302.978271484375, 150.00015258789062)
+		call zonec
+	}
+}	 
+
+if p1 inzone Grizzleheim/Interiors/GH_RedClaw_4Room {
+	if p1 tracking_goal "Use Minor Runestone 2 in Vigrid Roughland" {
+		p1 tp XYZ(1495.1810302734375, -36.23262023925781, 16.547943115234375)
+		while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep 0.1
+		}
+		p1 sendkey X, 0.5
+		sleep 1 
+		p1 tp XYZ(2317.46337890625, -521.0338134765625, 12.6204833984375)
+		while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep 0.1
+		}
+		p1 sendkey X, 0.5
+		sleep 1
+		p1 tp XYZ(2321.25830078125, 547.1559448242188, 12.132415771484375)
+		while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep 0.1
+		}
+		p1 sendkey X, 0.5
+		sleep 1
+		p1 tp XYZ(1958.6357421875, 183.8807830810547, 13.4290771484375)
+		while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep 0.1
+		}
+		p1 sendkey X, 0.5
+		sleep 1
+	}
+}     
+
+if p1 inzone Grizzleheim/Interiors/GH_RedClaw_T4 {
+	if p1 tracking_goal "Talk To Njall Sharpeyes in Vigrid Roughland" {
+		p1 tp XYZ(2804.666748046875, -0.2523677349090576, 6.416778564453125)
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/Interiors/GH_RedClaw_T1 {
+	if p1 tracking_goal "Sabotage Weapons Cache in Frostholm" {
+		p1 tp XYZ(-8307.9423828125, -1986.2034912109375, 770.64697265625)
+		call xkey
+	}
+	if p1 tracking_goal "Open Jail Cell in Frostholm" {
+		p1 tp XYZ(9599.1416015625, -3620.956298828125, -84.62350463867188)
+		call xkey
+		p1 tp XYZ(8710.3486328125, -3266.539306640625, -84.62347412109375)
+		call xkey
+		p1 tp XYZ(7794.05615234375, -3680.07958984375, -84.62350463867188)
+		call xkey
+	}  
+}
+
+if p1 inzone Grizzleheim/Interiors/GH_RedClaw_End { 
+	if p1 tracking_goal "Talk To Egil Axebearer in Vigrid Roughlands" {
+		p1 tp XYZ(-23.731660842895508, -2379.828125, 150.00015258789062)
+		call zonec 
+	}
+}    
+
+if p1 inzone Grizzleheim/Interiors/GH_Wolf_T5 {
+	if p1 tracking_goal "Use Gate Lever in Mirkholm Keep" {
+		p1 tp XYZ(-1112.1866455078125, 407.720703125, 1.949737548828125)
+		call xkey
+	}
+}  
+
+if p1 inzone Grizzleheim/GH_Wolf {
+	if p1 tracking_goal "Defeat Scarl Doomhowler and Collect Key in Mirkholm Keep" {
+		p1 entitytp GH-Wolf-Warrior-4-GHBoss-R5
+		sleep .1
+	}
+}  
+
+if p1 inzone Grizzleheim/Interiors/GH_Wolf_T6 {
+	if p1 tracking_goal "Use Gate Lever in Mirkholm Keep" {
+		p1 tp XYZ(-1056.150390625, 383.1614074707031, 1.949676513671875)
+		call xkey
+	}
+}  
+
+if p1 inzone Grizzleheim/Interiors/GH_Wolf_T7 {
+	if p1 tracking_goal "Talk To Ivar Andersson in Mirkholm Keep" {
+		p1 tp XYZ(369.3284606933594, 1601.3209228515625, -2.0345458984375)
+		call xkey
+		p1 sendkey END, 0.5
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/GH_AbandCity/GH_HallofKings {
+	if p1 tracking_goal "Talk To Valgard Goldenblade in Northguard" {
+		p1 sendkey END, 0.5
+		call zonec
+	}
+} 
+
+if p1 inzone Grizzleheim/Interiors/GH_RavenFortress_T3 {
+	if p1 tracking_goal "Talk To Skullin Icebrand in Ravenscar" {
+		p1 tp XYZ(2805.541015625, 11.078374862670898, 6.419952392578125)
+		call zonec
+	}
+}  
+
+if p1 tracking_quest "Bustin' Loose" {
+	if p1 inzone Grizzleheim/Interiors/GH_RavenFortress_T1 {
+		if p1 tracking_goal "Talk To Skullin Icebrand in Ravenscar" {
+			p1 tp XYZ(-1671.291748046875, 1200.59716796875, 15.0443115234375)
+			call xkey
+			p1 tp XYZ(2802.196533203125, -15.598836898803711, 6.4227294921875)
+			call zonec
+		}
+	}
+}   
+
+if p1 inzone Grizzleheim/Interiors/GH_RavenFortress_T2 {
+
+	if p1 tracking_quest "The Tower Of Lore" {
+		if p1 tracking_goal "Talk To Hrafn Lorespeaker in Ravenscar" {
+			p1 tp quest
+			call sendmain
+			call combat
+			sleep 2
+			p1 tp quest
+			sleep 2
+			call xkey
+			p1 tp XYZ(2803.00537109375, 15.413991928100586, 6.444091796875)
+			call zonec
+		}
+	}	
+	if p1 tracking_goal "Talk To Hrafn Lorespeaker in Ravenscar" {
+		p1 tp XYZ(2803.00537109375, 15.413991928100586, 6.444091796875)
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/Interiors/GH_RavenFortress_T11 {
+	if p1 tracking_goal "Use Heart of Winter in Frostmantle's Chamber" {
+		p1 tp XYZ(2800.3017578125, -7.957197666168213, 6.444671630859375)
+		call zonec
+	}
+} 
+
+if p1 inzone Grizzleheim/Interiors/GH_RavenFortress_T10 {
+	if p1 tracking_goal "Talk To Hrafn Lorespeaker in Ravenscar" {
+		p1 tp XYZ(-338.22235107421875, -2028.4595947265625, 6.752532958984375)
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/Interiors/GH_RavenFortress_T8 {
+	if p1 tracking_goal "Use Brazier in Ravenscar" {
+		p1 tp XYZ(-913.2649536132812, 570.1307983398438, 1.946746826171875)
+		call xkey
+	}
+}  
+
+if p1 inzone Grizzleheim/Interiors/GH_RavenFortress_T4 {
+	if p1 tracking_goal "Collect Vial of Blood in Ravenscar" {
+		p1 tp XYZ(-820.59765625, -1800.753173828125, 3.0517578125e-05)
+		call xkey  
+	}
+}
+
+if p1 tracking_quest "Blood Brother" {
+	if p1 inzone Grizzleheim/Interiors/Hub_ThroneRoom {
+		if p1 tracking_goal "Talk To Valgard Goldenblade in Northguard" {
+			p1 tp quest
+			call xkey
+			print "Please start next main quest with merle ambrose and return to grizzleheim. Once back in grizzleheim, run the bot."
+			kill
+		}
+	}
+} 
+
+if p1 inzone Grizzleheim/GH_HFjord/Interiors/GH_HFjord_TownHall {
+	if p1 tracking_goal "Talk To Baldur Goldpaws in Hrundle Fjord" {
+		p1 tp XYZ(-27.642091751098633, -313.8518371582031, 0.0006103515625)
+		call zonec
+	}
+	if p1 tracking_goal "Talk To Grandmother Raven in Hrundle Fjord" {
+		p1 tp XYZ(-34.548614501953125, -316.4040222167969, 0.0006103515625)
+		call zonec
+	}
+	if p1 tracking_goal "Read Census List in Hrundle Fjord" {
+		p1 tp XYZ(-34.548614501953125, -316.4040222167969, 0.0006103515625)
+		call zonec
+	}	 
+}  
+
+if p1 inzone Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Tower01 {
+	if p1 tracking_goal "Use Geyser in Hrundle Fjord" {
+		p1 tp XYZ(-21.12944984436035, -1491.6644287109375, 2.083343505859375)
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Shop03 {
+	if p1 tracking_goal "Defeat Any Raven in Hrundle Fjord" {
+		p1 tp XYZ(516.27783203125, -4.363942623138428, 1.9422607421875)
+		call zonec
+	}
+	if p1 tracking_goal "Talk To Urd in Hrundle Fjord" {
+		p1 tp XYZ(516.27783203125, -4.363942623138428, 1.9422607421875)
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Shop01 {
+	if p1 tracking_goal "Collect Valerian in Hrundle Fjord" {
+		p1 tp XYZ(513.031005859375, 0.12766361236572266, 1.942291259765625)
+		call zonec
+	}
+	if p1 tracking_goal "Talk To Urd in Hrundle Fjord" {
+		p1 tp XYZ(513.031005859375, 0.12766361236572266, 1.942291259765625)
+		call zonec
+	} 
+	if p1 tracking_goal "Collect Harvest Bread in Hrundle Fjord" {
+		p1 tp XYZ(513.031005859375, 0.12766361236572266, 1.942291259765625)
+		call zonec
+	}
+	if p1 tracking_goal "Apply Salve To Root in Hrundle Fjord" {
+		p1 tp XYZ(513.031005859375, 0.12766361236572266, 1.942291259765625)
+		call zonec
+		p1 tp quest
+		call xkey
+		call zonec
+	} 	
+}  
+
+if p1 inzone Grizzleheim/GH_HFjord/Interiors/GH_Aust_Cave03 {
+	if p1 tracking_goal "Use Runestone in Austrilund" {
+		p1 tp XYZ(268.717041015625, 1648.7647705078125, 0.000152587890625)
+		call xkey
+	}
+	if p1 tracking_goal "Go To Nali's Cave in Austrilund" {
+		p1 tp XYZ(2046.4578857421875, -44.193172454833984, 0.0)
+		call zonec
+	} 
+	if p1 tracking_goal "Talk To Grandmother Raven in Hrundle Fjord" {
+		p1 tp XYZ(2046.4578857421875, -44.193172454833984, 0.0)
+		call zonec
+	} 
+} 
+
+if p1 inzone Grizzleheim/GH_HFjord/Interiors/GH_Vest_Tower02 {
+	if p1 tracking_goal "Talk To Ketil Blackheart in Sudrilund" {
+		p1 tp XYZ(-3139.56103515625, -9.171528816223145, 0.0)
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave09 {
+	if p1 tracking_goal "Talk To Sudri in Sudrilund" {
+		p1 tp XYZ(1922.7646484375, -41.48508071899414, 0.0)
+		call zonec
+	}
+}  
+
+if p1 inzone Grizzleheim/GH_HFjord/GH_Nastrond {
+	if p1 tracking_goal "Collect Dulin's Hammer in Nastrond" {
+		p1 tp XYZ(1927.7626953125, -4969.3671875, -699.5328369140625)
+		call xkey
+	}
+	if p1 tracking_goal "Carve Y Rune in Nastrond" {
+		p1 tp XYZ(8335.365234375, -11425.361328125, -103.99298095703125)
+		call xkey
+		p1 tp XYZ(8487.7607421875, -12360.67578125, -103.99301147460938)
+		call xkey
+		p1 tp XYZ(7633.65576171875, -13440.97265625, -104.19485473632812)
+		call xkey
+		p1 tp XYZ(7113.72119140625, -12968.2509765625, -113.89425659179688)
+		sleep 1
+		p1 tp XYZ(7343.8720703125, -13482.4033203125, -103.99334716796875)
+		call xkey
+	}   
+	if p1 tracking_goal "Use Nordri's Seal in Nastrond" {
+		p1 tp XYZ(10578.6494140625, -15996.279296875, -106.6719970703125)
+		call xkey   
+		p1 tp XYZ(8732.68359375, -15371.880859375, -109.80465698242188)
+		call xkey
+		p1 tp XYZ(9352.06640625, -13378.19921875, -103.99468994140625)
+		call xkey
+		p1 tp XYZ(11299.796875, -13589.61328125, -143.52919006347656)
+		call xkey 
+		p1 tp XYZ(11608.05078125, -14670.4990234375, -103.99758911132812)
+		call xkey 
+	}
+}  
+
+if p1 inzone WizardCity/WC_Hub {
+	if p1 tracking_goal "Talk To Merle Ambrose in The Commons" {
+		p1 tp XYZ(-948.9837646484375, -2532.89599609375, 124.86590576171875)
+		call zonec
+		p1 tp quest
+		call xkey
+		print "All completed with grizzleheim. Thanks for using!"
+		kill
+	}
+}  
+	 
+#__________ Corrected Quests in Savarstaad Pass
+if p1 inzone Grizzleheim/GH_Hero {
+	
+	while p1 tracking_goal "Collect Peat in Savarstaad Pass" {
+		p1 tp XYZ(20856.0390625, 12290.6171875, 301.265869140625)
+		call xkey
+		p1 tp XYZ(13509.41796875, 8499.048828125, 301.26861572265625)
+		call xkey
+	}
+
+	if p1 tracking_goal "Go To Camp Site Fire in Savarstaad Pass" {
+		p1 tp XYZ(325.5503234863281, -2555.032470703125, -72.91490173339844)
+		sleep 2
+	} 
+
+	if p1 tracking_goal "Go To Main Fort in Savarstaad Pass" {
+		p1 tp XYZ(-1567.906005859375, 31939.154296875, 564.3032836914062)
+		sleep 2
+	} 	
+}   	
+
+#__________ Corrected Quests in Grizzleheim Hub
+if p1 inzone Grizzleheim/GH_MainHub {
+	
+	if p1 tracking_goal "Talk To Egil Axebearer in Vigrid Roughland" {
+		p1 tp XYZ(-9994.3671875, 6644.9453125, 1000.199951171875)
+		call zonec
+	}
+
+	if p1 tracking_goal "Talk To Osric Grimbold in Mirkholm Keep" {
+		p1 tp XYZ(8993.9072265625, 6008.57861328125, 727.1060791015625)
+		call zonec
+	} 
+
+	if p1 tracking_goal "Talk To Valgard Goldenblade in Northguard" {
+		p1 tp XYZ(-7.837756156921387, 6547.3359375, 775.199951171875)
+		call zonec
+	} 
+
+	if p1 tracking_goal "Talk To Hrafn Lorespeaker in Ravenscar" {
+		p1 tp XYZ(-8612.287109375, 1570.8828125, 200.19998168945312)
+		call zonec
+	} 
+
+	if p1 tracking_quest "A Bigger Boat" {
+		if p1 tracking_goal "Talk To Baldur Goldpaws in Northguard" {
+			p1 tp quest
+			sleep 3
+			p1 sendkey X, 0.5
+			call zonec
+			sleep 2
+			p1 tp XYZ(135.95494079589844, 982.2575073242188, -292.6755065917969)
+			call xkey 
+		}
+	}
+}  	 
+
+#__________ Corrected Quests in Vigrid Roughland
+if p1 inzone Grizzleheim/GH_RedClaw {
+
+	while p1 tracking_goal "Collect Berries in Vigrid Roughland" {
+		p1 tp XYZ(1593.48291015625, 738.1593017578125, -299.0157470703125)  
+		call xkey
+		p1 tp XYZ(5789.52490234375, -2916.633056640625, -299.0158996582031)
+		call xkey
+		p1 tp XYZ(6133.7080078125, -4677.32958984375, -299.01580810546875)
+		call xkey
+		p1 tp XYZ(7164.6904296875, -6428.87548828125, -299.01556396484375)
+		call xkey
+		p1 tp XYZ(3995.961181640625, -5563.6748046875, -299.015869140625)
+		call xkey
+		p1 tp XYZ(1351.4755859375, -5603.95361328125, -299.01605224609375)
+		call xkey
+	}
+
+	if p1 tracking_goal "Collect Geyser Water in Vigrid Roughland" {
+		p1 tp XYZ(16154.3857421875, 5354.54296875, 51.7427978515625)
+		call xkey
+	}
+
+	if p1 tracking_goal "Talk To Bjorn Ironclaws in Northguard" {
+		p1 sendkey END, 0.5
+		call zonec
+		p1 tp quest
+		call xkey
+		print "Start the next main quest manually."
+		kill
+	} 
+}    
+
+#__________ Corrected Quests in Ravenscar
+if p1 inzone Grizzleheim/GH_Raven {
+	
+	if p1 tracking_goal "Go To Raven Cell in Ravenscar" {
+		p1 tp XYZ(-1684.670166015625, 14317.7900390625, -102.49407958984375)
+		sleep 3
+		p1 sendkey X, 0.5
+		call zonec
+		sleep 3
+		p1 tp quest
+		call sendmain
+		call combat
+		p1 tp XYZ(-1668.3687744140625, 1200.67578125, 15.0443115234375)
+		call xkey 
+		p1 tp XYZ(2790.3876953125, 14.40410327911377, 6.54376220703125)
+		call zonec
+	}
+
+	if p1 tracking_goal "Collect Eye of Newt in Ravenscar Village" {
+		p1 tp XYZ(-15601.3134765625, 22551.623046875, 1554.701904296875)
+		call xkey
+		p1 tp XYZ(-25242.568359375, 31396.986328125, 2192.244140625)
+		call xkey 
+	} 
+
+	if p1 tracking_goal "Use Cauldron in Ravenscar" {
+		p1 tp XYZ(-15384.9501953125, 23017.09765625, 1554.687255859375)
+		call xkey
+	} 
+}  
+
+#__________ Corrected Quests in Hrundle Fjord
+if p1 inzone Grizzleheim/GH_HFjord/GH_HFjord {
+	
+	until NOT p1 tracking_goal "Talk To Baldur Goldpaws in Hrundle Fjord" {
+		p1 tp XYZ(13.573659896850586, 1104.395263671875, -292.6755065917969)
+		sleep 3
+		if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Baldur Goldpaws" {
+			call xkey
+		} else {
+			p1 tp XYZ(-555.4892578125, 1451.50537109375, -292.6755065917969)
+			sleep 1
+			p1 tp XYZ(13.573659896850586, 1104.395263671875, -292.6755065917969)
+			call xkey
+		}
+	}
+
+	if p1 tracking_goal "Use Geyser in Hrundle Fjord" {
+		p1 tp XYZ(-912.7540893554688, 15591.7646484375, -1100.0)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Use Large Pot in Hrundle Fjord" {
+		p1 tp XYZ(-6247.55029296875, 10435.943359375, -399.90673828125)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Talk To Skogul The Pale in Hrundle Fjord" {
+		p1 tp XYZ(-13269.2138671875, 5223.12109375, -600.0)
+		sleep 2 
+		p1 tp XYZ(-13561.0576171875, 6096.85498046875, -600.0)
+		call zonec
+	} 
+
+	if p1 tracking_goal "Read Census List in Hrundle Fjord" {
+		p1 tp XYZ(-11464.1806640625, 9698.69140625, -600.0)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Talk To Regin Wildleaf in Hrundle Fjord" {
+		p1 tp XYZ(-5771.92236328125, 12273.2431640625, -600.0)
+		call zonec
+	} 
+
+	while p1 tracking_goal "Collect Valerian in Hrundle Fjord" {
+		p1 tp XYZ(-8.279396057128906, 6753.4375, -500.0)
+		call xkey
+		p1 tp XYZ(-5200.59130859375, 7714.52685546875, -444.2137145996094)
+		call xkey
+	}  
+
+	while p1 tracking_goal "Collect Amaranth in Hrundle Fjord" {
+		p1 tp XYZ(-4989.1474609375, 3557.591064453125, 400.0)
+		call xkey
+		p1 tp XYZ(-3062.224609375, -419.239501953125, 400.84405517578125)
+		call xkey
+	}  
+
+	if p1 tracking_goal "Use Loom Of Fate in Hrundle Fjord" {
+		p1 tp XYZ(-11013.2197265625, 11477.015625, -2400.0)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Talk To Grandmother Raven in Hrundle Fjord" {
+		p1 tp XYZ(-11770.5712890625, 11497.8759765625, -131.97250366210938)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Collect Harvest Bread in Hrundle Fjord" {
+		p1 tp XYZ(-5843.11376953125, 10548.47265625, -399.90216064453125)
+		call xkey
+		p1 tp XYZ(-5478.48828125, 10532.7451171875, -399.9208984375)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Use Merchant Scale in Hrundle Fjord" {
+		p1 tp XYZ(-4337.068359375, 13015.8291015625, -600.0)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Collect Tooth From Ice Drake in Hrundle Fjord" {
+		p1 tp XYZ(-13623.54296875, 10303.6220703125, -2400.0)
+		call xkey
+		call zonec
+	} 
+
+	if p1 tracking_quest "Bones Of The Earth" {
+		if p1 tracking_goal "Talk To Grandmother Raven in Hrundle Fjord" {
+			p1 tp XYZ(-11777.169921875, 11489.640625, -131.97250366210938)
+			call xkey
+		}
+	} 
+}  
+
+#__________ Corrected Quests in Austrilund
+if p1 inzone Grizzleheim/GH_HFjord/GH_Austrilund {
+	
+	if p1 tracking_goal "Find Mimir Winterbane in Hrundle Fjord" {
+		p1 tp XYZ(-2210.46337890625, 423.19677734375, 7.97882080078125)
+		call zonec
+		p1 tp XYZ(-12021.3310546875, 13471.048828125, -2400.0)
+		sleep 2
+	}
+
+	if p1 tracking_goal "Talk To Mimir Winterbane in Hrundle Fjord" {
+		p1 tp XYZ(-2205.87646484375, 441.15252685546875, 7.97882080078125)
+		call zonec
+	} 
+
+	if p1 tracking_goal "Use Thane's Table in Austrilund" {
+		p1 tp XYZ(635.6704711914062, -5880.2529296875, 174.63522338867188)
+		sleep 1 
+		p1 tp XYZ(12.199981689453125, -5682.72607421875, 184.88015747070312)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Go To Mysterious Cave in Austrilund" {
+		p1 tp XYZ(16756.41796875, 2810.00146484375, 1035.6973876953125)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Talk To Grandmother Raven in Hrundle Fjord" {
+		p1 tp XYZ(-2218.683837890625, 454.5606689453125, 7.97882080078125)
+		call zonec
+	} 
+
+	if p1 tracking_goal "Defeat Winterbranch and Collect Ice Bark in Vestrilund" {
+		p1 tp XYZ(-2219.390625, 452.2478942871094, 7.97882080078125)
+		call zonec 
+	}
+}  
+
+#__________ Corrected Quests in Vestrilund
+if p1 inzone Grizzleheim/GH_HFjord/GH_Vestrilund {
+
+	while p1 tracking_goal "Collect Fish Racks in Vestrilund" {
+		p1 tp XYZ(2621.33740234375, -9072.7783203125, -237.90695190429688)
+		call xkey
+		p1 tp XYZ(939.5170288085938, -9413.0166015625, -237.80953979492188)
+		call xkey
+		p1 tp XYZ(412.4131774902344, -10514.9697265625, -237.80950927734375)
+		call xkey
+	}
+
+	while p1 tracking_goal "Use Grain Sacks in Vestrilund" {
+		p1 tp XYZ(-6422.5908203125, -2440.750732421875, -350.3620910644531)
+		call xkey
+		p1 tp XYZ(-6693.93115234375, -314.6172180175781, -347.7085266113281)
+		call xkey
+		p1 tp XYZ(-6541.49560546875, 1998.4654541015625, -344.4224853515625)
+		call xkey
+	}   
+
+	if p1 tracking_goal "Chop Down Trees in Vestrilund" {
+		p1 tp XYZ(2165.45556640625, -9032.22265625, -237.80947875976562)
+		call xkey
+		p1 tp XYZ(1141.2215576171875, -9085.73828125, -237.8095245361328)
+		call xkey
+		p1 tp XYZ(479.1520080566406, -9879.0625, -237.80950927734375)
+		call xkey
+	}   
+
+	if p1 tracking_goal "Repair Palisade Wall in Vestrilund" {
+		p1 tp XYZ(587.4924926757812, -2446.791259765625, -216.3979949951172)
+		call xkey
+		p1 tp XYZ(-2491.806884765625, 19.83326530456543, -114.44766235351562)
+		call xkey
+		p1 tp XYZ(-2376.748046875, 1366.9613037109375, -87.39202880859375)
+		call xkey  
+	} 
+
+	if p1 tracking_goal "Talk To Freyda Warsong in Vestrilund" {
+		p1 tp XYZ(-12903.21875, -5954.9208984375, -348.5147705078125)
+		call zonec
+	} 
+
+	if p1 tracking_goal "Go To Ormund the Surly in Vestrilund" {
+		p1 tp XYZ(-10214.9951171875, -4718.0244140625, -348.5156555175781)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Go To Osvud Fleetpaw in Vestrilund" {
+		p1 tp quest
+		call xkey
+	}
+}     
+
+#__________ Corrected Quests in Sudrilund
+if p1 inzone Grizzleheim/GH_HFjord/GH_Sudrilund {
+
+	while p1 tracking_goal "Collect Wild Hemlock  in Sudrilund" {
+		p1 tp XYZ(3988.144775390625, 5997.1259765625, -468.0919494628906)
+		call xkey
+		p1 tp XYZ(7446.3369140625, -4992.1962890625, 78.12631225585938)
+		call xkey
+		p1 tp XYZ(-1893.305908203125, -7496.037109375, 1035.1907958984375) 
+		call xkey
+	}
+
+	if p1 tracking_goal "Use Thyra's Cauldron in Sudrilund" {
+		p1 tp XYZ(1620.2459716796875, -8564.72265625, 1065.052001953125)
+		call xkey
+	} 
+
+	if p1 tracking_goal "Use Urn in Sudrilund" {
+		p1 tp XYZ(-775.4154663085938, 1116.015625, 1408.4415283203125)
+		call xkey
+	}  
+}  
+		  		 		  
+#__________ MAIN CODE __________
+
+while p1 loading {
+	sleep 1
+	print "P2 is busy. Resting..."
+}
+
+print "Teleporting to quest"
+p1 tp quest
+call xkey 

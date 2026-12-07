@@ -1,0 +1,87 @@
+# @name: shirakati temple chest farm (pet talent)
+# @zone: General
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: > 1
+
+sleep 3
+p1 tp XYZ(-162.54547119140625, 15856.0693359375, 702.0725708007812)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+#tp to chests and collect loot
+p1 tp XYZ(9346.228515625, -6330.66015625, 14.4429931640625)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9868.5986328125, 8728.546875, 57.59780)
+sleep 7
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2688.81494140625, 19458.390625, 38.356658935546875)
+sleep 7
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(24090.4296875, 22505.48046875, 46.712127685546875)
+sleep 7
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(5209.10888671875, 1478.6409912109375, 10.0)
+sleep 7
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(16828.310546875, 8151.36083984375, -20.99749755859375)
+sleep 7
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3980.597900390625, 13987.2998046875, -0.00390625)
+sleep 7
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9217.953125, -1058.717041015625, 10.0)
+sleep 7
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4155.21923828125, 13237.4697265625, 41.140594482421875)
+sleep 7
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(19434.48046875, 1109.373046875, 10.0)
+sleep 5
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+p1 tp XYZ(24368.552734375, 34900.265625, 76.23336791992188)
+sleep 2
+
+#relog
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

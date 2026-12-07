@@ -1,0 +1,28 @@
+# @name: Loch & Key Knight (Farming)
+# @zone: Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int02
+# @author: Discord: Yormi
+# @format: bot
+# @clients: == 1
+
+# Potion if low (or wait since this is a regen zone)
+p1 use potion 50, 5
+
+# Enter the Dungeon
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+
+# Go to boat and enter
+p1 tp XYZ(320, -2388, -376)
+sleep 1.5 # Increase if you're getting stuck at the dinghy
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+
+# Fight mobs
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1.5
+
+# Reset to friend
+p1 friendtp *afkfriendname*
+p1 waitforzonechange completion
+sleep 2.5 # Increase if you're getting stuck at the sigil, also make sure to have doubleclick friendtp off

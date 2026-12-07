@@ -1,0 +1,50 @@
+# @name: Hod's Cave farm
+# @zone: Grizzleheim/GH_HFjord/GH_Austrilund
+# @author: Discord: TheEast
+# @format: bot
+# @clients: > 1
+
+
+# make sure p1 is located in austrilund
+p1 tozone Grizzleheim/GH_HFjord/GH_Austrilund
+
+# Use and check for potions if needed
+mass buypotions ifneeded
+mass usepotion 50 15
+
+# teleport to the sigil
+p1 tp  XYZ(13657.3270703125, -6612.3984375, 152.03091430664062)
+
+# Wait for for sigil popup to appear 
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']  
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+
+# Ensure p1 is leaving Austrilund and entering cave
+p1 waitforzonechange from Grizzleheim/GH_HFjord/GH_Austrilund
+
+# everyone follows p1 into cave
+except p1 waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Aust_Cave07
+sleep 1.0
+
+# teleport p1 to the closest mob
+p1 tp closestmob
+sleep 1.0
+
+# teleport all players to p1
+except p1 tp p1
+
+# wait for combat to finish
+mass waitforcombat completion
+
+# walk all clients to the door
+mass walkto XYZ(-266.74322509765625, -2042.454345703125, 11.7685546875)
+
+
+mass waitforzonechange from Grizzleheim/GH_HFjord/Interiors/GH_Aust_Cave07
+sleep .5
+
+#get back to sigil
+mass walkto XYZ(13657.3270703125, -6612.3984375, 152.03091430664062)
+sleep .1

@@ -1,0 +1,49 @@
+# @name: Thurnir Farm Bot
+# @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
+# @author: Discord: doolittle
+# @format: bot
+# @clients: > 1
+
+# use a potion if client falls below 50% health or 15% mana
+mass usepotion 50 15
+mass buypotions ifneeded
+
+#must be located in Vestrilund to start bot
+p1 tozone Grizzleheim/GH_HFjord/GH_Vestrilund
+
+#to the sigil
+p1 tp XYZ(-962.4943237304688, -13124.0595703125, 87.88241577148438) 
+
+# wait for the sigil entry popup to appear
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']  
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+
+# wait for zone to change FROM vestrilund to a new zone (going into the cave)
+p1 waitforzonechange from Grizzleheim/GH_HFjord/GH_Vestrilund
+
+#everyone follows p1 into cave
+except p1 waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave02
+sleep 1.0
+
+# teleport p1 to the closest mob
+p1 tp closestmob
+sleep 1.0
+
+# teleport all other clients to p1's location
+except p1 tp p1
+
+# wait for combat to finish
+mass waitforcombat completion
+
+# walk all clients to the door
+mass walkto XYZ(-167.24505615234375, -1096.626220703125, 1.95001220703125)
+mass walkto XYZ(-287.4476318359375, -1800.8055419921875, 1.939605712890625)
+
+mass waitforzonechange from Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave02
+sleep 1.0
+
+#get back to sigil
+mass walkto XYZ(-948.2288818359375, -13141.345703125, 86.75958251953125)
+sleep .5

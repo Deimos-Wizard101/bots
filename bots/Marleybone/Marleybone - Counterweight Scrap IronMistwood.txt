@@ -1,0 +1,60 @@
+# @name: Marleybone - Counterweight Scrap IronMistwood
+# @zone: Marleybone
+# @author: Discord: fyion
+# @format: bot
+# @clients: >= 1
+
+# Run in Museum
+
+# Counterweight West Sigil
+mass tp XYZ(-872.1243896484375, 5931.50830078125, 250.15304565429688)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+sleep 7
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#Collect Items
+mass tp XYZ(663.4075927734375, -4655.6220703125, 0.0)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1070.236328125, -4195.41455078125, 0.0)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1001.1790161132812, -2971.44287109375, 0.0)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Exit Counterweight West
+mass tp XYZ(0.001, -5146, 10)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 1 
+
+# Counterweight East Sigil
+mass tp XYZ(863.9368286132812, 5957.3388671875, 250.15518188476562)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 7
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#Collect Items
+mass tp XYZ(617.5866088867188, -4652.24462890625, 0.0)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1088.708251953125, -4245.65185546875, 0.0)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Exit Counterweight East
+mass tp XYZ(-3.1860427856445312, -5205.6318359375, 10.01123046875)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 1 

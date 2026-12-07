@@ -1,0 +1,27 @@
+{
+  "zone": "Krokotopia/KT_Pyramid/KT_Hall",
+  "world": "Krokotopia",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Biti Nrini Farm",
+      "zone": "Krokotopia/KT_Pyramid/KT_Hall",
+      "world": "Krokotopia",
+      "author": "Discord: TheEast",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Pyramid/KT_Hall/Biti Nrini Farm - Biti Nirini Farm.txt"
+    },
+    {
+      "name": "Biti Nrini Farm",
+      "zone": "Krokotopia/KT_Pyramid/KT_Hall",
+      "world": "Krokotopia",
+      "author": "Discord: TheEast",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Pyramid/KT_Hall/Biti Nrini Farm - biti nirini farm (2).txt"
+    }
+  ]
+}

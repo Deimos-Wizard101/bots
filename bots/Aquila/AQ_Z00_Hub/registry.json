@@ -1,8 +1,28 @@
 {
   "zone": "Aquila/AQ_Z00_Hub",
   "world": "Aquila",
-  "count": 1,
+  "count": 16,
   "bots": [
+    {
+      "name": "[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Xal'ath",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented).txt"
+    },
+    {
+      "name": "Atlantea pet bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: TheFirerBurner5",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Atlantea pet bot.txt"
+    },
     {
       "name": "Mount Olympus",
       "zone": "Aquila/AQ_Z00_Hub",
@@ -12,6 +32,136 @@
       "clients": "<=4",
       "description": "Mount Olympus: Puzzle & CM/Standard toggles.\nSPEEDHACK Optional\nCOMBAT Optional\nDialogue ON\nSettings for Challenge Mode and Puzzle Fight Only (default to False, can be set to True)\nChat Menu setting set to \"EASY CHAT\" or \"BOTH\" in-game\nStart in the hub area of Aquila (Garden of Hesperides)",
       "path": "bots/Aquila/AQ_Z00_Hub/MountOlympus.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - Mount Olympus Final.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - mount 3.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - mount elephant.txt"
+    },
+    {
+      "name": "Mount Olympus Bot (1-4 Players)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: slackaduts (pls don't ping me)",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot (1-4 Players).txt"
+    },
+    {
+      "name": "Mount Olympus GOTY Edition",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition - 100 hp loop dialogue fix Mount Olympus.txt"
+    },
+    {
+      "name": "Mount Olympus GOTY Edition",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition - MountOlympus.txt"
+    },
+    {
+      "name": "My Tartarus bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot - TartarusSt.txt"
+    },
+    {
+      "name": "My Tartarus bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot - message.txt"
+    },
+    {
+      "name": "Sand Squid Tentacle bot, (amber & Mastery Amulets)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Sand Squid Tentacle bot, (amber & Mastery Amulets).txt"
+    },
+    {
+      "name": "Solo Sisyphus bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: TheFirerBurner5",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Solo Sisyphus bot.txt"
+    },
+    {
+      "name": "Solo Teles Only",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: TheFirerBurner5",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Solo Teles Only.txt"
+    },
+    {
+      "name": "Tartarus 1-4 Wizards",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Tartarus 1-4 Wizards.txt"
+    },
+    {
+      "name": "Tartarus Farming Bot (1-4 Wizards)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Tartarus Farming Bot (1-4 Wizards).txt"
     }
   ]
 }

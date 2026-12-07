@@ -1,0 +1,32 @@
+# @name: Malistaire Skip AFK bot (Dragonspyre 1 - 4)
+# @zone: DragonSpire
+# @author: Discord: Geeked
+# @format: bot
+# @clients: >= 1
+
+mass usepotion 20,10
+sleep 2
+mass friendtp Mariah Moon
+sleep 8
+mass sendkey X, 0.3
+sleep 20
+mass tp XYZ(3769.5952148375, 11490.771484375, -403.51519775390625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-844.6585693359375, -10517.546875, -2404.23779296875)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-1376.6143798828125, -82.77426147460938, -5362.43408203125)
+sleep 1
+mass walkto XYZ(-1385.417236328125, 5543.33056640625, -5777.4228515625)
+sleep 3
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+sleep 25
+mass walkto XYZ(-10.952378273010254, 5505.12060546875, -5777.42333984375)
+sleep 3
+mass tp XYZ(1708.5501708984375, 4074.050048828125, 4827.71484375)
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(-3308.7177734375, 5897.0576171875, 4745.48486328125)
+mass waitforcombat completion

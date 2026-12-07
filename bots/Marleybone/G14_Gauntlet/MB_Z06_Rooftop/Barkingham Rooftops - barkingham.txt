@@ -1,0 +1,88 @@
+# @name: Barkingham Rooftops
+# @zone: Marleybone/G14_Gauntlet/MB_Z06_Rooftop
+# @author: Discord: TruckstopJuggla
+# @format: bot
+# @clients: > 4
+
+#start in barkingham palace
+mass tp XYZ(-2882.5263671875, -6273.37890625, -4823.625)
+sleep 2
+mass sendkey X 0.3 
+mass waitforzonechange completion
+sleep 2
+
+#first fight
+p1 tp XYZ(133.0487518310547, -233.7962646484375, 0.62274169921875)
+wait 1
+mass tp XYZ(133.0487518310547, -233.7962646484375, 0.62274169921875)
+mass waitforcombat completion
+sleep 2
+
+#prevent separate instances
+p1 tp XYZ(52.081912994384766, 2613.70556640625, -170.35922241210938) 
+wait 1
+p2 tp XYZ(52.081912994384766, 2613.70556640625, -170.35922241210938) 
+wait 1
+p3 tp XYZ(52.081912994384766, 2613.70556640625, -170.35922241210938) 
+wait 1
+p4 tp XYZ(52.081912994384766, 2613.70556640625, -170.35922241210938) 
+p4 waitforzonechange completion 
+sleep 3
+
+#second fight
+p1 tp XYZ(268.1789855957031, -208.2655029296875, 0.20001220703125)
+wait 1
+mass tp XYZ(268.1789855957031, -208.2655029296875, 0.20001220703125)
+mass waitforcombat completion
+sleep 3
+
+#prevent separate puzzles
+p1 tp XYZ(175.87554931640625, 2056.23876953125, 0.200103759765625) 
+wait 1
+p2 tp XYZ(175.87554931640625, 2056.23876953125, 0.200103759765625) 
+wait 1
+p3 tp XYZ(175.87554931640625, 2056.23876953125, 0.200103759765625) 
+wait 1
+p4 tp XYZ(175.87554931640625, 2056.23876953125, 0.200103759765625) 
+p4 waitforzonechange completion
+sleep 3
+
+#puzzle
+p1 tp XYZ(-716.8507690429688, 185.33303833007812, 0.200042724609375)  
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+p1 tp XYZ(437.4224853515625, -958.1539306640625, 0.20001220703125)  
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+
+#prevent separate instances
+p1 tp XYZ(-120.7525863647461, 2982.70947265625, 0.200103759765625) 
+wait 1
+p2 tp XYZ(-120.7525863647461, 2982.70947265625, 0.200103759765625) 
+wait 1
+p3 tp XYZ(-120.7525863647461, 2982.70947265625, 0.200103759765625) 
+wait 1
+p4 tp XYZ(-120.7525863647461, 2982.70947265625, 0.200103759765625) 
+p4 waitforzonechange completion
+sleep 3
+
+#final fight
+p1 tp XYZ(17.920150756835938, -29.082637786865234, 5.203948974609375)
+wait 1
+mass tp XYZ(17.920150756835938, -29.082637786865234, 5.203948974609375)
+mass waitforcombat completion
+
+#relog
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 3

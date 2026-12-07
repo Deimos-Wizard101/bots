@@ -1,0 +1,27 @@
+{
+  "zone": "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library",
+  "world": "DragonSpire",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Loremaster Bot",
+      "zone": "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library",
+      "world": "DragonSpire",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot - 2p loremaster.txt"
+    },
+    {
+      "name": "Loremaster Bot",
+      "zone": "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library",
+      "world": "DragonSpire",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot - Loremaster Bot 1-4 Players.txt"
+    }
+  ]
+}

@@ -1,0 +1,4188 @@
+# @name: 1-100 Bot
+# @zone: WizardCity/WC_Streets/WC_Unicorn
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: > 1
+
+#LVL 1 - 5 BOT
+#START THIS AFTER TUTORIAL, WHEN IN AMBROSES OFFICE
+#AUTO COMBAT/DIAOLOGUE MUST BE ENABLED
+#ADD ALL CLIENTS TO P1 BEFORE STARTING
+
+p1 buypotions
+sleep 2
+
+#ambroses office
+except p1 tp XYZ(-274.3280029296875, 155.3932342529297, 0.0)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 1
+except p1 waitforzonechange completion
+
+#unicorn way
+
+sleep 2
+p1 tozone WizardCity/WC_Streets/WC_Unicorn
+sleep 2
+except p1 friendtp Luke
+sleep 8
+
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 3
+mass tp XYZ(-9030.142578125, 6372.01416015625, 30.069000244140625)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-11513.3330078125, 9819.9912109375, 30.069000244140625)
+sleep 6
+p1 tp closestmob
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 1
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 5
+mass tp tp XYZ(-16017.84375, 10928.7578125, -119.96942138671875)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-16017.84375, 10928.7578125, -119.96942138671875)
+sleep 6
+p1 tp closestmob
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 4
+except p1 tp XYZ(-29475.869140625, 19510.734375, 162.430908203125)
+except p1 waitforzonechange completion
+
+#lady oriel
+sleep 1
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+except p1 tp XYZ(595.9981079101562, -3428.5478515625, 162.3397216796875)
+except p1 waitforzonechange completion
+
+#unicorn way
+sleep 1
+except p1 tp XYZ(-25869.294921875, 18840.193359375, 0.05987548828125)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 1
+except p1 tp XYZ(-26042.208984375, 20145.96875, 0.061065673828125)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 1
+except p1 tp XYZ(-21918.720703125, 14276.2001953125, -99.93083190917969)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 1
+except p1 tp XYZ(-23746.2890625, 14174.099609375, -99.93102264404297)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 1
+mass tp XYZ(-24916.32421875, 18456.916015625, 30.072662353515625)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-24916.32421875, 18456.916015625, 30.072662353515625)
+sleep 6
+p1 tp closestmob
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+except p1 tp XYZ(-29497.6640625, 19493.1640625, 162.43087768554688)
+except p1 waitforzonechange completion
+
+#lady oriel
+sleep 1
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 3
+except p1 tp XYZ(599.6768188476562, -3435.715087890625, 162.33969116210938)
+except p1 waitforzonechange completion
+sleep 1
+
+#unicorn way
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+except p1 tp XYZ(-16471.8203125, 19089.658203125, 33.498138427734375)
+except p1 waitforzonechange completion
+sleep 1
+
+#rattlebones
+except p1 tp quest
+sleep 1
+except p1 tp quest
+except p1 waitforcombat completion
+sleep 1
+except p1 tp XYZ(4.812963008880615, -1231.025634765625, 1.62109375)
+except p1 waitforzonechange completion
+sleep 1
+
+#unicorn way
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+except p1 tp XYZ(-25.584598541259766, -947.5408935546875, 0.031005859375)
+except p1 waitforzonechange completion
+sleep 1
+
+#commons
+except p1 tp XYZ(9593.65234375, 2158.56103515625, 175.64138793945312)
+except p1 waitforzonechange completion
+sleep 1
+
+#wizard city library
+except p1 tp XYZ(-3.757166624069214, 185.33473205566406, 1.500213623046875)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 3
+except p1 tp XYZ(3.5449821949005127, -571.227294921875, 104.7139892578125)
+except p1 waitforzonechange completion
+sleep 1
+
+#commons
+except p1 tp XYZ(-860.7648315429688, -2483.131103515625, 124.862548828125)
+except p1 waitforzonechange completion
+sleep 1
+
+#ambroses office
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 3
+
+
+except p1 tp XYZ(-10.411813735961914, -772.4412231445312, -3.0517578125e-05)
+except p1 waitforzonechange completion
+sleep 2
+
+#commons
+except p1 tp quest
+except p1 waitforzonechange completion
+sleep 2
+
+
+#ravenwood
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+except p1 waitforzonechange completion
+sleep 2
+except p1 tp XYZ(741.9417114257812, -2.3838634490966797, 99.99996948242188)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+except p1 tp XYZ(-210.2563934326172, -4.170029640197754, 0.0)
+except p1 waitforzonechange completion
+sleep 2
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+except p1 tp quest
+except p1 waitforzonechange completion
+sleep 2
+
+#commons
+except p1 tp XYZ(-959.0370483398438, -2504.52783203125, 124.86611938476562)
+except p1 waitforzonechange completion
+sleep 2
+
+#ambroses office
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 3
+except p1 tp XYZ(-33.6175422668457, -771.9903564453125, -3.0517578125e-05)
+except p1 waitforzonechange completion
+sleep 2
+
+#commons 
+except p1 tp quest
+except p1 waitforzonechange completion
+sleep 2
+
+#shopping district
+except p1 tp quest
+except p1 waitforzonechange completion
+sleep 2
+
+#olde town
+except p1 tp quest
+sleep 2
+
+print "going to dungeons now"
+sleep 1
+
+
+###########
+#FROSTHOLM#
+###########
+
+print "Going to zone."
+p1 tozone Grizzleheim/GH_RedClaw
+sleep 1
+p1 tp XYZ(-7387.67822265625, 25418.9765625, 1625.013427734375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-8215.6123046875, -2123.906005859375, 770.64697265625)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(9535.3759765625, -3659.083740234375, -84.62347412109375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(8748.544921875, -3341.400146484375, -84.62347412109375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(7841.92041015625, -3684.360595703125, -84.62350463867188)
+sleep 2
+p1 sendkey X, 0.1
+sleep 4
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+print "Dungeon finished. Relogging p1."
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-7387.67822265625, 25418.9765625, 1625.013427734375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-8215.6123046875, -2123.906005859375, 770.64697265625)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(9535.3759765625, -3659.083740234375, -84.62347412109375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(8748.544921875, -3341.400146484375, -84.62347412109375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(7841.92041015625, -3684.360595703125, -84.62350463867188)
+sleep 2
+p1 sendkey X, 0.1
+sleep 4
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+print "Dungeon finished. Relogging p1."
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+#############
+#SUNKEN CITY#
+#############
+
+print "Going to zone."
+p1 tozone WizardCity/WC_Hub
+sleep 2
+p1 tp XYZ(2664.4140625, 5018.61962890625, 2.51263427734375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(1859.154541015625, -513.5966186523438, -28.682403564453125)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(44.705265045166016, 25.34416961669922, 1.607696533203125)
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(268.9324645996094, 622.7337646484375, 1.607757568359375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 tp XYZ(2529.938232421875, 10912.5263671875, -377.7821960449219)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(5910.40087890625, 12064.40625, -374.2908020019531)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(5.590375900268555, -1217.2623291015625, 1.821044921875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(2529.938232421875, 10912.5263671875, -377.7821960449219)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-11266.8916015625, 24103.71875, -374.2880859375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(7.357890605926514, -1206.177978515625, 4001.637939453125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 3
+
+#end of dungeon
+
+p1 sendkey END, 0.1
+p1 sendkey END, 0.1
+p1 sendkey END, 0.1
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(2664.4140625, 5018.61962890625, 2.51263427734375)
+p1 waitforzonechange completion
+sleep 2
+
+p1 tp XYZ(1859.154541015625, -513.5966186523438, -28.682403564453125)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(44.705265045166016, 25.34416961669922, 1.607696533203125)
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(268.9324645996094, 622.7337646484375, 1.607757568359375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 tp XYZ(2529.938232421875, 10912.5263671875, -377.7821960449219)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(5910.40087890625, 12064.40625, -374.2908020019531)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(5.590375900268555, -1217.2623291015625, 1.821044921875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(2529.938232421875, 10912.5263671875, -377.7821960449219)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-11266.8916015625, 24103.71875, -374.2880859375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(7.357890605926514, -1206.177978515625, 4001.637939453125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 3
+
+#end of dungeon
+print "Going to next dungeon."
+
+p1 sendkey END, 0.1
+p1 sendkey END, 0.1
+p1 sendkey END, 0.1
+p1 waitforzonechange completion
+sleep 2
+
+################
+#PALACE OF FIRE#
+################
+
+print "Going to zone."
+p1 tozone Krokotopia/KT_Pyramid/KT_PalaceOfFire
+sleep 1
+p1 tp XYZ(2146.51123046875, -15009.4462890625, 2.381683349609375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(2146.51123046875, -15009.4462890625, 2.381683349609375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+##############
+#VAULT OF ICE#
+##############
+
+print "Going to zone."
+p1 tozone Krokotopia/KT_Krokosphinx/KT_EntranceHall
+sleep 1
+p1 tp XYZ(8761.6826171875, 6.0839080810546875, 850.0484008789062)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(8761.6826171875, 6.0839080810546875, 850.0484008789062)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+print "Going to next dungeon."
+
+
+###################
+#EMPEROR'S RETREAT#
+###################
+
+print "Going to zone."
+p1 tozone Krokotopia/KT_Krokosphinx/KT_EntranceHall
+sleep 1
+p1 tp XYZ(4664.15478515625, 3712.840576171875, 0.000579833984375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-491.0906066894531, 11762.2900390625, 100.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-25.586545944213867, 3348.547119140625, 103.09530639648438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(115.63433837890625, 3338.656982421875, 101.36953735351562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(12729.4248046875, 15093.5244140625, -71.84942626953125)
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(17226.49609375, 15114.6416015625, -72.05574035644531)
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(16155.5654296875, 18113.193359375, -72.05569458007812)
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-602.3812866210938, 14504.7001953125, -9.1552734375e-05)
+p1 tp XYZ(-602.3812866210938, 14504.7001953125, -9.1552734375e-05)
+p1 tp XYZ(-602.3812866210938, 14504.7001953125, -9.1552734375e-05)
+p1 waitforcombat completion
+sleep 3
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-15217.162109375, 27074.703125, 100.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(4664.15478515625, 3712.840576171875, 0.000579833984375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-491.0906066894531, 11762.2900390625, 100.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-25.586545944213867, 3348.547119140625, 103.09530639648438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(115.63433837890625, 3338.656982421875, 101.36953735351562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(12729.4248046875, 15093.5244140625, -71.84942626953125)
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(17226.49609375, 15114.6416015625, -72.05574035644531)
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(16155.5654296875, 18113.193359375, -72.05569458007812)
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-602.3812866210938, 14504.7001953125, -9.1552734375e-05)
+p1 tp XYZ(-602.3812866210938, 14504.7001953125, -9.1552734375e-05)
+p1 tp XYZ(-602.3812866210938, 14504.7001953125, -9.1552734375e-05)
+p1 waitforcombat completion
+sleep 3
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-15217.162109375, 27074.703125, 100.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+################
+#KARAHAN PAALCE#
+################
+
+print "Going to zone."
+p1 tozone Krokotopia/KT_Tomb/KT_Barracks
+sleep 1
+p1 tp XYZ(-36902.80078125, 23960.20703125, 2.519317626953125)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-36902.80078125, 23960.20703125, 2.519317626953125)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+print "Going to next dungeon."
+
+
+##################
+#TEMPLE OF STORMS#
+##################
+
+print "Going to zone."
+p1 tozone Krokotopia/KT_Tomb/KT_WellOfSpirits
+sleep 1
+p1 tp XYZ(-24.040794372558594, 6332.41064453125, -505.8153076171875)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 3
+
+p1 tp XYZ(-25657.427734375, 16169.0751953125, -6.103515625e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-28385.95703125, 17913.08984375, -3.0517578125e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-28671.544921875, 16219.8525390625, -9.1552734375e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-25658.1796875, 17966.935546875, -6.103515625e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 5
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-24.040794372558594, 6332.41064453125, -505.8153076171875)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 3
+
+p1 tp XYZ(-25657.427734375, 16169.0751953125, -6.103515625e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-28385.95703125, 17913.08984375, -3.0517578125e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-28671.544921875, 16219.8525390625, -9.1552734375e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-25658.1796875, 17966.935546875, -6.103515625e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 5
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+print "Going to next dungeon."
+
+
+######################
+#TOMB OF THE BEGUILER#
+######################
+
+print "Going to zone."
+p1 tozone Krokotopia/KT_Tomb/KT_WellOfSpirits
+sleep 1
+p1 tp XYZ(-2315.25390625, 6626.8935546875, 3.0517578125e-05)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 7
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 5
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 3
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-2315.25390625, 6626.8935546875, 3.0517578125e-05)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 7
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 5
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 3
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+####################
+#COUNTERWEIGHT EAST#
+####################
+
+print "Going to zone."
+p1 tozone Marleybone/MB_BigBen/MB_Museum
+sleep 1
+p1 tp XYZ(891.2568969726562, 5962.48291015625, 250.1470947265625)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-12.170945167541504, -2323.831787109375, 0.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2034.332763671875, -282.9472961425781, 1100.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(24.438072204589844, 1787.347412109375, 2200.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1999.3890380859375, -273.0719299316406, 3300.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(891.2568969726562, 5962.48291015625, 250.1470947265625)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-12.170945167541504, -2323.831787109375, 0.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2034.332763671875, -282.9472961425781, 1100.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(24.438072204589844, 1787.347412109375, 2200.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1999.3890380859375, -273.0719299316406, 3300.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+print "Going to next dungeon."
+
+
+####################
+#COUNTERWEIGHT WEST#
+####################
+
+print "Going to zone."
+p1 tozone Marleybone/MB_BigBen/MB_Museum
+sleep 1
+p1 tp XYZ(-920.9156494140625, 5962.5673828125, 250.13845825195312)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(13.402423858642578, -2360.85302734375, 0.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-1972.26171875, -306.042724609375, 1100.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-0.6833400726318359, 1743.06494140625, 2200.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1993.45361328125, -246.50442504882812, 3300.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-920.9156494140625, 5962.5673828125, 250.13845825195312)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(13.402423858642578, -2360.85302734375, 0.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-1972.26171875, -306.042724609375, 1100.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-0.6833400726318359, 1743.06494140625, 2200.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1993.45361328125, -246.50442504882812, 3300.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+############
+#IRON WORKS#
+############
+
+print "Going to zone."
+p1 tozone Marleybone/MB_Station/MB_Station_Hub
+sleep 1
+p1 tp XYZ(-4521.21435546875, 8160.52685546875, -113.55352783203125)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(2523.741455078125, 15624.5009765625, -230.00003051757812)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2907.80419921875, 14801.962890625, -230.0)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3286.884765625, 15302.2509765625, -229.9999542236328)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4261.505859375, 14839.19140625, -229.99998474121094)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4998.4140625, 14759.37109375, -229.99998474121094)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(5035.08935546875, 15340.501953125, -229.9999542236328)
+sleep 2
+p1 sendkey X, 0.1
+sleep 4
+
+p1 tp XYZ(6007.0322265625, 15153.59375, -229.99996948242188)
+sleep 1
+
+p1 tp XYZ(6865.1982421875, 19205.455078125, -206.72503662109375)
+sleep 1
+
+p1 tp XYZ(6903.5078125, 22750.84375, -3.0517578125e-05)
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(8546.279296875, 31366.658203125, -724.8538818359375)
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(13.208305358886719, -2287.423583984375, -724.379150390625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-4521.21435546875, 8160.52685546875, -113.55352783203125)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(2523.741455078125, 15624.5009765625, -230.00003051757812)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2907.80419921875, 14801.962890625, -230.0)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3286.884765625, 15302.2509765625, -229.9999542236328)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4261.505859375, 14839.19140625, -229.99998474121094)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4998.4140625, 14759.37109375, -229.99998474121094)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(5035.08935546875, 15340.501953125, -229.9999542236328)
+sleep 2
+p1 sendkey X, 0.1
+sleep 4
+
+p1 tp XYZ(6007.0322265625, 15153.59375, -229.99996948242188)
+sleep 1
+
+p1 tp XYZ(6865.1982421875, 19205.455078125, -206.72503662109375)
+sleep 1
+
+p1 tp XYZ(6903.5078125, 22750.84375, -3.0517578125e-05)
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(8546.279296875, 31366.658203125, -724.8538818359375)
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(13.208305358886719, -2287.423583984375, -724.379150390625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 3
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+
+#################
+#KENSINGTON PARK#
+#################
+
+print "Going to zone."
+p1 tozone Marleybone/MB_Station/MB_Station_Hub
+sleep 1
+p1 tp XYZ(-4310.44287109375, 11591.505859375, -113.5535888671875)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 5
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 5
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 2
+p1 tp XYZ(218.4307861328125, 38252.8515625, -423.2613830566406)
+sleep 1
+p1 tp XYZ(3381.53955078125, 42246.1484375, -524.90234375)
+sleep 1
+p1 tp XYZ(1506.4296875, 42701.2421875, -324.9949035644531)
+sleep 1
+p1 walkto XYZ(6303.86572265625, 42713.03515625, 75.0362548828125)
+sleep 1
+p1 walkto XYZ(6357.90625, 35765.89453125, 475.0460510253906)
+sleep 1
+p1 tp XYZ(4987.54833984375, 35780.15234375, 775.260009765625)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(2302.62744140625, 35536.87109375, 775.051025390625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(2110.119873046875, 35762.0390625, 798.1319580078125)
+sleep 2
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+
+p1 tp XYZ(-4310.44287109375, 11591.505859375, -113.5535888671875)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 5
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 5
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 2
+p1 tp XYZ(218.4307861328125, 38252.8515625, -423.2613830566406)
+sleep 1
+p1 tp XYZ(3381.53955078125, 42246.1484375, -524.90234375)
+sleep 1
+p1 tp XYZ(1506.4296875, 42701.2421875, -324.9949035644531)
+sleep 1
+p1 walkto XYZ(6303.86572265625, 42713.03515625, 75.0362548828125)
+sleep 1
+p1 walkto XYZ(6357.90625, 35765.89453125, 475.0460510253906)
+sleep 1
+p1 tp XYZ(4987.54833984375, 35780.15234375, 775.260009765625)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(2302.62744140625, 35536.87109375, 775.051025390625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(2110.119873046875, 35762.0390625, 798.1319580078125)
+sleep 2
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+###############
+#KATZEIN'S LAB#
+###############
+
+print "Going to zone."
+p1 tozone Marleybone/MB_ScotlandYard/MB_Roof
+sleep 1
+p1 tp XYZ(-2199.18017578125, 2532.9296875, -220.08294677734375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2388.32470703125, 11424.5537109375, -230.0)
+sleep 1
+p1 tp XYZ(-28433.9453125, 11921.8193359375, -240.00003051757812)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-12.404790878295898, -2276.93505859375, -724.3857421875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(2602.827880859375, 11042.59375, -229.99996948242188)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2673.203369140625, 12194.8935546875, -230.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2636.297607421875, 10645.5341796875, -230.0000457763672)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2658.919921875, 11802.2744140625, -230.00001525878906)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-22754.55859375, 20189.248046875, 36.307586669921875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-33.45914840698242, -1371.6419677734375, 0.0)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2634.733154296875, 10658.404296875, -230.00003051757812)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2610.42919921875, 11081.2890625, -229.99996948242188)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2678.342041015625, 12180.5908203125, -230.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2658.891845703125, 11788.45703125, -230.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15544.4296875, 55373.0703125, -649.913818359375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-17080.869140625, 52538.39453125, -1049.9840087890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14059.9111328125, 49879.203125, -761.5347290039062)
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-16632.640625, 53187.828125, -1049.9840087890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-13767.4794921875, 53213.1796875, -1049.9840087890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15312.6533203125, 54666.8671875, -649.9136962890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-2199.18017578125, 2532.9296875, -220.08294677734375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2388.32470703125, 11424.5537109375, -230.0)
+sleep 1
+p1 tp XYZ(-28433.9453125, 11921.8193359375, -240.00003051757812)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-12.404790878295898, -2276.93505859375, -724.3857421875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(2602.827880859375, 11042.59375, -229.99996948242188)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2673.203369140625, 12194.8935546875, -230.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2636.297607421875, 10645.5341796875, -230.0000457763672)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2658.919921875, 11802.2744140625, -230.00001525878906)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-22754.55859375, 20189.248046875, 36.307586669921875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-33.45914840698242, -1371.6419677734375, 0.0)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2634.733154296875, 10658.404296875, -230.00003051757812)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2610.42919921875, 11081.2890625, -229.99996948242188)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2678.342041015625, 12180.5908203125, -230.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2658.891845703125, 11788.45703125, -230.0)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15544.4296875, 55373.0703125, -649.913818359375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-17080.869140625, 52538.39453125, -1049.9840087890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14059.9111328125, 49879.203125, -761.5347290039062)
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-16632.640625, 53187.828125, -1049.9840087890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-13767.4794921875, 53213.1796875, -1049.9840087890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15312.6533203125, 54666.8671875, -649.9136962890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+#########
+#BIG BEN#
+#########
+
+print "Going to zone."
+p1 tozone Marleybone/MB_BigBen/MB_Museum
+sleep 1
+p1 tp XYZ(-7.514305114746094, 4575.3994140625, -350.0277099609375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 5
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-7.514305114746094, 4575.3994140625, -350.0277099609375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 5
+p1 sendkey X, 0.1
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+################
+#CRIMSON FIELDS#
+################
+
+print "Going to zone."
+p1 tozone MooShu/MS_War/MS_War_RuinedVillage_Hub
+sleep 1
+p1 tp XYZ(-6957.623046875, -27804.478515625, 79.593505859375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-1555.1221923828125, 18768.796875, -148.9896240234375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-3045.910400390625, 15459.978515625, -154.02487182617188)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4321.271484375, 10318.427734375, -399.99371337890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-8401.41796875, 9962.931640625, -399.9936828613281)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-34173.171875, 25007.2109375, 0.209808349609375)
+sleep 1
+p1 walkto XYZ(-34774.15234375, 25058.90625, 153.52178955078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-28.832134246826172, -1841.602294921875, -0.00103759765625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp XYZ(-7706.98779296875, 17043.5234375, -149.64920043945312)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp XYZ(-7706.98779296875, 17043.5234375, -149.64920043945312)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 4
+p1 tp quest
+p1 waitforcombat completion
+sleep 4
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-6957.623046875, -27804.478515625, 79.593505859375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-1555.1221923828125, 18768.796875, -148.9896240234375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-3045.910400390625, 15459.978515625, -154.02487182617188)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4321.271484375, 10318.427734375, -399.99371337890625)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-8401.41796875, 9962.931640625, -399.9936828613281)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-34173.171875, 25007.2109375, 0.209808349609375)
+sleep 1
+p1 walkto XYZ(-34774.15234375, 25058.90625, 153.52178955078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-28.832134246826172, -1841.602294921875, -0.00103759765625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp quest
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp XYZ(-7706.98779296875, 17043.5234375, -149.64920043945312)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 7
+p1 tp XYZ(-7706.98779296875, 17043.5234375, -149.64920043945312)
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 4
+p1 tp quest
+p1 waitforcombat completion
+sleep 4
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+##################
+#SHIRATAKI TEMPLE#
+##################
+
+print "Going to zone."
+p1 tozone MooShu/MS_Plague/MS_Plague_Hub_FarmVillage
+sleep 1
+p1 tp XYZ(-211.863037109375, 15918.6455078125, 702.072509765625)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp XYZ(10965.7158203125, -15313.8154296875, 153.5228271484375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(81.54745483398438, -1834.5164794921875, -0.001068115234375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(24979.5078125, 41964.984375, 295.14141845703125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(2930.970458984375, -1.6033568382263184, 30.0)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(13.970897674560547, 28.18863868713379, -100.00003051757812)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(14.108742713928223, 1271.673583984375, -55.21417236328125)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4.378694534301758, -1833.2742919921875, -0.001007080078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(52.45654296875, -142.94869995117188, -100.0)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(-5.034961223602295, 1333.9498291015625, -14.03240966796875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-140.41123962402344, -1839.021484375, -0.001007080078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(12.032639503479004, -222.70742797851562, -100.0)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(19.39468765258789, 1317.955078125, -24.609588623046875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-31.301250457763672, -1842.232421875, -0.00103759765625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(66.09403228759766, 114.69584655761719, -100.00003051757812)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(23.035667419433594, 1368.57470703125, 3.0517578125e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-99.7242660522461, -1838.923095703125, -0.001007080078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(43030.0546875, 3554.46826171875, 399.37493896484375)
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-211.863037109375, 15918.6455078125, 702.072509765625)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp XYZ(10965.7158203125, -15313.8154296875, 153.5228271484375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(81.54745483398438, -1834.5164794921875, -0.001068115234375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(24979.5078125, 41964.984375, 295.14141845703125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(2930.970458984375, -1.6033568382263184, 30.0)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(13.970897674560547, 28.18863868713379, -100.00003051757812)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(14.108742713928223, 1271.673583984375, -55.21417236328125)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4.378694534301758, -1833.2742919921875, -0.001007080078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(52.45654296875, -142.94869995117188, -100.0)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(-5.034961223602295, 1333.9498291015625, -14.03240966796875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-140.41123962402344, -1839.021484375, -0.001007080078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(12.032639503479004, -222.70742797851562, -100.0)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(19.39468765258789, 1317.955078125, -24.609588623046875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-31.301250457763672, -1842.232421875, -0.00103759765625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(66.09403228759766, 114.69584655761719, -100.00003051757812)
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(23.035667419433594, 1368.57470703125, 3.0517578125e-05)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-99.7242660522461, -1838.923095703125, -0.001007080078125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(43030.0546875, 3554.46826171875, 399.37493896484375)
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+
+#end of dungeon
+print "Going to next dungeon."
+
+##############
+#TREE OF LIFE#
+##############
+
+print "Going to zone."
+p1 tozone MooShu/MS_Death/MS_Death_Hub_RuinedTemple
+sleep 1
+p1 tp XYZ(22399.998046875, 16822.44140625, -336.57464599609375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(55.23978805541992, 7624.5419921875, -199.90106201171875)
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1290.69482421875, 34937.0546875, 153.52188110351562)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(49.653709411621094, -1834.9244384765625, -0.001068115234375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(73.9816665649414, 7780.3046875, -199.90077209472656)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(22399.998046875, 16822.44140625, -336.57464599609375)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(55.23978805541992, 7624.5419921875, -199.90106201171875)
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1290.69482421875, 34937.0546875, 153.52188110351562)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(49.653709411621094, -1834.9244384765625, -0.001068115234375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(73.9816665649414, 7780.3046875, -199.90077209472656)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+
+#end of dungeon
+print "Going to next dungeon."
+
+#############
+#GRAND CHASM#
+#############
+
+print "Going to zone."
+p1 tozone DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm
+sleep 1
+p1 tp XYZ(67.62315368652344, 6037.80859375, 30.003326416015625)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp XYZ(-96.61601257324219, 277.53326416015625, 0.0)
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 5
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3886.25, -4675.53515625, -2705.5)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4475.60107421875, -4697.12890625, -2425.73388671875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2356.258056640625, -6440.18994140625, -3152.25)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4345.10302734375, -13273.291015625, -3586.71240234375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4444.36474609375, -13302.6357421875, -3586.688232421875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2330.85595703125, -6580.09716796875, -2739.154052734375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4455.00927734375, -4676.59716796875, -2438.164794921875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(-11.50413703918457, 6107.85009765625, 30.203521728515625)
+sleep 2
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(67.62315368652344, 6037.80859375, 30.003326416015625)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp XYZ(-96.61601257324219, 277.53326416015625, 0.0)
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 5
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(3886.25, -4675.53515625, -2705.5)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4475.60107421875, -4697.12890625, -2425.73388671875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2356.258056640625, -6440.18994140625, -3152.25)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4345.10302734375, -13273.291015625, -3586.71240234375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4444.36474609375, -13302.6357421875, -3586.688232421875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2330.85595703125, -6580.09716796875, -2739.154052734375)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4455.00927734375, -4676.59716796875, -2438.164794921875)
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(-11.50413703918457, 6107.85009765625, 30.203521728515625)
+sleep 2
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+
+
+#end of dungeon
+print "Going to next dungeon."
+
+
+###############
+#THE LABRYINTH#
+###############
+
+print "Going to zone."
+p1 tozone DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis
+sleep 1
+p1 tp XYZ(-7943.62109375, 10126.8486328125, 200.0399169921875)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(11883.1513671875, 3453.642822265625, -127.8919677734375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-2258.14013671875, -45.61054229736328, -8.12164306640625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(6625.8642578125, 1357.98291015625, -127.8919677734375)
+sleep 2 
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6794.00244140625, 7002.92529296875, -87.53923034667969)
+sleep 2 
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4504.4208984375, -5357.220703125, 30.005035400390625)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 tp XYZ(-87.77717590332031, 333.75439453125, -641.6361694335938)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 tp XYZ(-1081.2423095703125, -2820.177734375, -655.5690307617188)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 tp XYZ(-3786.375732421875, -4066.72412109375, -667.5022583007812)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-6667.72216796875, 530.4835815429688, 30.0048828125)
+sleep 7
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 tp XYZ(-6270.29296875, 3146.836669921875, -478.693603515625)
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 tp XYZ(-7020.3984375, 5716.3525390625, -638.0966796875)
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 tp XYZ(-7244.48681640625, 8065.37841796875, -700.6148071289062)
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-17298.490234375, -2.526386260986328, 30.009033203125)
+sleep 7
+p1 tp XYZ(-10597.927734375, 3902.817626953125, -510.3929443359375)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 tp XYZ(-13183.6416015625, 3231.470458984375, -519.2256469726562)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 tp XYZ(-14819.11328125, 1370.630615234375, -625.2095336914062)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 tp XYZ(-15579.623046875, -519.2579956054688, -682.6845703125)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(6666.3134765625, 11289.078125, 128.50250244140625)
+sleep 2 
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6419.88916015625, 11816.490234375, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-2250.183837890625, -54.42828369140625, -14.48150634765625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-1305.0831298828125, 6915.9453125, -127.89202880859375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(18.123645782470703, 1354.3291015625, -1.118988037109375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(6434.333984375, 11816.775390625, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-2257.853515625, -45.05278015136719, -8.5577392578125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-4642.14111328125, -18721.552734375, 30.003021240234375)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 tp XYZ(-2449.174072265625, -20014.31640625, -353.0289611816406)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 tp XYZ(-4891.822265625, -19993.810546875, -509.3558349609375)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 tp XYZ(-7107.68994140625, -22327.126953125, -794.7987670898438)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(6434.333984375, 11816.775390625, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-2257.853515625, -45.05278015136719, -8.5577392578125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-1068.6441650390625, 4073.34423828125, -127.89199829101562)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(1141.163818359375, -893.344970703125, 0.123504638671875)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-48.65033721923828, 1389.051513671875, 0.123504638671875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(6434.333984375, 11816.775390625, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 4
+
+#end of dungeon
+
+p1 sendkey ESC, .01
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+p1 sendkey ENTER, 0.1
+p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 6
+
+p1 tp XYZ(-7943.62109375, 10126.8486328125, 200.0399169921875)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+print "Zone change complete."
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 4
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+
+#insert dungeon here
+
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(11883.1513671875, 3453.642822265625, -127.8919677734375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-2258.14013671875, -45.61054229736328, -8.12164306640625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(6625.8642578125, 1357.98291015625, -127.8919677734375)
+sleep 2 
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6794.00244140625, 7002.92529296875, -87.53923034667969)
+sleep 2 
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4504.4208984375, -5357.220703125, 30.005035400390625)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 tp XYZ(-87.77717590332031, 333.75439453125, -641.6361694335938)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 tp XYZ(-1081.2423095703125, -2820.177734375, -655.5690307617188)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 tp XYZ(-3786.375732421875, -4066.72412109375, -667.5022583007812)
+p1 entitytp Warrior-Female-Skirt-Black-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-6667.72216796875, 530.4835815429688, 30.0048828125)
+sleep 7
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 tp XYZ(-6270.29296875, 3146.836669921875, -478.693603515625)
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 tp XYZ(-7020.3984375, 5716.3525390625, -638.0966796875)
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 tp XYZ(-7244.48681640625, 8065.37841796875, -700.6148071289062)
+p1 entitytp Wizard-Male-Cloak-Blue-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-17298.490234375, -2.526386260986328, 30.009033203125)
+sleep 7
+p1 tp XYZ(-10597.927734375, 3902.817626953125, -510.3929443359375)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 tp XYZ(-13183.6416015625, 3231.470458984375, -519.2256469726562)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 tp XYZ(-14819.11328125, 1370.630615234375, -625.2095336914062)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 tp XYZ(-15579.623046875, -519.2579956054688, -682.6845703125)
+p1 entitytp Wizard-Female-Band-Black-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(6666.3134765625, 11289.078125, 128.50250244140625)
+sleep 2 
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6419.88916015625, 11816.490234375, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-2250.183837890625, -54.42828369140625, -14.48150634765625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-1305.0831298828125, 6915.9453125, -127.89202880859375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(18.123645782470703, 1354.3291015625, -1.118988037109375)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(6434.333984375, 11816.775390625, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-2257.853515625, -45.05278015136719, -8.5577392578125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-4642.14111328125, -18721.552734375, 30.003021240234375)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 tp XYZ(-2449.174072265625, -20014.31640625, -353.0289611816406)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 tp XYZ(-4891.822265625, -19993.810546875, -509.3558349609375)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 tp XYZ(-7107.68994140625, -22327.126953125, -794.7987670898438)
+p1 entitytp Warrior-Male-Grunt-Tan-Boss-R8
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(6434.333984375, 11816.775390625, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-2257.853515625, -45.05278015136719, -8.5577392578125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-1068.6441650390625, 4073.34423828125, -127.89199829101562)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(1141.163818359375, -893.344970703125, 0.123504638671875)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-48.65033721923828, 1389.051513671875, 0.123504638671875)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(6434.333984375, 11816.775390625, 128.51089477539062)
+p1 waitforzonechange completion
+sleep 2
+p1 tp quest
+sleep 2 
+p1 sendkey X, 0.1
+sleep 3
+p1 tp quest
+p1 waitforcombat completion
+sleep 4
+
+#end of dungeon
+
+#PT 2#
+p1 buypotions
+
+############
+#LOREMASTER#
+############
+
+print "Going to zone."
+p1 tozone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior
+sleep 1
+print "Boostees teleporting to (p1's name)."
+except p1 friendtp Luke
+sleep 5
+print "Boostees teleported to (p1's name). Starting dungeon."
+sleep 1
+except p1 tp XYZ(-2623.659912109375, 309.13238525390625, 0.0)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-3180.235107421875, 452.0036926269531, 0.000518798828125)
+sleep 2
+print "At sigil. Entering dungeon."
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+print "Zone change complete."
+sleep 2
+
+#inset dungeon here
+
+mass tp closestmob
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-45.908992767333984, 1758.9718017578125, 0.0)
+mass waitforzonechange completion
+sleep 2
+
+print "Dungeon completed twice. Moving to next dungeon."
+
+p1 tozone Krokotopia/KT_Hub
+except p1 friendtp Luke
+sleep 5
+
+sleep 2
+mass tp XYZ(690.1721801757812, 2290.510986328125, 31.975433349609375)
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-10801.9296875, 3706.43798828125, 3341.550048828125)
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(690.1721801757812, 2290.510986328125, 31.975433349609375)
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-1875.072998046875, 7124.4580078125, 200.1201934814453)
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(690.1721801757812, 2290.510986328125, 31.975433349609375)
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-10801.9296875, 3706.43798828125, 3341.550048828125)
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-10608.5400390625, 1700.02392578125, 3341.549560546875)
+sleep 3
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+mass tp XYZ(2098.720947265625, -4694.3310546875, -106.12079620361328)
+sleep 4
+
+print "Entering Pagoda of Harmony"
+mass tp XYZ(-3129.512939453125, -5644.65380859375, 1358.708984375)
+sleep 3
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+p1 tp XYZ(-20.65209197998047, -2034.9857177734375, 133.93301391601562)
+sleep 3
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+
+p1 tp XYZ(-1925.214599609375, -19.334684371948242, -3.0517578125e-05)
+sleep 4
+p1 sendkey X, 0.1
+sleep 2
+mass tp quest
+mass waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-1927.291259765625, -15.2764253616333, 3.0517578125e-05)
+sleep 4
+p1 sendkey X, 0.1
+sleep 2
+mass tp quest
+mass waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-2018.5291748046875, -40.60106658935547, 0.85321044921875)
+sleep 4
+p1 sendkey X, 0.1
+sleep 2
+
+p1 tp XYZ(-800.9909057617188, 50.23651885986328, -0.000152587890625)
+sleep 2
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 4
+except p1 friendtp Luke
+sleep 6
+######exit of pagoda#######
+####INSERTING PAGODA FOR x2#####
+print "Entering Pagoda of Harmony"
+mass tp XYZ(-3129.512939453125, -5644.65380859375, 1358.708984375)
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+p1 tp XYZ(-20.65209197998047, -2034.9857177734375, 133.93301391601562)
+sleep 1
+p1 tp quest
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp quest
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-1925.214599609375, -19.334684371948242, -3.0517578125e-05)
+sleep 4
+p1 sendkey X, 0.1
+sleep 2
+mass tp quest
+mass waitforzonechange completion
+sleep 2
+
+p1 tp quest
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-1927.291259765625, -15.2764253616333, 3.0517578125e-05)
+sleep 4
+p1 sendkey X, 0.1
+sleep 2
+mass tp quest
+mass waitforzonechange completion
+sleep 2
+p1 tp quest
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-2018.5291748046875, -40.60106658935547, 0.85321044921875)
+sleep 4
+p1 sendkey X, 0.1
+sleep 2
+
+p1 tp XYZ(-800.9909057617188, 50.23651885986328, -0.000152587890625)
+sleep 2
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 4
+except p1 friendtp Luke
+sleep 6
+##EXITING PAGODA AND CONTINUING QUEST##
+
+mass tp XYZ(2260.527099609375, -4902.02880859375, -83.93335723876953)
+sleep 4
+mass sendkey X, 0.1
+sleep 4
+mass tp XYZ(3021.298095703125, -11656.0947265625, 3738.933349609375)
+sleep 4
+mass sendkey X, 0.1
+sleep 4
+
+##HOLLOW MOUNTAIN##
+
+mass tp XYZ(3693.923095703125, -11542.2900390625, 3738.933349609375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(-917.9359741210938, -1050.8583984375, 159.66659545898438)
+sleep 2
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+mass tp quest
+mass waitforzonechange completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp XYZ(1397.1248779296875, -6961.97314453125, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(936.0199584960938, -7535.93505859375, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(88.14446258544922, -7500.69091796875, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-302.7918395996094, -6948.15576171875, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(396.88385009765625, -6723.71923828125, -2641.456298828125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+mass tp XYZ(487.858154296875, -10028.10546875, -1878.185302734375)
+mass waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+mass tp XYZ(5.938568115234375, 5724.44921875, 0.208221435546875)
+mass waitforzonechange completion
+sleep 1
+mass tp quest
+mass waitforcombat completion
+sleep 2
+
+mass tp XYZ(-14.031292915344238, 1729.0242919921875, 0.20001220703125)
+sleep 4
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 4
+except p1 friendtp Luke
+sleep 6
+
+## x2 ##
+mass tp XYZ(3693.923095703125, -11542.2900390625, 3738.933349609375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(-917.9359741210938, -1050.8583984375, 159.66659545898438)
+sleep 2
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+mass tp quest
+mass waitforzonechange completion
+sleep 1
+p1 tp quest
+sleep 2
+p1 tp XYZ(1397.1248779296875, -6961.97314453125, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(936.0199584960938, -7535.93505859375, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(88.14446258544922, -7500.69091796875, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-302.7918395996094, -6948.15576171875, -2622.428955078125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(396.88385009765625, -6723.71923828125, -2641.456298828125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+mass tp XYZ(487.858154296875, -10028.10546875, -1878.185302734375)
+mass waitforzonechange completion
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+p1 tp quest
+sleep 1
+p1 tp quest
+p1 waitforcombat completion
+sleep 1
+mass tp XYZ(5.938568115234375, 5724.44921875, 0.208221435546875)
+mass waitforzonechange completion
+sleep 1
+mass tp quest
+sleep 2
+mass waitforcombat completion
+sleep 2
+
+
+mass tp XYZ(-14.031292915344238, 1729.0242919921875, 0.20001220703125)
+sleep 4
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 4
+except p1 friendtp Luke
+sleep 6
+
+mass tp XYZ(2098.720947265625, -4694.3310546875, -106.12079620361328)
+sleep 5
+
+#exit kembalung
+p1 tp XYZ(4117.6298828125, -3021.208984375, -141.20120239257812)
+p1 waitforzonechange completion
+sleep 2
+except p1 friendtp Luke
+sleep 6
+
+#to old town
+except p1 sendkey HOME, 0.1
+except p1 waitforzonechange completion
+sleep 2
+except p1 tp XYZ(-205.03842163085938, 5.066061973571777, 0.0)
+except p1 waitforzonechange completion
+sleep 2
+except p1 tozone WizardCity/WC_Streets/WC_OldeTown
+sleep 1
+except p1 tp XYZ(-3236.81005859375, -161.91799926757812, -570.0001220703125)
+sleep 2
+except p1 sendkey X, 0.1
+sleep 3
+except p1 tp XYZ(-5278.31005859375, -4222.310546875, -1615.8829345703125)
+except p1 waitforzonechange completion
+sleep 2
+
+#pet tower
+except p1 tp quest
+except p1 waitforcombat completion
+sleep 5
+except p1 sendkey D, 0.15
+sleep 1
+except p1 sendkey W, 7
+sleep 1
+except p1 sendkey W, 8
+sleep 1
+except p1 sendkey D, .4
+sleep 1
+except p1 sendkey W, 1
+sleep 2
+except p1 sendkey X, 0.1
+except p1 sendkey X, 0.1
+sleep 4
+
+#insert relog
+except p1 sendkey ESC, .01
+sleep 1
+except p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 3
+except p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 3
+except p1 sendkey ENTER, 0.1
+except p1 waitforpath ['WorldView', 'mainWindow']
+sleep 2
+except p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 8
+
+#olde town
+except p1 tp XYZ(-5133.0634765625, -3898.769287109375, -1615.8829345703125)
+sleep 1
+except p1 walkto XYZ(-5271.85205078125, -4210.6806640625, -1615.8829345703125)
+except p1 waitforzonechange completion
+sleep 2
+
+#pet tower
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 5
+except p1 sendkey A, .8
+sleep 1
+except p1 sendkey W, 5
+sleep 5
+except p1 tp XYZ(-1898.040771484375, 6004.3701171875, 2.0)
+sleep 2
+except p1 sendkey X, 0.1
+except p1 sendkey X, 0.1
+sleep 1
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+except p1 tp XYZ(3.8521511554718018, -1428.597900390625, 2.00689697265625)
+except p1 waitforzonechange completion
+sleep 2
+
+#olde town
+except p1 tp quest
+sleep 2
+except p1 sendkey X, 0.1
+sleep 2
+kill

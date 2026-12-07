@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/KR_Z01_SilentMarket",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Khrys Part One and Two Zeke Bot",
+      "zone": "Khrysalis/KR_Z01_SilentMarket",
+      "world": "Khrysalis",
+      "author": "Discord: DooF",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z01_SilentMarket/Khrys Part One and Two Zeke Bot - Khrys part one.txt"
+    }
+  ]
+}

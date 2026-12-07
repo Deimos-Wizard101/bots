@@ -1,0 +1,28 @@
+# @name: Kalamar-Raider Bot [Health+Mana]
+# @zone: Empyrea/EM_Z01_Jungle
+# @author: Discord: Disomos customer service
+# @format: bot
+# @clients: >= 1
+
+
+#	- Kalamar Raider Bot-Farm -
+#	Activate [Auto combat]
+#	Go to [Quiet Realm]
+#	Create [Group]
+
+log "Safezone entered"
+mass waitforfree
+mass tp XYZ(4097.4365234375, -1154.4739990234375, -10.006317138671875)
+sleep 2
+
+log "Warzone entered"
+mass tp closestmob
+sleep 1
+mass waitforcombat completion
+sleep 1
+
+log "Recharge"
+mass entitytp Health
+sleep 0.5
+mass entitytp Mana
+sleep 0.5

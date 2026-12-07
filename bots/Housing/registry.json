@@ -1,8 +1,18 @@
 {
   "zone": "Housing",
   "world": "Housing",
-  "count": 3,
+  "count": 5,
   "bots": [
+    {
+      "name": "69 plot HELPER bot",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Housing/69 plot HELPER bot.txt"
+    },
     {
       "name": "[Multi-Client] Harvest - Couch Potatoes.txt",
       "zone": "Housing",
@@ -32,6 +42,16 @@
       "clients": "",
       "description": "START IN RANGE OF COUCH POTATO OR/AND EVIL MAGMA PEA.\n(Recommended) HOOK HARVESTING CLIENTS ONLY.\n(Recommended) START AWAY FROM ANY INTERACTABLE.\n(Suggested) CAN REPLACE ALL \"CouchPotatoes\" OR/AND \"MagmaEvilSnowPeas\" WITH ANY PROPER SEED ENTITY NAME.",
       "path": "bots/Housing/[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt"
+    },
+    {
+      "name": "Winterbane Mega Snack Farm",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Housing/Winterbane Mega Snack Farm - bot script winterbane.txt"
     }
   ]
 }

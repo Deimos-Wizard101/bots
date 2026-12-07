@@ -1,0 +1,1123 @@
+# @name: Nightmare Standard Mode Dungeon Assist
+# @zone: Wallaru/Interiors/WL_Z02_I10_OutbackDungeon
+# @author: Discord: JCS
+# @format: bot
+# @clients: > 2
+
+###START IN THE DREAMING###
+###ENSURE AUTO DIALOG IS ON###
+mass tp XYZ(-1014.23095703125, 8289.2744140625, -1.040191650390625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass waitforzonechange completion
+sleep 5
+mass tp XYZ(-16785.248046875, -25978.890625, 333.4727478027344) #PHARAOH
+mass waitforcombat completion
+sleep 15
+p1 tp XYZ(-15489.552734375, -18048.51171875, 337.69891357421875) #SYMBOL_TOKEN PHARAOH
+sleep 20
+p2 tp XYZ(-16358.5458984375, -35727.984375, 337.3763732910156) #SCHOOL_TOKEN PHARAOH
+sleep 20
+mass tp XYZ(-18987.77734375, -26080.166015625, 336.4189453125) #PUMP 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+#BEGIN DREAMWATER HUNTING, THIS WILL TAKE A WHILE
+p1 tp XYZ(17690.548828125, -19879.84765625, 347.0538330078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(14345.3720703125, -22480.83203125, 337.429443359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9410.283203125, -19600.91796875, 337.4325866699219)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(13975.2001953125, -28369.369140625, 337.6564025878906)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9534.2197265625, -35531.0859375, 337.2992248535156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1276.478271484375, -17722.1328125, 338.7263488769531)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2115.623779296875, -21331.74609375, 337.7518310546875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4404.2236328125, -22432.185546875, 337.8857421875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2705.47509765625, -18066.244140625, 337.83892822265625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7566.29443359375, -22091.8515625, 337.05633544921875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-10900.3154296875, -24096.162109375, 337.7960205078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14106.8681640625, -17755.119140625, 337.7401123046875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15030.1728515625, -19808.513671875, 336.02862548828125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-18101.087890625, -20287.6953125, 338.0257568359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-3082.203369140625, -26576.857421875, 385.1693420410156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-6698.95458984375, -26106.42578125, 337.7475891113281)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14606.390625, -30870.869140625, 337.50274658203125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-16999.693359375, -33679.921875, 338.0223083496094)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-1700.6639404296875, -35839.40625, 339.056640625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4383.9609375, -32568.654296875, 337.9153137207031)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6367.15478515625, -29292.587890625, 339.1195068359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6132.337890625, -27502.78515625, 337.72210693359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 tp XYZ(10352.8310546875, -31497.4609375, 337.85174560546875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-277.11358642578125, -25830.056640625, 332.819091796875) #NED
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 tp XYZ(17690.548828125, -19879.84765625, 347.0538330078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(14345.3720703125, -22480.83203125, 337.429443359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9410.283203125, -19600.91796875, 337.4325866699219)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(13975.2001953125, -28369.369140625, 337.6564025878906)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9534.2197265625, -35531.0859375, 337.2992248535156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1276.478271484375, -17722.1328125, 338.7263488769531)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2115.623779296875, -21331.74609375, 337.7518310546875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4404.2236328125, -22432.185546875, 337.8857421875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2705.47509765625, -18066.244140625, 337.83892822265625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7566.29443359375, -22091.8515625, 337.05633544921875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-10900.3154296875, -24096.162109375, 337.7960205078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14106.8681640625, -17755.119140625, 337.7401123046875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15030.1728515625, -19808.513671875, 336.02862548828125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-18101.087890625, -20287.6953125, 338.0257568359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-3082.203369140625, -26576.857421875, 385.1693420410156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-6698.95458984375, -26106.42578125, 337.7475891113281)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14606.390625, -30870.869140625, 337.50274658203125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-16999.693359375, -33679.921875, 338.0223083496094)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-1700.6639404296875, -35839.40625, 339.056640625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4383.9609375, -32568.654296875, 337.9153137207031)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6367.15478515625, -29292.587890625, 339.1195068359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6132.337890625, -27502.78515625, 337.72210693359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 tp XYZ(10352.8310546875, -31497.4609375, 337.85174560546875)
+sleep 1
+###FIRST DREAMWATER HUNT COMPLETE###
+mass tp XYZ(16700.23046875, -27430.51953125, 332.8191223144531) #DDRAGON
+mass waitforcombat completion
+sleep 15
+sleep 1
+p1 tp XYZ(15987.7265625, -17866.49609375, 337.2282409667969) #SCHOOL_TOKEN DDRAGON
+sleep 20
+p2 tp XYZ(15238.197265625, -35503.21484375, 337.7286071777344) #SYMBOL_TOKEN DDRAGON
+sleep 20
+mass tp XYZ(18563.45703125, -27271.44921875, 336.1392517089844) #PUMP 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+###BEGIN DREAMWATER HUNTING ROUND 2, THIS WILL TAKE A WHILE###
+p1 tp XYZ(17690.548828125, -19879.84765625, 347.0538330078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(14345.3720703125, -22480.83203125, 337.429443359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9410.283203125, -19600.91796875, 337.4325866699219)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(13975.2001953125, -28369.369140625, 337.6564025878906)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9534.2197265625, -35531.0859375, 337.2992248535156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1276.478271484375, -17722.1328125, 338.7263488769531)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2115.623779296875, -21331.74609375, 337.7518310546875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4404.2236328125, -22432.185546875, 337.8857421875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2705.47509765625, -18066.244140625, 337.83892822265625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7566.29443359375, -22091.8515625, 337.05633544921875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-10900.3154296875, -24096.162109375, 337.7960205078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14106.8681640625, -17755.119140625, 337.7401123046875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15030.1728515625, -19808.513671875, 336.02862548828125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-18101.087890625, -20287.6953125, 338.0257568359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-3082.203369140625, -26576.857421875, 385.1693420410156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-6698.95458984375, -26106.42578125, 337.7475891113281)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14606.390625, -30870.869140625, 337.50274658203125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-16999.693359375, -33679.921875, 338.0223083496094)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-1700.6639404296875, -35839.40625, 339.056640625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4383.9609375, -32568.654296875, 337.9153137207031)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6367.15478515625, -29292.587890625, 339.1195068359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6132.337890625, -27502.78515625, 337.72210693359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 tp XYZ(10352.8310546875, -31497.4609375, 337.85174560546875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-879.7774047851562, -27695.830078125, 332.819091796875) #KOALA LEADER
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 tp XYZ(17690.548828125, -19879.84765625, 347.0538330078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(14345.3720703125, -22480.83203125, 337.429443359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9410.283203125, -19600.91796875, 337.4325866699219)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(13975.2001953125, -28369.369140625, 337.6564025878906)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(9534.2197265625, -35531.0859375, 337.2992248535156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(1276.478271484375, -17722.1328125, 338.7263488769531)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2115.623779296875, -21331.74609375, 337.7518310546875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4404.2236328125, -22432.185546875, 337.8857421875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2705.47509765625, -18066.244140625, 337.83892822265625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-7566.29443359375, -22091.8515625, 337.05633544921875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-10900.3154296875, -24096.162109375, 337.7960205078125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14106.8681640625, -17755.119140625, 337.7401123046875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-15030.1728515625, -19808.513671875, 336.02862548828125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-18101.087890625, -20287.6953125, 338.0257568359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-3082.203369140625, -26576.857421875, 385.1693420410156)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-6698.95458984375, -26106.42578125, 337.7475891113281)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-14606.390625, -30870.869140625, 337.50274658203125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-16999.693359375, -33679.921875, 338.0223083496094)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-1700.6639404296875, -35839.40625, 339.056640625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(4383.9609375, -32568.654296875, 337.9153137207031)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6367.15478515625, -29292.587890625, 339.1195068359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp XYZ(6132.337890625, -27502.78515625, 337.72210693359375)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+p1 tp tp XYZ(631.965087890625, -27503.0234375, 332.819091796875) #KOALA JUDGE
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 tp XYZ(10352.8310546875, -31497.4609375, 337.85174560546875)
+sleep 1
+###DREAMWATER HUNTING ROUND 2 COMPLETE, HOPEFULLY NOTHING BROKE###
+mass tp XYZ(-196.65977478027344, -27901.005859375, 332.819091796875) #MALUS
+kill

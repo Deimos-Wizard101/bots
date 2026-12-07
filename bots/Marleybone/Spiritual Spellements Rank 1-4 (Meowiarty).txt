@@ -1,0 +1,217 @@
+###deimos_expertmode
+# @name: Spiritual Spellements Rank 1-4 (Meowiarty)
+# @zone: Marleybone
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: == 4
+
+#DIALOGUE & COMBAT (ENABLED).
+#START ANYWHERE IN MARLEYBONE.
+#USE SIGIL GROUP
+
+
+
+loadplaystyle `
+Feint @ boss | Stormblade @ ally(2) | Trap @ boss | Tempest | Meteor
+`
+
+
+
+
+#P1 TO P4
+block load {
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+         times 10 {
+                   p1:p2:p3:p4 sendkey X, 0.1
+}
+  sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, 0.1
+}
+
+
+
+
+
+block elixir { 
+        p1:p2:p3:p4 sendkey B, 0.1
+        p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+        p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+        p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+        p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        p1:p2:p3:p4 sendkey B, 0.1
+}
+
+
+
+
+block scale {
+#AREA
+if p1:p2:p3:p4 inzone Marleybone/MB_BigBen/MB_Museum {
+                                                      waitforfree
+} elif not p1:p2:p3:p4 inzone Marleybone/MB_BigBen/MB_Museum {
+                                                              until p1:p2:p3:p4 inzone Marleybone/MB_Hub {
+                                                                                                          p1:p2:p3:p4 sendkey END, 0.1
+}
+   while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+              p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+}
+
+if p1:p2:p3:p4 inzone Marleybone/MB_Hub {
+                                         p1:p2:p3:p4 tp XYZ(-216.638, 9137.938, 0.000)
+                                         call load
+}
+
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(-65.661, 4404.996, -350.027) {
+ times 2 {
+                                                               p1:p2:p3:p4 tp XYZ(-65.661, 4404.996, -350.027)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X, 0.1
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call x
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p1:p2:p3:p4 waitforzonechange completion
+
+
+
+#SCALE OF KNOWLEDGE
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                  call elixir
+        while not p1:p2:p3:p4 hasxyz XYZ(-31578.078, 21229.763, -202.896) {
+         times 2 {
+                                                                   p1:p2:p3:p4 tp XYZ(-31578.078, 21229.763, -202.896)
+ }
+}
+
+         sleep 1
+         p1 tp XYZ(-31434.701, 20916.599, -202.810)
+         p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p1 sendkey X
+         p1 sendkey X, 0.1
+         p1 sendkey X, 0.1
+         p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p2 tp XYZ(-31434.701, 20916.599, -202.810)
+         p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p2 sendkey X
+         p2 sendkey X, 0.1
+         p2 sendkey X, 0.1
+         p2 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p3 tp XYZ(-31434.701, 20916.599, -202.810)
+         p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p3 sendkey X
+         p3 sendkey X, 0.1
+         p3 sendkey X, 0.1
+         p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p4 tp XYZ(-31434.701, 20916.599, -202.810)
+         p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p4 sendkey X
+         p4 sendkey X, 0.1
+         p4 sendkey X, 0.1
+         p4 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         sleep 1
+}
+
+
+
+#POTIONS
+p1:p2:p3:p4 buypotions ifneeded
+
+if p1 healthbelow 35% {
+     p1 usepotion
+}
+if p2 healthbelow 35% {
+     p2 usepotion
+}
+if p3 healthbelow 35% {
+     p3 usepotion
+}
+if p4 healthbelow 35% {
+     p4 usepotion
+}
+
+if p1 manabelow 9% {
+     p1 usepotion
+}
+if p2 manabelow 9% {
+     p2 usepotion
+}
+if p3 manabelow 9% {
+     p3 usepotion
+}
+if p4 manabelow 9% {
+     p4 usepotion
+}
+
+}
+
+
+
+
+
+block dungeon {
+#BIG BEN
+if p1:p2:p3:p4 inzone Marleybone/MB_BigBen/MB_BigBen {
+                                                      waitforfree
+} elif not p1:p2:p3:p4 inzone Marleybone/MB_BigBen/MB_BigBen {
+                                                              call scale
+}
+
+
+
+#MEOWIARTY
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                p1:p2:p3:p4 tp XYZ(-7.678, -546.265, -279.118)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                            p1:p2:p3:p4 waitforcombat completion
+}
+
+if not p1:p2:p3:p4 incombat {
+      while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+                 p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+                            p1:p2:p3:p4 tp XYZ(-32011.150, 21006.396, -192.947)
+                            p1:p2:p3:p4 waitforzonechange completion
+}
+
+}
+
+
+
+
+
+###START HERE###
+call dungeon
+call scale

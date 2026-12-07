@@ -1,0 +1,50 @@
+# @name: Askrik Gold Farming
+# @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
+# @author: Discord: doolittle
+# @format: bot
+# @clients: > 1
+
+
+# make sure p1 is located in vestrilund
+p1 tozone Grizzleheim/GH_HFjord/GH_Vestrilund
+
+# Use and check for potions if needed
+mass buypotions ifneeded
+mass usepotion 50 15
+
+# teleport to the sigil
+p1 tp  XYZ(-4337.48193359375, -13736.685546875, -348.5143127441406)
+
+# Wait for for sigil popup to appear 
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']  
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+
+# Ensure p1 is leaving Vestrilund and entering cave
+p1 waitforzonechange from Grizzleheim/GH_HFjord/GH_Vestrilund
+
+# everyone follows p1 into cave
+except p1 waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 1.0
+
+# teleport p1 to the closest mob
+p1 tp closestmob
+sleep 1.0
+
+# teleport all players to p1
+except p1 tp p1
+
+# wait for combat to finish
+mass waitforcombat completion
+
+# walk all clients to the door
+mass walkto XYZ(-163.26220703125, -1290.5970458984375, 1.949981689453125)
+mass walkto XYZ(-259.6371262207031, -1626.850830078125, 1.940887451171875)
+
+mass waitforzonechange from Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep .5
+
+#get back to sigil
+mass walkto XYZ(-4337.48193359375, -13736.685546875, -348.5143127441406)
+sleep .1

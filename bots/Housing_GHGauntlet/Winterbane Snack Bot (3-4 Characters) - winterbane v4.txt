@@ -1,0 +1,25 @@
+# @name: Winterbane Snack Bot (3-4 Characters)
+# @zone: Housing_GHGauntlet
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: > 3
+
+#buy and use potions if needed
+mass usepotion 25 20
+
+#wiggle to remove combat protection
+mass sendkey A .1
+mass sendkey D .1
+sleep 1
+
+#teleport to next room and back
+p3 tp XYZ(2957, 1, 12)
+p3 waitforzonechange from Housing_GHGauntlet/GH_WinterbaneGauntlet01/GH_WinterbaneGauntlet01_R03
+sleep 2
+p3 tp XYZ(-53, 1666, -147)
+p3 waitforzonechange from Housing_GHGauntlet/GH_WinterbaneGauntlet01/GH_WinterbaneGauntlet01_R04
+sleep 2
+
+#handle combat
+mass tp XYZ(178, 70, 18)
+mass waitforcombat completion

@@ -1,0 +1,171 @@
+###deimos_expertmode
+# @name: mount olympus
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: trevor
+# @format: expertmode
+# @clients: == 1
+
+sleep 2
+p1 tp XYZ(-526.230, 4277.146, -89.761) # enter
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(267.943, 506.322, -68.287) #athena 1
+sleep 3
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 2
+p1 tp XYZ(6639.924, 8319.843, -10.139) #apollo
+p1 waitforzonechange completion
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-197.041, 1349.368, -20.598) #apollo coin
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 1.5
+p1 tp XYZ(-166.310, -2350.505, 109.265) #leave apollo
+p1 waitforzonechange completion
+sleep 1.5
+p1 tp XYZ(305.055, 558.079, -42.018) # athena 2
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 waitforfree
+p1 tp XYZ(-6626.831, 8390.923, -10.139) #moon room
+p1 waitforzonechange completion
+sleep 1.5
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 3
+p1 tp XYZ(-169.143, 1510.708, 4.130) #moon coin
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+p1 waitforfree
+sleep 1
+p1 tp XYZ(-227.121, -2475.894, 109.265) #leave moon
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(314.753, 597.418, -68.287) #athena 3
+sleep 2
+p1 sendkey X, 0.1 
+sleep 1
+p1 waitforfree
+p1 tp XYZ(933.843, 12546.698, 318.322) #sky balc
+sleep 1.5
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1.5
+p1 tp XYZ(757.002, 15189.135, 317.762) # sky balc coin
+sleep 1
+p1 sendkey X, 0.1
+sleep 1.5
+p1 waitforfree
+p1 tp XYZ(305.055, 558.079, -42.018) # athena 4
+sleep 2
+p1 sendkey X, 0.1
+sleep .5
+p1 waitforfree
+sleep 2
+p1 tp XYZ(56.581, 11392.099, -1446.000) #eris
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 waitforfree
+p1 tp XYZ(-39.764, 9354.938, -1671.386) #port to activate puzzle
+sleep 2
+p1 tp XYZ(-480.255, 8867.558, -1671.384) #port to fail puzzle
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 2.5
+p1 tp XYZ(305.055, 558.079, -42.018) #athena 5
+sleep 3
+p1 sendkey X, 0.1 
+sleep 2
+p1 tp XYZ(19.164, 13668.195, -1290.588) #battle watchfulleye
+p1 waitforzonechange completion
+sleep 2
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1.5
+p1 tp XYZ(18.433, 5026.644, 200.000)
+p1 waitforzonechange completion
+sleep 3.5
+p1 tp XYZ(-14.521, 927.920, 100.000)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 waitforfree
+sleep 2
+p1 tp XYZ(-27.701, -1479.628, 0.000)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(7.135, -5044.871, 200.000)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-2512.248, 12363.608, -979.534) # eagle 1
+sleep 2
+p1 sendkey X, 0.1
+sleep .5
+p1 waitforfree
+p1 tp XYZ(-4930.710, 6227.352, -10.138) #eagle 2
+sleep 1
+p1 sendkey X, 0.1
+sleep .5
+p1 waitforfree
+p1 tp XYZ(-1401.635, -1046.849, -68.286) #eagle 3
+sleep 1
+p1 sendkey X, 0.1
+sleep .5
+p1 waitforfree
+p1 tp XYZ(6640.265, 8299.262, -10.139)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(404.840, -2155.459, 109.265) #eagle 4
+sleep 1
+p1 sendkey X, 0.1
+sleep .5
+p1 waitforfree
+p1 tp XYZ(-199.946, -2589.403, 109.265)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-15.604, 13666.481, -1290.588)
+p1 waitforzonechange completion
+sleep 1.5
+p1 tp XYZ(27.029, 5026.782, 200.000)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-16.988, 847.175, 100.000)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-34.037, -1482.692, 0.000)
+p1 waitforzonechange completion
+sleep 1.5
+p1 tp XYZ(7.135, -5044.037, 200.000)
+p1 waitforzonechange completion
+sleep 1.5
+p1 tp XYZ(10.923, 15795.238, 317.762)
+sleep 2
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1.5
+p1 tp XYZ(-12.328, 5027.288, 200.000)
+sleep 2
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 2
+p1 tp XYZ(-1176.796, 660.269, 0.171)
+sleep 1
+p1 sendkey X, 0.1
+
+ 
+
+

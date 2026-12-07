@@ -1,0 +1,13 @@
+# @name: Ghulture Couch Potato Bot (4 Players Only)
+# @zone: Mirage
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: > 4
+
+mass tp XYZ(7464.57568359375, 1495.2330322265625, 60.263092041015625)
+p4 waitforcombat completion
+sleep 0.5
+mass tp XYZ(7464.57568359375, 1495.2330322265625, 60.263092041015625)
+sleep 1.0
+mass tp XYZ(6101.21875, 1360.3828125, 98.95654296875)
+sleep 6.0

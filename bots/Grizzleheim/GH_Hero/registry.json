@@ -1,0 +1,47 @@
+{
+  "zone": "Grizzleheim/GH_Hero",
+  "world": "Grizzleheim",
+  "count": 4,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Troubled Warrior Couch Potatoes Bot",
+      "zone": "Grizzleheim/GH_Hero",
+      "world": "Grizzleheim",
+      "author": "Discord: Cloudy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_Hero/(EXPERTMODE) Troubled Warrior Couch Potatoes Bot.txt"
+    },
+    {
+      "name": "Troubled Warrior + Quicksell(all but crowns + jewels)",
+      "zone": "Grizzleheim/GH_Hero",
+      "world": "Grizzleheim",
+      "author": "Discord: t_jh",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_Hero/Troubled Warrior + Quicksell(all but crowns + jewels).txt"
+    },
+    {
+      "name": "Troubled Warrior Farm",
+      "zone": "Grizzleheim/GH_Hero",
+      "world": "Grizzleheim",
+      "author": "Discord: Punchappy4",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_Hero/Troubled Warrior Farm.txt"
+    },
+    {
+      "name": "Troubled Warrior Farming Bot",
+      "zone": "Grizzleheim/GH_Hero",
+      "world": "Grizzleheim",
+      "author": "Discord: Aleks",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_Hero/Troubled Warrior Farming Bot.txt"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+# @name: Tartarus 1-4 Wizards
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: JCS
+# @format: bot
+# @clients: > 4
+
+#Ensure Auto Dialogue / Combat are enabled
+#Works with 1-4 players
+#Bot works most efficiently with >40% pierce on hitter
+mass usepotion 75, 25
+mass buypotions ifneeded
+mass tp XYZ(7839.24658203125, 13045.5234375, -1659.60595703125) #TP To Entrance
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-2054.70556640625, 5240.177734375, 1140.4019775390625) #Speak with Orpheus
+sleep 2
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(147.61973571777344, 2445.324462890625, 572.5338134765625)
+mass walkto XYZ(843.7855224609375, 1895.048095703125, 572.6427001953125) #Enter House of Faun
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(-25.358211517333984, -2298.806396484375, 22.282684326171875) #Trigger Dialogue
+sleep 1
+mass sendkey X, 0.1
+p1:p2:p3 walkto XYZ(61.57203674316406, -509.09454345703125, 22.217864990234375)
+p4 walkto XYZ(61.57203674316406, -509.09454345703125, 22.217864990234375)
+mass waitforcombat completion #End of Death Satyr Fight
+sleep 1
+mass usepotion 75, 25
+mass buypotions ifneeded
+sleep 1
+mass tp XYZ(39.293724060058594, 620.4714965820312, 22.176910400390625)
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-21.503711700439453, -3046.28466796875, 22.310028076171875)
+mass walkto XYZ(16.604867935180664, -3282.6689453125, 22.299591064453125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-5301.4765625, -4258.6689453125, -1290.42822265625)
+sleep 1
+mass sendkey X, 0.1 #Talk to Charon
+sleep 1
+p1 tp XYZ(-1770.41552734375, -3054.11328125, -652.0573120117188) #Collect Wood
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(2806.565185546875, -2217.001953125, -594.763427734375) #Collect Wood
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-388.8394775390625, 1249.0357666015625, 572.5337524414062) #Collect Wood
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-1701.254150390625, 3343.060546875, 568.2188110351562) #Collect Wood
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-4000.5205078125, 2161.073974609375, 1157.6317138671875) #Collect Wood
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2462.583984375, -1946.7777099609375, 280.6945495605469) #Collect Wood
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-5301.4765625, -4258.6689453125, -1290.42822265625) #Collect Wood
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+mass tp XYZ(-5345.90234375, -6638.94873046875, -1393.543212890625) #teleport back to Charon
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-19510.5546875, -30547.416015625, -2715.57421875)
+sleep 1
+mass walkto XYZ(-20381.59765625, -30746.828125, -2901.176025390625)
+sleep 1
+p1:p2:p3 walkto XYZ(-20248.447265625, -33135.2890625, -2999.592041015625) #Death Minotaur
+p4 walkto XYZ(-20248.447265625, -33135.2890625, -2999.592041015625) 
+mass waitforcombat completion #End of Death Minotaur
+sleep 1
+mass usepotion 75, 25
+mass buypotions ifneeded
+sleep 1
+mass tp XYZ(-20184.947265625, -35326.234375, -2905.512451171875) #Into Temple
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(13.750349998474121, 739.9376831054688, 1.95172119140625)
+sleep 1 
+mass sendkey X, 0.1
+sleep 2 #Begin Urn collecting
+p1 tp XYZ(-10586.8408203125, 13937.6416015625, 2.22900390625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-15002.3916015625, 14993.2236328125, 2.224334716796875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-13171.609375, 12348.19921875, 2.20355224609375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-12000.0439453125, -11098.93359375, 2.219573974609375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-12517.3076171875, -11859.197265625, 2.21697998046875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-14534.79296875, -11632.9404296875, 2.221923828125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-14886.140625, -12157.9775390625, 2.223052978515625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-14078.947265625, -13110.353515625, 2.218963623046875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(14817.6259765625, -11677.611328125, 2.225341796875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(11515.1982421875, -12103.5712890625, 2.221405029296875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(14953.3291015625, -12956.720703125, 2.22711181640625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(11490.0126953125, 12951.318359375, 2.220794677734375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(10443.6767578125, 15384.279296875, 2.226959228515625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(12491.193359375, -13030.3154296875, 2.216583251953125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(12979.5361328125, 14393.83203125, 2.19390869140625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(13920.9736328125, 14908.6044921875, 2.218994140625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(15333.0986328125, 13947.943359375, 2.22869873046875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(13.880765914916992, -81.052734375, 1.97686767578125) #Back to Stheno
+sleep 1
+p1 tp XYZ(840.0250244140625, 811.3591918945312, 10.220947265625) #Assemble urn
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(833.4671020507812, -844.7032470703125, 19.58953857421875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-824.8370361328125, -844.6316528320312, 16.479217529296875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-852.93310546875, 795.8212890625, 9.671661376953125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1 #Urn assembled
+p1 tp XYZ(12004.8173828125, 13901.3408203125, 2.21923828125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(13.880765914916992, -81.052734375, 1.97686767578125)
+sleep 1
+mass walkto XYZ(54.771827697753906, 1914.6993408203125, 217.50137329101562) #Up to Cerberus
+mass walkto XYZ(-23729.126953125, -37576.8828125, -218.0194091796875)
+sleep 1
+mass walkto XYZ(-22017.697265625, -38444.5703125, -200.59030151367188)
+sleep 1
+mass walkto XYZ(-20540.0625, -40471.8671875, -214.50173950195312)
+sleep 1
+p1:p2:p3 tp XYZ(-20098.72265625, -39508.53515625, -214.50169372558594) #Cerberus Fight
+p4 tp XYZ(-20098.72265625, -39508.53515625, -214.50169372558594)
+mass waitforcombat completion
+sleep 1
+mass usepotion 75, 25
+mass buypotions ifneeded
+sleep 1
+mass tp XYZ(-20149.15625, -41155.3984375, 36.32525634765625) #Enter Hades Room
+mass waitforzonechange completion
+sleep 3
+p1:p2:p3 tp XYZ(-141.59115600585938, -3147.692626953125, 2.971221923828125)
+p4 tp XYZ(-141.59115600585938, -3147.692626953125, 2.971221923828125) 
+mass waitforcombat completion
+sleep 1
+mass walkto XYZ(-95.04469299316406, -7206.68115234375, 494.6136779785156) #Tartarus Complete
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+sleep 1
+mass waitforzonechange completion

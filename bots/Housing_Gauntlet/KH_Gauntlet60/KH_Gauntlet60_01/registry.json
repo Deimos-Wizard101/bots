@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01",
+  "world": "Housing_Gauntlet",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Midnight Sun Pagoda (Bosses Only, 2-4 Players)",
+      "zone": "Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01",
+      "world": "Housing_Gauntlet",
+      "author": "Discord: CRDodger",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01/Midnight Sun Pagoda (Bosses Only, 2-4 Players).txt"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Guild/GuildStarter_Ext",
+  "world": "Housing_Guild",
+  "count": 1,
+  "bots": [
+    {
+      "name": "guild key portal",
+      "zone": "Housing_Guild/GuildStarter_Ext",
+      "world": "Housing_Guild",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Housing_Guild/GuildStarter_Ext/guild key portal.txt"
+    }
+  ]
+}

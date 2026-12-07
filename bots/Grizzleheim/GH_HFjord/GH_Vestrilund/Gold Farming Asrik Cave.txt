@@ -1,0 +1,39 @@
+# @name: Gold Farming Asrik Cave
+# @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+# get potions
+mass buypotions ifneeded
+mass usepotion 40 20
+
+# teleport to dungeon sigil
+mass teleport XYZ(-4480, -13860, -348)
+sleep 1
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+
+# wait for zone change to boss room
+mass waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 3
+
+# start combat
+mass tp closestmob
+sleep 2.0
+mass waitforcombat completion
+sleep 1.0
+
+# leave the room
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

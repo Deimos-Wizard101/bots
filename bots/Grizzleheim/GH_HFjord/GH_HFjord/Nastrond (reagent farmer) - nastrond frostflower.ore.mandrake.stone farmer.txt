@@ -1,0 +1,128 @@
+# @name: Nastrond (reagent farmer)
+# @zone: Grizzleheim/GH_HFjord/GH_HFjord
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: >= 1
+
+#prep and enter
+sleep 2
+mass tp XYZ(-12682.5400390625, 10858.669921875, -2400.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+#first
+mass tp XYZ(7332.384765625, -4319.93505859375, -469.7799987792969)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#second
+mass tp XYZ(8441.177734375, -6781.6640625, -253.4921875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#third
+mass tp XYZ(10602.3232421875, -5046.88818359375, -352.9355773925781)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fourth
+mass tp XYZ(7430.4609375, -8193.0185546875, -253.4922332763672)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fifth
+mass tp XYZ(7478.12109375, -10612.2900390625, -103.992919921875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#sixth
+mass tp XYZ(8404.0, -6740.0, -252.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#seventh
+mass tp XYZ(4238.98583984375, -12294.1201171875, -103.99319458007812)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#eighth
+mass tp XYZ(11486.900390625, -12259.990234375, -103.99392700195312)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#ninth
+mass tp XYZ(8917.11328125, -17883.55078125, -104.01170349121094)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#tenth
+mass tp XYZ(-886.5911865234375, -6695.54931640625, -871.7757568359375)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#eleventh
+mass tp XYZ(4121.6708984375, -11590.150390625, -103.99295043945312)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twelfth
+mass tp XYZ(-280.65521240234375, -11905.8095703125, -986.0186767578125)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#thirteenth
+mass tp XYZ(4319.3369140625, -12783.419921875, -103.99322509765625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fourthteenth
+mass tp XYZ(10672.0, -5128.0, -344.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fifthteenth
+mass tp XYZ(7817.17578125, -2108.364990234375, -498.9696350097656)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#sixthteenth
+mass tp XYZ(5259.27783203125, -2316.2509765625, -382.4334411621094)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#seventhteenth and final
+mass tp XYZ(11488.0, -3240.0, -376.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#relog and re run
+mass sendkey ESC, .01
+Sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 1.1
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 1.1
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

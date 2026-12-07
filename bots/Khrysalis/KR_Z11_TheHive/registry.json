@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/KR_Z11_TheHive",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Khrysalis/KR_Z11_TheHive",
+      "world": "Khrysalis",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z11_TheHive/Arc 2 Spellements (Cantrip Chests) - the hive cantrip.txt"
+    }
+  ]
+}

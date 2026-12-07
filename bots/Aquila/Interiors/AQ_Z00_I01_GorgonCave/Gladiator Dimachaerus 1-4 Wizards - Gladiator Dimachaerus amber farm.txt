@@ -1,0 +1,41 @@
+# @name: Gladiator Dimachaerus 1-4 Wizards
+# @zone: Aquila/Interiors/AQ_Z00_I01_GorgonCave
+# @author: Discord: GᛟdOfTheAccᛟrd
+# @format: bot
+# @clients: >= 1
+
+Start in Aquila and ensure enable combat is on, press run bot.
+
+# Heal Up
+mass waitforfree 
+mass buypotions ifneeded
+mass usepotion 50 20
+
+#lets get in there shall we?
+mass tp XYZ(-433.8664855957031, 4241.53125, -89.76168823242188)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+mass tp XYZ(134.48129272460938, 5681.6337890625, -1596.181884765625)
+mass waitforzonechange completion
+sleep 1
+
+mass entitytp AQ-Bear-Gladiator
+mass waitforcombat completion
+sleep 1
+
+mass sendkey ESC, 0.1
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 4
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 3
+

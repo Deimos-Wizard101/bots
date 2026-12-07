@@ -1,0 +1,27 @@
+{
+  "zone": "Empyrea/EM_Z07_NimbusCitadel",
+  "world": "Empyrea",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea/EM_Z07_NimbusCitadel",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming - Aethyr Ore bot.txt"
+    },
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea/EM_Z07_NimbusCitadel",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming - Empyria Reagent Farmer.txt"
+    }
+  ]
+}

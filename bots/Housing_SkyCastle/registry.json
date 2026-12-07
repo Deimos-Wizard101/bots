@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_SkyCastle",
+  "world": "Housing_SkyCastle",
+  "count": 1,
+  "bots": [
+    {
+      "name": "SPIRITUAL Retriever Token farm (Nightmire Gaunlet)",
+      "zone": "Housing_SkyCastle, Housing_Gauntlet_Swamp",
+      "world": "Housing_SkyCastle",
+      "author": "Discord: krzzy_boyz",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Housing_SkyCastle/SPIRITUAL Retriever Token farm (Nightmire Gaunlet).txt"
+    }
+  ]
+}

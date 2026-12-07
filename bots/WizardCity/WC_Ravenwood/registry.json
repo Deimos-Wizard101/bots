@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/WC_Ravenwood",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Wiz City Gardening Quest",
+      "zone": "WizardCity/WC_Ravenwood",
+      "world": "WizardCity",
+      "author": "Discord: Cheeto",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Ravenwood/Wiz City Gardening Quest.txt"
+    }
+  ]
+}

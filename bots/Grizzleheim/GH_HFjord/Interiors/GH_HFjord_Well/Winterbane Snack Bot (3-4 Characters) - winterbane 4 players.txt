@@ -1,0 +1,15 @@
+# @name: Winterbane Snack Bot (3-4 Characters)
+# @zone: Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+
+mass, waitforcombat, completion
+mass, sleep, 0.5
+mass, tp, XYZ(2957, 1, 12)
+mass, waitforzonechange
+mass, sleep, 2.5
+mass, walkto, XYZ(-53, 1666, -147)
+mass, waitforzonechange
+mass, sleep, 2.5
+mass, tp, XYZ(178, 70, 18)

@@ -1,0 +1,37 @@
+{
+  "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+  "world": "Marleybone",
+  "count": 3,
+  "bots": [
+    {
+      "name": "[Expert Mode] Storm Hunter Stormbird + Empower + Street Sweeper Farmer",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+      "world": "Marleybone",
+      "author": "Discord: Kaii",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/[Expert Mode] Storm Hunter Stormbird + Empower + Street Sweeper Farmer.txt"
+    },
+    {
+      "name": "Barkingham palace rooftop bot",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+      "world": "Marleybone",
+      "author": "Discord: GROOVE",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot - Barkinham Rooftops Bot.txt"
+    },
+    {
+      "name": "Barkingham palace rooftop bot",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+      "world": "Marleybone",
+      "author": "Discord: GROOVE",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot - aa.txt"
+    }
+  ]
+}

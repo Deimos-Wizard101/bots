@@ -1,0 +1,19 @@
+# @name: Empyrea Spider Monkey Bot (1-4 Players)
+# @zone: Empyrea
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+# use pots if clients fall below 25% health or 25% mana
+mass usepotion 25 15
+
+# teleports all clients to spider monkeys
+mass tp XYZ(-320.62384033203125, -2550.468505859375, -177.68353271484375)
+
+# wait for combat to be finished
+mass waitforcombat completion
+sleep 1
+
+# moves characters to make cooldown fight timer faster
+mass sendkey D, 0.5
+mass sendkey A, 0.5

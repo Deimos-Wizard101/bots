@@ -1,0 +1,92 @@
+# @name: Nosferabbit Bot
+# @zone: General
+# @author: Discord: Kawhi
+# @format: bot
+# @clients: >= 1
+
+# Entering
+mass, sendkey X, 0.1
+mass, waitforzonechange completion
+sleep 3
+
+
+# First Fight
+mass, tp closestmob
+mass, waitforcombat completion
+sleep 3
+
+# Talking
+mass, tp XYZ(-145.38014221191406, 1714.5057373046875, -6.0587158203125)
+sleep 1.5
+mass, sendkey X, 0.1
+mass, waitfordialogue completion
+sleep 2
+
+# Second Fight
+mass, tp XYZ(3261.794921875, 5730.6181640625, -625.4630126953125)
+mass, waitforcombat completion
+sleep 3
+
+# Dynamite
+mass, tp XYZ(319.8507080078125, 13388.666015625, -908.8748779296875)
+sleep 1.5
+mass, sendkey X, 0.1
+sleep 2
+
+# Returning to talk
+mass, tp XYZ(-134.5332794189453, 1640.94482421875, -6.058685302734375)
+sleep 4
+mass, sendkey X, 0.1
+mass, waitfordialogue completion
+sleep 2
+mass, tp XYZ(-973.9166259765625, 10326.736328125, -1197.5870361328125)
+sleep 1.5
+mass, sendkey X, 0.1
+sleep 2
+
+# Changing Zone
+mass, tp XYZ(-2630.2041015625, 10027.654296875, -1424.7701416015625)
+mass, waitforzonechange completion
+sleep 2
+
+# Third Fight
+mass, tp XYZ(-2636.33740234375, -3085.645751953125, -640.0389404296875)
+sleep 3
+mass, tp closestmob
+mass, waitforcombat completion
+sleep 3
+
+# Talk
+mass, tp XYZ(-5454.57958984375, -3127.05615234375, -737.3985595703125)
+sleep 1
+mass, sendkey X, 0.1
+mass, waitfordialogue completion
+sleep 2
+
+# Fight before Nosferabbit
+mass, tp XYZ(-7973.90625, 1037.1729736328125, -1762.978271484375)
+sleep 2
+mass, tp closestmob
+mass, waitforcombat completion
+sleep 0.5
+mass, sendkey W, 0.2
+sleep 3
+
+# Nosferabbit fight
+mass, waitforcombat completion
+sleep 2
+
+
+# Leaving
+mass, tp XYZ(1572.1241455078125, 1354.2493896484375, 24.292022705078125)
+mass, waitforzonechange completion
+sleep 3
+mass, tp XYZ(-123.84883880615234, -1154.3162841796875, 4.539154052734375)
+mass, waitforzonechange completion
+sleep 2
+mass sendkey S, 0.4
+
+# Potions if needed
+mass, usepotion 10,5
+mass, buypotions if needed
+sleep 1

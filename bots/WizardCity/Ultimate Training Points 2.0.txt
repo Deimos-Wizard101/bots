@@ -1,0 +1,3722 @@
+###deimos_expertmode
+# @name: Ultimate Training Points 2.0
+# @zone: WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria
+# @author: Discord: syrup
+# @format: expertmode
+# @clients: > 1
+
+# MAKE SURE YOU FOLLOW INSTRUCTIONS ON HOW TO RUN THIS
+# SUPPORT WILL NOT BE GIVEN IF YOURE AN IDIOT.
+# ULTIMATE TRAINING POINTS 2.0
+# LAST UPDATED 5/9/2025
+### VERSION 2.2
+
+block load {
+    times 5 {
+    sleep 2 
+    if any loading {
+        break
+    }
+    }
+    while any loading {
+    sleep 1
+    }
+}
+block interface {
+    sleep 2
+    mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    mass sendkey X
+    mass sendkey X
+    mass sendkey X
+    call load
+}
+block dungeon {
+    mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+    mass sendkey X, 0.1
+    mass sendkey X, 0.1
+    mass sendkey X, 0.1
+    sleep 13
+    call load
+    sleep 1
+}
+block zeke {
+            sleep 2
+            times 10 {
+        mass sendkey X
+        }
+         if windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+        mass clickwindow['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        times 25 {
+            mass sendkey SPACEBAR
+              }
+         }
+        sleep 1
+        if windowvisible ['WorldView', 'shopGUI', 'buyWindow'] {
+            any clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+        }
+        if windowvisible ['WorldView', '', 'TabContainer', 'TabLayoutEquipment'] {
+            any clickwindow ['WorldView', '', 'Exit']
+    }
+     if windowvisible ['WorldView', 'main', 'CombatCardsWindow', 'ShopCategory_AllSpells'] {
+          any clickwindow ['WorldView', 'main', 'exit']
+        }
+        sleep 2
+}
+block zeketurnin {
+    sleep 2
+    times 4 {
+        mass sendkey X
+        }
+        times 10 {
+            mass sendkey SPACEBAR
+              }
+        sleep 1
+        if windowvisible ['WorldView', 'shopGUI', 'buyWindow'] {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+        }
+    sleep 2
+}
+block dorm {
+    until inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+    mass sendkey HOME
+    }
+    while inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+    mass tp XYZ(-199.754, -22.656, 0.000)
+    }
+    call load
+    mass tp XYZ(40.387, 1887.798, 72.970)
+    call load
+    mass tp XYZ(6.169, -2797.077, 244.030)
+    sleep 1
+    mass tp XYZ(14.575, -96.382, 89.213)    
+    mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    times 4 {
+    mass sendkey X
+    }
+    sleep 5
+
+}
+block gokrok {
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Wizard City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "krokotopia" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gomarley {
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Wizard City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+     
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Marleybone" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gomoo {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Wizard City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Mooshu" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block godragon {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Dragonspyre"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+       
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Dragonspyre" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gocelestia {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Dragonspyre"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+        
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Celestia" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gozafaria {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Zafaria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Zafaria" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block goavalon {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Zafaria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Avalon" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block goazteca {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Zafaria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Azteca" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gokhrys {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Zafaria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Khrysalis" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gopolaris {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Polaris"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Polaris" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gomirage {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Polaris"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Mirage" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block goempyrea {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Polaris"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Empyrea" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gokaramelle {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block golemuria {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Lemuria" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gonovus {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Novus" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gowallaru {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Wallaru" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gogrizzle {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Dragonspyre"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Grizzleheim" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block gowysteria {
+    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Dragonspyre"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+
+    }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Wysteria" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+}
+block wizardcity {
+
+    mass tp XYZ(4748.983, -1775.271, 2.565)
+    sleep 2
+    call zeke
+       if any hasquest "Find the Smiths" {
+    mass tp XYZ(6280.86181640625, 5576.79052734375, -27.90740966796875)
+    call load
+     mass tp XYZ(-25827.701171875, 17898.2578125, 30.031097412109375)
+    sleep 5
+    mass tp XYZ(-57.32315444946289, -1389.18310546875, 0.615631103515625)
+    call load
+    mass tp XYZ(-5093.538, -2718.583, 257.186)
+    sleep 5
+    mass tp XYZ(-72.97454071044922, 1889.119384765625, -27.9923095703125)
+    call load
+    mass tp XYZ(-4315.1435546875, 5719.19775390625, 1.724639892578125)
+    sleep 5
+    mass tp XYZ(66.93131256103516, -2198.324951171875, -155.79977416992188)
+    call load
+    mass tp XYZ(-6280.8828125, 2776.1123046875, 229.00079345703125)
+    call load
+    mass tp XYZ(-276.7068176269531, 4899.2412109375, 30.100006103515625)
+    sleep 5 
+    mass tp XYZ(345.0052795410156, -773.8024291992188, 59.815460205078125)  
+    call load
+    mass tp XYZ(1396.660400390625, -3761.550537109375, -27.9923095703125)
+    call load
+    mass tp XYZ(-1891.3826904296875, 373.5889892578125, 0.0343017578125)
+    sleep 5
+    mass tp XYZ(-6290.66064453125, -3215.804931640625, -29.642852783203125)
+    call load
+    mass tp XYZ(-49.53083801269531, 2750.25146484375, -269.4529724121094)
+    sleep 5
+    mass tp XYZ(-12212.8681640625, -1883.238037109375, -2195.940185546875)
+    call load
+    mass tp XYZ(-24358.3671875, -4556.1015625, 30.999969482421875)
+    sleep 5
+    mass tp XYZ(2829.17529296875, -15.267070770263672, 62.818756103515625)
+    call load
+    mass tp XYZ(-5364.40869140625, 3213.056884765625, -595.3898315429688)
+    call load
+    sleep 1
+    mass tp XYZ(-5656.4267578125, 15361.287109375, 28.7437744140625)
+    sleep 5
+    mass tp XYZ(4416.244140625, 2976.13330078125, 1.471038818359375)
+    call load
+    mass tp XYZ(-7456.9892578125, -416.36871337890625, -1397.8359375)
+    call load
+    sleep 1
+    mass tp XYZ(-15982.3583984375, -4409.8291015625, -1401.1025390625)
+    sleep 5
+    mass tp XYZ(-78.87306213378906, 2500.319091796875, 0.1177978515625)
+    call load
+    mass tp XYZ(3097.584716796875, 417.8963623046875, -0.9904269576072693)
+    call load
+    mass tp XYZ(-2096.99462890625, -5796.6806640625, -29.1082763671875)
+    call load
+    mass tp XYZ(40027.125, 10814.3095703125, -618.1009521484375)
+    mass sendkey END
+    call load
+    mass tp XYZ(4748.983, -1775.271, 2.565)
+        sleep 2
+    call zeketurnin
+       }
+     
+}
+block krokotopia {
+    call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gokrok
+    }
+    call load
+    mass walkto XYZ(6.354, -2921.167, 627.572)
+    call load
+    mass tp XYZ(1700.207, 5449.224, -220.222)
+    call zeke
+       if any hasquest "Find The Beetles" {
+    mass tp XYZ(-6105.0, 2132.0, -173.0)
+    sleep 5
+    mass tp XYZ(4506.0, 5356.0, -216.0) 
+    sleep 5
+    mass tp XYZ(29.0, 8053.0, 496.0)
+    call load
+    mass tp XYZ(-3084.0, 7798.0, -1000.0)
+    sleep 5
+    mass tp XYZ(-4782.0, 3667.0, -350.0) 
+    call load
+    mass tp XYZ(-13226.0, -18929.0, 1500.0)
+    sleep 5
+    times 3 {
+    mass sendkey END, 0.1
+    }
+    call load
+    mass tp XYZ(4358.077, 3141.022, 25.792)
+    call interface
+    sleep 2
+    mass sendkey X, 0.1
+    call load
+    while inzone Krokotopia/KT_Hub_Sphinx {
+        mass tp XYZ(18610.449, 5374.692, 1330.375)
+    sleep 5
+    mass tp XYZ(15870.0, 4075.0, 703.0)
+    }
+    call load
+    mass tp XYZ(7686.896, 760.301, 850.048)
+    sleep 4
+    mass tp XYZ(4617.0, 3654.0, 0.0)
+    sleep 1
+    call dungeon
+    mass tp XYZ(10551.0, 23805.0, 21.0)
+    sleep 5
+    times 4 { 
+        mass sendkey END, 0.1
+    }
+    call load
+    if inzone Krokotopia/KT_Hub {
+    mass Tp XYZ(-3266.0, -2813.0, -35.0)
+    call interface
+    sleep 2
+    mass tp XYZ(-4550.0, -2567.0, -35.0)
+    call interface
+    sleep 2
+    mass tp XYZ(-4254.0, -1359.0, -35.0)
+    call interface
+    sleep 2
+    mass tp XYZ(-2973.0, -1520.0, -65.0)
+    sleep 2 
+    mass tp XYZ(-2861.0, -1468.0, -115.0)
+    sleep 13
+    mass walkto XYZ(-3352, -1813, -35)
+    sleep 2
+    }
+    call load
+    mass tp XYZ(-7337.0, -5522.0, -372.0)
+    sleep 5
+    mass tp XYZ(-10713.78125, -8531.8984375, -372.9990539550781)
+    call load
+     mass tp XYZ(-586.0, 7967.0, 3.0)
+     sleep 5
+     mass tp XYZ(1577.0, 7755.0, -995.0)
+     call load
+    mass tp XYZ(-8830.0, 22643.0, -7.0)
+    sleep 5
+    times 5 {
+    mass sendkey END 
+    }
+    call load
+    mass tp XYZ(1700.207, 5449.224, -220.222)
+    sleep 2
+    call zeketurnin
+       }
+ 
+}
+block marleybone {
+    call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gomarley
+    }
+    call load
+    mass tp XYZ(1.6016459465026855, -3650.051513671875, -0.000244140625)
+    call load
+    mass tp XYZ(-2197.169, 795.719, 20.000)
+    call zeke
+       if any hasquest "Stray Cat Strut" {
+    sleep 1
+    mass tp XYZ(-7855.0, 3931.0, 0.0)
+    sleep 5
+    mass tp XYZ(9591.0, -7428.0, 30)
+    call load
+    mass tp XYZ(-1314.0, -433.0, -293.0)
+    sleep 5
+    mass tp XYZ(4873.0, 8247.0, -113) 
+    call load
+    call interface
+    mass tp XYZ(-9906.0, 20783.0, -301.0)
+    sleep 5
+    mass tp XYZ(836.0, -3727.0, 0.0)
+    call load
+    call interface
+    mass tp XYZ(4405.0, 11579.0, -113.0)
+    call load
+    call interface 
+    mass tp XYZ(1199.0, 11832.0, -479.0)
+    sleep 4
+    mass tp XYZ(-15160.0, 2862.0, 6.0)
+    call load
+    call interface
+    mass tp XYZ(-4709.24560546875, 8132.6953125, -113.55349731445312)
+    call dungeon
+    call interface
+    mass tp XYZ(10464.0, 34902.0, 475.0)
+    sleep 5
+    times 5 {
+        mass sendkey END, 0.1
+    }
+    call load
+    mass tp XYZ(-9366, 2369, 0)
+    call load
+    mass tp XYZ(62, 2045, 10)
+    call load
+    mass tp XYZ(-2222.207275390625, 2348.076171875, -220.0830078125)
+    call dungeon
+    mass tp XYZ(-13584.0, 50713.0, -1249.0)
+    sleep 5
+    mass tp XYZ(210.126, -6017.322, -230.000)
+    sleep 2
+    mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    call load
+    mass tp XYZ(-5384.0, 1251.0, -239.0)
+    sleep 5
+    mass tp XYZ(-7026, -437, -239)
+    call load
+    mass tp XYZ(-1474.0, 7870.0, -479.0)
+    sleep 5
+    mass tp XYZ(-467, -9409, -240)
+    call load
+    mass tp XYZ(-2211, -2537, -239)
+    call load
+    mass tp XYZ(-2467.0, 28904.0, -239.0)
+    sleep 5
+    times 5 {
+        mass sendkey END, 0.1
+    }
+    call load
+    mass tp XYZ(-164, 9137, -3)
+    call load
+    mass tp XYZ(0, 4456, -350)
+    call dungeon
+    mass tp XYZ(11040.0, 13391.0, -202.0)
+    sleep 5
+    until inzone Marleybone/MB_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-2197.169, 795.719, 20.000)
+    call zeketurnin
+       }
+
+}
+block mooshu {
+    call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gomoo
+    }
+    call load
+    mass tp XYZ(-0.98193359375, -5220.97802734375, 0.008514404296875)
+    call load
+    mass tp XYZ(-203.626, -3886.967, 1.100)
+    call zeke
+       if any hasquest "Blue Oyster Cult" {
+    sleep 1
+    mass tp XYZ(16456.0, -10435.0, -158.0)
+    sleep 5
+    mass tp XYZ(12355.0, 10627.0, 15.0) 
+    sleep 5
+    mass tp XYZ(11468, -12956, 53)
+    call load
+    mass tp XYZ(-1881, -1695, 3)
+    call load
+    mass tp XYZ(8097.0, 19540.0, -979.0) 
+    sleep 5
+    mass tp XYZ(9471, 31753, -80)
+    call load
+    mass tp XYZ(31064, 33300, -320)
+    sleep 5
+    mass tp XYZ(-3712, 199, 203)
+    call load
+    mass tp XYZ(22340.44921875, 17011.4453125, -333.7033996582031)
+    call dungeon
+    mass tp XYZ(-5.0, 12320.0, 0.0)
+    until inzone MooShu/MS_Hub {
+        mass sendkey END, 0.1
+    }
+    call load
+    mass tp XYZ(11692, 14094, 261)
+    call load
+    mass tp XYZ(-1825, -1650, 6)
+    call load
+    mass tp XYZ(-3110.0, 3900.0, 4.0) 
+    sleep 5
+    mass tp XYZ(-13595, 6950, 480)
+    call load
+    mass tp XYZ(17393.0, 3222.0, 227.0) 
+    sleep 5
+    mass tp XYZ(565, -1370, 0)
+    call load
+    mass tp XYZ(-411, 15907, 705)
+    call dungeon
+    mass tp XYZ(47838.0, 1565.0, 610.0)
+    sleep 5
+    until inzone MooShu/MS_Hub {
+        mass sendkey END, 0.1
+    }
+    call load
+    mass tp XYZ(3275, 3340, 1)
+    call load
+    mass tp XYZ(-16500.0, -21150.0, -320.0)
+    sleep 5
+    mass tp XYZ(3010, -22255, -320)
+    call load
+    mass tp XYZ(5330.0, -19350.0, 0.0)
+    sleep 5
+    until inzone MooShu/MS_Hub {
+        mass sendkey END, 0.1
+    }
+    call load
+    mass tp XYZ(-195.625, -3652.754, 1.100)
+    call zeketurnin
+       }
+   
+}
+block dragonspyre {
+    call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call godragon
+    }
+    call load
+    mass tp XYZ(-381.652, 4464.604, -999.996)
+    sleep 2
+    call zeke
+       if any hasquest "The Stone Roses" {
+
+    mass tp XYZ(5025.0, -6395.0, 2470.0) 
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    mass tp XYZ(-1130, 1130, 0)
+    sleep 1
+    call interface
+    mass tp XYZ(2606.708251953125, 3294.06591796875, 400.0888977050781)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    mass tp XYZ(6410, 7230, 380)
+    call load
+    mass tp XYZ(-29580.0, -9470.0, -390.0)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    mass tp XYZ(-32140, -13990, 30)
+    call load
+    mass tp XYZ(-3645, 6410, 660)
+    call load
+    mass tp XYZ(-222, 5991, 30)
+    call dungeon
+    sleep 1
+    mass tp XYZ(79.911, -777.691, 150.048)
+    sleep 1
+    mass sendkey X, 0.1
+    mass sendkey X, 0.1
+    mass sendkey X, 0.1
+    call load
+    mass tp XYZ(-4138.0, 4195.0, 30.0)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    until inzone DragonSpire/DS_Hub_Cathedral {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-1242, -1272, 0)
+    sleep 1
+    call interface
+    mass tp XYZ(8020.0, 11560.0, -400.0)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    mass tp XYZ(-7820, 9930, 205)
+    call dungeon
+    mass tp XYZ(-11287.0185546875, -31278.6484375, 30.004913330078125)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    until inzone DragonSpire/DS_Hub_Cathedral {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(1256, -1280, 0)
+    sleep 1
+    call interface
+    mass tp XYZ(-5422.0, 7327.0, 1998.0)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    mass tp XYZ(-2672, 6490, 600)
+    call load
+    mass tp XYZ(-2500.0, 17100.0, -420.0)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    mass tp XYZ(7975, 55148, 30)
+    call load
+    mass tp XYZ(-5425, 10073, 1998)
+    call interface
+    sleep 2
+    call interface
+    mass tp XYZ(-3162, 1427, 100) 
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    mass tp XYZ(-56.45296859741211, 6121.2333984375, 100.00003051757812)
+    call dungeon
+    mass tp XYZ(3769.5952148375, 11490.771484375, -403.51519775390625)
+    call load
+    mass tp XYZ(-844.6585693359375, -10517.546875, -2404.23779296875)
+    call load
+    mass tp XYZ(-1376.6143798828125, -82.77426147460938, -5362.43408203125)
+    sleep 2
+    mass walkto XYZ(-1385.417236328125, 5543.33056640625, -5777.4228515625)
+    call interface
+    sleep 35 
+    mass walkto XYZ(-10.952378273010254, 5505.12060546875, -5777.42333984375)
+    call load
+    sleep 3
+    mass tp XYZ(-989.2362670898438, 1280.56689453125, 4734.236328125)
+    call interface
+    mass tp XYZ(-1386.6668701171875, 11579.4345703125, 4734.21142578125)
+    call load
+    mass tp XYZ(-1008.9725341796875, 4916.07763671875, 562.7764892578125)
+    sleep 5
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        
+    until inzone DragonSpire/DS_Hub_Cathedral {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-381.652, 4464.604, -999.996)
+    sleep 2
+    call zeketurnin
+       }
+}
+block celestia {
+    call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gocelestia
+    }
+    call load
+    sleep 1
+    mass tp XYZ(3719.972, 7793.455, -949.700)
+    call zeke
+     if any hasquest "Lounging Lizards" {
+    mass tp XYZ(-1572.470947265625, 14746.623046875, -1099.699951171875)
+    sleep 5
+    mass tp XYZ(-4403.17529296875, 12438.333984375, -971.776611328125)
+    call load
+    mass tp XYZ(11972.326171875, 1983.9949951171875, 0.0)
+    sleep 5
+    mass tp XYZ(30982.439453125, -8849.0546875, -1165.071044921875)
+    call load
+    mass tp XYZ(173.8291015625, 14365.86328125, -898.289306640625)
+    sleep 5
+    until inzone Celestia/CL_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-12.437240600585938, 9532.8603515625, -899.699951171875)
+    call load
+    mass tp XYZ(-17487.087890625, 8285.8203125, -810.6478271484375)
+    sleep 5
+    mass tp XYZ(-15.563039779663086, 8715.783203125, 353.8575744628906)
+    call dungeon
+    mass tp XYZ(5791.125, 12634.2333984375, 3.0517578125e-05)
+    sleep 5
+    until inzone Celestia/CL_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(6234.41064453125, 7657.8408203125, -702.584228515625)
+    call load
+    mass tp XYZ(-1349.3106689453125, -5332.6064453125, -1543.002685546875)
+    sleep 5
+    mass tp XYZ(-10627.626953125, 162.19961547851562, -1603.6328125)
+    sleep 2
+    call interface
+    mass tp XYZ(8375.923828125, -850.5218505859375, 0.0)
+    sleep 5
+    until inzone Celestia/CL_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-650.5797119140625, 11095.814453125, -899.699951171875)
+    call dungeon
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+          sleep 1
+    mass tp XYZ(4930.05712890625, 10081.51171875, -1187.51708984375)
+    sleep 5
+    mass tp XYZ(-1.071532964706421, -699.8046875, -0.3732300102710724)
+    mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    sleep 1
+    call load
+    mass tp XYZ(4432.75146484375, 12427.931640625, -974.624267578125)
+    call load
+    mass tp XYZ(-11263.697265625, 29784.02734375, -738.7706298828125)
+    sleep 5
+    mass tp XYZ(-1544.028076171875, -7058.56103515625, -159.75106811523438)
+    call load
+    mass tp XYZ(2631.3095703125, 16227.5390625, -948.283447265625)
+    call load
+    mass tp XYZ(-1621.114501953125, 37018.28515625, -90.10148620605469)
+    sleep 5
+    until inzone Celestia/CL_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(3719.972, 7793.455, -949.700)
+    sleep 1
+    call zeketurnin
+     }
+
+}
+block zafaria {
+    call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+    call gozafaria
+    }
+    call load
+    sleep 1
+    mass tp XYZ(3496.287, 6193.455, 175.606)
+    call load
+    mass tp XYZ(6059.818, 1374.157, 209.433)
+    call zeke
+    sleep 1
+    mass tp XYZ(10000, 0, 10000)
+    sleep 2
+    mass tp XYZ(6059.818, 1374.157, 209.433)
+    call zeke
+    if any hasquest "Hey Hey It's the Monkeys" {
+    until inzone Zafaria/ZF_Z00_Hub {
+        mass sendkey END
+    }
+   call load
+   mass tp XYZ(390.940, 1384.031, -1052.877)
+    call interface
+   mass tp XYZ(-4168.846, 9609.349, 260.416)
+    call load
+    mass tp XYZ(106.049, 7250.547, 97.768)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+        until inzone Zafaria/ZF_Z00_Hub {
+           mass sendkey END
+            }    
+            call load
+        
+    mass tp XYZ(-381.892, 1973.135, -1002.213)
+    call interface
+    mass tp XYZ(3601.118, 552.508, 104.648)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+       times 10 {
+       mass sendkey SPACEBAR
+             }
+         if windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+        mass clickwindow['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        times 10 {
+            mass sendkey SPACEBAR
+              }
+           }
+     sleep 2
+    mass tp XYZ(-1024.578, 11475.009, 3.691)
+    sleep 1
+    times 10 {
+        mass sendkey SPACEBAR
+          }
+          sleep 2
+          mass tp XYZ(3601.118, 552.508, 104.648)
+          sleep 2
+    times 15 {
+        mass sendkey X
+    }
+            times 10 {
+              mass sendkey SPACEBAR
+                  }
+             if windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+            mass clickwindow['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+            times 10 {
+                mass sendkey SPACEBAR
+                  }
+                }   
+                sleep 2  
+            mass tp XYZ(4396.233, 8557.592, -42.189)
+            call load
+           mass tp XYZ(-4576.792, -63.741, 320.537)
+             times 5 {
+        mass sendkey X
+    }
+    sleep 2
+               times 25 {
+                   mass sendkey SPACEBAR
+                     }
+                 if windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+                mass clickwindow['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+                sleep 1
+               times 25 {
+                   mass sendkey SPACEBAR
+                     }
+                   }    
+                    until inzone Zafaria/ZF_Z00_Hub {
+                        mass sendkey END
+                         }    
+                         call load
+    mass tp XYZ(9016.7822265625, 1691.61474609375, -853.4017333984375)
+    call load
+    mass tp XYZ(5395.9765625, -3980.410888671875, 20.86053466796875)
+    sleep 5
+    mass tp XYZ(-7559.0654296875, 603.025146484375, 409.6799621582031)
+    call load
+    mass tp XYZ(-1634.14697265625, 3716.51611328125, -888.869873046875)
+    call load
+    mass tp XYZ(-1311.0859375, 2308.712158203125, 2.405609130859375)
+    sleep 5
+    mass tp XYZ(27864.451171875, 3913.041748046875, 533.6978759765625)
+    call load
+    mass tp XYZ(-402.1426696777344, 6268.31640625, -721.1304931640625)
+    mass walkto XYZ(-756.364501953125, 6749.64404296875, -679.499267578125)
+    call load
+    mass tp XYZ(7522.9990234375, -952.2214965820312, 22.155792236328125)
+    sleep 5
+    mass tp XYZ(-4947.923828125, 2750.238037109375, 8.752593994140625)
+    mass walkto XYZ(-4914.7041015625, 3422.82275390625, 8.752593994140625)
+    call load
+    mass tp XYZ(3184.88427734375, -1978.8538818359375, -20.6580810546875)
+    call dungeon
+    times 25 {
+        log "COMBAT PORTION IN ZAFARIA IF IT BREAKS ITS YOUR FAULT AND YOU'RE AN IDIOT."
+    }
+    mass tp XYZ(-76.523, 9.354, -97.999)
+    any waitforcombat completion
+    sleep 1
+    mass tp XYZ(-1746.670654296875, 1461.3873291015625, 12.78448486328125)
+    sleep 5
+    mass tp XYZ(-1934.981689453125, -1136.6884765625, 2.0)
+    call load
+    mass tp XYZ(-1209.488037109375, -7293.80322265625, -20.65802001953125)
+    mass walkto XYZ(-1165.87939453125, -8196.353515625, 11.701812744140625)
+    call load
+    mass tp XYZ(-4329.08984375, -8283.04296875, 41.190582275390625)
+    mass walkto XYZ(-4528.40185546875, -9439.59375, 69.052001953125)
+    call load
+    mass tp XYZ(390.940, 1384.031, -1052.877)
+    call interface
+    mass tp XYZ(-5357.58984375, 8337.78125, 257.969970703125)
+    sleep 5
+    mass tp XYZ(559.2515869140625, 98.46002197265625, -474.3571472167969)
+    call interface
+    mass tp XYZ(4622.3154296875, 8549.66796875, -67.919677734375)
+    sleep 1
+    mass walkto XYZ(4356.134765625, 8506.28125, -42.197174072265625)
+    call load
+    mass tp XYZ(-5129.5927734375, 175.09173583984375, 320.5379943847656)
+    sleep 5
+    until inzone Zafaria/ZF_Z00_Hub {
+        mass sendkey END
+         }    
+    call load
+    mass tp XYZ(205.3037109375, 861.0538940429688, -977.65869140625)
+    call interface
+    mass tp XYZ(-6577.93115234375, 2121.22021484375, -9.076812744140625)
+    sleep 5
+    until inzone Zafaria/ZF_Z00_Hub {
+        mass sendkey END
+         }    
+    call load
+    mass tp XYZ(3496.287, 6193.455, 175.606)
+    call load
+    mass tp XYZ(6059.818, 1374.157, 209.433)
+    sleep 1
+    call zeketurnin
+    }
+       until inzone Zafaria/ZF_Z00_Hub {
+        mass sendkey END
+         } 
+         
+         mass tp XYZ(2667.999, 1087.999, -1197.084)
+         call zeke
+         mass tp XYZ(2815.064, 560.429, -1209.592)
+         call zeke
+         if hasquest "The Staff of Solomon" {
+            mass tp XYZ(-689.751, 6646.716, -694.578)
+            call load
+            mass tp XYZ(-3825.739, -3952.249, 8.752)
+            mass waitforcombat completion
+            times 5 {
+                mass sendkey SPACEBAR
+            }
+               until inzone Zafaria/ZF_Z00_Hub {
+        mass sendkey END
+         } 
+         call load
+          mass tp XYZ(2667.999, 1087.999, -1197.084)
+          call zeketurnin
+         }
+            mass tp XYZ(2815.064, 560.429, -1209.592)
+            sleep .5
+            mass tp XYZ(2667.999, 1087.999, -1197.084)
+             call zeke
+        
+         if hasquest "Mane of Terror" {
+            mass tp XYZ(-1839.177, 3644.481, -898.309)
+            call load
+            mass tp XYZ(1569.348, -82.024, 2.405)
+               times 5 {
+                mass sendkey SPACEBAR
+            }
+            mass tp XYZ(-129.271, -683.081, 3.149)
+            sleep 1
+            mass waitforcombat completion
+            mass tp XYZ(-245.235, 916.421, 3.149)
+                        times 5 {
+                mass sendkey SPACEBAR
+            }
+                   until inzone Zafaria/ZF_Z00_Hub {
+        mass sendkey END
+         } 
+         call load
+         mass tp XYZ(2554.024, 1273.253, -1197.084)
+         call zeketurnin
+         }
+             mass tp XYZ(2815.064, 560.429, -1209.592)
+            sleep .5
+            mass tp XYZ(2667.999, 1087.999, -1197.084)
+             call zeke
+             
+             if hasquest "Professor Who?" {
+                mass tp XYZ(-841.915, 1403.335, -910.346)
+                call interface
+                call load
+                mass tp XYZ(3609.112, 6971.435, 128.458)
+                mass waitforcombat completion
+                         times 5 {
+                mass sendkey SPACEBAR
+            }
+                     until inzone Zafaria/ZF_Z00_Hub {
+                 mass sendkey END
+         } 
+                call load
+                mass tp XYZ(2487.820, 1135.679, -1197.084)
+                call zeketurnin
+             }
+              mass tp XYZ(2815.064, 560.429, -1209.592)
+            sleep .5
+            mass tp XYZ(2667.999, 1087.999, -1197.084)
+             call zeke
+
+
+             if hasquest "Relative Dimensions" {
+                call dorm
+                    if inzone WizardCity/WC_Ravenwood_Teleporter {
+                    call gomarley
+               }
+              call load
+              mass tp XYZ(-18.058, -3683.765, 0.000)
+              call load
+              mass tp XYZ(-7154.638, 2513.616, 20.000)
+              times 5 {
+                mass sendkey X
+              }
+              times 15 {
+                mass sendkey SPACEBAR
+              }
+                  call dorm
+                    if inzone WizardCity/WC_Ravenwood_Teleporter {
+                    call gozafaria
+               }
+              call load
+              mass tp XYZ(2555.385, 1073.607, -1197.084)
+              call zeketurnin
+               times 10 {
+        mass sendkey SPACEBAR
+          }
+             }
+              times 10 {
+        mass sendkey SPACEBAR
+          }
+         
+}
+block avalon {
+   call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call goavalon
+    }
+    call load
+    mass tp XYZ(6212.708, -2717.097, -507.212)
+    call load
+    mass tp XYZ(-2990.178, 2251.624, -199.800)
+    call load
+    mass tp XYZ(567.534, -420.106, 3.671)
+    sleep 1
+    call zeke
+      times 25 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(19.400, 25.155, 3.657)
+    sleep 1
+      mass tp XYZ(567.534, -420.106, 3.671)
+    sleep 1
+    call zeke
+      times 25 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-911.301, 62.117, 29.180)
+    call load
+    mass tp XYZ(-461.656, 4319.508, -199.800)
+    sleep 1
+    call zeke
+      times 25 {
+        mass sendkey SPACEBAR
+    }
+    until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+       if any hasquest "The Way of Wyrd" {
+    call load
+    mass tp XYZ(1109.558, -220.700, -29.053)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+    call load
+    mass tp XYZ(-4511.525, -2428.374, 239.840)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+    sleep 1
+    mass tp XYZ(6258.860, 4057.450, -285.384)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+    sleep 1
+    mass tp XYZ(-9269.465, 3191.981, 366.415)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+    sleep 1
+    mass tp XYZ(-4007.261, 7697.508, 296.522)
+    mass walkto XYZ(-4088.117, 9843.242, 224.234)
+    call load
+    mass tp XYZ(8271.754, 8051.469, -887.434)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+    sleep 1
+    mass tp XYZ(4168.312, -9913.647, -1348.725)
+    sleep 2
+    times 15 {
+        mass sendkey X
+    }
+    sleep 1
+     until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(6212.708, -2717.097, -507.212)
+    call load
+    mass tp XYZ(-2990.178, 2251.624, -199.800)
+    call load
+    mass tp XYZ(567.534, -420.106, 3.671)
+    sleep 1
+    call zeketurnin
+    mass tp XYZ(255.056, 8.231, 3.659)
+    sleep 1
+    mass tp XYZ(663.511, -501.094, 3.672)
+    call zeke
+    sleep 1
+ }
+    if any hasquest "The Art of Magic" {
+    mass tp XYZ(-541.562, 1008.526, 738.845)
+    times 25 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(663.511, -501.094, 3.672)
+    call zeke
+     times 15 {
+        mass sendkey SPACEBAR
+    }
+        
+    sleep 1
+     until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(1037.581, -2412.040, 0.399)
+    call interface
+    call load
+             times 25 {
+        log "COMBAT PORTION IN AVALON IF IT BREAKS ITS YOUR FAULT AND YOU'RE AN IDIOT."
+    }
+        times 2 {
+        mass tp XYZ(3261.834, 15224.386, 1090.171)
+        sleep 1
+        mass tp XYZ(1305.612, 16185.393, 1090.169)
+        }
+        waitforcombat completion
+             until inzone Avalon/AV_Z00_Hub {
+        mass sendkey SPACEBAR
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(6739.981, -2691.852, -510.000)
+    call load
+    sleep 1
+    mass tp XYZ(-2993.499, 2304.559, -199.800)
+    call load
+    mass tp XYZ(687.485, -494.186, 3.676)
+    call zeketurnin
+     times 25 {
+        mass sendkey SPACEBAR
+    }
+        }
+    
+         until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(2.968, -2250.049, -9.600)
+    call zeke
+    times 25 {
+    mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-1336.174, -1522.537, -1.064)
+    sleep 1
+    mass tp XYZ(2.968, -2250.049, -9.600)
+    call zeke
+      times 15 {
+    mass sendkey SPACEBAR
+      }
+
+
+    if any hasquest "Down in the Bayeux" {
+    mass tp XYZ(6739.981, -2691.852, -510.000)
+    call load
+    mass tp XYZ(-2994.452, 2336.403, -199.800)
+    call load
+    mass tp XYZ(535.522, -368.927, 3.674)
+     call zeke
+     times 10 {
+        mass sendkey X
+        mass sendkey SPACEBAR
+    }
+    }
+
+
+  
+    
+    if any hasquest "Crowology" {
+      until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+      }
+      call load
+    mass tp XYZ(6717.338, -2544.675, -508.791)
+    call load
+    mass tp XYZ(-5326.4794921875, 2071.597412109375, -199.8000030517578)
+    sleep 5
+    mass tp XYZ(-7107.48876953125, 45.66978073120117, 241.41070556640625)
+    call load
+    mass tp XYZ(-5892.72119140625, 3603.935546875, -393.40350341796875)
+    call dungeon
+    call load
+                        times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-1557.459228515625, -141.64097595214844, 1.819854736328125)
+    sleep 5
+                         until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+    mass tp XYZ(443.40325927734375, 6007.17236328125, -508.5841979980469)
+    call load
+    }
+    if any hasquest "From Whole Cloth" { 
+           until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+           }
+           call load
+     mass tp XYZ(443.40325927734375, 6007.17236328125, -508.5841979980469)
+    call load
+    mass tp XYZ(-7587.209, 13049.800, 0.635)
+    call dungeon
+    call load
+    
+    mass tp XYZ(-6482.354, 3312.083, -1463.395)
+         times 10 {
+        mass sendkey X
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-34.141, 1280.484, 7.866)
+    sleep 1
+    mass walkto XYZ(-32.745, 1400.475, 7.866)
+    call load
+    }
+    if any hasquest "Crowology" {
+        if inzone Avalon/AV_Z00_Hub {
+              mass tp XYZ(443.40325927734375, 6007.17236328125, -508.5841979980469)
+    call load
+        }
+    mass tp XYZ(-178.29806518554688, 13083.98046875, 4.295623779296875)
+    call dungeon
+    call load
+                        times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-1462.9190673828125, -1390.593017578125, 3059.035888671875)
+    sleep 5
+    mass tp XYZ(202.89634704589844, -1359.9481201171875, -3.0517578125e-05)
+    sleep 1
+    mass walkto XYZ(63.71754837036133, -1619.942626953125, -3.0517578125e-05)
+    call load
+    mass tp XYZ(-815.5188598632812, 14020.646484375, 157.31082153320312)
+    call load
+    mass tp XYZ(2605.041015625, 3745.98828125, 522.3007202148438)
+    call dungeon
+    call load
+                        times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-1185.1875, -750.41015625, 3023.893310546875)
+    sleep 5
+    mass tp XYZ(40.961421966552734, -1261.4625244140625, 0.0)
+    sleep 1
+    mass walkto XYZ(6.206022262573242, -1614.59912109375, 0.0)
+    call load
+    }
+    if any hasquest "From Whole Cloth" {
+        if inzone Avalon/AV_Z02_HighRoad { 
+        mass tp XYZ(-815.5188598632812, 14020.646484375, 157.31082153320312)
+        call load
+        }
+    mass tp XYZ(2871.236, 18723.275, 1126.040)
+    call dungeon
+    call load
+                        times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(1159.879, 1588.167, 1164.935)
+             times 10 {
+    mass sendkey X
+    mass sendkey SPACEBAR
+    }
+    mass tp XYZ(1220.705, 30.540, -0.000)
+    call load
+     mass tp XYZ(-7697.43896484375, 14839.8798828125, 1126.0401611328125)
+    call load
+    }
+    if any hasquest "Crowology" {
+     if inzone Avalon/AV_Z03_CaerLyon {
+    mass tp XYZ(-7697.43896484375, 14839.8798828125, 1126.0401611328125)
+    call load
+     }
+
+    mass tp XYZ(3858.842529296875, -1087.3184814453125, 8.073455810546875)
+    call dungeon
+    call load
+      if inzone Avalon/Interiors/AV_Z04_TowerDreadKeep {
+    mass tp XYZ(2463.508544921875, 2361.398193359375, 300.2000427246094)
+    sleep 5
+    mass tp XYZ(-10.606626510620117, -3478.5029296875, 329.7908020019531)
+    mass walkto XYZ(-57.89622497558594, -4530.44189453125, 401.7042236328125)
+    call load
+      }
+    }
+    if any hasquest "From Whole Cloth" {
+    mass tp XYZ(7405.545, -722.483, 5.473)
+    call dungeon
+    call load
+          times 25 {
+        log "COMBAT PORTION IN AVALON IF IT BREAKS ITS YOUR FAULT AND YOU'RE AN IDIOT."
+    }
+    mass tp XYZ(-605.462, 251.378, -331.210)
+    waitforcombat completion
+               times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(466.164, 895.731, -369.804)
+                 times 25 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(747.724, 1060.841, -369.289)
+    call interface
+                 times 25 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(921.930, 498.202, -369.804)
+    call interface
+    call load
+    mass tp XYZ(1847.127, -2240.321, 1471.384)
+             times 10 {
+        mass sendkey X
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(32.271, 4736.956, 1289.760)
+    call load
+    mass tp XYZ(-2156.382, 499.898, -362.641)
+    mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    call load
+    mass tp XYZ(-4190.5615234375, 9643.0634765625, 225.51065063476562)
+    call load
+    mass tp XYZ(3484.902, -9075.146, -1350.185)
+    sleep 1
+    call dungeon
+    call load
+                     times 25 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(9352.486, 366.388, -62.066)
+                 times 10 {
+        mass sendkey X
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-2165.453, -32.513, 280.084)
+    mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    call load
+ }
+    if any hasquest "Crowology" {
+    if inzone Avalon/AV_Z04_TheWild {
+          call load
+    mass tp XYZ(-4190.5615234375, 9643.0634765625, 225.51065063476562)
+    call load
+    }
+    mass tp XYZ(-7050.81005859375, 2009.4434814453125, -1309.041015625)
+    sleep 1
+    call dungeon
+    call load
+                        times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-2826.162353515625, 1103.645751953125, -0.00701904296875)
+    sleep 5
+    mass tp XYZ(1917.25, 206.03118896484375, -0.006866455078125)
+    mass walkto XYZ(2239.343017578125, 12.543344497680664, -0.007080078125)
+    call load
+    mass tp XYZ(8900.0068359375, -972.4801635742188, -1292.149169921875)
+    mass walkto XYZ(9137.4501953125, -1047.460693359375, -1291.15673828125)
+    call load
+    }
+      if any hasquest "From Whole Cloth" {
+    if inzone Avalon/AV_Z05_TheWyrd {
+   mass tp XYZ(8900.0068359375, -972.4801635742188, -1292.149169921875)
+    mass walkto XYZ(9137.4501953125, -1047.460693359375, -1291.15673828125)
+    call load
+    }
+    mass tp XYZ(10017.650, 1643.907, -348.742)
+    sleep 1
+    call dungeon
+    call load
+    mass tp XYZ(724.315, 143.856, 2291.604)
+                     times 10 {
+        mass sendkey X
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-13.413, 1462.179, -0.000)
+    call load
+      } 
+       if any hasquest "Crowology" {
+    mass tp XYZ(-968.879150390625, 7296.9345703125, -34.29913330078125)
+    call dungeon
+    call load
+                      times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(-242.07635498046875, 1460.5794677734375, 1.5838623046875)
+    sleep 5
+                           until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(979.8766479492188, -2237.00390625, 0.399871826171875)
+    call interface
+    call load
+    mass tp XYZ(1129.3704833984375, 24062.166015625, 1126.0401611328125)
+    call load
+    mass tp XYZ(-4795.380859375, -4262.25537109375, 485.19085693359375)
+    sleep 5
+    mass tp XYZ(6676.78466796875, 1072.457763671875, 310.0723571777344)
+    call load
+    mass tp XYZ(357.70599365234375, 1285.3687744140625, -84.86309814453125)
+    call dungeon
+    call load
+                        times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(825.4496459960938, 1931.0994873046875, -1.34075927734375)
+    sleep 5
+                               until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+       }
+            if any hasquest "From Whole Cloth" {
+       if inzone Avalon/AV_Z06_DunDara {
+                    until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+       }
+       call load
+    mass tp XYZ(-1145.827, -2155.565, 0.399)
+    call interface
+    call load
+    mass tp XYZ(60.606, 7147.355, -599.998)
+    call dungeon
+    call load
+                      times 10 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(2553.097, 70.904, 259.242)
+                      times 10 {
+        mass sendkey X
+        mass sendkey SPACEBAR
+    }
+                           until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+            }
+     if any hasquest "Crowology" {
+            until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+    }
+    mass tp XYZ(6380.788, -2432.149, -499.600)
+    call load
+    mass tp XYZ(-545.833, 3978.367, -199.800)
+    sleep 1
+    call zeketurnin
+     }
+    if any hasquest "From Whole Cloth" {
+     mass tp XYZ(6380.788, -2432.149, -499.600)
+    call load
+    mass tp XYZ(-2989.961, 2334.818, -199.800)
+    call load
+    mass tp XYZ(623.364, -353.412, 3.685)
+    call zeketurnin
+    }
+    if inzone Avalon/Interiors/AV_Z01_Library {
+        mass tp XYZ(-2989.961, 2334.818, -199.800)
+        sleep 1
+        call zeketurnin
+        mass tp XYZ(-860.736, 32.674, 2.130)
+        call load
+    }
+    if any hasquest "Uncut History" {
+        if NOT inzone Avalon/AV_Z01_AbbeyRoad {
+             until inzone Avalon/AV_Z00_Hub {
+            mass sendkey END
+             }
+            mass tp XYZ(6380.788, -2432.149, -499.600)
+        }
+        mass tp XYZ(2682.486, -28.419, 50.200)
+        call load
+        mass tp XYZ(49.998, 389.071, 38.081)
+        call interface
+        times 50 {
+            mass sendkey SPACEBAR
+        }
+        mass tp XYZ(-1349.765, -7.459, 85.437)
+        call load
+        mass tp XYZ(-2992.619, 2300.180, -199.800)
+        call load
+        mass tp XYZ(623.550, -395.064, 3.680)
+        call zeketurnin
+    }
+    if any hasquest "Crowology" {
+        until inzone Avalon/AV_Z00_Hub {
+        mass sendkey END
+        }
+        mass tp XYZ(6846.954, -2414.791, -499.600)
+        call load
+        mass tp XYZ(-762.807, 4520.776, -199.800)
+        call zeketurnin
+    }
+}
+block azteca {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call goazteca
+    }
+    call load
+    mass tp XYZ(-5675.846, 6506.936, 275.494)
+    sleep 1
+    call zeke
+     if any hasquest "The UFOs" {    
+    sleep 1
+    mass tp XYZ(-2648.22216796875, -445.0337829589844, 876.294677734375)
+    sleep 5
+    mass tp XYZ(12.524325370788574, 9757.2177734375, 276.0054626464844)
+    call load
+    mass tp XYZ(-96.73818969726562, 12968.4404296875, 3003.7880859375)
+    sleep 5
+    mass tp XYZ(-5291.64306640625, 7387.4130859375, 102.6947021484375)
+    call load
+    mass tp XYZ(2004.26220703125, -8675.4384765625, -324.9542236328125)
+    sleep 5
+    until inzone Azteca/AZ_Z00_Zocalo {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(4125.2314453125, 2909.13330078125, 276.17822265625)
+    sleep 2
+    mass walkto XYZ(4555.98291015625, 2915.466796875, 276.1781921386719)
+    call load
+    mass tp XYZ(14071.5869140625, -835.1268310546875, 0.0)
+    sleep 5
+    mass tp XYZ(15051.603515625, 2376.4326171875, 0.0)
+    call load
+    mass tp XYZ(-3899.291748046875, -5001.98876953125, 670.5902099609375)
+    sleep 5
+    mass tp XYZ(-10538.5859375, -985.834716796875, 389.255126953125)
+    call load
+    mass tp XYZ(-1524.16650390625, 191.80030822753906, -9.13677978515625)
+    call load
+    mass tp XYZ(-8390.4130859375, 4434.05419921875, 30.49517822265625)
+    call interface
+    call load
+    mass tp XYZ(-3025.439453125, -6491.29052734375, -597.4652099609375)
+    sleep 5
+    mass tp XYZ(-1312.5986328125, 8266.85546875, -976.8299560546875)
+    call load
+    mass tp XYZ(7315.87353515625, 6049.0224609375, -647.8104248046875)
+    sleep 5
+    mass tp XYZ(-7348.97802734375, 2919.009765625, 9.1612548828125)
+    call interface
+    call load
+    mass tp XYZ(1303.9129638671875, 1128.1820068359375, 293.8151550292969)
+    sleep 5
+    mass tp XYZ(-4542.70849609375, 5231.18310546875, 493.7998962402344)
+    call load
+    mass tp XYZ(-8633.1337890625, -1045.5989990234375, 4.5281982421875)
+    call load
+    mass tp XYZ(-802.544677734375, -1447.129638671875, 2454.1728515625)
+    sleep 5
+    mass tp XYZ(8364.8095703125, 5147.310546875, 2977.009521484375)
+    call load
+    mass tp XYZ(-7348.97802734375, 2919.009765625, 9.1612548828125)
+    call interface
+    call load
+    mass tp XYZ(1581.8653564453125, 6497.1953125, 874.5487060546875)
+    call interface
+    call load
+    mass tp XYZ(-6984.55517578125, -690.6617431640625, 1486.6051025390625)
+    sleep 5
+    mass tp XYZ(12710.2919921875, -3591.5703125, 3737.3310546875)
+    call interface
+    call load
+    mass tp XYZ(-7809.28662109375, 282.09552001953125, 601.0300903320312)
+    sleep 5
+    until inzone Azteca/AZ_Z00_Zocalo {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-5675.846, 6506.936, 275.494)
+    sleep 1
+    call zeketurnin
+     }
+   
+}
+block khrysalis {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gokhrys
+    }
+    call load
+    mass tp XYZ(-490.949, -6766.219, -136.436)
+    call zeke
+           times 10 {
+                   mass sendkey SPACEBAR
+                     }
+    sleep 1
+    mass tp XYZ(608.990, -6828.622, -126.781)
+    sleep 1
+    mass tp XYZ(-490.949, -6766.219, -136.436)
+    call zeke
+           times 10 {
+                   mass sendkey SPACEBAR
+                     }
+    sleep 3
+    
+    
+    mass tp XYZ(-7386.626, -4411.668, 410.451)
+    call load
+    mass tp XYZ(364.477, 6515.968, 4.999)
+    call zeke
+    sleep 3
+    mass tp XYZ(246.419, 5474.547, 4.999)
+    call zeke
+    sleep 1
+    if any hasquest "Oh boy, Khryckets!" {  
+        mass tp XYZ(-518.296, -3171.080, 4.999)
+    call dungeon
+    call load
+    mass tp XYZ(-997.504, -196.320, -49.676)
+    sleep 5
+    mass tp XYZ(-9.786892890930176, 296.3951110839844, -6.662109375)
+    mass walkto XYZ(-6.595338821411133, 593.72509765625, -6.662109375)
+    call load
+    }
+
+    if any hasquest "Another Exotic Exhibit" { 
+  mass tp XYZ(3145.661, -3282.925, 436.415)
+    sleep 1
+    times 5 {
+        mass sendkey X
+    }
+    sleep 2
+    mass tp XYZ(-358.2674560546875, -9651.328125, 138.79315185546875)
+    mass walkto XYZ(-385.5047302246094, -10564.982421875, 162.33926391601562)
+    call load
+    mass tp XYZ(-3104.883, 1280.357, 732.902)
+    sleep 1
+        times 5 {
+        mass sendkey X
+    }
+     sleep 2
+    }
+    if any hasquest "Oh boy, Khryckets!" {   
+     if inzone Khrysalis/KR_Z01_SilentMarket {
+        mass sendkey END
+     }
+    mass tp XYZ(-2640.20703125, -3069.904541015625, -230.98287963867188)
+    call load
+    mass tp XYZ(1271.7886962890625, 51.208091735839844, -0.010223388671875)
+    call dungeon
+    call load
+      times 25 {
+        log "COMBAT PORTION IN KHRYSALIS IF IT BREAKS ITS YOUR FAULT AND YOU'RE AN IDIOT."
+    }
+    mass tp XYZ(-83.503, -17.179, 19.999)
+    any waitforcombat completion
+    mass tp XYZ(1604.474853515625, 6.034989356994629, 98.38247680664062)
+    call load
+    times 25 {
+        log "COMBAT PORTION IN KHRYSALIS IF IT BREAKS ITS YOUR FAULT AND YOU'RE AN IDIOT."
+    }
+    mass tp XYZ(-170.945, -106.234, 19.999)
+    any waitforcombat completion
+    mass tp XYZ(1604.474853515625, 6.034989356994629, 98.38247680664062)
+    sleep 5
+    until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(6967.04150390625, 4008.8046875, 402.6723937988281)
+    call load
+    mass tp XYZ(7239.14892578125, -2964.833251953125, 144.423095703125)
+    sleep 5
+    }
+
+    if any hasquest "Another Exotic Exhibit" { 
+        if inzone Khrysalis/KR_Z00_Hub {
+        mass tp XYZ(6967.04150390625, 4008.8046875, 402.6723937988281)
+        call load
+        }
+    mass tp XYZ(11169.898, 8533.964, 2795.697)
+    times 5 {
+     mass sendkey X
+    }
+    sleep 2
+    mass tp XYZ(804.170166015625, 7894.86376953125, 1227.36572265625)
+    call load
+    mass tp XYZ(-16010.3251953125, -9981.923828125, 479.4450378417969)
+    sleep 1
+        times 5 {
+     mass sendkey X
+    }
+    sleep 2
+    }
+          if any hasquest "Oh boy, Khryckets!" {   
+        if inzone Khrysalis/KR_Z02_MoonCliffs {
+            mass tp XYZ(804.170166015625, 7894.86376953125, 1227.36572265625)
+             call load 
+        }
+        mass tp XYZ(-11028.8466796875, -21205.623046875, 360.81610107421875)
+    call load
+    mass tp XYZ(651.739, -677.063, -49.646)
+    sleep 5
+        until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+     call load
+     mass tp XYZ(-7403.11474609375, -4360.65087890625, 416.82708740234375)
+    call load
+    mass tp XYZ(-405.2023010253906, 10105.3662109375, 193.0870361328125)
+    call load
+    mass tp XYZ(1088.6307373046875, -9203.849609375, 152.5577392578125)
+    sleep 5
+        }
+
+       if any hasquest "Another Exotic Exhibit" {   
+        if inzone Khrysalis/KR_Z03_LastWood {
+              until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+     }
+        }
+        call load
+         mass tp XYZ(-7403.11474609375, -4360.65087890625, 416.82708740234375)
+         call load
+         mass tp XYZ(-405.2023010253906, 10105.3662109375, 193.0870361328125)
+         call load
+          mass tp XYZ(-820.6937866210938, -7490.14453125, 1568.83056640625)
+     sleep 1
+        times 5 {
+     mass sendkey X
+    }   
+    sleep 2
+    mass tp XYZ(9409.650390625, 8015.68798828125, 472.19671630859375)
+     call load
+     mass tp XYZ(-2393.950927734375, 4752.1826171875, 0.200164794921875)
+          sleep 1
+        times 5 {
+     mass sendkey X
+    }   
+    sleep 2
+       }
+        if any hasquest "Oh boy, Khryckets!" {  
+        if inzone Khrysalis/KR_Z04_TyrianGorge {
+       mass tp XYZ(9409.650390625, 8015.68798828125, 472.19671630859375)
+     call load
+    }
+    mass tp XYZ(4122.643, 8890.781, 0.200)
+    sleep 5
+         until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+        call load
+    mass tp XYZ(6945.009, -779.814, 371.733)
+    call interface
+    call load
+    mass tp XYZ(1092.049, -9196.916, 152.925)
+    sleep 5
+        }
+    if any hasquest "Another Exotic Exhibit" { 
+        if inzone Khrysalis/KR_Z05_FortRachias {
+                  until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+        call load
+    mass tp XYZ(6945.009, -779.814, 371.733)
+    call interface
+    call load
+        }
+    mass tp XYZ(-861.790, -7456.155, 1568.485)
+           sleep 1
+        times 5 {
+     mass sendkey X
+    }   
+    sleep 2
+      mass tp XYZ(9300.133, 7863.874, 472.160)
+    call load
+    mass tp XYZ(-2348.891, 4643.830, 0.200)
+           sleep 1
+        times 5 {
+     mass sendkey X
+    }   
+    sleep 2
+    }
+        if any hasquest "Oh boy, Khryckets!" {  
+        if inzone Khrysalis/KR_Z04_TyrianGorge {
+              mass tp XYZ(9300.133, 7863.874, 472.160)
+              call load
+        }
+         mass tp XYZ(4128.142, 8913.417, 0.200)
+         sleep 5
+          until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+        call load
+        mass tp XYZ(-7422.98095703125, -4392.66845703125, 406.37432861328125)
+        call load
+        mass tp XYZ(202.85494995117188, 5487.78369140625, 4.999481201171875)
+        call zeketurnin
+        }
+
+          if any hasquest "Another Exotic Exhibit" { 
+        if inzone Khrysalis/KR_Z05_FortRachias {
+                  until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }  
+        }
+        call load
+        mass tp XYZ(-7422.98095703125, -4392.66845703125, 406.37432861328125)
+        call load
+        mass tp XYZ(168.32373046875, 6531.9013671875, 4.99951171875)
+        call zeketurnin
+          }
+      mass tp XYZ(2581.214, 5467.537, -81.300)
+    call interface
+    call load
+    mass tp XYZ(-1600.822, 2848.932, 20.000)
+    call zeke
+
+    
+    if any hasquest "Shadows of History" { 
+    mass tp XYZ(-4071.530, 7782.201, 56.057)
+    call dungeon
+    call load
+    mass tp XYZ(-172.000, 2599.999, 140.000)
+        sleep 1
+        times 5 {
+     mass sendkey X
+    }   
+    sleep 2
+    mass tp XYZ(2057.706, -89.734, 597.800)
+    call load
+    }
+    if any hasquest "Iron Butterflies" {
+    mass tp XYZ(-4032.070, 6053.091, -0.000)
+    sleep 5
+         until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-7585.329, -4164.074, 392.733)
+    call load
+    mass tp XYZ(4008.998, 3830.866, -81.300)
+    call interface
+    call load
+    mass tp XYZ(9818.407, 3977.558, -3759.080)
+    sleep 5
+    }
+     if any hasquest "Shadows of History" {
+        if inzone Khrysalis/KR_Z09_MantisCity {
+                     until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-7585.329, -4164.074, 392.733)
+    call load
+    mass tp XYZ(4008.998, 3830.866, -81.300)
+    call interface
+    call load
+        }
+
+ mass tp XYZ(-7264.692, -7305.897, 2574.375)
+    call load
+    mass tp XYZ(126.159, 2048.812, 7.109)
+    call load
+    mass tp XYZ(1032.377, -1566.580, -20.196)
+    call dungeon
+    call load
+    mass tp XYZ(-731.406, 6925.093, 38.862)
+            sleep 1
+        times 5 {
+     mass sendkey X
+    }   
+    sleep 1
+           until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-7594.569, -4239.270, 384.518)
+    call load
+    mass tp XYZ(3003.059, 4726.785, -81.300)
+    call interface
+    call load
+     }
+    if any hasquest "Iron Butterflies" {
+    if inzone Khrysalis/KR_Z11_TheHive {
+            }   
+           until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-7594.569, -4239.270, 384.518)
+    call load
+    mass tp XYZ(3003.059, 4726.785, -81.300)
+    call interface
+    call load
+     mass tp XYZ(16834.179, -8868.541, -528.725)
+    sleep 5
+     }
+     if any hasquest "Shadows of History" {
+        if inzone Khrysalis/KR_Z10_KondhaDesert {
+    mass tp XYZ(4398.075, -7728.717, -527.872)
+    call load
+    mass tp XYZ(-59.315, -3317.875, 20.972)
+    call interface
+    call load
+    sleep 13
+    mass tp XYZ(-1301.646, 768.616, 6.289)
+     sleep 1
+    times 5 {
+     mass sendkey X
+    }   
+    sleep 1
+          until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-7393.564, -4350.278, 421.536)
+    call load
+    mass tp XYZ(2376.047, 6095.803, -81.300)
+    sleep 1
+    call interface
+    call load
+    mass tp XYZ(-3.276, 5662.643, 144.664)
+         sleep 1
+    times 5 {
+     mass sendkey X
+    }   
+    sleep 1
+        }
+     }
+
+    if any hasquest "Iron Butterflies" {
+    if inzone Khrysalis/KR_Z10_KondhaDesert {
+           until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-7393.564, -4350.278, 421.536)
+    call load
+    mass tp XYZ(2376.047, 6095.803, -81.300)
+    sleep 1
+    call interface
+    call load
+    } 
+    mass tp XYZ(7655.828, 7535.148, 1265.459)
+    sleep 5
+    }
+
+    if any hasquest "Shadows of History" {
+    if inzone Khrysalis/KR_Z07_RuinedAlcazar {      
+    mass tp XYZ(-74.542, -69.380, 139.625)
+    call interface
+    call load
+    mass tp XYZ(-4620.876, -81.763, 128.229)
+       sleep 1
+    times 5 {
+     mass sendkey X
+    }   
+    sleep 1
+      until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+        sleep 1
+    mass tp XYZ(7069.422, 153.528, 371.733)
+    sleep 1
+    call interface
+    call load
+        mass tp XYZ(-17523.052, -13704.726, -866.985)
+    call load
+        }
+    }
+
+
+    if any hasquest "Iron Butterflies" {
+          if inzone Khrysalis/KR_Z07_RuinedAlcazar {   
+               until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+        sleep 1
+    mass tp XYZ(7069.422, 153.528, 371.733)
+    sleep 1
+    call interface
+    call load
+        mass tp XYZ(-17523.052, -13704.726, -866.985)
+    call load
+          }
+
+     mass tp XYZ(4900.108, 9551.976, -57.689)
+    mass walkto XYZ(4472.980, 10404.763, -7.457)
+    call load
+    mass tp XYZ(1263.567, -588.938, 74.999)
+    sleep 5
+    mass tp XYZ(331.011, -978.886, 2.372)
+    mass walkto XYZ(289.551, -1505.859, -4.445)
+    call load
+    }
+
+    if any hasquest "Shadows of History" {
+    if inzone Khrysalis/KR_Z06_CrescentBeach {
+          mass tp XYZ(4403.698, -7929.181, 27.846)
+    call dungeon
+    call load
+    mass tp XYZ(-1057.227, -107.570, 68.395)
+       times 5 {
+     mass sendkey X
+    }   
+    sleep 1
+          until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-600.561, -6701.658, -159.699)
+    call zeketurnin
+    sleep 1
+    }
+    }
+    
+    if any hasquest "Iron Butterflies" {
+    if inzone Khrysalis/KR_Z06_CrescentBeach {
+            until inzone Khrysalis/KR_Z00_Hub {
+        mass sendkey END
+    }
+    }
+    mass tp XYZ(-7100.695, -4220.362, 482.023)
+    call load
+    mass tp XYZ(2656.547, 5505.987, -81.300)
+    sleep 1
+    call interface
+    call load
+    mass tp XYZ(-3887.750, 5878.848, 0.000)
+    sleep 5
+    mass tp XYZ(-1478.071, 2872.189, 19.999)
+    call zeketurnin
+
+    }
+
+    if any hasquest "Shades of Shadow" {
+    if inzone Khrysalis/KR_Z00_Hub { 
+           mass tp XYZ(-7100.695, -4220.362, 482.023)
+    call load
+    mass tp XYZ(2656.547, 5505.987, -81.300)
+    sleep 1
+    call interface
+    call load
+    }
+    if inzone Khrysalis/KR_Z09_MantisCity {
+    mass tp XYZ(4424.007, -4608.809, 300.000)
+    call load
+    }
+    mass tp XYZ(-9.705, 501.827, 1.836)
+    call zeketurnin
+    sleep 1
+    mass tp XYZ(-7.300, 2719.391, 327.795)
+    call load
+    mass tp XYZ(14.855, -343.377, 0.157)
+    times 50 {
+        sendkey SPACEBAR
+    }
+    sleep 20
+    mass tp XYZ(42.309, -155.791, 0.157)
+    sleep 1
+        times 25 {
+     mass sendkey X
+    }   
+     times 50 {
+        sendkey SPACEBAR
+    }
+    mass tp XYZ(-48.573, -2036.618, 0.200)
+    call load
+    mass tp XYZ(-3.814, 610.656, 1.599)
+    call zeketurnin
+     times 25 {
+        sendkey SPACEBAR
+     }
+    }
+}
+
+block polaris {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gopolaris
+    }
+    call load
+    mass tp XYZ(-339.101, -409.921, 6.770)
+    call zeke
+    sleep 1
+    mass tp XYZ(347.192, -2075.022, 6.770)
+    call zeke
+    sleep 1
+
+    if any hasquest "Too Cold... Too Cold" {  
+    mass tp XYZ(9.496406555175781, 5117.60791015625, 536.6452026367188)
+    call load
+    mass tp XYZ(-1226.2462158203125, 584.6133422851562, 0.0)
+    sleep 5
+    mass tp XYZ(7.426584720611572, -4802.4541015625, 0.0)
+    call load
+    
+    }
+    if any hasquest "Plotting Out Polar Roses" {  
+        mass tp XYZ(6046.283203125, -7296.47802734375, -824.2223510742188)
+     sleep 5
+     
+    mass tp XYZ(-5040.375, 931.8767700195312, 537.328369140625)
+    call load
+     mass tp XYZ(13333.16796875, -2974.481689453125, -467.5594482421875)
+    sleep 5
+    
+    } 
+ if any hasquest "Too Cold... Too Cold" {  
+   if inzone Polaris/PL_Z00_Walruskberg {
+      mass tp XYZ(-5040.375, 931.8767700195312, 537.328369140625)
+    call load
+   }
+    mass tp XYZ(-459.4389953613281, -3595.01318359375, 14.665313720703125)
+    call dungeon
+    call load
+    mass tp XYZ(-1270.0037841796875, -934.9439086914062, 5.767913818359375)
+    sleep 5
+    until inzone Polaris/PL_Z00_Walruskberg {
+        mass sendkey END
+    }
+    call load
+      mass tp XYZ(4563.2568359375, -1924.1739501953125, -114.956787109375)
+    call load
+    mass tp XYZ(4728.869140625, -23838.060546875, 969.6385498046875)
+    call dungeon
+    call load
+    mass tp XYZ(-328.0308532714844, 3865.617919921875, -77.18984985351562)
+    call load
+    times 15 {
+        mass sendkey SPACEBAR
+    }
+    mass tp XYZ(1523.8182373046875, 1404.315185546875, -41.450958251953125)
+    sleep 5
+    mass tp XYZ(-272.7444763183594, 4074.111328125, -79.47164916992188)
+    mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    call load
+ }
+
+ if any hasquest "Plotting Out Polar Roses" {  
+    if inzone Polaris/PL_Z01_Harbor {
+        until inzone Polaris/PL_Z00_Walruskberg {
+        mass sendkey END
+    }
+    call load
+      mass tp XYZ(4563.2568359375, -1924.1739501953125, -114.956787109375)
+    call load
+    }
+    
+    mass tp XYZ(1495.4017333984375, -27190.021484375, 1207.554931640625)
+    sleep 5
+    mass tp XYZ(-321.45709228515625, -25160.076171875, 1346.68408203125)
+    call load
+    mass tp XYZ(-1130.8873291015625, -894.7774658203125, 6.979644775390625)
+    call load
+    mass tp XYZ(-2525.565673828125, -2511.864013671875, 318.8751525878906)
+    sleep 5
+ }
+
+     if any hasquest "Too Cold... Too Cold" {  
+   if inzone Polaris/PL_Z02_ForlornTaig { 
+    call load
+    mass tp XYZ(-321.45709228515625, -25160.076171875, 1346.68408203125)
+    call load
+    mass tp XYZ(-1130.8873291015625, -894.7774658203125, 6.979644775390625)
+    call load
+   }
+    mass tp XYZ(9741.9287109375, -15882.6826171875, 1198.926025390625)
+    sleep 5
+    mass tp XYZ(-46.90003967285156, 1066.1068115234375, -36.898651123046875)
+    call load
+    mass tp XYZ(432.2119140625, -30.24697494506836, 6.9796142578125)
+    call load
+    mass tp XYZ(16594.52734375, -13127.865234375, 30.143157958984375)
+    call load
+     mass tp XYZ(-2207.77001953125, -18752.537109375, -862.6248779296875)
+    sleep 5
+    
+     }
+  
+    if any hasquest "Plotting Out Polar Roses" {  
+    if inzone Polaris/PL_Z03_IcefallPassage { 
+        mass tp XYZ(-46.90003967285156, 1066.1068115234375, -36.898651123046875)
+    call load
+    mass tp XYZ(432.2119140625, -30.24697494506836, 6.9796142578125)
+    call load
+    mass tp XYZ(16594.52734375, -13127.865234375, 30.143157958984375)
+    call load
+    }
+    mass tp XYZ(3597.707763671875, -8241.7177734375, -524.7032470703125)
+    sleep 5
+    mass tp XYZ(-205.85382080078125, -20053.447265625, -731.88037109375)
+    call load
+    mass tp XYZ(-7205.58740234375, -2427.213623046875, -1548.8714599609375)
+    sleep 5
+
+    
+    }
+      if any hasquest "Too Cold... Too Cold" {  
+    if inzone Polaris/PL_Z04_UrvilleStation {
+    mass tp XYZ(-205.85382080078125, -20053.447265625, -731.88037109375)
+    call load
+    }
+           mass tp XYZ(6808.9345703125, 2010.19970703125, -4608.9580078125)
+        sleep 5
+        
+        until inzone Polaris/PL_Z00_Walruskberg {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-1358.254638671875, 2612.53759765625, -129.3435516357422)
+     sleep 1
+    call interface
+    call load
+    mass tp XYZ(470.80615234375, -3131.65771484375, 42.206390380859375)
+    sleep 5
+    mass tp XYZ(4.633, 540.496, -4.805)
+    call interface
+    call load
+    mass tp XYZ(-371.853, -369.312, 6.770)
+    call zeketurnin
+    }
+    if any hasquest "Plotting Out Polar Roses" {  
+    if inzone Polaris/PL_Z05_FrigidMine { 
+      until inzone Polaris/PL_Z00_Walruskberg {
+        mass sendkey END
+    }
+    }
+     sleep 1
+    mass tp XYZ(264.381, -2060.650, 6.770)
+    call zeketurnin
+    }
+
+}
+block mirage {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gomirage
+    }
+    call load
+    mass tp XYZ(-1469.470, 2807.200, 0.051)
+    sleep 1
+    call zeke
+    sleep 1
+    mass tp XYZ(-2041.083, 2073.932, 0.051)
+    call zeke
+
+
+     if any hasquest "Midday At The Oasis" {
+        mass tp XYZ(3442.7939453125, -4867.24658203125, 684.22314453125)
+        sleep 5
+     }
+
+        if any hasquest "Cactus Blossom Boogie" {
+            
+    mass tp XYZ(-13593.55078125, 5343.0830078125, 80.69708251953125)
+    sleep 5
+        mass tp XYZ(15970.783203125, -12.935054779052734, 251.3944091796875)
+    call load
+        mass tp XYZ(-26332.091796875, 11924.583984375, -902.4864501953125)
+    sleep 5
+        }
+
+    if any hasquest "Midday At The Oasis" {
+        if inzone Mirage/MR_Z00_Hub { 
+             mass tp XYZ(15970.783203125, -12.935054779052734, 251.3944091796875)
+    call load
+        }
+            
+    mass tp XYZ(-4870.21728515625, 7141.515625, -375.474853515625)
+    sleep 5
+    until inzone Mirage/MR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(2423.4580078125, 12508.88671875, -70.27993774414062)
+    call load
+    mass tp XYZ(-11186.4775390625, -11977.220703125, -4351.51171875)
+    sleep 5
+    }
+
+    if any hasquest "Cactus Blossom Boogie" {
+        if inzone Mirage/MR_Z01_AlkaliBarrows {
+             until inzone Mirage/MR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(2423.4580078125, 12508.88671875, -70.27993774414062)
+    call load
+        }
+
+    mass tp XYZ(9331.1435546875, -8368.8193359375, 4722.6904296875)
+    sleep 5
+        until inzone Mirage/MR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-5051.3173828125, -18383.572265625, 43.350799560546875)
+    call load
+   mass tp XYZ(-156.2105712890625, 11449.6015625, -133.81922912597656)
+    sleep 5
+    }
+
+   if any hasquest "Midday At The Oasis" {
+        if inzone Mirage/MR_Z03_CaterwaulCanyon {
+             until inzone Mirage/MR_Z00_Hub {
+        mass sendkey END
+    }
+        }
+         call load
+    mass tp XYZ(-5051.3173828125, -18383.572265625, 43.350799560546875)
+    call load
+     mass tp XYZ(4316.3232421875, 231.0681915283203, -2014.223876953125)
+    sleep 5
+      mass tp XYZ(9862.48828125, 1241.3878173828125, 97.89630126953125)
+    call load
+     mass tp XYZ(3021.5849609375, 1912.1561279296875, -4480.46337890625)
+    sleep 5
+   }
+    
+     if any hasquest "Cactus Blossom Boogie" {
+        if inzone Mirage/MR_Z04_RubalWastes {
+             mass tp XYZ(9862.48828125, 1241.3878173828125, 97.89630126953125)
+            call load
+        }
+              mass tp XYZ(-3798.68505859375, 8938.552734375, -3846.165283203125)
+            sleep 5
+             until inzone Mirage/MR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-1478.102, 2915.778, 0.051)
+    call zeketurnin
+     }
+   
+  
+   if any hasquest "Midday At The Oasis" {
+        if inzone Mirage/MR_Z05_Istanboa {
+            until inzone Mirage/MR_Z00_Hub {
+        mass sendkey END
+            }
+        }
+        call load
+     mass tp XYZ(-4788.208984375, -882.0403442382812, 0.051910400390625)
+    sleep 1
+    call interface
+    call load
+    mass tp XYZ(1347.924560546875, -5399.60693359375, -4768.51904296875)
+    sleep 5
+    mass tp XYZ(-2411.340, -4460.025, -2887.165) 
+    call interface
+    call load
+    mass tp XYZ(2240.278, 12117.852, -88.528)
+    call load
+    mass tp XYZ(-405.79290771484375, -12528.419921875, 4003.643310546875)
+    sleep 1
+    call dungeon
+    call load
+    mass tp XYZ(-1925.355224609375, -2246.741455078125, 10.06011962890625)
+    sleep 5
+               until inzone Mirage/MR_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-2032.387, 2148.141, 0.051)
+    call zeketurnin
+   }
+}
+block empyrea {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call goempyrea
+    }
+    call load
+    mass tp XYZ(-8920.192, -6110.796, -29.395)
+    sleep 1
+    call zeke
+    sleep 1
+    mass tp XYZ(-9240.284, -7042.196, -28.928)
+    call zeke 
+        if any hasquest "Hootie's Blowfish!" {
+         mass tp XYZ(3705.88134765625, 1221.802001953125, -60.655364990234375)
+        sleep 5
+        }
+    
+        if any hasquest "Turn That Crown Upside-Down" {
+            
+    mass tp XYZ(-3751.9375, 1420.111328125, -137.97244262695312)
+    sleep 2
+    times 5 {
+        mass sendkey X
+    }
+    sleep 2
+    mass tp XYZ(7026.20263671875, -11014.1376953125, -13.75189208984375)
+    call load
+    mass tp XYZ(-5483.43115234375, 501.6200866699219, -10.006317138671875)
+    sleep 2
+        times 5 {
+        mass sendkey X
+    }
+       sleep 2
+        }
+
+      if any hasquest "Hootie's Blowfish!" {
+        if inzone Empyrea/EM_Z00_Aeriel_HUB {
+               mass tp XYZ(7026.20263671875, -11014.1376953125, -13.75189208984375)
+                call load
+        }
+
+    mass tp XYZ(-4409.8115234375, -2760.29150390625, -10.006317138671875)
+    sleep 5
+    until inzone Empyrea/EM_Z00_Aeriel_HUB {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(4665.76904296875, -4024.740478515625, -29.49945068359375)
+    call interface
+    sleep 1
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Aeriel"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Zanadu" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    mass tp XYZ(-12094.103515625, -6862.5166015625, 1602.3297119140625)
+    sleep 5
+      }
+    if any hasquest "Turn That Crown Upside-Down" {
+        if inzone Empyrea/EM_Z01_Jungle {
+        until inzone Empyrea/EM_Z00_Aeriel_HUB {
+        mass sendkey END
+    call load
+    mass tp XYZ(4665.76904296875, -4024.740478515625, -29.49945068359375)
+    call interface
+    sleep 1
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Aeriel"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Zanadu" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    }
+        }
+    mass tp XYZ(17183.982421875, 2925.445068359375, -451.90618896484375)
+    sleep 2
+        times 5 {
+        mass sendkey X
+    }
+       sleep 2
+       
+    }
+     if any hasquest "Hootie's Blowfish!" {
+        if inzone Empyrea/EM_Z02_Zanadu {
+               mass tp XYZ(1451.3099365234375, 32.85332489013672, -0.0001220703125)
+    call load
+    mass tp XYZ(-9045.4052734375, -7782.88623046875, -1355.0570068359375)
+    sleep 5
+        until inzone Empyrea/EM_Z00_Aeriel_HUB {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(4640.111328125, -4089.693603515625, -29.4993896484375)
+    call interface
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Aeriel"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Outer Athanor" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    mass tp XYZ(12258.6884765625, -2376.92236328125, 901.001708984375)
+    sleep 5
+        }
+     }
+
+        if any hasquest "Turn That Crown Upside-Down" {
+              if inzone Empyrea/EM_Z02_Zanadu {
+                     until inzone Empyrea/EM_Z00_Aeriel_HUB {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(4640.111328125, -4089.693603515625, -29.4993896484375)
+    call interface
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Aeriel"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Outer Athanor" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+              }
+            
+    mass tp XYZ(1991.495361328125, 969.3455810546875, 1.00335693359375)
+    sleep 2
+        times 5 {
+        mass sendkey X
+    }
+       sleep 2
+    mass tp XYZ(-42.517601013183594, -1593.7774658203125, 49.53082275390625)
+    call interface
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Aeriel"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Inner Athanor" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        mass tp XYZ(-8988.0166015625, 6665.39990234375, -599.0372314453125)
+    sleep 2
+            times 5 {
+        mass sendkey X
+    }
+       sleep 2
+        }
+
+       if any hasquest "Hootie's Blowfish!" {
+        if inzone Empyrea/EM_Z03_OuterAthanor {
+           mass tp XYZ(-42.517601013183594, -1593.7774658203125, 49.53082275390625)
+    call interface
+     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Aeriel"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Inner Athanor" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load 
+        }
+        
+    mass tp XYZ(-15491.7470703125, 2943.820556640625, 0.96282958984375)
+    sleep 5
+    
+    mass tp XYZ(162.51683044433594, 167.100341796875, -24.0372314453125)
+    call interface
+         until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "sepidious"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "sepidious" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    mass tp XYZ(-2845.862060546875, -2313.479736328125, -59.836090087890625)
+    sleep 5
+       }
+             if any hasquest "Turn That Crown Upside-Down" {
+              if inzone Empyrea/EM_Z04_InnerAthanor {
+                    mass tp XYZ(162.51683044433594, 167.100341796875, -24.0372314453125)
+    call interface
+         until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "sepidious"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "sepidious" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+              }
+        
+    mass tp XYZ(5095.8369140625, 1301.9764404296875, 759.7702026367188)
+                times 5 {
+        mass sendkey X
+    }
+       sleep 2
+    
+        until inzone Empyrea/EM_Z00_Aeriel_HUB {
+        mass sendkey END
+        }
+        call load
+        
+    sleep 1
+    mass tp XYZ(-9240.284, -7042.196, -28.928)
+    call zeketurnin
+    
+             }
+
+    if any hasquest "Hootie's Blowfish!" {
+           call load
+    mass tp XYZ(-8920.192, -6110.796, -29.395)
+    sleep 1
+    call zeketurnin
+    }
+    
+ 
+
+}
+block karamelle {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gokaramelle
+    }
+    call load
+    mass tp XYZ(-3464.765, 715.993, -5.763)
+    call zeke
+    mass tp XYZ(-3233.067, 1388.774, 9.846)
+    call zeke
+
+    if any hasquest "Bittersweet Lemon-Heads" {
+    mass tp XYZ(-3979.394287109375, -8524.71484375, -340.4630126953125)
+    sleep 5
+
+    }
+
+    if any hasquest "Pucker Up, Peanut Buttercup" { 
+    mass tp XYZ(988.685546875, -9753.2587890625, -364.45318603515625)
+    sleep 5
+    mass tp XYZ(-8855.2958984375, 451.616943359375, 1378.478271484375)
+    call interface
+    call load
+    mass tp XYZ(-902.66064453125, 1996.2041015625, 881.7332153320312)
+    sleep 5
+    }
+    
+    if any hasquest "Bittersweet Lemon-Heads" {
+        if inzone Karamelle/KM_Z00_HUB {
+            mass tp XYZ(-8855.2958984375, 451.616943359375, 1378.478271484375)
+            call interface
+            call load
+        }
+            mass tp XYZ(9128.416015625, -2971.267822265625, 183.22622680664062)
+             sleep 5
+            mass tp XYZ(-147.12074279785156, -7699.8017578125, 301.6167297363281)
+             call load
+            mass tp XYZ(1235.694091796875, 5126.0703125, 114.33837890625)
+             sleep 5
+    }
+    if any hasquest "Pucker Up, Peanut Buttercup" { 
+        if inzone Karamelle/KM_Z01_VonTrapEstate {
+             mass tp XYZ(-147.12074279785156, -7699.8017578125, 301.6167297363281)
+             call load
+        }
+        mass tp XYZ(-2698.45751953125, 8811.1630859375, 795.927001953125)
+         sleep 5
+         until inzone Karamelle/KM_Z00_HUB {
+        mass sendkey END
+          }
+          call load
+          mass tp XYZ(5850.203125, -1726.2626953125, 9.847381591796875)
+          call load
+         mass tp XYZ(15560.322265625, -14691.73828125, -1142.884765625)
+         sleep 5
+     }
+    
+
+           if any hasquest "Bittersweet Lemon-Heads" {
+        if inzone Karamelle/KM_Z02_CandyMountains {
+               until inzone Karamelle/KM_Z00_HUB {
+             mass sendkey END
+          }
+              call load
+             mass tp XYZ(5850.203125, -1726.2626953125, 9.847381591796875)
+          call load
+        }
+    mass tp XYZ(5496.82763671875, -17332.326171875, -284.59210205078125)
+    sleep 5
+    mass tp XYZ(-2191.308837890625, 523.0797119140625, 156.49127197265625)
+    call load
+    mass tp XYZ(24.123104095458984, -10207.6796875, -356.6072998046875)
+    call interface
+         until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Sweetzburg" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    mass tp XYZ(-5355.77685546875, 2429.029296875, 88.58584594726562)
+    sleep 5
+           }
+
+     if any hasquest "Pucker Up, Peanut Buttercup" { 
+        if inzone Karamelle/KM_Z03_GumdropForest {
+                 mass tp XYZ(-2191.308837890625, 523.0797119140625, 156.49127197265625)
+    call load
+    mass tp XYZ(24.123104095458984, -10207.6796875, -356.6072998046875)
+    call interface
+         until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Sweetzburg" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+        }
+        call load
+         mass tp XYZ(5799.7783203125, -6708.5322265625, 63.56121826171875)
+    sleep 5
+    mass tp XYZ(466.98760986328125, -1898.5345458984375, 17.497894287109375)
+    call interface
+             until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Nibbleheim" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    mass tp XYZ(-1823.341796875, -7242.119140625, 16.503997802734375)
+    sleep 5
+     }
+               if any hasquest "Bittersweet Lemon-Heads" {
+        if inzone Karamelle/KM_Z04_Sweetzburg {
+        
+        mass tp XYZ(466.98760986328125, -1898.5345458984375, 17.497894287109375)
+    call interface
+             until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Nibbleheim" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+        }
+    call load
+       mass tp XYZ(4917.208984375, -1092.0565185546875, 16.503936767578125)
+    sleep 5
+    mass tp XYZ(-6233.42919921875, -1478.040771484375, 1051.5367431640625)
+    sleep 2
+    call load
+    mass tp XYZ(-1745.794921875, -2977.3095703125, 5.46087646484375)
+    sleep 5
+               }
+
+    if any hasquest "Pucker Up, Peanut Buttercup" { 
+        if inzone Karamelle/KM_Z05_Nibbleheim {
+             mass tp XYZ(-6233.42919921875, -1478.040771484375, 1051.5367431640625)
+              sleep 2
+            call load    
+        }
+            mass tp XYZ(14035.869140625, -16217.3974609375, -2352.806640625)
+    sleep 5
+    until inzone Karamelle/KM_Z00_HUB {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(52.487831115722656, -10267.6181640625, -356.4884033203125)
+    call interface
+                 until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Gutenstadt" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+     mass tp XYZ(-5657.19921875, -4369.11474609375, 71.22998046875)
+    sleep 5
+    }
+
+      if any hasquest "Bittersweet Lemon-Heads" {
+        if inzone Karamelle/KM_Z06_Mines {
+                until inzone Karamelle/KM_Z00_HUB {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(52.487831115722656, -10267.6181640625, -356.4884033203125)
+    call interface
+                 until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Karamelle City"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Gutenstadt" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        }
+            mass tp XYZ(-2005.46044921875, 5890.47705078125, 17.997589111328125)
+    sleep 5
+   
+    mass tp XYZ(1309.18212890625, 6508.49609375, 35.150238037109375)
+    call interface
+                  until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Black Licorice Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Black Licorice Forest" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    }    
+    call load
+     mass tp XYZ(4207.142578125, 17596.03125, -268.2436828613281)
+    sleep 5
+      }
+
+            if any hasquest "Pucker Up, Peanut Buttercup" { 
+        if inzone Karamelle/KM_Z07_Gutenstadt {
+                mass tp XYZ(1309.18212890625, 6508.49609375, 35.150238037109375)
+    call interface
+                  until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Black Licorice Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Black Licorice Forest" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    }    
+    call load
+        }
+            
+    mass tp XYZ(-11141.7177734375, 15449.568359375, -891.7283325195312)
+    sleep 5
+    mass tp XYZ(-9207.61328125, 11014.70703125, -891.725830078125)
+    call load
+        mass tp XYZ(7456.01171875, 4261.8994140625, 303.93310546875)
+    sleep 5
+            }
+
+           if any hasquest "Bittersweet Lemon-Heads" {
+        if inzone Karamelle/KM_Z08_LicoriceForest {
+        mass tp XYZ(-9207.61328125, 11014.70703125, -891.725830078125)
+     call load
+        }
+        
+    mass tp XYZ(-2360.8271484375, 7122.00146484375, 19.408935546875)
+    sleep 5
+    mass tp XYZ(-1574.5274658203125, -2750.7353515625, 2.999969482421875)
+    call interface
+                    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Black Licorice Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Gobblerton" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    }    
+    call load
+      mass tp XYZ(5838.466796875, 1060.7138671875, 229.107421875)
+    sleep 5
+           }
+              if any hasquest "Pucker Up, Peanut Buttercup" { 
+        if inzone  Karamelle/KM_Z09_CandyCornFarm {
+               mass tp XYZ(-1574.5274658203125, -2750.7353515625, 2.999969482421875)
+    call interface
+                    until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Black Licorice Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Gobblerton" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    }    
+    call load
+        }
+
+
+         mass tp XYZ(-441.1947937011719, 7419.3544921875, 801.2183837890625)
+    sleep 5
+        until inzone Karamelle/KM_Z00_HUB {
+        mass sendkey END
+    }
+    call load
+       mass tp XYZ(-3233.067, 1388.774, 9.846)
+    call zeketurnin
+              }
+
+   
+         if any hasquest "Bittersweet Lemon-Heads" {
+        if inzone Karamelle/KM_Z10_Gobblerton {
+              until inzone Karamelle/KM_Z00_HUB {
+        mass sendkey END
+    }
+    call load
+        }
+    mass tp XYZ(-3464.765, 715.993, -5.763)
+    call zeketurnin
+         }
+  
+  
+ 
+}
+block lemuria {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call golemuria
+    }
+    call load
+    mass tp XYZ(-756.183, -9881.816, -695.369)
+    call zeke
+    mass tp XYZ(737.988, -9824.115, -695.369)
+    call zeke
+
+     if any hasquest "Heroes Don't Grow On Trees" {
+         mass tp XYZ(5596.36962890625, -667.3228759765625, 255.48626708984375)
+         sleep 5
+     }
+
+         if any hasquest "Night Flight in the Light" {
+            mass tp XYZ(-5927.17578125, -12022.52734375, 255.48629760742188)
+     sleep 5
+          mass tp XYZ(-6447.47998046875, -6432.59423828125, -428.2126159667969)
+    call load
+    mass tp XYZ(5510.6240234375, 14778.9736328125, 494.69488525390625)
+    sleep 5
+         }
+
+     if any hasquest "Heroes Don't Grow On Trees" {
+        if inzone Lemuria/LM_Z00_Hub {
+            mass tp XYZ(-6447.47998046875, -6432.59423828125, -428.2126159667969)
+    call load
+        }
+     mass tp XYZ(-10850.6142578125, 12426.5986328125, 362.1706237792969)
+    sleep 5
+    mass tp XYZ(-7999.09423828125, 3525.826416015625, 273.7413330078125)
+    call load
+    mass tp XYZ(-4463.38720703125, -1112.2857666015625, 424.8289489746094)
+    sleep 5
+     }
+   
+    if any hasquest "Night Flight in the Light" {
+        if inzone Lemuria/LM_Z01_WildLands {
+              mass tp XYZ(-7999.09423828125, 3525.826416015625, 273.7413330078125)
+    call load  
+        }
+    mass tp XYZ(2107.427978515625, -4391.1943359375, 326.2151184082031)
+    sleep 5
+    mass tp XYZ(-1147.1397705078125, -578.4329223632812, 60.417510986328125)
+    call interface
+             until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Telos"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Night Forest" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    mass tp XYZ(9203.4267578125, 3460.817626953125, -340.2959899902344) 
+    sleep 5
+    }
+         if any hasquest "Heroes Don't Grow On Trees" {
+        if inzone Lemuria/LM_Z02_UrsaiVillage {
+ mass tp XYZ(-1147.1397705078125, -578.4329223632812, 60.417510986328125)
+    call interface
+             until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Telos"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Night Forest" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        }
+    mass tp XYZ(11968.9814453125, 1531.7991943359375, -339.770263671875)
+    sleep 5
+    mass tp XYZ(-5136.0361328125, -5281.474609375, -357.7958068847656)
+    call interface
+                 until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Telos"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Badlands" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        mass tp XYZ(6706.21044921875, -8514.568359375, -286.9332580566406)
+    sleep 5
+         }
+
+        if any hasquest "Night Flight in the Light" {
+        if inzone Lemuria/LM_Z03_NightForest {
+                mass tp XYZ(-5136.0361328125, -5281.474609375, -357.7958068847656)
+    call interface
+                 until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Telos"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Badlands" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        }
+    mass tp XYZ(13218.350, -2519.298, 180.433)
+    sleep 5
+    mass tp XYZ(13258.833, -15115.242, 14.876)
+    call load
+    mass tp XYZ(8640.935, 1973.993, -649.240)
+    sleep 5
+        }
+          if any hasquest "Heroes Don't Grow On Trees" {
+        if inzone  Lemuria/LM_Z04_Badlands {
+            mass tp XYZ(13350.2880859375, -15183.7548828125, 13.906829833984375)
+    call load
+        }
+    mass tp XYZ(-7770.60302734375, 6449.34716796875, -1483.400634765625)
+    sleep 5
+    mass tp XYZ(5235.2822265625, 4232.705078125, -641.3222045898438)
+    call interface
+                  until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Mandoria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Sky City" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+     mass tp XYZ(-5745.232421875, -927.489501953125, 824.5877075195312)
+    sleep 5
+          }
+
+ if any hasquest "Night Flight in the Light" {
+        if inzone Lemuria/LM_Z05_Mandoria {
+            mass tp XYZ(5235.2822265625, 4232.705078125, -641.3222045898438)
+    call interface
+                  until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Mandoria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Sky City" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        }
+        
+ 
+    mass tp XYZ(-5595.43994140625, -6693.85009765625, -62.65460205078125)
+    call dungeon
+    call load
+          times 25 {
+        sendkey SPACEBAR
+    }
+    mass tp XYZ(4381.38037109375, -388.10223388671875, 1410.70703125)
+    sleep 5
+    until inzone Lemuria/LM_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(64.57720184326172, -3017.222900390625, -663.342529296875)
+    call interface
+                   until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Mandoria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Heap" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    }    
+    call load
+        mass tp XYZ(5371.49853515625, -4380.294921875, -1375.579345703125)
+    sleep 5
+ }
+    
+             if any hasquest "Heroes Don't Grow On Trees" {
+        if inzone  Lemuria/LM_Z06_SkyCity {
+              until inzone Lemuria/LM_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(64.57720184326172, -3017.222900390625, -663.342529296875)
+    call interface
+                   until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Mandoria"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Heap" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    }    
+    call load
+        }
+        
+    mass tp XYZ(15367.91796875, -1096.93798828125, -2052.120361328125)
+    sleep 5
+        until inzone Lemuria/LM_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+     mass tp XYZ(-542.8746948242188, -9881.240234375, -695.369384765625)
+    call zeketurnin
+             }
+
+     if any hasquest "Night Flight in the Light" {
+        if inzone Lemuria/LM_Z07_Heap {
+     until inzone Lemuria/LM_Z00_Hub {
+        mass sendkey END
+    }
+    call load
+        }
+        
+    mass tp XYZ(704.043212890625, -9758.1826171875, -695.369384765625)
+    call zeketurnin
+     }
+}
+block novus {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gonovus
+    }
+    call load
+    mass tp XYZ(-13870.182, -3779.353, 2742.285)
+    call zeke
+    mass tp XYZ(-7767.467, -1151.010, 360.845)
+    call zeke
+
+    if any hasquest "A Ribbit by any other name" {
+         mass tp XYZ(-438.9828796386719, -11058.1982421875, 103.2987060546875)
+    sleep 5
+    }
+
+     if any hasquest "This Must Be The Place" {
+        
+    mass tp XYZ(6357.802734375, 5865.8642578125, 139.76986694335938)
+    sleep 5
+    mass tp XYZ(-15868.958984375, -2574.470703125, 3355.726806640625)
+    call interface
+    call load
+     mass tp XYZ(-8924.25390625, 21456.083984375, -1656.415283203125)
+    sleep 5
+    }
+    if any hasquest "A Ribbit by any other name" {
+        if inzone Novus/NV_Z01_Conatus {
+             mass tp XYZ(-15868.958984375, -2574.470703125, 3355.726806640625)
+    call interface
+    call load
+        }
+    mass tp XYZ(-4780.14208984375, 26360.81640625, 820.0347290039062)
+    sleep 5
+    mass tp XYZ(-19685.91796875, 19008.751953125, -1563.8167724609375)
+    call load
+     mass tp XYZ(-20561.998046875, 5157.54541015625, -1681.852783203125)
+    sleep 5
+    }
+        if any hasquest "This Must Be The Place" {
+        if inzone Novus/NV_Z03_PuertoNuovo_VA {
+           mass tp XYZ(-19685.91796875, 19008.751953125, -1563.8167724609375)
+    call load 
+        }
+     mass tp XYZ(-29131.689453125, 14988.9716796875, -2065.9248046875)
+    sleep 5
+    until inzone Novus/NV_Z01_Conatus {
+        mass sendkey END
+     }
+     call load
+     mass tp XYZ(-16885.318359375, -1027.7445068359375, 3547.27099609375)
+     call interface
+     call load
+      mass tp XYZ(-14739.6923828125, -950.6585693359375, -211.14678955078125)
+    sleep 5
+        }
+
+
+   
+       if any hasquest "A Ribbit by any other name" {
+        if inzone Novus/NV_Z03_PuertoNuovo_MQ {
+            until inzone Novus/NV_Z01_Conatus {
+        mass sendkey END
+     }
+     call load
+     mass tp XYZ(-16885.318359375, -1027.7445068359375, 3547.27099609375)
+     call interface
+     call load
+        }
+    mass tp XYZ(12605.599609375, 9828.720703125, -270.8006896972656)
+    sleep 5
+    mass tp XYZ(-2.2498228549957275, -3785.618896484375, -270.7997131347656)
+    call interface
+    call load
+    mass tp XYZ(-15719.9150390625, 2283.255126953125, 3306.19775390625)
+    call interface
+    call load
+        mass tp XYZ(8809.876953125, -13765.2607421875, 3999.3779296875)
+    sleep 5
+       }
+
+               if any hasquest "This Must Be The Place" {
+        if inzone Novus/NV_Z04_NewVicorgia {
+            mass tp XYZ(-2.2498228549957275, -3785.618896484375, -270.7997131347656)
+    call interface
+    call load
+    mass tp XYZ(-15719.9150390625, 2283.255126953125, 3306.19775390625)
+    call interface
+    call load
+        }
+         
+    mass tp XYZ(-1287.4168701171875, -2717.04931640625, 214.870849609375)
+    sleep 5
+    mass tp XYZ(355.8315124511719, -2258.202392578125, 127.0325927734375)
+    call interface 
+    call load
+    mass tp XYZ(-16875.06640625, 886.5635375976562, 3541.246826171875)
+    call interface
+    call load
+      mass tp XYZ(6110.70654296875, 14287.7294921875, 244.5697021484375)
+    sleep 5
+               }
+
+   
+          if any hasquest "A Ribbit by any other name" {
+        if inzone Novus/NV_Z02_StoneOfHeaven {
+            mass tp XYZ(355.8315124511719, -2258.202392578125, 127.0325927734375)
+    call interface 
+    call load
+    mass tp XYZ(-16875.06640625, 886.5635375976562, 3541.246826171875)
+    call interface
+    call load
+        }
+         mass tp XYZ(-11216.5380859375, 7088.20361328125, 294.80499267578125)
+    sleep 5
+        until inzone Novus/NV_Z01_Conatus {
+        mass sendkey END
+     }
+     call load
+     mass tp XYZ(-7767.467, -1151.010, 360.845)
+    call zeketurnin
+          }
+  
+      if any hasquest "This Must Be The Place" {
+        if inzone Novus/NV_Z05_LaVilleRose {
+                   until inzone Novus/NV_Z01_Conatus {
+        mass sendkey END
+     }
+     call load
+        }
+      mass tp XYZ(-13870.182, -3779.353, 2742.285)
+    call zeketurnin
+      }
+}
+block wallaru {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gowallaru
+    }
+    call load
+    mass tp XYZ(-1675.543, 27.130, 67.359)
+    call zeke
+    mass tp XYZ(-1612.601, 879.034, 67.359)
+    call zeke
+
+    if any hasquest "Earning the Midnight Oil" {
+        mass tp XYZ(-10304.630859375, 15039.9462890625, 1.999969482421875)
+    sleep 5
+    }
+
+    if any hasquest "Wattle You Talkin' About" {
+         mass tp XYZ(9053.046875, 7037.17041015625, 2.000030517578125)
+    sleep 5
+       mass tp XYZ(-7725.00439453125, 18495.287109375, 2.0)
+    call interface
+    call load
+    mass tp XYZ(-14.751598358154297, -3127.088134765625, 21.22052001953125)
+    sleep 5
+
+    }
+
+    if any hasquest "Earning the Midnight Oil" {
+    if inzone  Wallaru/WL_Z01_Hub {
+        mass tp XYZ(-7725.00439453125, 18495.287109375, 2.0)
+    call interface
+    call load
+    }
+      mass tp XYZ(-9498.9150390625, 4822.72900390625, 2.4898681640625)
+     sleep 5
+    mass tp XYZ(2852.33447265625, 16993.623046875, 1313.69482421875)
+    call load
+    mass tp XYZ(-21953.69921875, -36258.39453125, 335.94451904296875)
+    sleep 5
+    }
+  
+
+      if any hasquest "Wattle You Talkin' About" {
+        if inzone  Wallaru/WL_Z03_Kingsland {
+            mass tp XYZ(2852.33447265625, 16993.623046875, 1313.69482421875)
+        call load
+        }
+         
+    mass tp XYZ(18415.16796875, -7568.044921875, 158.16082763671875)
+    sleep 5
+    mass tp XYZ(12171.5625, -33040.1484375, 303.6070251464844)
+    call interface
+                 until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Hope Springs"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Wobbegong Territory" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+      mass tp XYZ(-5235.0185546875, 7496.796875, 211.95358276367188)
+    sleep 5
+      }
+    if any hasquest "Earning the Midnight Oil" {
+    if inzone  Wallaru/WL_Z02_Outback {
+            mass tp XYZ(12171.5625, -33040.1484375, 303.6070251464844)
+    call interface
+                 until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Hope Springs"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Wobbegong Territory" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    }
+        
+    mass tp XYZ(-3218.450439453125, -2553.669921875, 181.20736694335938)
+    sleep 5
+    mass tp XYZ(5034.056640625, -7586.98046875, 193.70767211914062)
+    call interface
+                     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Hope Springs"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Collie Ranch" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        mass tp XYZ(3493.840087890625, -1639.78759765625, -547.9486694335938)
+    sleep 5
+    }
+
+          if any hasquest "Wattle You Talkin' About" {
+        if inzone Wallaru/WL_Z05_Wobbegong_JT {
+                mass tp XYZ(5034.056640625, -7586.98046875, 193.70767211914062)
+    call interface
+                     until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Hope Springs"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Collie Ranch" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        }
+        
+    mass tp XYZ(-436.90997314453125, -12012.0556640625, -513.3704833984375)
+    sleep 5
+    mass tp XYZ(1165.735595703125, -1412.3602294921875, -547.9486694335938)
+    call interface
+                         until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Eucalyptus Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Eucalyptus Forest" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+       mass tp XYZ(-2774.882568359375, 8328.708984375, 969.9868774414062)
+    sleep 5
+          }
+
+
+        if any hasquest "Earning the Midnight Oil" {
+    if inzone  Wallaru/WL_Z06_CollieRanch {
+            mass tp XYZ(1165.735595703125, -1412.3602294921875, -547.9486694335938)
+    call interface
+                         until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Eucalyptus Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Eucalyptus Forest" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    }
+        
+    mass tp XYZ(9804.0, 9216.0, 1436.0)
+    sleep 5
+    mass tp XYZ(5625.80615234375, -7074.412109375, 894.99169921875)
+    call interface
+                             until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Eucalyptus Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Billabong Resort" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+    mass tp XYZ(-3507.391845703125, 28744.38671875, 21.999786376953125)
+    sleep 5
+
+        }
+
+             if any hasquest "Wattle You Talkin' About" {
+        if inzone Wallaru/WL_Z07_EucalyptusForest {
+             mass tp XYZ(5625.80615234375, -7074.412109375, 894.99169921875)
+    call interface
+                             until windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Eucalyptus Forest"  {
+        mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+    
+     }
+        if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Billabong Resort" {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+    } 
+    call load
+        }
+             mass tp XYZ(-3678.911376953125, 7582.55419921875, 22.000274658203125)
+    sleep 5
+    until inzone Wallaru/WL_Z01_Hub {
+        mass sendkey END
+    }
+    call load
+       mass tp XYZ(-1533.8193359375, 811.7344360351562, 67.35980224609375)
+    call zeketurnin
+             }
+
+            if any hasquest "Earning the Midnight Oil" {
+    if inzone Wallaru/WL_Z08_BillabongResort {
+            until inzone Wallaru/WL_Z01_Hub {
+        mass sendkey END
+    }
+    }
+           mass tp XYZ(-1503.0709228515625, 158.23834228515625, 67.3594970703125)
+        call zeketurnin
+            }      
+}
+block grizzleheim {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gogrizzle
+    }
+    call load
+    mass tp XYZ(-2632.840576171875, -3679.0390625, -264.3961181640625)
+    call zeke
+
+        if any hasquest "The Yardbirds" {
+    mass tp XYZ(-3812.593017578125, 5299.69873046875, 800.1993408203125)
+    sleep 5
+    mass tp XYZ(10423.968, 3649.630, 503.920)
+    call load
+    mass tp XYZ(-24539.794921875, 17920.0703125, 501.543701171875)
+    sleep 5
+    mass tp XYZ(16645.76171875, 19080.55859375, 1027.998291015625)
+    sleep 5
+    mass tp XYZ(-6773.069, -4184.572, 460.715)
+    call load
+    mass tp XYZ(-9950.1376953125, 6688.1298828125, 1000.199951171875)
+    call load
+    mass tp XYZ(6711.29638671875, -7232.1845703125, -299.01531982421875)
+    sleep 5
+    mass tp XYZ(4535.8837890625, 22852.16015625, 2598.495849609375)
+    sleep 5
+    mass tp XYZ(41.094970703125, -7721.9267578125, -472.154541015625)
+    call load
+    mass tp XYZ(9006.38671875, 6010.16748046875, 727.2989501953125)
+    call load
+    mass tp XYZ(18247.587890625, 28292.337890625, -652.5234375)
+    sleep 5
+    mass tp XYZ(9025.5634765625, 37930.61328125, -1262.586669921875)
+    sleep 5
+    mass tp XYZ(-548.32568359375, -799.6427001953125, -229.204345703125)
+    call load
+    mass tp XYZ(6499.84375, -5393.64306640625, -1099.801025390625)
+    call load
+    mass tp XYZ(-2900.345703125, 8437.193359375, -199.99990844726562)
+    call dungeon
+    call load
+    mass tp XYZ(-31.136276245117188, -3124.042724609375, -95.61288452148438)
+    sleep 5
+    mass tp XYZ(-908.720703125, 1069.90673828125, 3.0517578125e-05)
+    mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    call load
+    mass tp XYZ(-39.631126403808594, -577.142578125, 25.714202880859375)
+    call load
+    mass tp XYZ(-8545.5986328125, 1570.1947021484375, 200.19998168945312)
+    call load
+    mass tp XYZ(-11013.15234375, 26663.4453125, 2554.37939453125)
+    sleep 5
+    mass tp XYZ(-41998.6875, 33590.60546875, 3230.700439453125)
+    sleep 5
+    if inzone Grizzleheim/GH_MainHub {
+        mass sendkey END
+     }
+     call load
+     mass tp XYZ(-2632.840576171875, -3679.0390625, -264.3961181640625)
+     call zeketurnin
+        }
+
+     ### wintertusk 
+     mass tp XYZ(-2094.779, -3594.198, -256.493)
+     sleep .5
+    mass tp  XYZ(-2863.315, -3604.152, -263.286)
+    call zeke
+
+    if any hasquest  "The Troggs" {
+     mass tp XYZ(-2380.117, -5145.173, -280.389)
+     call interface
+     call load
+     mass tp XYZ(-5285.20703125, -649.4804077148438, 400.0)
+     sleep 5
+     mass tp XYZ(750.9827880859375, 11409.5595703125, -200.0000457763672)
+     call load
+    mass tp XYZ(4219.2890625, 2989.539794921875, 437.5888977050781)
+    sleep 5
+    mass tp XYZ(-2220.93310546875, 476.8844299316406, 7.97882080078125)
+    call load
+    mass tp XYZ(-15521.4462890625, 1880.005859375, -900.0)
+    call load
+    mass tp XYZ(-10435.16796875, -12899.16796875, 618.227294921875)
+    sleep 5
+    mass tp XYZ(3802.895263671875, -261.480712890625, 12.376953125)
+    call load
+    mass tp XYZ(-3795.508056640625, -716.1651000976562, 400.0)
+    call load
+    mass tp XYZ(7034.001953125, -6498.599609375, 31.89337158203125)
+    sleep 5
+    mass tp XYZ(-6111.75146484375, 8442.1416015625, -988.7218017578125)
+    call load
+    mass tp XYZ(-1715.291748046875, 16776.794921875, -1111.29296875)
+    call load
+    mass tp XYZ(-7380.0, 3034.215087890625, -1568.3880615234375)
+    sleep 5
+    mass tp XYZ(-164.752197265625, -1131.2147216796875, 1113.0740966796875)
+    call load
+    mass tp XYZ(-12559.6630859375, 10870.2431640625, -2400.0)
+    call dungeon
+    call load
+    mass tp XYZ(12201.32421875, -16424.58203125, -104.02104187011719)
+    sleep 5
+    until inzone Grizzleheim/GH_MainHub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-2772.488, -3596.814, -261.327)
+    call zeketurnin
+    }
+}
+block wysteria {
+  call dorm
+    if inzone WizardCity/WC_Ravenwood_Teleporter {
+        call gowysteria
+    }
+    call load
+    mass tp XYZ(-7343.837, 3468.569, -1749.785)
+    call zeke
+    if any hasquest "The Wallflowers" {
+    mass tp XYZ(-7267.47607421875, 10818.8994140625, -1749.708251953125)
+    sleep 5
+    mass tp XYZ(3249.490234375, 13010.0595703125, 750.1689453125)
+    call load
+    mass tp XYZ(-2068.9736328125, 18526.873046875, 1001.7387084960938)
+    sleep 5
+    mass tp XYZ(38.69209671020508, -1133.042236328125, -1.87548828125)
+    call load
+    mass tp XYZ(-10187.556640625, 7570.55615234375, -1714.3607177734375)
+    call load
+    mass tp XYZ(-1090.1859130859375, 6693.197265625, -13.6094970703125)
+    sleep 5
+    mass tp XYZ(10.092791557312012, -419.9738464355469, -13.609527587890625)
+    call load
+    mass tp XYZ(-863.7537841796875, 6967.74267578125, 60.214202880859375)
+    call load
+    mass tp XYZ(1436.5247802734375, 1746.218017578125, 0.20001220703125)
+    call dungeon
+    call load
+    mass tp XYZ(723.33056640625, 5566.4765625, -754.5423583984375)
+    sleep 5
+    until inzone Wysteria/PA_Hub {
+        mass sendkey END
+    }
+    call load
+    mass tp XYZ(-7197.92919921875, 3848.267578125, -1749.7855224609375)
+    call zeketurnin
+    }
+}
+
+block first_time_load { 
+    if NOT inzone WizardCity/WC_Hub {
+        times 50 {
+        log "you're a fucking idiot."
+        }
+    until mass windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+    mass sendkey ESC, .1
+    }
+	mass clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton' ]
+    mass clickwindow ['WorldView', 'mainWindow', 'btnExit']
+    }
+    else {
+    log "Welcome to the Ultimate Training Point Bot 2.0"
+    log "You will not receive support if you do not follow the instructions."
+    }
+}
+
+block start {
+    call first_time_load
+    call wizardcity
+    call krokotopia
+    call marleybone
+    call mooshu
+    call dragonspyre
+    call celestia
+    call zafaria
+    call avalon
+    call azteca
+    call khrysalis
+   call polaris
+    call mirage
+    call empyrea
+     call karamelle
+    call lemuria
+    call novus
+    call wallaru
+    call wysteria
+    call grizzleheim
+   
+    log "training points all completed"
+    kill
+}
+
+call start
+kill

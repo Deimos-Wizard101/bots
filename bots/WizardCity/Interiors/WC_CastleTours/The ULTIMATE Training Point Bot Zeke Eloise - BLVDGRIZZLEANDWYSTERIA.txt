@@ -1,0 +1,586 @@
+# @name: The ULTIMATE Training Point Bot Zeke Eloise
+# @zone: WizardCity/Interiors/WC_CastleTours
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: >= 1
+
+#THIS BOT ASSUMES YOU DONT HAVE ANYTHING UNLOCKED ALREADY, IF YOU DO, IT SHOULD HOPEFULLY STILL UNLOCK WHAT YOU DONT HAVE UNLOCKED. UNLOCKS COLOSSUS BLVD AND WYSTERIA FIRST SINCE PEOPLE MOSTLY ALREADY HAVE GRIZZLE. 
+#YES, ITS A BIT SLOW, I TRIED TO OPTIMIZE IT TO WHERE EVEN IF YOU ALREADY HAD SPECIFIC QUESTS UNLOCKED IT WILL STILL DO IT ALL.
+
+#GO HOME
+print HEADED TO WIZARD CITY
+mass sendkey HOME, 0.25
+sleep 0.25
+mass sendkey HOME, 0.25
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey X, 0.25
+sleep 0.25
+
+#GO TO WIZARD CITY
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#TO RAVENWOOD FROM WORLD DOOR
+print ARRIVED AT WIZARD CITY, HEADED TO AMBROSE
+mass tp XYZ(-91.9197006225586, -3242.167236328125, 243.96209716796875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 1
+
+#TO COMMONS FROM RAVENWOOD
+mass tp XYZ(16.70378303527832, -2203.21484375, -156.27130126953125)
+mass waitforzonechange completion
+sleep 1
+
+#TO AMBROSE OFFICE
+mass tp XYZ(-958.0257568359375, -2468.444580078125, 124.8658447265625)
+mass waitforzonechange completion
+sleep 1
+
+#TALK TO AMBROSE
+print ARRIVED AT AMBROSE, SPEAK FOR COLOSSUS BOULEVARD AND WYSTERIA
+mass tp XYZ(-236.8595733642578, 20.862802505493164, 3.0517578125e-05)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 5
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+
+#TO COMMONS FROM AMBROSE OFFICE
+print COLOSSUS AND WYSTERIA QUESTS ACQUIRED
+mass tp XYZ(-7.684447288513184, -764.6898193359375, -3.0517578125e-05)
+mass waitforzonechange completion 
+sleep 1
+
+#TO RAVENWOOD FROM COMMONS
+mass tp XYZ(-2.403843879699707, 1904.821533203125, -27.992279052734375)
+mass waitforzonechange completion
+sleep 1
+
+#WYSTERIA QUEST
+mass tp XYZ(370.28790283203125, -853.7957763671875, -28.7860107421875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey X, 0.25
+sleep 1
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+print WYSTERIA UNLOCKED
+sleep 1
+mass clickwindow ['WorldView', 'PayToPlay', 'subscribeBG', 'exitButtons', 'btnNoThanks']
+sleep 1
+
+#TO COMMONS FROM RAVENWOOD
+mass tp XYZ(15.017577171325684, -2202.550537109375, -156.18463134765625)
+mass waitforzonechange completion
+sleep 1
+
+#SHOPPING DISTRICT
+mass tp XYZ(1320.81396484375, -3562.50390625, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#TALK TO PRIVATE O'DOYLE
+mass tp XYZ(-2326.1669921875, -4695.91015625, -0.21490478515625)
+sleep 5
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+print COLOSSUS BOULEVARD UNLOCKED
+sleep 1
+
+#OLDE TOWN
+print HEADED TO GRIZZLEHEIM QUEST
+mass tp XYZ(-6146.65771484375, -3189.28466796875, -29.36358642578125)
+mass waitforzonechange completion
+sleep 1
+
+#GRIZZLEHEIM QUEST
+mass tp XYZ(-2251.486572265625, -3051.031494140625, -870.25787109375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 5
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+
+#TO COMMONS FROM OLDE TOWN
+print GRIZZLEHEIM QUEST ACQUIRED
+mass sendkey END, 0.25
+mass waitforzonechange completion
+sleep 1
+
+#TALK TO ZEKE IN COMMONS
+mass tp 
+XYZ(4696.57373046875, -1535.6314697265625, -24.34625244140625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 5
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+
+#GO TO LIBRARY
+mass tp XYZ(9737.0283203125, 2150.007568359375, 175.35467529296875)
+mass waitforzonechange completion
+sleep 1
+
+#TALK TO HAROLD
+mass tp XYZ(-3.7571611404418945, 139.13473510742188, 1.500274658203125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+
+#TO COMMONS FROM LIBRARY
+mass tp XYZ(-13.331256866455078, -615.2381591796875, 104.7139892578125)
+mass waitforzonechange completion
+sleep 1
+
+#SHOPPING DISTRICT
+mass tp XYZ(1320.81396484375, -3562.50390625, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#TO AUBERT QUICKHAMMER
+mass tp XYZ(5759.142578125, -2518.571044921875, -0.05413818359375)
+mass waitforzonechange completion
+sleep 1
+
+#TALK TO AUBERT QUICKHAMMER
+mass tp XYZ(519.9694213867188, 302.5440673828125, 1.149627685546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+
+#TO SHOPPING DISTRICT FROM FURNITURE/HOUSE SHOP
+mass tp XYZ(-38.26103210449219, -234.12596130371094, 1.125274658203125)
+mass waitforzonechange completion
+sleep 1
+
+#OLDE TOWN
+print RETURNING TO BALDAR FOR GRIZZLEHIM DEMO
+mass tp XYZ(-6146.65771484375, -3189.28466796875, -29.36358642578125)
+mass waitforzonechange completion
+sleep 1
+
+#GRIZZLEHEIM QUEST CONTINUED
+mass tp XYZ(-2251.486572265625, -3051.031494140625, -870.25787109375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass waitforzonechange completion
+sleep 1
+
+#TALK TO DAIN GOLDWRIGHT
+print ENTERED GRIZZLEHEIM DEMO
+mass tp XYZ(526.6461791992188, 2868.77783203125, 200.20004272460938)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+
+#TALK TO VIDAR SILVERTHREAD
+mass tp XYZ(1391.8148193359375, 4254.40185546875, 200.25998291015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+
+#TALK TO THRAIN STORMFRIEND
+mass tp XYZ(2066.472900390625, 5058.787109375, 200.25998291015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+
+#TALK TO BALDUR GOLDPAWS IN NORTHGUARD (DEMO GH) 
+mass tp XYZ(-2416.85400390625, -4575.65185546875, -280.3894958496094)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass waitforzonechange completion
+sleep 1
+
+#TO COMMONS FROM OLDE TOWN
+print FINISHED GRIZZLEHEIM DEMO
+mass sendkey END, 0.25
+sleep 0.25
+mass sendkey END, 0.25
+mass waitforzonechange completion
+sleep 1
+
+#TO AMBROSE OFFICE
+print GOING TO AMBROSE FOR UNLOCKING GRIZZLEHEIM
+mass tp XYZ(-958.0257568359375, -2468.444580078125, 124.8658447265625)
+mass waitforzonechange completion
+sleep 1
+
+#TALK TO AMBROSE
+print ARRIVED AT AMBROSE, SPEAK TO COMPLETE GRIZZLEHEIM
+mass tp XYZ(-236.8595733642578, 20.862802505493164, 3.0517578125e-05)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.25
+sleep 5
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+sleep 5
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 0.25
+mass sendkey SPACEBAR, 0.25
+sleep 1
+print GRIZZLEHEIM UNLOCKED
+kill
+

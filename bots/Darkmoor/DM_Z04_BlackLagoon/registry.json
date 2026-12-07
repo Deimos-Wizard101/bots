@@ -1,8 +1,18 @@
 {
   "zone": "Darkmoor/DM_Z04_BlackLagoon",
   "world": "Darkmoor",
-  "count": 3,
+  "count": 4,
   "bots": [
+    {
+      "name": "Hierophant of Destruction",
+      "zone": "Darkmoor/DM_Z04_BlackLagoon",
+      "world": "Darkmoor",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z04_BlackLagoon/Hierophant of Destruction.txt"
+    },
     {
       "name": "Hierophant of Destruction (Multi-Client)",
       "zone": "Darkmoor/DM_Z04_BlackLagoon",

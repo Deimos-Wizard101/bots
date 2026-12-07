@@ -1,0 +1,164 @@
+###deimos_expertmode
+# @name: [Expert Mode] Storm Hunter Stormbird + Empower + Street Sweeper Farmer
+# @zone: Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom
+# @author: Discord: Kaii
+# @format: expertmode
+# @clients: == 1
+
+#STREET SWEEPER + STORMBIRD + EMPOWER
+
+#THIS BOT FARMS FOR STREET SWEEPER TC AND STORMBIRD/CLANKER
+#THIS BOT ALSO FARMS GOLD / EMPOWERS / MARLEYBONE TC / ICE ARMOR
+#THIS BOT AUTO REFILLS MANA (YOU WONT NEED HEALTH IF YOU CAN ONESHOT)
+
+#THIS BOT AUTO REFILLS PET HAPINESS!
+
+#REQUIREMENTS
+#1. YOU MUST HAVE PET WITH STORM HUNTER ON IT
+#2. START THIS BOT IN BARKINGHAM PALACE YOU NEED MAIN HALL UNLOCKED
+#3. YOU MUST HAVE AUTO-DIALAUGE AND AUTO-COMBAT ENABLED
+
+block do_boss {
+	#SIGIL
+	p1 tp XYZ(208.88650512695312, -8494.4169921875, -4257.875)
+	wait 0.2
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+	print "HIT X ON SIGIL"
+	p1 sendkey X, 0.1
+	p1 waitforzonechange completion
+	wait 0.2
+
+	#FIRST FIGHT
+	p1 tp XYZ(474.00799560546875, -342.04931640625, 0.20001220703125)
+	print "WAITING FOR FIRST BATTLE TO FINISH"
+	p1 waitforcombat completion
+	print "FIRST BATTLE FINISH"
+	wait 0.2
+
+	#DOOR
+	p1 tp XYZ(59.707984924316406, 1644.763427734375, 0.200042724609375)
+	p1 waitforzonechange completion
+	wait 0.2
+
+	#FIRST BOSS
+	p1 tp XYZ(485.4101867675781, -352.671142578125, 0.0)
+	print "WAITING FOR SECOND BATTLE TO FINISH"
+	p1 waitforcombat completion
+	print "SECOND BATTLE FINISH"
+
+	#CONTINUE TEXT
+	p1 tp XYZ(-8.218242645263672, 211.92401123046875, 0.200042724609375)
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	wait 2
+
+	#DOOR
+	p1 tp XYZ(81.19804382324219, 1661.6839599609375, 0.200042724609375)
+	p1 waitforzonechange completion
+	wait 0.2
+
+	#BOSS TEXT
+	p1 tp XYZ(-37.097293853759766, -2268.466552734375, 3.86212158203125)
+
+	#BOSS
+	p1 tp XYZ(492.1723937988281, -1339.114501953125, 3.8620800971984863)
+	print "WAITING FOR FINAL BATTLE TO FINISH"
+	p1 waitforcombat completion
+	print "FINAL BATTLE FINISH"
+	wait 0.2
+}
+
+block do_chest {
+	p1 waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+	wait 2
+	print "GETTING STORM HUNTER TC"
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+	wait 10
+}
+
+block do_exit {
+	#FINAL ROOM CHEF WHIP
+	p1 tp XYZ(-760.0344848632812, -1247.9354248046875, 3.862091064453125)
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	wait 2
+
+	#EXIT
+	p1 tp XYZ(-1326.45849609375, -1565.04296875, 3.862091064453125)
+	p1 waitforzonechange completion
+	wait 0.2
+
+	#MANA
+	p1 tp XYZ(-451.4637756347656, -7344.6015625, -4459.77099609375)
+	wait 0.2
+	p1 entitytp Mana
+	wait 0.4
+
+}
+
+block refill_hap {
+	#Open Pet Options
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+	wait 0.2
+	#Open Happiness Window
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+	wait 0.2
+	#Right Arrow
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'btnNextCards']
+	wait 0.2
+	#2nd Snack
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+	wait 0.2
+	#Feed Stack
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+	wait 0.2
+	#Close Snacks Window
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+	wait 0.2
+	#Close Pet Options
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+	wait 0.2
+}
+
+block wait_time {
+	wait 90
+}
+
+
+block reg_run {
+	times 1 {
+		call do_boss
+	}
+	times 1 {
+		call wait_time
+	}
+	times 1 {
+		call do_chest
+	}
+	times 1 {
+		call do_exit
+	}
+	times 1 {
+		call refill_hap
+	}
+}
+block chest_run {
+	times 1 {
+		call do_boss
+	}
+	times 1 {
+		call do_chest
+	}
+	times 1 {
+		call do_exit
+	}
+	times 1 {
+		call refill_hap
+	}
+}
+times 1 {
+	call chest_run
+}
+times 999 {
+	call reg_run
+}

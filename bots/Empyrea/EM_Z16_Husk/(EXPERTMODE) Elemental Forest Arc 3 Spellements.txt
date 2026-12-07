@@ -1,0 +1,199 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Elemental Forest Arc 3 Spellements
+# @zone: Empyrea/EM_Z16_Husk
+# @author: Discord: syrup
+# @format: expertmode
+# @clients: > 2
+
+# Elemental Trees for King Art -> Scion Spellements
+# 3/15/2025 
+block p1_load {
+    loop {
+        if not p1 loading {
+            sleep 1
+            break
+        }
+    }
+    print p1 loaded
+}
+block p2_load {
+    loop {
+        if not p2 loading {
+            sleep 1
+            break
+        }
+    }
+ 
+block load_stall {
+    block p1_stall {
+        times 5 {
+            if p1 loading {
+                print p1 loading
+                break
+            }
+            sleep 1
+        }
+    }
+
+    block p2_stall {
+        times 5 {
+            if p2 loading {
+                print p2 loading
+                break
+            }
+            sleep 1
+        }
+    }
+            }
+            sleep 1
+        }
+    }
+    call p1_stall
+    if playercountabove 1 {
+        call p2_stall
+    }
+}
+block load {
+    call load_stall
+    call p1_load 
+    if playercountabove 1 {
+        call p2_load
+    }
+}
+
+
+block potionentry {
+	if inzone Empyrea/Interiors/EM_Z16_I02_ElementalGrove {
+		mass tp XYZ(-82.48497772216797, -2719.57421875, 112.74887084960938)
+		mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+		sleep 1
+		mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+		call load
+	}
+else {
+		mass buypotions ifneeded
+		until mass hasxyz XYZ(0,100000,0) {
+		mass tp XYZ(0,100000,0) 
+}
+	sleep 1
+	until mass hasxyz XYZ(10351.830078125, 17403.30078125, 3065.185791015625) {
+	mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625) 
+}
+	sleep 1
+	mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+	mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+	mass sendkey X, 2
+	sleep 10
+	call load
+	
+	}
+}
+block getpotion { 
+
+	
+	while inzone Empyrea/Interiors/EM_Z16_I04_StormTitan {
+		until mass hasxyz XYZ(0,100000,0) {
+			mass tp XYZ(0,100000,0)
+	}
+			sleep 1
+			until mass hasxyz XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875) {
+			mass tp XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875) 
+	}
+		mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+		mass sendkey X, 1
+		mass waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+		sleep 1
+		mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+		sleep 1
+		mass tp XYZ(-33.739017486572266, -2512.6044921875, -2.00518798828125)
+		mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+		sleep 1
+		mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+		sleep 2
+		call load
+	}
+
+}
+
+	
+block dungeon {
+		sleep 1
+		p1 usepotion 15 10
+		p2 usepotion 15 10
+		until mass hasxyz XYZ(0,100000,0) { 
+		mass tp XYZ(0,100000,0)
+}
+	sleep 1
+	until mass hasxyz XYZ(-10130.16796875, 16135.705078125, 1093.64501953125) {
+	mass tp XYZ(-10130.16796875, 16135.705078125, 1093.64501953125)
+ }
+	sleep 1
+	until mass hasxyz XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625) {
+	mass tp XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625) 
+}
+	sleep 1
+	mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+	mass sendkey X, 1
+	mass sendkey X, 1
+	mass sendkey X, 1
+	mass sendkey X, 1
+	mass sendkey X, 1
+	sleep 15
+	call load
+	if inzone Empyrea/Interiors/EM_Z16_I02_ElementalGrove { 
+	call load
+	sleep .5 
+	until mass hasxyz  XYZ(6323.9375, 10018.529296875, -74.27801513671875) {
+	mass tp XYZ(6323.9375, 10018.529296875, -74.27801513671875)
+	}
+	mass waitforcombat completion
+	until mass hasxyz XYZ(-82.48497772216797, -2719.57421875, 112.74887084960938) {
+	mass tp XYZ(-82.48497772216797, -2719.57421875, 112.74887084960938)
+}
+	mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	sleep 1
+	mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	call load
+	}
+else {
+	until mass hasxyz XYZ(0,100000,0) { 
+		mass tp XYZ(0,100000,0)
+}
+until mass hasxyz XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625) {
+	mass tp XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625) 
+}
+	sleep 1
+	mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+	mass sendkey X, 1
+	mass sendkey X, 1
+	mass sendkey X, 1
+	mass sendkey X, 1
+	mass sendkey X, 1
+}
+		}
+	block fail {
+		print 'running fail'
+			if not inzone  Empyrea/EM_Z16_Husk {
+			mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+			call load 
+			}
+		
+	}
+		
+			if mass windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+				if not inzone  Empyrea/EM_Z16_Husk {
+				call fail
+				}
+				call dungeon
+				call fail
+			}
+				 else {
+				call fail
+				call potionentry
+				call getpotion
+				
+			}
+		
+		
+	
+

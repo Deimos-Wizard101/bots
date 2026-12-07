@@ -1,0 +1,27 @@
+{
+  "zone": "Wallaru/WL_Z02_Outback",
+  "world": "Wallaru",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Lord Very-Tall farming bot",
+      "zone": "Wallaru/WL_Z02_Outback",
+      "world": "Wallaru",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z02_Outback/Lord Very-Tall farming bot.txt"
+    },
+    {
+      "name": "rebel mine (last boss only) 1-4p (drops 8% outgoing CIRCLE jewels & 6% pierce)",
+      "zone": "Wallaru/WL_Z02_Outback",
+      "world": "Wallaru",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z02_Outback/rebel mine (last boss only) 1-4p (drops 8% outgoing CIRCLE jewels & 6% pierce).txt"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+###deimos_expertmode
+# @name: Von Shane Amulets lv 100 farm
+# @zone: G14_DM
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: >= 1
+
+##################################################################################
+block playstyle {
+    loadplaystyle `
+### p2
+any<aura> | storm lord[epic] | stormblade[sharp] @ self | any<aoe>[epic]
+### p1
+{1}
+dark[sharp] @ ally(0)
+feint mass | dark[sharp] @ ally(0) | any<damage>[epic] @ boss
+
+
+    `
+}
+##################################################################################
+block waitforfree {
+    times 300 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+    sleep 0.5
+}
+##################################################################################
+block recall {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call waitforfree
+}
+##################################################################################
+block remove_marker {
+    sleep 0.1
+    cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    sleep 1
+    while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 1
+        cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        if not windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+            break
+        }
+        sleep 1
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+
+
+block buypotions_ifneeded {
+    if any potioncount 0 {
+        call remove_marker
+        if any potioncountabove 0 {
+            sameany clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+            sleep 0.1
+        }
+        buypotions ifneeded
+        call waitforfree 
+    }
+}
+##################################################################################
+block start {
+    usepotion 10 5
+    call buypotions_ifneeded
+    if any inzone G14_DM/DM_Z04_LandingZone2 {
+        sameany minustp XYZ(0, 0, 800)
+        sleep 1
+        sameany tp XYZ(-2061.953, 1894.170, 755.513)
+        times 40 {
+        if any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break 
+        } else {
+            sleep 0.1 
+        }
+    }
+    times 3 {
+        sendkey X 0.1    
+    }
+    call waitforfree
+    }
+}
+##################################################################################
+block wisps {
+    times 3 {
+        if any inrange "health" {
+            entitytp health
+        }
+        if any inrange "mana" {
+            entitytp mana
+        }
+    }
+    sleep 0.5
+} 
+        
+##################################################################################
+block dungeon {
+    if any inzone G14_DM/Interiors/DM_Z05_I01_Hallway {
+        tp XYZ(-1978.7791748046875, 15313.3955078125, 755.51806640625) #1
+        call waitforfree
+    } 
+    if any inzone G14_DM/Interiors/DM_Z05_I02_Hallway {
+        tp XYZ(2658.288, 19334.039, 755.521)
+    call waitforfree
+    }
+    if any inzone G14_DM/Interiors/DM_Z05_I03_Staircase {
+        tp XYZ(-461.9855651855469, -250.43533325195312, 1100.19970703125) #3
+    call waitforfree
+    }
+    if any inzone G14_DM/Interiors/DM_Z05_I05_Hallway {
+        tp XYZ(-1934.6512451171875, 4783.76025390625, 755.513671875) #4
+    call waitforfree
+    }if any inzone G14_DM/DM_Z05_Library { #von shane
+        mass tp closestmob
+        call playstyle
+        until incombat {
+            sleep 0.1
+        }
+        if incombat {
+            waitforcombat completion
+        }
+        waitforfree
+        sleep 1
+        call recall
+    }
+}
+##################################################################################
+call wisps
+call start
+times 50 {
+    if sameplace {
+        break
+    } else {
+        sleep 0.1
+    }
+}
+if not sameplace {
+    call recall
+}
+call dungeon

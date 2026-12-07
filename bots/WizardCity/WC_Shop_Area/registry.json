@@ -1,0 +1,37 @@
+{
+  "zone": "WizardCity/WC_Shop_Area",
+  "world": "WizardCity",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Rate my stitch bot",
+      "zone": "WizardCity/WC_Shop_Area",
+      "world": "WizardCity",
+      "author": "Discord: Tranzmuter (Luke)",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Shop_Area/Rate my stitch bot.txt"
+    },
+    {
+      "name": "Titanium Bot (Boot Vendor in the Shopping District)",
+      "zone": "WizardCity/WC_Shop_Area",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Shop_Area/Titanium Bot (Boot Vendor in the Shopping District).txt"
+    },
+    {
+      "name": "unicorn wayshopping district wisps logic",
+      "zone": "WizardCity/WC_Shop_Area",
+      "world": "WizardCity",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Shop_Area/unicorn wayshopping district wisps logic.txt"
+    }
+  ]
+}

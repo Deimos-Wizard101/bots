@@ -1,0 +1,115 @@
+###deimos_expertmode
+# @name: Hierophant Of Destruction (Outsider Relic Farm)
+# @zone: Darkmoor
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: >= 1
+
+block playstyle {
+    loadplaystyle `
+### p2
+Detonate 
+### p1
+any<aoe>[epic] @ enemy | tri blade @ ally(1)
+### p4
+feint mass @ boss | tri blade[sharp] @ ally(1)
+### p3
+any<trap> @ boss | any<aoe>[epic] @ enemy
+    `
+}
+
+block waitforfree {
+    times 200 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+        while any hasdialogue {
+            any sendkey SPACEBAR
+        }
+    }
+    while any hasdialogue {
+        any sendkey SPACEBAR
+    }
+}
+
+if any inzone Darkmoor/DM_Z04_BlackLagoon {
+    print clients entering sigil 
+    print anyplayerlist 
+    any minustp XYZ(0, 0, 500)
+    sleep 1 
+    any tp XYZ(-9087.090, -2061.239, 57.069)
+    times 50 {
+        if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break 
+        } else {
+            sleep 0.1 
+        }
+    }
+    times 3 {
+        any sendkey X
+    }
+    call waitforfree
+    times 100 {
+        if sameplace {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+if not sameplace {
+    while any inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {
+        any minustp XYZ(0, 0, 500)
+                sleep 1 
+                any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+                call waitforfree
+                sleep 1
+    }
+    sleep 0.1 
+} else {
+    if inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {
+        usepotion 10 10 
+        if any hasxyz XYZ(-1019.807, 2932.834, 371.009) and not incombat {
+            any tp XYZ(-280.388, 1995.532, 371.009)
+            sleep 1 
+call playstyle
+            
+           
+        }
+        times 100 {
+            if incombat {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        waitforfree 
+        sleep 0.1 
+        times 1 {
+            if any inrange "mana" {
+                any entitytp mana
+            }
+            if any inrange "health" {
+                any entitytp health
+            }
+        }
+        if not any hasxyz XYZ(-1019.807, 2932.834, 371.009) and not any incombat {
+            while any inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {
+                any minustp XYZ(0, 0, 500)
+                sleep 1 
+                any tp XYZ(-1251.784, 3176.639, 371.009) 
+                call waitforfree
+                sleep 1
+            }
+            sleep 0.1
+        }
+    }
+}
+
+

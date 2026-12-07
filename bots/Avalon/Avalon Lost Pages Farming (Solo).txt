@@ -1,0 +1,46 @@
+# @name: Avalon Lost Pages Farming (Solo)
+# @zone: Avalon
+# @author: Discord: Twizzlers
+# @format: bot
+# @clients: == 1
+
+p1 buypotions ifneeded
+mass usepotion 50 20
+sleep 1
+p1 tp XYZ(-6557.130859375, 14068.1279296875, 6.934417724609375)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 waitforzonechange from Avalon/AV_Z02_HighRoad
+sleep 1
+p1 tp XYZ(34.920509338378906, -1902.362060546875, 1.999969482421875)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 waitforzonechange from Avalon/Interiors/PageEvent/AV_LandingZone
+p1 tp XYZ(-6.992119312286377, -2002.6595458984375, 1.99969482421875)
+p1 waitforzonechange from Avalon/Interiors/PageEvent/AV_TrashMobs
+sleep 1
+p1 tp closestmob
+mass waitforcombat completion
+sleep 2
+mass sendkey ESC, .01
+Sleep 1.2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 1.2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 1.2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 1.2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 2
+p1 tp XYZ(77.26517486572266, 1027.8436279296875, 2.000030517578125)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 waitforzonechange from Avalon/Interiors/PageEvent/AV_LandingZone
+sleep 1

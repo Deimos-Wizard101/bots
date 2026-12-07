@@ -1,0 +1,80 @@
+###deimos_expertmode
+# @name: Sinbad Gauntlet - Metallossus Rank 7
+# @zone: Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01
+# @author: Discord: Khan
+# @format: expertmode
+# @clients: > 1
+
+block Tp_To_Mule {
+    sleep 3
+    except p1 friendtp WOLF
+	sleep 5
+}
+
+block Gauntlet {	
+    if except p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        if except p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "sinbad & the iron sultan gauntlet" {
+
+            times 10 {
+                except p1 sendkey X, .1
+            }
+            except p1 waitforzonechange completion
+            sleep 2
+
+            except p1 tp XYZ(2636.720947265625, -5907.14501953125, -2053.343994140625)
+            sleep 2
+            except p1 tp XYZ(3696.614990234375, -6105.41796875, -2053.363037109375)
+
+            until except p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                sleep .01
+            }
+
+            times 50 {
+                except p1 sendkey X, .1
+            }
+
+            while except p1 hasdialogue {
+                sleep 1
+            }
+
+            until NOT except p1 inzone Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01 {
+                except p1 tp XYZ(3806.1474609375, -2151.30224609375, -1903.033203125)
+            }
+
+            while except p1 loading {
+                sleep 2
+            }
+
+            except p1 tp XYZ(1484.6866455078125, 4054.03857421875, -3542.573486328125)
+            except p1 turncam 2.64
+            sleep 1
+            
+            mass usepotion 40, 15
+            sleep 1
+
+            if except p1 inrange "HG_Sinbad_Colossus_25" {
+                except p1 entitytp HG_Sinbad_Colossus_25
+                except p1 waitforcombat completion
+                sleep 3
+                print "Dungeon run complete"
+                return
+            }
+        }
+    }
+}
+
+block Farm_Dungeon {
+
+    # Go to mule
+    call Tp_To_Mule
+    sleep 3
+
+    # Run dungeon
+    call Gauntlet
+
+    call Farm_Dungeon
+}
+
+
+call Farm_Dungeon
+

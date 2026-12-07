@@ -1,8 +1,58 @@
 {
   "zone": "Karamelle",
   "world": "Karamelle",
-  "count": 1,
+  "count": 9,
   "bots": [
+    {
+      "name": "Heidi Bot",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Karamelle/Heidi Bot.txt"
+    },
+    {
+      "name": "Karamelle Zeke Bot",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: AWM",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Karamelle/Karamelle Zeke Bot.txt"
+    },
+    {
+      "name": "Karamelle ZekeEloise Bot",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Karamelle/Karamelle ZekeEloise Bot.txt"
+    },
+    {
+      "name": "New Heidi bot",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Karamelle/New Heidi bot.txt"
+    },
+    {
+      "name": "Parchment Bot (Sweetzburg, Karamelle)",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Karamelle/Parchment Bot (Sweetzburg, Karamelle).txt"
+    },
     {
       "name": "Ratings Board (Sigil)",
       "zone": "Karamelle",
@@ -12,6 +62,36 @@
       "clients": "== 1",
       "description": "The dungeon is locked behind a sequence of side quests.\nDIALOGUE + COMBAT + NO DROPS (ON).\nALLOW ENDORSEMENTS (NO).\nDORM EQUIPPED.\nSTART ANYWHERE.\nSUPPORTS P1 ONLY.\nFOR MULTIPLE CLIENTS, USE MULTIPLE INSTANCES OF DEIMOS [Unbind \"Kill Tool\" Hotkey].",
       "path": "bots/Karamelle/[P1 Only][Full Automation] Gold Farm - Buy Bazaar Snacks - Transfer to Shared-Bank (Stacking Sliders Bug) - Karamelle City - Ratings Board(Sigil).txt"
+    },
+    {
+      "name": "Uwe Farming bot",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: adquantum",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Karamelle/Uwe Farming bot.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     }
   ]
 }

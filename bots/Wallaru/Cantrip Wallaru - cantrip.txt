@@ -1,0 +1,211 @@
+###deimos_expertmode
+# @name: Cantrip Wallaru
+# @zone: Wallaru
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+block HandleCantrip {
+    sleep 1.5
+    if mass inrange "Chest-Ritual" {
+        # Open Menu
+        until mass windowvisible ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites'] {
+            mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+        }
+
+        # Handle Spell
+        mass clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites']
+        mass clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+
+        sleep 7
+    }
+}
+
+##### WARNING #####
+# THE CLICKS ARE SET FOR 1024x768 CHANGE FOR YOUR OWN RESOLUTION (Resolution 1024x768 formula: X/2 - 10 | Y/2 - 10)
+# FOR FAST EDITING USE A CODING IDE OR NOTEPAD
+# CTRL + F SEARCH THE WORD YOU WANT TO CHANGE CLICK THE LEFT ARROW
+# THEN PUT THE REPLACEMENT WORD IN THERE AND HIT REPLACE ALL
+
+block RoamZones {
+    if mass inzone Wallaru/WL_Z06_CollieRanch {
+
+        # Backside of porch
+        mass teleport XYZ(18.316, -10192.982, -190.949)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(18.316, -10192.982, -190.949)
+            mass click 505, 375
+        }
+
+        # Entrance
+        mass teleport XYZ(369.712, -1441.751, -544.613)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(369.712, -1441.751, -544.613)
+            mass click 505, 375
+        }
+
+        sleep 8
+    }
+
+    elif mass inzone Wallaru/WL_Z05_Wobbegong_JT {
+
+        # Water puddle
+        mass teleport XYZ(-1752.594, 773.150, -121.725)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(-1752.594, 773.150, -121.725)
+            mass click 505, 375
+        }
+
+        # Outside of Billabong
+        mass teleport XYZ(-7027.332, 6905.311, 207.200)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(-7027.332, 6905.311, 207.200)
+            mass click 505, 375
+        }
+
+        # Entrance
+        mass teleport XYZ(-10359.089, -8123.236, 208.230)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(-10359.089, -8123.236, 208.230)
+            mass click 505, 375
+        }
+        
+        sleep 8
+    }
+
+    elif mass inzone Wallaru/WL_Z08_BillabongResort {
+
+        # Right side front
+        mass teleport XYZ(3355.032, 10153.665, 1.999)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(3355.032, 10153.665, 1.999)
+            mass click 505, 375
+        }
+
+        # Left side front
+        mass teleport XYZ(-4123.314, 10818.980, 1.999)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(-4123.314, 10818.980, 1.999)
+            mass click 505, 375
+        }
+
+        # Left side back
+        mass teleport XYZ(-4009.287, 23498.492, 1.999)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(-4009.287, 23498.492, 1.999)
+            mass click 505, 375
+        }
+
+        # Right side back
+        mass teleport XYZ(4093.996, 23792.593, 1.999)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(4093.996, 23792.593, 1.999)
+            mass click 505, 375
+        }
+
+        # Entrance
+        mass teleport XYZ(45.821, -2872.029, 1.999)
+        call HandleCantrip
+        times 2 {
+            mass entitytp Chest-Ritual
+            mass teleport XYZ(45.821, -2872.029, 1.999)
+            mass click 505, 375
+        }
+
+        sleep 8
+    }
+}
+
+block HandleTruckTP {
+    until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow'] {
+        mass sendkey X, 0.2
+    }
+
+    mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+    sleep 0.4
+    mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+
+    waitforzonechange completion
+}
+
+block RoamZonesLoop {
+    sleep 1 # Buffer
+    call RoamZones
+
+    # CollieRanch -> Wobbbegong
+    if mass inzone Wallaru/WL_Z06_CollieRanch {
+        mass teleport XYZ(1063.938, 3221.932, -547.948)
+    }
+    # Wobbegong -> Billabong
+    elif mass inzone Wallaru/WL_Z05_Wobbegong_JT {
+        mass teleport XYZ(-14154.994, 8857.826, 186.684)
+    }
+    # Billabong -> CollieRanch
+    elif mass inzone Wallaru/WL_Z08_BillabongResort {
+        until mass windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "<center>press <image;gui/art/art_keyboard_x.dds>" { 
+            mass teleport XYZ(-1328.121, 1040.968, 22.000)
+        }
+        call HandleTruckTP
+    }
+    # Hub (Hope Springs) -> CollieRanch
+    elif mass inzone Wallaru/WL_Z01_Hub {
+        until mass windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "<center>press <image;gui/art/art_keyboard_x.dds>" { 
+            mass teleport XYZ(2933.808837890625, 15671.5625, 2.0)
+        }
+        call HandleTruckTP
+    }
+}
+
+block CheckSettings {
+	until mass windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions'] {
+		mass sendkey ESC, 0.1
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'VideoButton']
+	}
+
+    # Use this if you want to have a specific Screentype when farming cantrips
+    #until mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue'] contains "Off" {
+    #    mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft']
+    #}
+
+    # Use this if you want to have a specific resolution when farming cantrips
+    #until mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue'] contains "1280x720" {
+    #    mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft']
+    #}
+
+	mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton']
+}
+
+#call CheckSettings
+
+loop {
+    if NOT playercount 3 {
+        print 3 clients required or a client disconnected
+        kill
+    }
+
+    if any energybelow 5 {
+        until mass energyabove 5 {
+            sleep 2
+        }
+    }
+
+    call RoamZonesLoop
+}

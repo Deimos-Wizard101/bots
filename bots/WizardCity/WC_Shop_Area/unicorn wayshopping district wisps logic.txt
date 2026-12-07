@@ -1,0 +1,50 @@
+# @name: unicorn wayshopping district wisps logic
+# @zone: WizardCity/WC_Shop_Area
+# @author: Discord: hail{legend}
+# @format: bot
+# @clients: == 1
+
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+p1 sendkey HOME 0.1
+p1 waitforzonechange completion
+sleep 2
+p1 sendkey S 1
+p1 waitforzonechange completion
+p1 tp XYZ(-1.195801019668579, -1615.577880859375, -58.8028564453125)
+p1 sendkey S 1
+p1 waitforzonechange completion
+p1 tp XYZ(6101.66259765625, 5101.29736328125, -27.90960693359375)
+p1 sendkey S 1
+p1 waitforzonechange completion
+p1 tp XYZ(-9414.7236328125, 9910.73828125, 30.071624755859375)
+p1 entitytp Health
+sleep 2
+p1 entitytp Health
+sleep 2
+p1 entitytp Health
+p1 tp XYZ(-15877.873046875, 13570.1259765625, 56.849273681640625)
+p1 entitytp Health
+sleep 2
+p1 entitytp Health
+sleep 2
+p1 entitytp Health
+p1 tp XYZ(-4.146893501281738, -784.4053955078125, 0.031005859375)
+p1 sendkey S 1
+p1 waitforzonechange completion
+p1 tp XYZ(1298.8658447265625, -3340.75, -27.9923095703125)
+p1 sendkey W 1
+p1 entitytp Mana
+sleep 2
+p1 entitytp Mana
+sleep 2
+p1 entitytp Mana
+sleep 2
+p1 tp XYZ(-2553.74365234375, -3573.29052734375, -29.36358642578125)
+p1 entitytp Mana
+sleep 2
+p1 entitytp Mana
+sleep 2
+p1 entitytp Mana
+sleep 2
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+p1 waitforzonechange completion

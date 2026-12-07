@@ -1,0 +1,90 @@
+# @name: Automated King Det
+# @zone: WizardCity/WC_Golem_Tower
+# @author: Discord: Funnybunny
+# @format: bot
+# @clients: > 1
+
+# Change P1Name to the name of your character on client p1
+# p1 client is your hitter; p2:p3:p4 are your feint carriers 
+# Under Wizard101 Settings Make sure double click to Teleport is Off
+# Make sure Combat and Dialogue are on 
+# Start Bot At Sigil
+
+#    Use pots ifneeded
+mass waitforfree 
+mass buypotions ifneeded 
+mass usepotion 25 20
+log "POTIONS"
+
+#    Entering Dungeon 
+p1 waitforfree 
+p1 tp XYZ(12998, -15124, 107)  # Teleport to the entrance
+log "ENTRANCE"
+sleep 1
+p1 walkto XYZ(13002, -15426, 180) # Walk to Sigil
+sleep 1
+
+log "WAITING FOR DUNGEON"
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+
+except p1 friendtp P1Name 
+except p1 waitforzonechange completion
+sleep 2
+
+#    Fights 
+
+log "FIRST FIGHT"
+mass walkto XYZ(14, -4846, 539)  # Walk to 1st Dialogue
+sleep 1
+except p1 tp XYZ(-41, -3414, 539) # Support Teleport to 1st Fight
+p1 tp XYZ(-41, -3414, 539) #Hitter Teleport to 1st Fight
+mass waitforcombat completion # Wait for Fight to End
+sleep 1
+mass sendkey A, 0.3 
+sleep 0.1
+mass sendkey D, 0.3
+sleep 12
+
+log "SECOND FIGHT"
+mass tp XYZ(-287, -1571, 539) # Teleport to 2nd Dialogue
+sleep 1
+except p1 tp XYZ(83, -199, 0) #Support Teleport to 2nd Fight
+sleep 4
+p1 tp XYZ(83, -199, 0) Hitter Teleport to 2nd Fight
+mass waitforcombat completion # Wait for Fight to End
+sleep 6
+
+log "FINAL FIGHT"
+p1 tp XYZ(-916, 747, 0) # Teleport to 3rd Dialogue
+sleep 0.5
+p1 press X, 0.1 
+sleep 1.5
+p1 tp XYZ(-12, 1131, 0) # Teleport to Door
+p1 waitforzonechange completion
+sleep 1
+except p1 friendtp P1Name
+mass waitforfree
+mass walkto XYZ(14, 2423, 1) # Walk to Final Dialogue
+sleep 4
+
+except p1 tp XYZ(-333, 1307, 1) # Start combat
+sleep 7
+p1 tp XYZ(-333, 1307, 1) # Hitter Stagger Join
+mass waitforcombat completion # Wait for Fight to End
+sleep 4
+
+log "RETURN TO DUNGEON"
+p1 sendkey END, 0.1
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ( -6300, 2670, 229) # The Commons
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-3573, 1931, 50) # Golem Court
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1

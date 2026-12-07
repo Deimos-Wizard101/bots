@@ -1,0 +1,82 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+loadplaystyle `
+	### p1
+`
+
+# EXAMPLE: DM-StandIn-SisterSanderson_01
+setvar CustomMobEntity = None
+
+setvar EnterZoneWithHealth = XYZ(0, 0, 0)
+setvar ReturnToFarmingZone = XYZ(0, 0, 0)
+setvar OutsideZoneHealth = False
+
+block WaitToLoad {
+    until not mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+}
+
+loop {
+	if any manabelow 15 {
+		until not mass inrange "Mana" {
+			mass entitytp Mana
+		}
+
+		until mass inrange "Mana" {
+			mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+		}
+
+        while any inrange "Mana" and any manabelow 100% {
+            mass entitytp Mana
+        }
+
+		mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+		call WaitToLoad
+	}
+	else {
+		until mass incombat {
+			if not CustomMobEntity == None {
+				mass teleport CustomMobEntity
+			}
+			else {
+				mass teleport closestmob
+			}
+		}
+
+		mass waitforcombat completion
+		mass waitforfree
+
+		if any healthbelow 100% {
+			if OutsideZoneHealth == True {
+				until mass inrange "Health" {
+					mass teleport EnterZoneWithHealth # Exit area
+				}
+
+				while any inrange "Health" and any healthbelow 100% {
+					mass entitytp Health
+				}
+
+				until mass hasxyz ReturnToFarmingZone {
+					mass teleport ReturnToFarmingZone # Enter area
+				}
+
+				call WaitToLoad
+			}
+			else {
+				while any inrange "Health" and any healthbelow 100% {
+					mass entitytp Health
+				}
+			}
+		}
+	}
+}

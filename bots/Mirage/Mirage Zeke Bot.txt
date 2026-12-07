@@ -1,0 +1,106 @@
+# @name: Mirage Zeke Bot
+# @zone: Mirage
+# @author: Discord: connor
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(3420.452880859375, -4877.20458984375, 684.22314453125)
+sleep 4
+mass tp XYZ(-6197.27197265625, -1486.9588623046875, 0.052032470703125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-24093.595703125, -5017.71484375, -1805.2496337890625)
+sleep 2
+mass tp XYZ(-9710.578125, 8307.7861328125, -1845.4342041015625)
+sleep 2
+mass tp XYZ(-4828.2158203125, 7088.5673828125, -376.838134765625)
+sleep 8
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-6381.876953125, -1024.4158935546875, 0.05194091796875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-11153.7734375, -12027.7431640625, -4351.24365234375)
+sleep 22
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-4993.80712890625, -1401.63427734375, 0.05194091796875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-3289.33935546875, -2207.840576171875, -1618.77685546875)
+sleep 2
+mass tp XYZ(4326.583984375, 268.17974853515625, -2014.2667236328125)
+sleep 19
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-6292.4267578125, -456.9617919921875, 0.05206298828125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-4991.2216796875, 4226.634765625, -3501.383544921875)
+sleep 2
+mass tp XYZ(564.7321166992188, 5619.07568359375, -4254.4599609375)
+sleep 2
+mass tp XYZ(3043.88232421875, 1881.000732421875, -4489.83349609375)
+sleep 18
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-4781.736328125, -872.2318725585938, 0.05194091796875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-5684.0, -376.0, -2896.0)
+sleep 2
+mass tp XYZ(-4255.72314453125, -7064.16357421875, -4768.51904296875)
+sleep 2
+mass tp XYZ(1313.969482421875, -5403.36181640625, -4768.51904296875)
+sleep 16
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-6376.48046875, -1001.139892578125, 0.052032470703125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-5797.265625, -7412.82568359375, -1536.0521240234375)
+sleep 2
+mass tp XYZ(-1343.8853759765625, -5504.64599609375, 3783.83447265625)
+sleep 2
+mass tp XYZ(-1343.8853759765625, -5504.64599609375, 3783.83447265625)
+sleep 2
+mass tp XYZ(-406.2041015625, -12419.3447265625, 4003.642578125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-1916.80615234375, -2266.00390625, 10.05999755859375)
+sleep 16
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2

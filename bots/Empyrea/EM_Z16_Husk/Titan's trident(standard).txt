@@ -1,0 +1,60 @@
+# @name: Titan's trident(standard)
+# @zone: Empyrea/EM_Z16_Husk
+# @author: Discord: Haaris
+# @format: bot
+# @clients: > 4
+
+print Checking if need to buy potions
+mass buypotions ifneeded
+print Using potions at 50% hp, 10% mana
+mass usepotion 50, 10
+print Teleporting to sigil
+mass tp XYZ(10648.0, 16944.0, 3065.185791015625)
+print Pressing X key
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+print Waiting for zone to change
+mass waitforzonechange completion
+print Walking to level scaling elixir
+mass walkto XYZ(-307.0785827636719, -1112.8597412109375, 2.771453857421875)
+sleep 6
+print Buying level scaling elixirs
+p1 sendkey X, 0.1
+sleep 2
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+p2 sendkey X, 0.1
+sleep 2
+p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+sleep 3
+p3 sendkey X, 0.1
+sleep 2
+p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+p4 sendkey X, 0.1
+sleep 2
+p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+print Joining fight in order
+p1 tp XYZ(-660.0, 224.0, 2.771484375)
+sleep 0.5
+p2 tp XYZ(-660.0, 224.0, 2.771484375)
+sleep 0.5
+p3 tp XYZ(-660.0, 224.0, 2.771484375)
+sleep 0.5
+p4 tp XYZ(-660.0, 224.0, 2.771484375)
+print Waiting for fight to finish
+mass waitforcombat completion
+print Relogging
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

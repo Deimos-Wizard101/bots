@@ -1,0 +1,16 @@
+# @name: Rattlebones Duel Farming
+# @zone: WizardCity/WC_Streets/Interiors/WC_Unicorn_T2
+# @author: Discord: lucky
+# @format: bot
+# @clients: > 1
+
+# Start anywhere in Unicorn Way
+p1 tp XYZ(-16436.212890625, 18549.384765625, 241.1670379638672) Orient(0.2617993950843811, 0.0, 0.2617993950843811)
+p1 sendkey S, 0.9
+mass waitforzonechange zone WizardCity/WC_Streets/Interiors/WC_Unicorn_T2
+sleep 2
+# Battle Starts
+p1 entitytp Rattlebones
+p1 waitforcombat completion
+# Relog
+p1 relog

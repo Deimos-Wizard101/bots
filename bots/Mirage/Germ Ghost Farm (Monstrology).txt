@@ -1,0 +1,103 @@
+###deimos_expertmode
+# @name: Germ Ghost Farm (Monstrology)
+# @zone: Mirage
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 1
+
+#Farms the ghost maze 4 bosses
+
+block Error {
+	print "Error occured. Returning to hub."
+	until inzone Mirage/MR_Z00_Hub {
+		sendkey END, .1
+	}
+}
+
+block loadingchange {
+	times 600 {
+		if not loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	times 600 {
+		if loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	sleep 3
+}
+
+block Heal_And_Restart {
+	until inzone Mirage/MR_Z00_Hub {
+		sendkey END, .1
+	}
+	sleep 5
+	times 5 {
+		entitytp health
+		entitytp mana
+	}
+	#Path to Ghost Maze
+	tp XYZ(2236.1513671875, 12493.9580078125, -76.66883850097656)
+	call loadingchange
+	if not inzone Mirage/MR_Z03_CaterwaulCanyon {
+		call Error
+		return
+	}
+	tp XYZ(1414.2271728515625, -89.49252319335938, 4116.33984375) 
+}
+
+block Dungeon {
+	times 100 {
+		if not windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			tp XYZ(0,100000,0)
+			sleep 1
+			tp XYZ(1414.2271728515625, -89.49252319335938, 4116.33984375)
+			sleep 1
+			if not inzone Mirage/MR_Z03_CaterwaulCanyon {
+				call Error
+				return
+			}
+		} else {
+			break
+		}
+	}
+	times 10 {
+		sendkey X, .1
+	}
+	call loadingchange
+	if not inzone Mirage/Interiors/MR_Z03_GhostMaze {
+		call Error
+		return
+	}
+	times 600 {
+		if not incombat {
+			tp XYZ(0,100000,0)
+			sleep .1
+			tp XYZ(50.76671600341797, -8588.28125, 0.199981689453125)
+			sleep .1
+		} else {
+			break
+		}
+	}
+	times 10000 {
+		if incombat {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	until inzone Mirage/MR_Z00_Hub {
+		sendkey END, .1
+	}
+}
+
+call Heal_And_Restart
+sleep 2
+call Dungeon
+sleep 2
+	

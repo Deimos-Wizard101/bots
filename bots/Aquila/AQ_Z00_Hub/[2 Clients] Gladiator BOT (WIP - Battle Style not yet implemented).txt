@@ -1,0 +1,28 @@
+# @name: [2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented)
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: Xal'ath
+# @format: bot
+# @clients: >= 1
+
+# __  __     _ _       _   _     
+# \ \/ /__ _| ( ) __ _| |_| |__  
+#  \  // _` | |/ / _` | __| '_ \ 
+#  /  \ (_| | | | (_| | |_| | | |
+# /_/\_\__,_|_|  \__,_|\__|_| |_|
+
+# Start in Garden of Hesperides (Aquila Commons)
+
+#  _____                                 _____ 
+# ( ___ )-------------------------------( ___ )
+
+mass tp XYZ(-529.0185546875, 4330.76904296875, -89.76168823242188)
+sleep 1
+mass press X
+mass waitforzonechange completion
+mass tp XYZ(59.539634704589844, 6242.39697265625, -1671.382080078125)
+mass press D, 1.35
+mass press W, 1.5
+mass waitforzonechange completion
+mass teleport XYZ(-183.72885131835938, -396.9742736816406, 0.0)
+
+# (_____)-------------------------------(_____)

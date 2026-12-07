@@ -1,0 +1,17 @@
+{
+  "zone": "Krokotopia/KT_Krokosphinx/KT_EntranceHall",
+  "world": "Krokotopia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Myth Trap item card jewel bot",
+      "zone": "Krokotopia/KT_Krokosphinx/KT_EntranceHall",
+      "world": "Krokotopia",
+      "author": "Discord: adquantum",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Krokosphinx/KT_EntranceHall/Myth Trap item card jewel bot.txt"
+    }
+  ]
+}

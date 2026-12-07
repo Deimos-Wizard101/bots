@@ -1,0 +1,29 @@
+# @name: Zarathax bot
+# @zone: DragonSpire
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(16186.537109375, -14250.3349609375, 933.8436279296875)
+mass buypotions ifneeded
+mass usepotion 30 15
+mass walkto XYZ(16517.12890625, -14609.373046875, 933.8435668945312)
+
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+mass waitforzonechange DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower
+
+mass tp closestmob
+sleep 0.3
+mass tp closestmob
+sleep 0.3
+mass tp closestmob
+sleep 0.3
+
+mass waitforcombat completion
+sleep 2
+
+mass tp XYZ(2.757000207901001, 1388.4656982421875, 0.123504638671875)
+mass waitforzonechange DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T11
+sleep 1
+

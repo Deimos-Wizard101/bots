@@ -1,0 +1,77 @@
+# @name: Cat Tail Mega Farm
+# @zone: Avalon/AV_Z03_CaerLyon
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: >= 1
+
+
+#Waterfall
+mass tp XYZ(-1438.9542236328125, 1400.3377685546875, 0.55609130859375)
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Bridge
+mass tp XYZ(-4886.35205078125, 13224.935546875, 1126.0401611328125)
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Riverside
+mass tp XYZ(-6382.6259765625, 17041.044921875, 1126.0401611328125)
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass entitytp cattail
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+

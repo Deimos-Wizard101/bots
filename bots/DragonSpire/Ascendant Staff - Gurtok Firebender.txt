@@ -1,0 +1,47 @@
+# @name: Ascendant Staff - Gurtok Firebender
+# @zone: DragonSpire
+# @author: Discord: Abir
+# @format: bot
+# @clients: > 1
+
+#tp to sigil
+sleep 2
+p1 tp XYZ(-35.90213394165039, 6182.08056640625, 100.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 3
+mass waitforzonechange completion
+
+#tp to gurtok
+sleep 2
+p1 tp XYZ(3872.218017578125, 11489.134765625, -403.51519775390625)
+sleep 2
+p1 tp XYZ(-775.92822265625, -10539.5693359375, -2404.1728515625)
+sleep 2
+p1 tp XYZ(-1374.6505126953125, 5575.81689453125, -5777.42236328125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 25
+p1 walkto XYZ(-29.86850357055664, 306.7253112792969, -14.573150634765625)
+sleep 2
+p1 tp XYZ(-3673.87451171875, 6221.4814453125, 4745.4853515625)
+p1 waitforcombat completion
+sleep 2
+
+#relog and re run
+mass sendkey ESC, .01
+Sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 1.1
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 1.1
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 2
+

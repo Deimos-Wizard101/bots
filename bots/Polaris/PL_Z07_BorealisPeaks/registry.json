@@ -1,0 +1,37 @@
+{
+  "zone": "Polaris/PL_Z07_BorealisPeaks",
+  "world": "Polaris",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Jeweled Slopes shortcut bot",
+      "zone": "Polaris/PL_Z07_BorealisPeaks",
+      "world": "Polaris",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Polaris/PL_Z07_BorealisPeaks/Jeweled Slopes shortcut bot.txt"
+    },
+    {
+      "name": "The Rat (Farming)",
+      "zone": "Polaris/PL_Z07_BorealisPeaks",
+      "world": "Polaris",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Polaris/PL_Z07_BorealisPeaks/The Rat (Farming).txt"
+    },
+    {
+      "name": "Warlord Minak Bot",
+      "zone": "Polaris/PL_Z07_BorealisPeaks",
+      "world": "Polaris",
+      "author": "Discord: Funnybunny",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Polaris/PL_Z07_BorealisPeaks/Warlord Minak Bot.txt"
+    }
+  ]
+}

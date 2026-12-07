@@ -1,0 +1,48 @@
+# @name: Smogger + Katzenstein Autofarmer (Logout Version)
+# @zone: Marleybone/MB_ScotlandYard/MB_Roof
+# @author: Discord: FanaticFroggie
+# @format: bot
+# @clients: >= 1
+
+#teleports to smogger, kills, and repeats
+#prep
+sleep 2
+mass buypotions ifneeded
+mass usepotion 35 25
+mass tp XYZ(-2164.01611328125, 2216.078369140625, -220.08303833007812)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+#tp to boss
+mass tp XYZ(2116.009033203125, 11508.625, -229.99996948242188)
+sleep 2
+mass tp XYZ(-513.3431396484375, 25691.98046875, 3.0517578125e-05)
+sleep 2
+mass tp XYZ(-15601.0791015625, 48955.53125, -763.2064208984375)
+sleep 2
+mass tp XYZ(-23946.916015625, 52836.640625, -129.6986083984375)
+sleep 2
+mass entitytp Golem-Steel-MBBoss-LXX
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-15200.438828125, 53068.96875, --1450.1986083984375)
+sleep 2
+mass entitytp Cat-Scratcher-Doctor-MBBoss-L50
+sleep 0.5
+mass waitforcombat completion
+sleep 2
+
+#relog and rerun
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

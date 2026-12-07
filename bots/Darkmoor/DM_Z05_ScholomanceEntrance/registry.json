@@ -1,0 +1,17 @@
+{
+  "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
+  "world": "Darkmoor",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Ichor bots Darkmoor",
+      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
+      "world": "Darkmoor",
+      "author": "Discord: Haaris",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Ichor bots Darkmoor - Ichor farm Scholomance.txt"
+    }
+  ]
+}

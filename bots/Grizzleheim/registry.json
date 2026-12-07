@@ -1,0 +1,117 @@
+{
+  "zone": "Grizzleheim",
+  "world": "Grizzleheim",
+  "count": 11,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Grizzleheim Main Quest Tree",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Grizzleheim/(EXPERTMODE) Grizzleheim Main Quest Tree - EXPERTMODE GrizzleheimMainQuestTree SOLO.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Grizzleheim Main Quest Tree",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "description": "",
+      "path": "bots/Grizzleheim/(EXPERTMODE) Grizzleheim Main Quest Tree - EXPERTMODE GrizzleheimMainQuestTree.txt"
+    },
+    {
+      "name": "(EXPERTMODE)Troubled Warrior Couch Potato Farm",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: def3c",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Grizzleheim/(EXPERTMODE)Troubled Warrior Couch Potato Farm.txt"
+    },
+    {
+      "name": "Asrik widebelt (optimized mass gold farming)",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: jack",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Grizzleheim/Asrik widebelt (optimized mass gold farming).txt"
+    },
+    {
+      "name": "Grizzleheim Zeke Bot",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: andrew",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/Grizzleheim Zeke Bot - Grizzleheim Zeke Bot.txt"
+    },
+    {
+      "name": "Grizzleheim Zeke Bot",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: andrew",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/Grizzleheim Zeke Bot - quete dzeke grizzleheim.txt"
+    },
+    {
+      "name": "Halfang Bot (example)",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: Timothy - A5 - 1944334 - 1178 lb",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/Halfang Bot (example).txt"
+    },
+    {
+      "name": "Shatter TC Farming for Azteca Raid",
+      "zone": "Grizzleheim",
+      "world": "Grizzleheim",
+      "author": "Discord: Lind",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/Shatter TC Farming for Azteca Raid.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Quality of Life",
+      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

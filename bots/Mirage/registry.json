@@ -1,0 +1,127 @@
+{
+  "zone": "Mirage",
+  "world": "Mirage",
+  "count": 12,
+  "bots": [
+    {
+      "name": "Epic Opal farm (Sand of Time)",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Mirage/Epic Opal farm (Sand of Time).txt"
+    },
+    {
+      "name": "Forbidden Vault-Easy Amber Farm Mirage",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: t0xicw1zard",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Mirage/Forbidden Vault-Easy Amber Farm Mirage.txt"
+    },
+    {
+      "name": "Germ Ghost Farm (Monstrology)",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Mirage/Germ Ghost Farm (Monstrology).txt"
+    },
+    {
+      "name": "Ghulture Couch Potato Bot (4 Players Only)",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulture CPbot 4players.txt"
+    },
+    {
+      "name": "Ghulture Couch Potato Bot (4 Players Only)",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulturescps.txt"
+    },
+    {
+      "name": "King Art - Mirage Spellement Farm Dumoozid",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: mat²",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid - Mr.Clean Spellements.txt"
+    },
+    {
+      "name": "King Art - Mirage Spellement Farm Dumoozid",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: mat²",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid - dumoozid.txt"
+    },
+    {
+      "name": "Mirage Couch Potato Bot (1-4 Players)",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/Mirage Couch Potato Bot (1-4 Players).txt"
+    },
+    {
+      "name": "Mirage Zeke Bot",
+      "zone": "Mirage",
+      "world": "Mirage",
+      "author": "Discord: connor",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/Mirage Zeke Bot.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Quality of Life",
+      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

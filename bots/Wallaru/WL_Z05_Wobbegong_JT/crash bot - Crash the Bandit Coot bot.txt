@@ -1,0 +1,29 @@
+# @name: crash bot
+# @zone: Wallaru/WL_Z05_Wobbegong_JT
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: > 1
+
+mass walkto XYZ(-5471.66650390625, -1908.4808349609375, 196.9322509765625)
+sleep 0.5
+mass walkto XYZ(-5920.25244140625, -1901.3275146484375, 196.93228149414062)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+p1 tp XYZ(2615.09228515625, -8811.2041015625, -836.3128662109375)
+sleep 0.5
+mass tp XYZ(3056.323974609375, -7902.4990234375, -976.7600708007812)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(625.5753173828125, -12214.1904296875, -976.912109375)
+mass waitforzonechange completion
+sleep 0.5

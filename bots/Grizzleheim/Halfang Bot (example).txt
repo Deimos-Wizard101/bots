@@ -1,0 +1,42 @@
+# @name: Halfang Bot (example)
+# @zone: Grizzleheim
+# @author: Discord: Timothy - A5 - 1944334 - 1178 lb
+# @format: bot
+# @clients: > 1
+
+# use a potion if client falls below 50% health or 15% mana
+mass usepotion 50 15
+mass buypotions ifneeded
+
+p1 tp XYZ(-11779.8955078125, -11953.306640625, 615.3772583007812)  # teleport p1 to sigil
+
+# wait for the sigil entry popup to appear
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']  
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+
+# wait for zone to change FROM vestrilund to a new zone (we are leaving Vestrilund and entering halfang's cave)
+p1 waitforzonechange from Grizzleheim/GH_HFjord/GH_Vestrilund
+
+# everyone except p1 uses the friend list to teleport to the first wizard named Wolf StormBlade on their friend list
+except p1 friendtp Wolf StormBlade
+# wait for zone to change TO halfang's cave
+except p1 waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04
+sleep 1.0
+
+# teleport p1 to the closest mob
+p1 tp closestmob
+sleep 1.0
+
+# teleport all other clients to p1's location
+except p1 tp p1
+
+# wait for combat to finish
+mass waitforcombat completion
+
+# walk all clients to the door
+mass goto XYZ(27.68752670288086, -1165.1934814453125, 1.95001220703125)
+mass goto XYZ(-384.5772705078125, -1862.4989013671875, 1.943603515625)
+
+mass waitforzonechange from Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04

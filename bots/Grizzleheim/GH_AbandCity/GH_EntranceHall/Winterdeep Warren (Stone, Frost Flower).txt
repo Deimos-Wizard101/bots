@@ -1,0 +1,71 @@
+# @name: Winterdeep Warren (Stone, Frost Flower)
+# @zone: Grizzleheim/GH_AbandCity/GH_EntranceHall
+# @author: Discord: Shirayuki
+# @format: bot
+# @clients: >= 1
+
+#Shirayuki's Winterdeep Warren Reagent Farmer
+
+#Enter Winterdeep Warren
+mass tp XYZ(2798.81884765625, 8668.373046875, -200.0006103515625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+#Spot 1
+mass tp XYZ(2773.85107421875, 5403.31103515625, -1099.9940185546875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Spot 2
+mass tp XYZ(424.3865051269531, 552.8311157226562, -500.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Spot 3
+mass tp XYZ(-5014.26806640625, 9063.341796875, -1100.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Spot 4
+mass tp XYZ(1929.6729736328125, 8089.4169921875, -1100.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Spot 5
+mass tp XYZ(-1501.5169677734375, 13511.5595703125, -1100.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Spot 6
+mass tp XYZ(3527.195068359375, 11638.33984375, -1100.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Spot 7
+mass tp XYZ(-2553.43603515625, 13606.73046875, -1100.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Teleport To Exit
+mass tp XYZ(-37.97507095336914, -177.2786865234375, 0.0)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 2

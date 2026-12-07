@@ -1,0 +1,38 @@
+# @name: Asrik Gold Farmer (No Potions Needed)
+# @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
+# @author: Discord: Raising Kaine's
+# @format: bot
+# @clients: >= 1
+
+# sigil teleport
+mass teleport XYZ(-4480, -13860, -348)
+sleep 1
+
+# sigil X
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+
+# zone change go brrr
+mass waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 3
+
+# ballroom blitz (fight)
+mass tp closestmob
+sleep 2.0
+mass waitforcombat completion
+sleep 1.0
+
+# heal after the battle
+mass tp XYZ(-592.2308349609375, 25.364938735961914, 1.94873046875)
+sleep 1.0
+mass tp XYZ(190.4744873046875, 385.96014404296875, 1.943023681640625)
+sleep 1.0 
+mass tp XYZ(-146.23226928710938, -167.8706512451172, 1.94927978515625)
+sleep 1.0 
+mass tp XYZ(-151.53866577148438, 551.7689208984375, 1.950042724609375)
+sleep 1.0
+
+# leave the cave
+mass tp XYZ(-261.5939025878906, -1842.9124755859375, 1.937713623046875)
+mass waitforzonechange from Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 1.0

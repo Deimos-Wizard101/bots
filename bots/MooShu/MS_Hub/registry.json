@@ -1,0 +1,67 @@
+{
+  "zone": "MooShu/MS_Hub",
+  "world": "MooShu",
+  "count": 6,
+  "bots": [
+    {
+      "name": "Do Daga Feb 2025",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: MoothsMan",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Do Daga Feb 2025.txt"
+    },
+    {
+      "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: The Mystic",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P - dodaga-Expertmode.txt"
+    },
+    {
+      "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: The Mystic",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P - dodaga-ExpertmodeV2.txt"
+    },
+    {
+      "name": "Feb 2025 Do Daga Farming bot",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: MoothsMan",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Feb 2025 Do Daga Farming bot.txt"
+    },
+    {
+      "name": "Jade Oni (Solo & 2P Farm)",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: Owwl",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm) - jade oni 2p farm.txt"
+    },
+    {
+      "name": "Jade Oni (Solo & 2P Farm)",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: Owwl",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm) - jade oni solo farm.txt"
+    }
+  ]
+}

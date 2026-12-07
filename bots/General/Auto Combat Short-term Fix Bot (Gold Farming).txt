@@ -1,0 +1,10 @@
+# @name: Auto Combat Short-term Fix Bot (Gold Farming)
+# @zone: General
+# @author: Discord: JCS
+# @format: bot
+# @clients: == 1
+
+p1 waitforcombat
+sleep 4
+p1 clickwindow ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'SpellSelection', 'Hand', 'Card1']
+p1 waitforcombat completion

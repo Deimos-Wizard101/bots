@@ -1,0 +1,61 @@
+# @name: Barkingham palace rooftop bot
+# @zone: Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom
+# @author: Discord: GROOVE
+# @format: bot
+# @clients: > 1
+
+
+sleep 1
+mass tp XYZ(-2816.914794921875, -6143.62548828125, -4823.625) # to go in
+sleep 2
+p1 sendkey X 0.3 
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(133.0487518310547, -233.7962646484375, 0.62274169921875) # first fight
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(52.081912994384766, 2613.70556640625, -170.35922241210938) # first TP
+mass waitforzonechange completion 
+sleep 3
+mass tp XYZ(268.1789855957031, -208.2655029296875, 0.20001220703125) #2nd fight
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(175.87554931640625, 2056.23876953125, 0.200103759765625) # second tp
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-524.2998657226562, -612.77490234375, 0.20001220703125) # fail puzzle 1
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(-459.1579284667969, -193.7267303466797, 0.20001220703125) # fail puzzle 2
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(-126.79266357421875, 109.55290985107422, 0.20001220703125) # fail puzzle 2
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(119.02267456054688, 2298.368408203125, 0.200103759765625) # fail fight
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-120.7525863647461, 2982.70947265625, 0.200103759765625) #third tp
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(17.920150756835938, -29.082637786865234, 5.203948974609375) #3rd fight
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-1131.406005859375, 41.67253112792969, -103.25369262695312) # talk
+sleep 3
+#relog
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 3

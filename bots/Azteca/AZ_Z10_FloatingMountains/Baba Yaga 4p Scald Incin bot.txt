@@ -1,0 +1,23 @@
+# @name: Baba Yaga 4p Scald Incin bot
+# @zone: Azteca/AZ_Z10_FloatingMountains
+# @author: Discord: FriedChicken935
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(4310.11474609375, -23084.376953125, 897.666748046875)
+sleep 1
+mass tp XYZ(4674.5712890625, -23792.552734375, 944.642578125)
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass tp XYZ(-273.9345397949219, 3500.739501953125, 100.75270080566406)
+sleep 1
+mass sendkey W, 1
+mass waitforzonechange completion
+mass tp XYZ(123.91070556640625, 1894.81982421875, -73.9056396484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-203.68099975585938, 3401.110107421875, -42.0048828125)
+sleep 1
+mass tp XYZ(-209.921630859375, 4090.210205078125, -73.06503295898438)
+mass waitforzonechange completion

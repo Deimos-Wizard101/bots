@@ -1,0 +1,339 @@
+###deimos_expertmode
+# @name: Deckathalon Floor (1-4)
+# @zone: WizardCity
+# @author: Discord: Deleted User
+# @format: expertmode
+# @clients: > 1
+
+###############################################################################
+# Deckathalon - Floors (1-4)
+# 
+# Version 1.0
+###############################################################################
+#
+# SUPPORTED CLIENTS
+#   - p1 only (solo)
+#
+# OVERVIEW
+#   - Runs all 4 Floors of the Deckathalon automatically.
+#   - Handles daily credit claiming, checkpoint detection, combat, and returns to dorm when all floors are complete.
+#   - If the wizard dies mid-run, the bot restarts and re-enters from Floor 1.
+#
+# DECK SETUP
+#   - Use a Darkmoor deck (crafted from Harkan in Castle Darkmoor) or any deck that gives extra pip
+#   - Tailor your deck to your specific needs.
+#   - If you use a Willcast pet, edit the playstyle blocks accordingly
+#
+# HOW TO START
+#   - Set deckup for floor 1-4.
+#   - If Deckbuilder is fixed, run an initial bot to grab deck token for the deck you are running.
+#   - Start the bot from anywhere except inside the tower
+#   - Bot will navigate to the arena, enter the tower, and run Floor 1-4
+#   - Bot will claim daily credits automatically if not yet claimed
+#   - Bot can refill deck when deckbuilder is available
+#   - In case you want to use your own deck+deckbuilder, you would need to create your own token. current token is for above build.  
+#   	
+# NOTES
+#   - Only 3 credits per day - bot will shut down if no credits remain
+#   - SetDeck is commented out, once deckbuilder is reliable this bot
+#     will be able to refill spells automatically as long as you have
+#     enough TC
+#   - Post questions or issues in the thread below
+#
+###############################################################################
+# ### Load Handler ################################################################################################
+block WaitToLoad {
+	times 600 {
+		if not p1 loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	times 600 {
+		if p1 loading {
+			sleep .1
+		} else {
+			break
+		}
+	}
+	p1 waitforfree
+	sleep 1
+}
+
+# ### Navigation ################################################################################################
+block Navigate_To_Arena {
+	# Always set the correct deck before starting the event
+	#p1 setdeck "token"
+	#sleep 2
+	
+
+	# If not already in the library or arena, use the UI to teleport there
+	if not p1 inzone WizardCity/Interiors/WC_Library and not p1 inzone WizardCity/WC_Duel_Arena {
+		print "[Deckathalon] Not in library or arena, navigating via Event UI"
+		p1 clickwindow ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'ClassEventButton']
+		sleep 1
+		p1 clickwindow ['WorldView', 'ClassProjectLaunchWindow', 'EventButton3']
+		sleep 1
+		p1 clickwindow ['WorldView', 'ClassProjectWindow', 'ButtonLayout', 'TeleportButton']
+		call WaitToLoad
+	}
+
+	# If in the library, take the portal entity to the arena
+	if p1 inzone WizardCity/Interiors/WC_Library {
+		print "[Deckathalon] In library, taking portal to arena"
+		sleep 1
+		p1 entitytp WC-Teleport-LibToArena
+		sleep 1
+		p1 sendkey X, 1
+		p1 sendkey X, 1
+		call WaitToLoad
+	}
+
+	# Now in the arena - move close to the event portal so entity is detectable
+	if p1 inzone WizardCity/WC_Duel_Arena {
+		print "[Deckathalon] In arena, moving to event portal"
+		p1 tp XYZ(5992.832, -6530.340, 469.481)
+		sleep 1
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			p1 entitytp HO-TreasureTower
+			sleep .5
+		}
+		sleep 1
+		print "[Deckathalon] Found event portal, opening Deckathalon"
+		p1 sendkey X, .2
+		sleep 1
+
+		# Press X at the portal until the event window opens
+		until p1 windowvisible ['WorldView', 'ClassProjectPortalWindow'] {
+			p1 sendkey X, .1
+			sleep .5
+		}
+		sleep 1
+
+		# CASE 1: Credits not yet claimed today - claim them first
+		if p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'ClaimCreditsButton'] {
+			print "[Deckathalon] Claiming Credit"
+			p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'ClaimCreditsButton']
+			sleep 1
+			# After claiming, check if a checkpoint exists and force Floor 1 if so
+			if p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'UseCheckPointButton'] {
+				print "[Deckathalon] Floor Option Found, Forcing Floor 1"
+				p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'UseCheckPointButton']
+				until p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'ClasProjectsFloorSelectWindow'] {
+					sleep .5
+				}
+				sleep 1
+				p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'ClasProjectsFloorSelectWindow', 'LayoutWindow', 'Level0Button']
+			}
+			until p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'UseTokenButton'] {
+				sleep .5
+			}
+			sleep 1
+			print "[Deckathalon] Entering Tower"
+			p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'UseTokenButton']
+
+		# CASE 2: Checkpoint button visible - force Stage 1 if credits remain, else kill
+		} elif p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'UseCheckPointButton'] {
+			if not p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'UseTokenButton'] {
+				print "[Deckathalon] No credits left, Brokie"
+				p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'CloseClassProjectPortalButton']
+				sleep 1
+				kill
+			}
+			print "[Deckathalon] Floor Option Found, Forcing Floor 1"
+			p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'UseCheckPointButton']
+			until p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'ClasProjectsFloorSelectWindow'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'ClasProjectsFloorSelectWindow', 'LayoutWindow', 'Level0Button']
+			until p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'UseTokenButton'] {
+				sleep .5
+			}
+			sleep 1
+			print "[Deckathalon] Entering Tower"
+			p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'UseTokenButton']
+
+		# CASE 3: Credits claimed, no checkpoint yet - check credits then GO
+		} else {
+			if not p1 windowvisible ['WorldView', 'ClassProjectPortalWindow', 'UseTokenButton'] {
+				print "[Deckathalon] No credits left, Brokie"
+				p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'CloseClassProjectPortalButton']
+				sleep 1
+				kill
+			}
+			print "[Deckathalon] No Option Window, entering Floor 1"
+			p1 clickwindow ['WorldView', 'ClassProjectPortalWindow', 'UseTokenButton']
+		}
+	}
+}
+
+# ### Combat Block ################################################################################################
+block Combat {
+	print "[Deckathalon] Looking For Mob"
+	until p1 incombat {
+		p1 tp closestmob
+		sleep .5
+	}
+	print "[Deckathalon] In Combat"
+	while p1 incombat {
+		sleep 1
+		if p1 healthbelow 1 {
+			print "[Deckathalon] Wizard died, restarting bot"
+			call WaitToLoad
+			#if deckbuilder is available, remove kill and remove hash from restartbot for full experience
+			#restartbot
+			kill
+		}
+		if any windowvisible ['WorldView', 'PlanningPhase', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			any clickwindow ['WorldView', 'PlanningPhase', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+		}
+	}
+	p1 waitforfree
+	sleep 1
+}
+
+# ### Playstyles ################################################################################################
+block Playstyle_1 {
+	loadplaystyle `
+		### p1
+		willcast @ enemy & Scorpion @ enemy | pass
+
+	`
+}
+
+block Playstyle_2 {
+	loadplaystyle `
+		### p1
+
+	`
+}
+
+# ### Floor 1 ################################################################################################
+
+block Floor1_Stage1 {
+	print "[Deckathalon] Floor 1 Stage 1"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(-1.961, 1380.778, 18.039)
+	call WaitToLoad
+}
+
+block Floor1_Stage2 {
+	print "[Deckathalon] Floor 1 Stage 2"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(-1.475, 1313.055, 277.843)
+	call WaitToLoad
+}
+
+block Floor1_Stage3 {
+	print "[Deckathalon] Floor 1 Stage 3"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(12.368, 1200.494, 209.455)
+	call WaitToLoad
+}
+
+# ### Floor 2 ################################################################################################
+
+block Floor2_Stage1 {
+	print "[Deckathalon] Floor 2 Stage 1"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(3.795, 1400.005, 240.252)
+	call WaitToLoad
+}
+
+block Floor2_Stage2 {
+	print "[Deckathalon] Floor 2 Stage 2"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(-7.676, 1410.171, 229.642)
+	call WaitToLoad
+}
+
+block Floor2_Stage3 {
+	print "[Deckathalon] Floor 2 Stage 3"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(10.697, 1445.017, 290.998)
+	call WaitToLoad
+}
+
+# ### Floor 3 ################################################################################################
+
+block Floor3_Stage1 {
+	print "[Deckathalon] Floor 3 Stage 1"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(38.922, 1350.855, 240.252)
+	call WaitToLoad
+}
+
+block Floor3_Stage2 {
+	print "[Deckathalon] Floor 3 Stage 2"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(-7.138, 1354.452, 291.005)
+	call WaitToLoad
+}
+
+block Floor3_Stage3 {
+	print "[Deckathalon] Floor 3 Stage 3"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(-15.257, 1389.279, 291.007)
+	call WaitToLoad
+}
+
+# ### Floor 4 ################################################################################################
+
+block Floor4_Stage1 {
+	print "[Deckathalon] Floor 4 Stage 1"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(-12.842, 1534.200, 212.686)
+	call WaitToLoad
+}
+
+block Floor4_Stage2 {
+	print "[Deckathalon] Floor 4 Stage 2"
+	call Playstyle_1
+	call Combat
+	p1 walkto XYZ(-20.514, 1531.244, 235.657)
+	call WaitToLoad
+}
+
+block Floor4_Stage3 {
+	print "[Deckathalon] Floor 4 Stage 3"
+	call Playstyle_1
+	call Combat
+	print "[Deckathalon] All Floors done, heading to dorm"
+	p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+	call WaitToLoad
+	# Remove kill once deckbuilder updates. 
+	Kill
+}
+
+# ### Master ################################################################################################
+block Run_Deckathalon {
+	call Floor1_Stage1
+	call Floor1_Stage2
+	call Floor1_Stage3
+	call Floor2_Stage1
+	call Floor2_Stage2
+	call Floor2_Stage3
+	call Floor3_Stage1
+	call Floor3_Stage2
+	call Floor3_Stage3
+	call Floor4_Stage1
+	call Floor4_Stage2
+	call Floor4_Stage3
+}
+
+# ### Main ################################################################################################
+call Navigate_To_Arena
+call WaitToLoad
+call Run_Deckathalon

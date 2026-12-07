@@ -1,0 +1,177 @@
+{
+  "zone": "Celestia",
+  "world": "Celestia",
+  "count": 17,
+  "bots": [
+    {
+      "name": "(EXPERT MODE) Big Salgio [ Rank 7 Spellements ] [2 wizards]",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: Kevin",
+      "format": "expertmode",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Celestia/(EXPERT MODE) Big Salgio [ Rank 7 Spellements ] [2 wizards].txt"
+    },
+    {
+      "name": "Achaelos Badge Farm",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/Achaelos Badge Farm.txt"
+    },
+    {
+      "name": "Celestia Cantrip Chest Farm",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/Celestia/Celestia Cantrip Chest Farm.txt"
+    },
+    {
+      "name": "Celestia Main Quest Tree",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: syrup",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Celestia/Celestia Main Quest Tree - CELESTIA.txt"
+    },
+    {
+      "name": "Celestia Main Quest Tree",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: syrup",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Celestia/Celestia Main Quest Tree - message.txt"
+    },
+    {
+      "name": "Celestia Pearl Bot",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: ᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Celestia/Celestia Pearl Bot.txt"
+    },
+    {
+      "name": "Celestia Zeke Bot",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/Celestia Zeke Bot.txt"
+    },
+    {
+      "name": "Celestian Sanctorium (Final Dungeon of Celestia)",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Celestia/Celestian Sanctorium (Final Dungeon of Celestia).txt"
+    },
+    {
+      "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer - Portico with fixed dungeon exit.txt"
+    },
+    {
+      "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer - portico shell.clam.pearl.kelp.chest farmer.faster.txt"
+    },
+    {
+      "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer - portico shell.clam.pearl.kelp.chest farmer.txt"
+    },
+    {
+      "name": "Queen Calpyso Badge Farm",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/Queen Calpyso Badge Farm.txt"
+    },
+    {
+      "name": "Queen Calypso",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: IdealUsername",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Celestia/Queen Calypso.txt"
+    },
+    {
+      "name": "The ULTIMATE Training Point Bot Zeke Eloise",
+      "zone": "WizardCity, Celestia",
+      "world": "WizardCity",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/The ULTIMATE Training Point Bot Zeke Eloise - ULTIMATE TRAINING POINT BOT.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Quality of Life",
+      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

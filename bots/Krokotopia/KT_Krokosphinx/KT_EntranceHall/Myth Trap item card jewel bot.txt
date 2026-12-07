@@ -1,0 +1,21 @@
+# @name: Myth Trap item card jewel bot
+# @zone: Krokotopia/KT_Krokosphinx/KT_EntranceHall
+# @author: Discord: adquantum
+# @format: bot
+# @clients: == 1
+
+#farm for myth trap jewel
+#go to Entrance Hall in Krok
+#run the bot
+#enable auto combat
+p1 tp XYZ(5877.5361328125, 1184.933349609375, 6.103515625e-05)
+sleep 0.5
+p1 sendkey X, 0.2
+p1 tp XYZ(5841.47509765625, -1222.0364990234375, -0.003326416015625)
+sleep 0.5
+p1 sendkey X, 0.2
+p1 tp XYZ(3787.545166015625, -77.62737274169922, -3.0517578125e-05)
+sleep 0.5
+p1 sendkey X, 0.2
+p1 tp XYZ(5166.73046875, -2.303628921508789, 0.0)
+p1 waitforcombat completion

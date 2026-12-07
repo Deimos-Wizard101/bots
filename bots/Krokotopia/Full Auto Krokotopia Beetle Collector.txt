@@ -1,0 +1,98 @@
+# @name: Full Auto Krokotopia Beetle Collector
+# @zone: Krokotopia
+# @author: Discord: Peep
+# @format: bot
+# @clients: == 1
+
+#		Autocomplete for Krokotopia Training Point by CasperJaeger#1999
+#		1. Yor start position needs to be in Krokotopia The oasis
+#		2. You need to manually get the Quest from smith
+#		3. Go into Wizard101 Settings and turn off Dungeon Warnings!!
+#		4. Execute the Bot Script
+
+
+p1 tp XYZ(-6100.23486328125, 2122.9228515625, -173.9625244140625) # teleport to oasis 1 beetle
+sleep 2
+p1 tp XYZ(4513.68505859375, 5333.505859375, -216.7347412109375) # teleport to oasis 2 beetle
+sleep 2
+p1 tp XYZ(4321.9365234375, 3168.21630859375, 25.792236328125) # teleport to boat
+sleep 4
+p1 sendkey X, 0.1 # enter the boat
+p1 waitforzonechange zone Krokotopia/KT_HubFlyingShip_ToIsland # on boat
+sleep 4
+p1 sendkey X, 0.1 # skip on boat
+p1 waitforzonechange zone Krokotopia/KT_Hub_Sphinx
+sleep 2
+p1 tp XYZ(18614.814453125, 5420.041015625, 1331.1220703125) # teleport from krokosphinx to beetle
+sleep 2
+p1 tp XYZ(14891.9619140625, 3750.090576171875, 1030.42919921875) # tp to entrance hall door
+sleep 2
+p1 walkto XYZ(15830.7353515625, 3925.8466796875, 703.501708984375) # walk in entrance hall 
+p1 waitforzonechange zone Krokotopia/KT_Krokosphinx/KT_EntranceHall
+sleep 2
+p1 teleport XYZ(7746.74755859375, 787.142578125, 850.0484619140625) # teleport to beetle entrance hall
+sleep 2
+p1 tp XYZ(4416.41064453125, 3766.07177734375, 0.00042724609375) # teleport to emprerors retreat
+sleep 2
+p1 sendkey X, 0.1 # enter sigil
+p1 waitforzonechange zone Krokotopia/KT_Krokosphinx/KT_Retreat
+p1 tp XYZ(10513.18359375, 23790.951171875, 21.939239501953125) # teleport to emprerors beetle
+sleep 2
+p1 sendkey END, 0.1
+p1 waitforzonechange zone Krokotopia/KT_Hub
+sleep 2
+p1 teleport XYZ(-36.569969177246094, 7429.126953125, 496.2964172363281) # teleport to altar of kings entrance
+sleep 2
+p1 walkto XYZ(-10.081099510192871, 8063.24267578125, 496.3102722167969) # walk into altar of kings
+p1 waitforzonechange zone Krokotopia/KT_Pyramid/KT_AltarOfKings
+p1 teleport XYZ(-3138.01220703125, 7780.33203125, -1000.0001220703125) # teleport to altar of kings beetle
+sleep 2
+p1 teleport XYZ(-3082.8212890625, 3747.653076171875, -349.9999694824219) # teleport to chamber of fire entrance
+sleep 2
+p1 walkto XYZ(-4559.71484375, 3939.5712890625, -349.9999694824219) # enter chamber of fire door
+p1 waitforzonechange zone Krokotopia/KT_Pyramid/KT_Chamber
+p1 teleport XYZ(-13220.55859375, -18929.35546875, 1500.5260009765625) # teleport to chamber of fire beetle
+sleep 18
+p1 sendkey END, 0.1 
+p1 waitforzonechange zone Krokotopia/KT_Hub
+sleep 2
+p1 tp XYZ(-3207.0380859375, -2694.60888671875, -35.348968505859375) # activate 1 obelisk
+sleep 1
+p1 sendkey X, 0.1
+sleep 4
+p1 tp XYZ(-4515.48974609375, -2612.00732421875, -35.353424072265625) # activate 2 obelisk
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 tp XYZ(-4346.1044921875, -1446.5675048828125, -35.35235595703125) # activate 3 obelisk
+sleep 1
+p1 sendkey X, 0.1
+sleep 4
+p1 tp XYZ(-2817.8828125, -1463.844482421875, -117.13754272460938) # goto entrance
+sleep 15
+p1 walkto XYZ(-3353.017578125, -1819.8267822265625, -35.35455322265625) # walk inside entrance
+p1 waitforzonechange zone Krokotopia/KT_Hub_Crypt
+sleep 2
+p1 tp XYZ(-7307.8046875, -5547.8544921875, -372.99908447265625) # teleport to crypt hub beetle
+sleep 2
+p1 tp XYZ(-9132.3369140625, -6999.5234375, -372.9990539550781) # teleport to entrance door
+sleep 2
+p1 walkto XYZ(-10717.7919921875, -8526.9072265625, -372.9990539550781) # walk inside door 
+p1 waitforzonechange zone Krokotopia/KT_Tomb/KT_WellOfSpirits
+sleep 2
+p1 tp XYZ(-552.6071166992188, 7980.04541015625, 0.0) # get well of spirits beetle
+sleep 2
+p1 tp XYZ(1510.64599609375, 6312.2099609375, -500.0) # goto entrance karanahn barrack
+sleep 2
+p1 walkto XYZ(1445.7239990234375, 8034.6875, -994.4935913085938) # enter door
+p1 waitforzonechange zone Krokotopia/KT_Tomb/KT_Barracks
+p1 tp XYZ(-8785.10546875, 22691.408203125, -7.013397216796875) # teleport to last fucking beetle
+kill
+
+
+
+
+
+
+
+

@@ -1,0 +1,22 @@
+# @name: Achaelos Badge Farm
+# @zone: Celestia
+# @author: Discord: manny
+# @format: bot
+# @clients: >= 1
+
+###start crustacean empire, this is for the 35 defeats badge, upon completion you will be able to craft the amulet.
+mass tp XYZ(-15532.758, -1603.388, -1100.256)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-1913.772, 323.352, 25.917)
+sleep 1
+mass waitforcombat completion
+sleep 1
+mass entitytp health
+sleep 1
+mass entitytp mana
+sleep 1
+mass tp XYZ(-371.315, 77.436, 2.422)
+sleep 2

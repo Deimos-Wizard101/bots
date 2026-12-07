@@ -1,0 +1,17 @@
+{
+  "zone": "Wallaru/WL_Z08_BillabongResort",
+  "world": "Wallaru",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Dream Stone (Expert mode)",
+      "zone": "Wallaru/WL_Z08_BillabongResort",
+      "world": "Wallaru",
+      "author": "Discord: krzzy_boyz",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z08_BillabongResort/Dream Stone (Expert mode).txt"
+    }
+  ]
+}

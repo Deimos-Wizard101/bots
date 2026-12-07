@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/Interiors/WC_Housing_Dorm_Interior",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "[BANK] Transfer Reagents & Snacks",
+      "zone": "WizardCity/Interiors/WC_Housing_Dorm_Interior",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/Interiors/WC_Housing_Dorm_Interior/[BANK] Transfer Reagents & Snacks.txt"
+    }
+  ]
+}

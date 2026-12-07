@@ -1,0 +1,14 @@
+# @name: Wandering Mob Farmer
+# @zone: General
+# @author: Discord: Timothy - A5 - 1944334 - 1178 lb
+# @format: bot
+# @clients: >= 1
+
+mass waitforcombat completion
+sleep 1.0
+mass sendkey W 0.1
+mass sendkey S 0.1
+
+# use a potion if client falls below 25% health or 10% mana
+mass usepotion 25 10
+mass buypotions ifneeded

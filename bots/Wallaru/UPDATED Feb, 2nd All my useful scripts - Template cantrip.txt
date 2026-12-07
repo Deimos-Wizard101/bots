@@ -1,0 +1,247 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: Wallaru
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+##### WARNING #####
+# CAPITALIZATION MATTERS (False, True)
+# ONLY CHANGE THE VALUES AFTER "contains"
+
+# Window mode options: Off = Windowed, On = Fullscreen, Borderless
+# Resolution format: WxH, e.g., 1280x720
+
+# Use this if you want to have a specific window mode when farming cantrips
+block SetWindowMode {
+    until mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue'] contains "Off" {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft']
+    }
+}
+
+# Use this if you want to have a specific resolution when farming cantrips
+block SetResolution {
+    until mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue'] contains "1280x720" {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft']
+    }
+}
+
+# THE CLICKS ARE SET FOR 1024x768 CHANGE FOR YOUR OWN RESOLUTION
+# Adjust if its missing (rough formula: X/2 - 10 | Y/2 - 10)
+
+block Clicking {
+    mass click 505, 375
+}
+
+##### SETTINGS TOGGLE #####
+
+setvar CheckSettings = False
+setvar UseWindowMode = False
+setvar UseResolution = False
+
+# QUICK TELEPORTER ZONE OPTIONS
+
+# EXAMPLE: setvar STARTERZONE_BUTTON = ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+setvar STARTERZONE_BUTTON =
+
+# ZONE NAMES
+
+# EXAMPLE: setvar ZONEHUB = Wallaru/WL_Z01_Hub
+setvar ZONEHUB =
+
+# EXAMPLE: setvar ZONEONE = Wallaru/WL_Z06_CollieRanch
+setvar ZONEONE =
+
+# EXAMPLE: setvar ZONETWO = Wallaru/WL_Z05_Wobbegong_JT
+setvar ZONETWO =
+
+# EXAMPLE: setvar ZONETHREE = Wallaru/WL_Z08_BillabongResort
+setvar ZONETHREE =
+
+# XYZ LOCATIONS
+
+# --- EXIT XYZ ---
+# EXAMPLE: setvar HUB_EXIT = XYZ(2933.808837890625, 15671.5625, 2.0)
+setvar HUB_EXIT = XYZ(0, 0, 0)
+setvar ZONEONE_EXIT = XYZ(0, 0, 0)
+setvar ZONETWO_EXIT = XYZ(0, 0, 0)
+setvar ZONETHREE_EXIT = XYZ(0, 0, 0)
+
+# --- CHEST LOADING XYZ ---
+# EXAMPLE: setvar ZONEONE_ONE = XYZ(369.712, -1441.751, -544.613)
+setvar ZONEONE_ONE = XYZ(0, 0, 0)
+setvar ZONEONE_TWO = XYZ(0, 0, 0)
+
+setvar ZONETWO_ONE = XYZ(0, 0, 0)
+setvar ZONETWO_TWO = XYZ(0, 0, 0)
+setvar ZONETWO_THREE = XYZ(0, 0, 0)
+
+setvar ZONETHREE_ONE = XYZ(0, 0, 0)
+setvar ZONETHREE_TWO = XYZ(0, 0, 0)
+setvar ZONETHREE_THREE = XYZ(0, 0, 0)
+setvar ZONETHREE_FOUR = XYZ(0, 0, 0)
+setvar ZONETHREE_FIVE = XYZ(0, 0, 0)
+
+# -------------------------------------------------
+# DO NOT TOUCH BESIDES YOU KNOW WHAT YOU ARE DOING
+# -------------------------------------------------
+
+setvar RanSettings = False
+
+block WaitToLoad {
+	mass waitforzonechange completion
+
+	if mass loading {
+		sleep 0.25
+	}
+
+	mass waitforfree
+}
+
+block HandleCantrip {
+    # Open Menu
+    until mass windowvisible ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites'] {
+        mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+    }
+
+    # Handle Spell
+    mass clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites']
+    mass clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+
+    sleep 3
+}
+
+block HandleChestFinding {
+    mass teleport TargetXYZ
+    sleep 1
+
+    if mass inrange "Chest-Ritual" {
+        call HandleCantrip
+
+        until NOT mass windowvisible ['WorldView','CantripTargetWindow','CloseCantripTargetButton'] {
+            mass teleport TargetXYZ
+            mass entitytp Chest-Ritual
+            mass click 505, 375
+        }
+
+        sleep 8
+    }
+}
+
+block RoamZones {
+    if mass inzone ZONEONE {
+        setvar TargetXYZ = ZONEONE_ONE
+        call HandleChestFinding
+
+        setvar TargetXYZ = ZONEONE_TWO
+        call HandleChestFinding
+    }
+
+    if mass inzone ZONETWO {
+        setvar TargetXYZ = ZONETWO_ONE
+        call HandleChestFinding
+
+        setvar TargetXYZ = ZONETWO_TWO
+        call HandleChestFinding
+
+        setvar TargetXYZ = ZONETWO_THREE
+        call HandleChestFinding
+    }
+
+    if mass inzone ZONETHREE {
+        setvar TargetXYZ = ZONETHREE_ONE
+        call HandleChestFinding
+
+        setvar TargetXYZ = ZONETHREE_TWO
+        call HandleChestFinding
+
+        setvar TargetXYZ = ZONETHREE_THREE
+        call HandleChestFinding
+
+        setvar TargetXYZ = ZONETHREE_FOUR
+        call HandleChestFinding
+
+        setvar TargetXYZ = ZONETHREE_FIVE
+        call HandleChestFinding
+    }
+}
+
+block HandleQuickTeleporter {
+    # Move to exit until the X prompt appears
+    until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+        mass teleport TargetExitXYZ
+    }
+
+    # Open quick-teleporter menu
+    until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow'] {
+        mass sendkey X, 0.2
+    }
+
+    # Select teleport option
+    mass clickwindow STARTERZONE_BUTTON
+    sleep 0.4
+    mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+
+    call WaitToLoad
+}
+
+block CheckUser {
+    if NOT playercount 3 {
+        print "3 clients required or a client disconnected"
+        kill
+    }
+
+    while any energybelow 5 {
+        sleep 2
+    }
+
+    if CheckSettings == True and RanSettings == False {
+        call CheckSettings
+    }
+}
+
+block RoamZonesLoop {
+    call CheckUser
+
+    sleep 1
+    call RoamZones
+
+    if mass inzone ZONEONE {
+        mass teleport ZONEONE_EXIT
+        call WaitToLoad
+    }
+    elif mass inzone ZONETWO {
+        mass teleport ZONETWO_EXIT
+        call WaitToLoad
+    }
+    elif mass inzone ZONETHREE {
+        setvar TargetExitXYZ = ZONETHREE_EXIT
+        call HandleQuickTeleporter
+    }
+    elif mass inzone ZONEHUB {
+        setvar TargetExitXYZ = HUB_EXIT
+        call HandleQuickTeleporter
+    }
+}
+
+block CheckSettings {
+    until mass windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions'] {
+        mass sendkey ESC, 0.1
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'VideoButton']
+    }
+
+    if UseWindowMode == True {
+        call SetWindowMode
+    }
+
+    if UseResolution == True {
+        call SetResolution
+    }
+
+    mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton']
+    setvar RanSettings = True
+}
+
+loop {
+    call RoamZonesLoop
+}

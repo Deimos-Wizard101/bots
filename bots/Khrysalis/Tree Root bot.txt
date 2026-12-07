@@ -1,0 +1,31 @@
+# @name: Tree Root bot
+# @zone: Khrysalis
+# @author: Discord: Small pasta dude
+# @format: bot
+# @clients: > 1
+
+mass buypotions ifneeded
+
+# teleport to dungeon sigil
+mass teleport XYZ(1032.3787841796875, -1582.49365234375, -20.303131103515625)
+sleep 1
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+
+# wait for zone change to spirit plane
+mass waitforzonechange to Khrysalis/Interiors/KR_Z12_I01_SpiritPlane
+sleep 3
+
+# start combat
+p1 tp XYZ(-159.1278076171875, 5173.779296875, -6.32330322265625)
+sleep 2.0
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+
+# wait for you to leave spirit plane
+mass tp XYZ(47.20463180541992, -2490.56982421875, 155.3702392578125)
+mass waitforzonechange to Khrysalis/KR_Z12_ShadowPalace
+sleep 3.0

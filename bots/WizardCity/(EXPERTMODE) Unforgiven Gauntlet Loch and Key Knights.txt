@@ -1,0 +1,497 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Unforgiven Gauntlet Loch and Key Knights
+# @zone: WizardCity, Housing_Gauntlet_Highlands
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 4
+
+block Tp_To_Mule {
+	except p1 friendtp MULEACCOUNTNAME
+}
+
+block Delay {
+	sleep .25
+}
+
+block Clear_Jewel_Pouch_P2 {
+	while NOT p2 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+		p2 sendkey Y, .1
+		sleep 1
+	}
+	if NOT p2 windowtext [ 'WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace' ] contains "100/100" {
+		while p2 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+			p2 sendkey Y, .1
+			sleep 1
+		}
+		return
+	} 
+	while p2 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+		p2 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+	}
+	call Delay
+	while p2 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+		p2 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+	}
+	call Delay
+	while p2 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+		p2 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+	}
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'AllAction' ]
+	sleep .5
+	while NOT p2 windowdisabled [ 'WorldView', 'shopGUI', 'buyWindow', 'rightscroll' ] {
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "spell" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "pain" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		} elif p2 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "sharp" {
+			p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		}
+		call Delay
+		#--
+		p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'rightscroll' ]
+		sleep .5
+	}
+	p2 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'sellAction' ]
+	call Delay
+	p2 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+	call Delay
+	p2 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	while p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'InventorySpellbookPage' ] {
+		p2 sendkey B, .1
+		sleep 1
+	}
+}
+
+block Clear_Jewel_Pouch_P3 {
+	while NOT p3 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+		p3 sendkey Y, .1
+		sleep 1
+	}
+	if NOT p3 windowtext [ 'WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace' ] contains "100/100" {
+		while p3 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+			p3 sendkey Y, .1
+			sleep 1
+		}
+		return
+	} 
+	while p3 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+		p3 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+	}
+	call Delay
+	while p3 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+		p3 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+	}
+	call Delay
+	while p3 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+		p3 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+	}
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'AllAction' ]
+	sleep .5
+	while NOT p3 windowdisabled [ 'WorldView', 'shopGUI', 'buyWindow', 'rightscroll' ] {
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "spell" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "pain" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		} elif p3 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "sharp" {
+			p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		}
+		call Delay
+		#--
+		p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'rightscroll' ]
+		sleep .5
+	}
+	p3 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'sellAction' ]
+	call Delay
+	p3 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+	call Delay
+	p3 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	while p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'InventorySpellbookPage' ] {
+		p3 sendkey B, .1
+		sleep 1
+	}
+}
+
+block Clear_Jewel_Pouch_P4 {
+	while NOT p4 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+		p4 sendkey Y, .1
+		sleep 1
+	}
+	if NOT p4 windowtext [ 'WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace' ] contains "100/100" {
+		while p4 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+			p4 sendkey Y, .1
+			sleep 1
+		}
+		return
+	} 
+	while p4 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+		p4 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+	}
+	call Delay
+	while p4 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+		p4 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+	}
+	call Delay
+	while p4 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+		p4 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+	}
+	sleep .5
+	p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'AllAction' ]
+	sleep .5
+	while NOT p4 windowdisabled [ 'WorldView', 'shopGUI', 'buyWindow', 'rightscroll' ] {
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8', 'Selected' ] 
+		}
+		call Delay
+		#--
+		if p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "spell" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "pain" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		} elif p4 windowtext [ 'WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9' ] contains "sharp" {
+			p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9', 'Selected' ] 
+		}
+		call Delay
+		#--
+		p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'rightscroll' ]
+		sleep .5
+	}
+	p4 clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'sellAction' ]
+	call Delay
+	p4 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+	call Delay
+	p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	while p4 windowvisible [ 'WorldView', 'DeckConfiguration', 'InventorySpellbookPage' ] {
+		p4 sendkey B, .1
+		sleep 1
+	}
+}
+
+block Heal_And_Restart {
+	if except p1 inzone WizardCity/WC_Hub {
+		until except p1 manaabove 70% {
+			except p1 entitytp mana
+		}
+		while except p1 inzone WizardCity/WC_Hub {
+			except p1 tp XYZ(6281.02294921875, 5451.7265625, -27.90789794921875)
+		}
+		while except p1 loading {
+			sleep 1
+		}
+		times 4 {
+			except p1 tp XYZ(-10268.36328125, 7317.50146484375, 80.69390869140625)
+		}
+		until except p1 healthabove 90% {
+			except p1 entitytp health
+		}
+		call Tp_To_Mule
+		while NOT sameplace {
+			sleep 4
+		}
+	}
+}
+
+block Unforgiven_Dead_Gauntlet {
+	if except p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		if except p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "unforgiven dead gauntlet" {
+			times 20 {
+				except p1 sendkey X, .1
+			}
+			except p1 waitforzonechange completion
+			times 5 {
+				except p1 tp XYZ(356.6272888183594, 629.5418701171875, 103.17890167236328)
+				sleep 1
+			}
+			while except p1 inzone Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int01 { 
+				except p1 tp XYZ(279.222900390625, -2408.672119140625, -376.88128662109375)
+				except p1 sendkey X, .1
+			}
+			times 2 {
+				except p1 tp XYZ(-2500.083984375, -15750.5703125, -328.694091796875)
+				sleep 1
+			}
+			until except p1 incombat {
+				except p1 entitytp knight
+				sleep .5
+				except p1 tp XYZ(-2500.083984375, -15750.5703125, -328.694091796875)
+				sleep .5
+			}
+			except p1 waitforcombat completion
+			while except p1 inzone Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int02 {
+				except p1 sendkey END, .1
+			}
+			while NOT except p1 inzone WizardCity/WC_Hub {
+				sleep 4
+			}
+		}
+	}
+}
+
+block Farm_Dungeon {
+	if NOT except p1 inzone WizardCity/WC_Hub {
+		until except p1 inzone WizardCity/WC_Hub {
+			except p1 sendkey END, .1
+		}
+		while except p1 loading {
+			sleep 1
+		}
+	}
+	call Heal_And_Restart
+	call Unforgiven_Dead_Gauntlet
+	sleep 1
+	if playercount 2 {
+		call Clear_Jewel_Pouch_P2
+	} elif playercount 3 {
+		call Clear_Jewel_Pouch_P2
+		call Clear_Jewel_Pouch_P3
+	} elif playercount 4 {
+		call Clear_Jewel_Pouch_P2
+		call Clear_Jewel_Pouch_P3
+		call Clear_Jewel_Pouch_P4
+	}
+}
+
+call Farm_Dungeon
+			
+
+
+

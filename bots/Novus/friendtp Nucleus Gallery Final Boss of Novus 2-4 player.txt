@@ -1,0 +1,34 @@
+# @name: friendtp Nucleus Gallery Final Boss of Novus 2-4 player
+# @zone: Novus
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: > 1
+
+#nucleus gallery final boss 
+#this has friend tp so edit the name for you friend tp or the code to however u prefer to enter the sigil
+#the autocombat doesn't work when polymorphed, you'll have to wait out the 20 rounds regardless so just let it discard the cards and pass till the 20 rounds are up
+#would recommend having a healer for this fight
+
+mass usepotion 70, 15
+mass buypotions ifneeded
+sleep 3
+
+mass tp XYZ(-918.5335083007812, -5084.31689453125, -0.99993896484375)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+
+except p1 friendtp Luke
+except p1 waitforzonechange completion
+sleep 2
+
+mass tp XYZ(-320.0, -3240.0, 1.200042724609375)
+mass waitforcombat completion
+sleep 2
+
+mass tp XYZ(-30.25218963623047, 730.8790283203125, 1.9999990463256836)
+mass waitforzonechange completion
+sleep 3

@@ -1,0 +1,66 @@
+###deimos_expertmode
+# @name: Jacques the Scratcher. (Rank 1-4 Spellements)
+# @zone: Marleybone
+# @author: Discord: Kuriisa
+# @format: expertmode
+# @clients: >= 1
+
+# adjust the "7" to the # of times you need for the labor
+# i went with the default required 
+    while any inzone Marleybone/MB_ScotlandYard/MB_KnightsCourt {
+        any tp XYZ(-222.987, 6790.583, -479.928)
+        sleep 0.1
+        any walkto XYZ(274.720, 7135.929, -479.928) 
+        times 5 {
+            sleep 1
+            if sameany windowvisible ['WorldView', 'NPCRangeWin'] {
+                break
+            }
+        }
+        while any windowvisible ['WorldView', 'NPCRangeWin'] {
+            any sendkey X
+        }
+        sleep 13
+        waitforfree
+        sleep 2
+    }
+    waitforfree
+    sleep 1
+    if not sameplace {
+        while any inzone Marleybone/MB_ScotlandYard/Interiors/MB_KnightsCourt_T3 {
+            any tp XYZ(-23.198, 49.031, 0.000)
+            sleep 1 
+            any tp XYZ(3.186, -1235.901, 0.000)
+            sleep 3 
+            waitforfree 
+            sleep 1 
+        }
+        waitforfree
+        sleep 1
+    } else {
+        while any inzone Marleybone/MB_ScotlandYard/Interiors/MB_KnightsCourt_T3 {
+            if sameany inrange "Cat-Jaques-MBBoss-L46" {
+                while not sameany incombat {
+                    sameany entitytp Cat-Jaques-MBBoss-L46
+                    sleep 5
+		        }
+                waitforfree
+                sleep 2 
+                if sameany inrange "wisp" {
+                    times 3 {
+                        sameany entitytp wisp 
+                        sleep 0.3
+                    }
+                }
+                sameany tp XYZ(16.449, -2662.784, 0.000)
+                sleep 1 
+                sameany tp XYZ(56.077, -1183.163, 0.000)
+                sleep 3 
+                waitforfree 
+                sleep 1 
+               
+            }
+        }
+        waitforfree
+        sleep 1
+    }

@@ -1,0 +1,62 @@
+# @name: Jade Oni (Solo & 2P Farm)
+# @zone: MooShu/MS_Hub
+# @author: Discord: Owwl
+# @format: bot
+# @clients: == 1
+
+# Must be in Mooshu
+# Dialouge and Combat On 
+# Jade Oni has 7k health bring a powerful wizard
+
+
+# buy/use potions if needed
+mass buypotions ifneeded
+mass usepotion 25 10
+sleep 2
+
+# throne room sigil
+mass tp XYZ(19143.947265625, 21.129772186279297, 898.448486328125)
+sleep 3
+p1 sendkey X, 0.2
+p2 sendkey X, 0.1
+p1 sendkey X, 0.1
+p2 sendkey X, 0.2
+print 'Finished Tp'
+
+# pick up quest
+p1 waitforzonechange completion
+sleep 2
+p1 walkto XYZ(-602.4558715820312, 9.592522621154785, 0.0)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 2
+print 'Picked up Jade Champion Quest'
+
+# obelisk 
+p1 walkto XYZ(-1802.302734375, 102.80292510986328, 100.0)
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 2
+print 'Activated Obelisk'
+
+# Jade Oni fight
+mass tp XYZ(-4291.916015625, -85.50176239013672, 723.6787719726562)
+sleep 2
+mass tp closestmob
+sleep 2
+mass waitforcombat completion
+sleep 1
+print 'Done with fight'
+
+
+# Exit Dungeon 
+mass tp XYZ(153.31845092773438, -12.423095703125, 0.0)
+sleep 1
+mass walkto XYZ(420.31640625, -11.933420181274414, 0.0)
+mass waitforfree
+sleep 3
+print "Finished dungeon"

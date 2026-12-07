@@ -1,0 +1,17 @@
+{
+  "zone": "Darkmoor/DM_Z03_HowlingLands",
+  "world": "Darkmoor",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Headless Horseman (upto4P) Pumpkins, Fights & Heals",
+      "zone": "Darkmoor/DM_Z03_HowlingLands",
+      "world": "Darkmoor",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z03_HowlingLands/Headless Horseman (upto4P) Pumpkins, Fights & Heals.txt"
+    }
+  ]
+}

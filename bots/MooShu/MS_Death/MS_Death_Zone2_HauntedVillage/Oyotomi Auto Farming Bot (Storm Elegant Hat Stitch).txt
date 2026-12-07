@@ -1,0 +1,24 @@
+# @name: Oyotomi Auto Farming Bot (Storm Elegant Hat Stitch)
+# @zone: MooShu/MS_Death/MS_Death_Zone2_HauntedVillage
+# @author: Discord: Centrosity
+# @format: bot
+# @clients: >= 1
+
+# use a potion if client falls below 20% health or 22% mana
+mass buypotions ifneeded
+mass usepotion 20 22
+
+# teleport to outside circle
+mass walkto XYZ(20076.2890625, 36238.12890625, -328.790283203125)
+sleep 1
+
+#walk to boss
+mass walkto XYZ(18737.166015625, 37551.0078125, -320.39959716796875)
+sleep 1.0
+
+# wait for combat to finish
+mass waitforcombat completion
+sleep 1.5
+
+# walk to outer circle
+mass walkto XYZ(20076.2890625, 36238.12890625, -328.790283203125)

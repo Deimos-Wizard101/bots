@@ -1,0 +1,291 @@
+###deimos_expertmode
+# @name: Dream Stone (Expert mode)
+# @zone: Wallaru/WL_Z08_BillabongResort
+# @author: Discord: krzzy_boyz
+# @format: expertmode
+# @clients: == 1
+
+# Start the bot in Billabong Resort. (Wallaru)
+# Only works for one client.
+# Switches realms.
+
+block Dream_Stone {
+	sleep 1
+	if p1 inrange "DreamStone" {
+		p1 entitytp DreamStone
+		p1 waitforpath ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle']
+		while p1 windowvisible ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] {
+			p1 sendkey X, 0.1
+			sleep 0.1
+		}
+		sleep 0.5
+	}
+}
+
+block Farm {
+	call Dream_Stone
+	p1 tp XYZ(71, -68, -450)
+	call Dream_Stone
+	p1 tp XYZ(2579, 4095, -450)
+	call Dream_Stone
+	p1 tp XYZ(3673, 9343, -450)
+	call Dream_Stone
+	p1 tp XYZ(5139, 13518, -450)
+	call Dream_Stone
+	p1 tp XYZ(5280, 17821, -450)
+	call Dream_Stone
+	p1 tp XYZ(4585, 22723, -450)
+	call Dream_Stone
+	p1 tp XYZ(3843, 26128, -450)
+	call Dream_Stone
+	p1 tp XYZ(1581, 23091, -450)
+	call Dream_Stone
+	p1 tp XYZ(-4225, 26223, -450)
+	call Dream_Stone
+	p1 tp XYZ(-3591, 22062, -450)
+	call Dream_Stone
+	p1 tp XYZ(-5167, 19862, -450)
+	call Dream_Stone
+	p1 tp XYZ(-5080, 16008, -450)
+	call Dream_Stone
+	p1 tp XYZ(-4447, 11339, -450)
+	call Dream_Stone
+	p1 tp XYZ(-2525, 6815, -450)
+	call Dream_Stone
+	p1 tp XYZ(-2076, 2241, -450)
+	call Dream_Stone
+	p1 tp XYZ(-2654, -492, -450)
+}
+
+block RealmPage2 {
+	until p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtRealmPage'] contains "2/6" {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+		sleep 0.5
+	}
+}
+
+block RealmPage3 {
+	until p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtRealmPage'] contains "3/6" {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+		sleep 0.5
+	}
+}
+
+block RealmPage4 {
+	until p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtRealmPage'] contains "4/6" {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+		sleep 0.5
+	}
+}
+
+block RealmPage5 {
+	until p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtRealmPage'] contains "5/6" {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+		sleep 0.5
+	}
+}
+
+block RealmPage6 {
+	until p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtRealmPage'] contains "6/6" {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+		sleep 0.5
+	}
+}
+
+block Timer {
+	until not p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm', 'txtTransferTimerRealm'] {
+		sleep 0.5
+	}
+}
+
+block GoToTheNextRealm {
+	while p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+		sleep 0.2
+	}
+	sleep 5
+	waitforfree
+}
+
+block Realm0 {
+	call Timer
+	while p1 windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+		sleep 0.5
+	}
+	call GoToTheNextRealm
+}
+
+block Realm1 {
+	call Timer
+	while p1 windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+		sleep 0.5
+	}
+	call GoToTheNextRealm
+}
+
+block Realm2 {
+	call Timer
+	while p1 windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+		sleep 0.5
+	}
+	call GoToTheNextRealm
+}
+
+block Realm3 {
+	call Timer
+	while p1 windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+		sleep 0.5
+	}
+	call GoToTheNextRealm
+}
+
+block Realm4 {
+	call Timer
+	while p1 windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+		sleep 0.5
+	}
+	call GoToTheNextRealm
+}
+
+block Realm5 {
+	call Timer
+	while p1 windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+		sleep 0.5
+	}
+	call GoToTheNextRealm
+}
+
+block Realm6 {
+	call Timer
+	while p1 windowdisabled ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+		sleep 0.5
+	}
+	call GoToTheNextRealm
+}
+
+block RealmSwitch {
+	until p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton'] {
+		p1 sendkey ESC, 0.1
+		sleep 1
+	}
+	sleep 1
+	until p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtRealmPage'] {
+		p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+		sleep 1
+	}
+	sleep 1
+	if p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Ambrose" {
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Balestrom" {
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Bartleby" {
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Banshee" {
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Bernie" {
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Blossom" {
+		call Realm6
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Centaur" {
+		call RealmPage2
+		call Realm0
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Diego" {
+		call RealmPage2
+		call Realm1
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Drake" {
+		call RealmPage2
+		call Realm2
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Dryad" {
+		call RealmPage2
+		call Realm3
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Dworgyn" {
+		call RealmPage2
+		call Realm4
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Falmea" {
+		call RealmPage2
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Ghoul" {
+		call RealmPage2
+		call Realm6
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Greyrose" {
+		call RealmPage3
+		call Realm0
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Helephant" {
+		call RealmPage3
+		call Realm1
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Humongofrog" {
+		call RealmPage3
+		call Realm2
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Imp" {
+		call RealmPage3
+		call Realm3
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Ivan" {
+		call RealmPage3
+		call Realm4
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Kelvin" {
+		call RealmPage3
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Kraken" {
+		call RealmPage3
+		call Realm6
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Leprechaun" {
+		call RealmPage4
+		call Realm0
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Lincoln" {
+		call RealmPage4
+		call Realm1
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Orthrus" {
+		call RealmPage4
+		call Realm2
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Phoenix" {
+		call RealmPage4
+		call Realm3
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Pixie" {
+		call RealmPage4
+		call Realm4
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Satyr" {
+		call RealmPage4
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Scarecrow" {
+		call RealmPage4
+		call Realm6
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Seraph" {
+		call RealmPage5
+		call Realm0
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Stormzilla" {
+		call RealmPage5
+		call Realm1
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Sunbird" {
+		call RealmPage5
+		call Realm2
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Torrence" {
+		call RealmPage5
+		call Realm3
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Troll" {
+		call RealmPage5
+		call Realm4
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Unicorn" {
+		call RealmPage5
+		call Realm5
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Vampire" {
+		call RealmPage5
+		call Realm6
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Wraith" {
+		call RealmPage6
+		call Realm0
+	} elif p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtYourRealmName'] contains "Wu" {
+		call Realm5
+	}
+}
+
+loop {
+	call Farm
+	call RealmSwitch
+}

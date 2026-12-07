@@ -1,0 +1,18 @@
+# @name: Biti Nrini Farm
+# @zone: Krokotopia/KT_Pyramid/KT_Hall
+# @author: Discord: TheEast
+# @format: bot
+# @clients: >= 1
+
+# Run with all clients in Royal Hall 
+mass tp XYZ(38064.265, -27079.505, 2.000)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 0.5
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 0.5
+mass entitytp KrokPharaoh-FireHair-KTBoss-L03
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-56.063, -3088.807, 99.999)
+mass waitforzonechange completion

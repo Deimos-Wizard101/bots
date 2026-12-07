@@ -1,0 +1,60 @@
+# @name: Jabberwock (Stone Key farming)
+# @zone: Avalon/AV_Z02_HighRoad
+# @author: Discord: Ben 🦭
+# @format: bot
+# @clients: >= 1
+
+log "Away from sigil"
+mass tp XYZ(3513.937, 7727.515, 190.188)
+sleep 3.5
+
+log "Back to sigil"
+mass tp XYZ(3105.049, 9533.686, 190.188)
+sleep 2
+
+mass waitforfree
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 3
+
+log "Pressing X at Sigil"
+mass presskey X,0.1
+mass presskey X,0.1
+mass presskey X,0.1
+mass presskey X,0.1
+mass presskey X,0.1
+mass presskey X,0.1
+sleep 1
+
+log "Waiting for ZoneChange"
+mass waitforZoneChange completion
+sleep 1
+
+log "Teleporting to Jabberwock"
+mass tp XYZ(-264.041, 1655.288, -7.590)
+sleep.5
+mass tp XYZ(-264.041, 1655.288, -7.590)
+sleep.5
+mass tp XYZ(-264.041, 1655.288, -7.590)
+sleep.5
+mass tp XYZ(-264.041, 1655.288, -7.590)
+sleep.5
+
+log "Waiting for Combat to finish"
+mass waitforCombat completion
+sleep 1
+
+log "Collecting wisps"
+mass entitytp Health
+sleep 0.5
+mass entitytp Health
+sleep 0.5
+mass entitytp Mana
+sleep 1
+mass entitytp Mana
+sleep 1
+
+log "Teleporting out"
+mass tp XYZ(-62.67548751831055, -3071.6611328125, -26.297515869140625)
+sleep 1
+mass waitforZoneChange completion
+sleep 2

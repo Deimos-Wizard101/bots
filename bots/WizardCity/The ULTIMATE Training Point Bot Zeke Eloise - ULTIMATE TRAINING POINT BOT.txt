@@ -1,0 +1,2280 @@
+# @name: The ULTIMATE Training Point Bot Zeke Eloise
+# @zone: WizardCity, Celestia
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: >= 1
+
+#READ THIS (NO SUPPORT PROVIDED) 
+#THINGS TO DO FOR THIS BOT TO WORK
+#--1) GRAB ALL ZEKE QUESTS + ELOISE THAT GIVE TP (Except Khrysalis part 1, Zafaria, and Lemuria)
+#--2) HAVE A HOUSE WITH A WORLD DOOR DIRECTLY BEHIND YOU EQUIPPED.
+#--3) GRIZZLEHEIM/WYSTERIA UNLOCKED ON WORLD DOOR. COLOSSUS BOULEVARD UNLOCKED [You can remove Boulevard from the coding if you do not have it unlocked. However, the worlds are mandatory.]
+#-->**Wysteria and Grizzleheim do not take long at all to unlock, super easy sides. Go do it if you have not unlocked it on your door.
+#--4) DIALOGUE (DEIMOS) ON (IMPORTANT) 
+#------> Reminder: Step #2, #3, and #4 are crucial :)
+#THERE WILL BE BIG SLEEPS THROUGHOUT CERTAIN WORLDS THE LOGGER WILL PRINT ANY IMPORTANT NOTES, KEEP IT OPEN.
+#Utilize Ctrl + F to remove any portions of the bot you do not want. If you already have a world completed, search go to (worldname)
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO WIZARD CITY
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#HEAD TO RAVENWOOD
+mass tp XYZ(-91.9197006225586, -3242.167236328125, 243.96209716796875)
+mass waitforzonechange completion
+sleep 1
+
+#GO COMMONS
+mass tp XYZ(-0.2949833571910858, -2205.273681640625, -156.74124145507812)
+mass waitforzonechange completion
+sleep 1
+
+#COMMONS ZEKE
+mass tp XYZ(-5045.65625, -2700.6396484375, 257.1866149902344)
+sleep 2
+
+#unicorn Way
+mass tp XYZ(6280.86181640625, 5576.79052734375, -27.90740966796875)
+mass waitforzonechange WizardCity/WC_Streets/WC_Unicorn
+sleep 1
+mass tp XYZ(-25827.701171875, 17898.2578125, 30.031097412109375)
+sleep 2
+mass tp XYZ(-57.32315444946289, -1389.18310546875, 0.615631103515625)
+mass waitforzonechange WizardCity/WC_Hub
+sleep 1
+
+#ravenwood
+mass tp XYZ(-72.97454071044922, 1889.119384765625, -27.9923095703125)
+mass waitforzonechange WizardCity/WC_Ravenwood
+sleep 1
+mass tp XYZ(-4315.1435546875, 5719.19775390625, 1.724639892578125)
+sleep 2
+mass tp XYZ(66.93131256103516, -2198.324951171875, -155.79977416992188)
+mass waitforzonechange WizardCity/WC_Hub
+sleep 1
+
+#shoppingdistrict
+mass tp XYZ(1396.660400390625, -3761.550537109375, -27.9923095703125)
+mass waitforzonechange WizardCity/WC_Shop_Area
+sleep 1
+mass tp XYZ(-1891.3826904296875, 373.5889892578125, 0.0343017578125)
+sleep 2
+mass tp XYZ(45.43864059448242, 196.64492797851562, -27.715057373046875)
+mass waitforzonechange WizardCity/WC_Hub
+sleep 1
+
+#golem court
+mass tp XYZ(-6280.8828125, 2776.1123046875, 229.00079345703125)
+mass waitforzonechange WizardCity/WC_Golem_Tower
+sleep 1
+mass tp XYZ(-276.7068176269531, 4899.2412109375, 30.100006103515625)
+sleep 2
+mass tp XYZ(345.0052795410156, -773.8024291992188, 59.815460205078125)
+mass waitforzonechange WizardCity/WC_Hub
+sleep 1
+
+#olde Town
+mass tp XYZ(1396.660400390625, -3761.550537109375, -27.9923095703125)
+mass waitforzonechange WizardCity/WC_Shop_Area
+sleep 1
+mass tp XYZ(-6290.66064453125, -3215.804931640625, -29.642852783203125)
+mass waitforzonechange WizardCity/WC_Streets/WC_OldeTown
+sleep 1
+mass tp XYZ(-49.53083801269531, 2750.25146484375, -269.4529724121094)
+sleep 2
+
+#firecat ally
+mass tp XYZ(-12212.8681640625, -1883.238037109375, -2195.940185546875)
+mass waitforzonechange WizardCity/WC_Streets/WC_Firecat
+sleep 1
+mass tp XYZ(-24358.3671875, -4556.1015625, 30.999969482421875)
+sleep 2
+mass tp XYZ(2829.17529296875, -15.267070770263672, 62.818756103515625)
+mass waitforzonechange WizardCity/WC_Streets/WC_OldeTown
+sleep 1
+
+#cyclops Lane
+mass tp XYZ(-5364.40869140625, 3213.056884765625, -595.3898315429688)
+mass waitforzonechange WizardCity/WC_Streets/WC_Cyclops
+sleep 1
+mass tp XYZ(-5656.4267578125, 15361.287109375, 28.7437744140625)
+sleep 2
+mass tp XYZ(4416.244140625, 2976.13330078125, 1.471038818359375)
+mass waitforzonechange WizardCity/WC_Streets/WC_OldeTown
+sleep 1
+
+#triton ave
+mass tp XYZ(-7456.9892578125, -416.36871337890625, -1397.8359375)
+mass waitforzonechange WizardCity/WC_Streets/WC_Triton
+sleep 1
+mass tp XYZ(-15982.3583984375, -4409.8291015625, -1401.1025390625)
+sleep 2
+mass tp XYZ(-78.87306213378906, 2500.319091796875, 0.1177978515625)
+mass waitforzonechange WizardCity/WC_Streets/WC_OldeTown
+sleep 1
+
+#colossus blvd
+mass tp XYZ(3097.584716796875, 417.8963623046875, -0.9904269576072693)
+mass waitforzonechange WizardCity/WC_Shop_Area
+sleep 1
+mass tp XYZ(-2096.99462890625, -5796.6806640625, -29.1082763671875)
+mass waitforzonechange WizardCity/WC_Streets/WC_Colossus
+sleep 1
+mass tp XYZ(40027.125, 10814.3095703125, -618.1009521484375)
+sleep 2
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO KROKOTOPIA 
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO THROUGH DOOR AFTER KROK WORLD PORTAL
+mass tp XYZ(6.814879417419434, -2990.1689453125, 627.5947265625)
+mass waitforzonechange completion
+sleep 1
+
+#First Oasis 
+mass tp XYZ(-6105.0, 2132.0, -173.0)
+sleep 2
+
+#Second Oasis 
+mass tp XYZ(4506.0, 5356.0, -216.0) 
+sleep 2
+
+#Alter of Kings
+mass tp XYZ(29.0, 8053.0, 496.0)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3084.0, 7798.0, -1000.0)
+sleep 2
+
+#Chamber of Fire 
+mass tp XYZ(-4782.0, 3667.0, -350.0) 
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-13226.0, -18929.0, 1500.0)
+sleep 2
+
+#To Krokoshinx 
+mass sendkey END, 0.1
+sleep 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4523.0, 3190.0, 25.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(18613.0, 5405.0, 1331.0)
+sleep 2
+
+#To Entrace Hall
+mass tp XYZ(15870.0, 4075.0, 703.0)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(7708.0, 781.0, 850.0)
+sleep 2
+
+#To Emperors Retreat 
+mass tp XYZ(4617.0, 3654.0, 0.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(10551.0, 23805.0, 21.0)
+sleep 2
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#Tomb of Storms 
+mass Tp XYZ(-3266.0, -2813.0, -35.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-4550.0, -2567.0, -35.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-4254.0, -1359.0, -35.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-2973.0, -1520.0, -65.0)
+sleep 2 
+mass tp XYZ(-2861.0, -1468.0, -115.0)
+sleep 13
+mass tp XYZ(-3352, -1813, -35)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-7337.0, -5522.0, -372.0)
+sleep 2
+
+#Well of Spirits 
+mass tp XYZ(-10713.78125, -8531.8984375, -372.9990539550781)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-586.0, 7967.0, 3.0)
+sleep 2
+
+#Karanahn Barracks
+mass tp XYZ(1577.0, 7755.0, -995.0)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-8830.0, 22643.0, -7.0)
+sleep 2
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO MARLEYBONE
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO THROUGH DOOR AFTER WORLD PORTAL 
+mass tp XYZ(1.6016459465026855, -3650.051513671875, -0.000244140625)
+mass waitforzonechange completion
+sleep 1
+
+#Reagent Square 
+mass tp XYZ(-7855.0, 3931.0, 0.0)
+sleep 2 
+mass tp XYZ(9591.0, -7428.0, 30)
+mass waitforzonechange completion
+sleep 1
+
+#Digmore Station
+mass tp XYZ(-1314.0, -433.0, -293.0)
+sleep 2 
+
+#Hyde Park
+mass tp XYZ(4873.0, 8247.0, -113) 
+mass waitforzonechange completion
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-9906.0, 20783.0, -301.0)
+sleep 2 
+
+#Chelsea Court
+mass tp XYZ(836.0, -3727.0, 0.0)
+mass waitforzonechange completion
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2 
+mass tp XYZ(4405.0, 11579.0, -113.0)
+mass waitforzonechange completion
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1199.0, 11832.0, -479.0)
+sleep 2
+
+#IronWorks
+mass tp XYZ(-15160.0, 2862.0, 6.0)
+mass waitforzonechange completion
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-4709.24560546875, 8132.6953125, -113.55349731445312)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(10464.0, 34902.0, 475.0)
+sleep 2 
+
+#Katz Lab
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1 
+mass tp XYZ(-9366, 2369, 0)
+mass waitforzonechange completion
+sleep 1 
+mass tp XYZ(62, 2045, 10)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2222.207275390625, 2348.076171875, -220.0830078125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-13584.0, 50713.0, -1249.0)
+sleep 2 
+mass tp XYZ(30.490564346313477, -5485.19287109375, -230.0)
+sleep 1
+mass tp XYZ(55.001373291015625, -6278.435546875, -230.0)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 1
+
+#Scotland Yard Roof Cat
+mass tp XYZ(-5384.0, 1251.0, -239.0)
+sleep 2 
+
+#Knights Court Cat
+mass tp XYZ(-7026, -437, -239)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1474.0, 7870.0, -479.0)
+sleep 2 
+
+#Newgate Prison Cat
+mass tp XYZ(-467, -9409, -240)
+mass waitforzonechange completion
+sleep 2 
+mass tp XYZ(-2211, -2537, -239)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2467.0, 28904.0, -239.0)
+sleep 2 
+
+#Big Ben Cat
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2 
+mass tp XYZ(-164, 9137, -3)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(0, 4456, -350)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X 0.1
+mass sendkey X 0.1
+mass sendkey X 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(11040.0, 13391.0, -202.0)
+sleep 10
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO MOOSHU
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO THROUGH DOOR AFTER WORLD PORTAL 
+mass tp XYZ(-0.98193359375, -5220.97802734375, 0.008514404296875)
+mass waitforzonechange completion
+sleep 0.25
+
+#Jade Palace 
+mass tp XYZ(16456.0, -10435.0, -158.0) #Oyster
+sleep 2
+
+#Jade Palace 
+mass tp XYZ(12355.0, 10627.0, 15.0) 
+sleep 2
+
+#Yoshito Temple 
+mass tp XYZ(11468, -12956, 53)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1881, -1695, 3)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(8097.0, 19540.0, -979.0) 
+sleep 2
+
+#Village Of Sorrow
+mass tp XYZ(9471, 31753, -80)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(31064, 33300, -320)
+sleep 2
+mass tp XYZ(-3712, 199, 203)
+mass waitforzonechange completion
+sleep 2 
+
+#Tree of Life
+mass tp XYZ(22340.44921875, 17011.4453125, -333.7033996582031)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-5.0, 12320.0, 0.0)
+
+#Shoshun Village
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1 
+mass tp XYZ(11692, 14094, 261)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1825, -1650, 6)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3110.0, 3900.0, 4.0) 
+sleep 2
+
+#Kishibe Village
+mass tp XYZ(-13595, 6950, 480)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(17393.0, 3222.0, 227.0) 
+sleep 2
+mass tp XYZ(565, -1370, 0)
+mass waitforzonechange completion
+sleep 1
+
+#Shirataki Temple
+mass tp XYZ(-411, 15907, 705)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(47838.0, 1565.0, 610.0)
+
+#Hametsu Village
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1 
+mass tp XYZ(3275, 3340, 1)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-16500.0, -21150.0, -320.0)
+sleep 2
+
+#Tataki Outpost
+mass tp XYZ(3010, -22255, -320)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(5330.0, -19350.0, 0.0)
+print BEGINNING 18 SECOND SLEEP
+sleep 18
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO DRAGONSPYRE
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS DS BOT
+mass tp XYZ(5025.0, -6395.0, 2470.0) 
+sleep 3
+mass tp XYZ(-1130, 1130, 0)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(2606.708251953125, 3294.06591796875, 400.0888977050781)
+sleep 3
+mass tp XYZ(6410, 7230, 380)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-29580.0, -9470.0, -390.0)
+sleep 3
+mass tp XYZ(-32140, -13990, 30)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-3645, 6410, 660)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-222, 5991, 30)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-9, 274, 25)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-4138.0, 4195.0, 30.0)
+sleep 3
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-1242, -1272, 0)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(8020.0, 11560.0, -400.0)
+sleep 3
+mass tp XYZ(-7820, 9930, 205)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-11287.0185546875, -31278.6484375, 30.004913330078125)
+sleep 3
+mass sendkey END, 0.3
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(1256, -1280, 0)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-5422.0, 7327.0, 1998.0)
+sleep 3
+mass tp XYZ(-2672, 6490, 600)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-2500.0, 17100.0, -420.0)
+sleep 3
+mass tp XYZ(7975, 55148, 30)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-5425, 10073, 1998)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-3162, 1427, 100) 
+sleep 3
+mass tp XYZ(-56.45296859741211, 6121.2333984375, 100.00003051757812)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange compleion
+sleep 3
+mass tp XYZ(3769.5952148375, 11490.771484375, -403.51519775390625)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-844.6585693359375, -10517.546875, -2404.23779296875)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-1376.6143798828125, -82.77426147460938, -5362.43408203125)
+sleep 3
+mass walkto XYZ(-1385.417236328125, 5543.33056640625, -5777.4228515625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+print 35 SECOND SLEEP INCOMING
+sleep 35 
+mass walkto XYZ(-10.952378273010254, 5505.12060546875, -5777.42333984375)
+mass waitforfree
+sleep 3
+mass tp XYZ(3505.955322265625, 9273.076171875, 4734.29833984375)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(591.5687255859375, 33.80082321166992, -2.628753662109375)
+mass waitforzonechange completion 
+sleep 3
+mass tp XYZ(-989.2362670898438, 1280.56689453125, 4734.236328125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-1386.6668701171875, 11579.4345703125, 4734.21142578125)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(1476.91552734375, 8813.9052734375, 410.40386962890625)
+mass waitforfree
+sleep 3
+mass waitforfree
+sleep 1
+mass tp XYZ(-1008.9725341796875, 4916.07763671875, 562.7764892578125)
+sleep 1
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO CELESTIA
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+sleep 0.25
+print 10 SECOND SLEEP INCOMING
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 10
+
+#MATTS BOT FOR CELESTIA
+mass tp XYZ(-1572.470947265625, 14746.623046875, -1099.699951171875)
+sleep 2
+mass tp XYZ(-4403.17529296875, 12438.333984375, -971.776611328125)
+mass waitforzonechange from Celestia/CL_Hub
+sleep 1
+mass tp XYZ(11972.326171875, 1983.9949951171875, 0.0)
+sleep 2
+mass tp XYZ(30982.439453125, -8849.0546875, -1165.071044921875)
+mass waitforzonechange to Celestia/CL_Z02_Crab_Realm
+sleep 1
+mass tp XYZ(173.8291015625, 14365.86328125, -898.289306640625)
+sleep 2
+mass sendkey END, 0.3
+mass waitforzonechange from Celestia/CL_Z02_Crab_Realm
+sleep 1
+mass tp XYZ(-12.437240600585938, 9532.8603515625, -899.699951171875)
+mass waitforzonechange to Celestia/CL_Z03_District_Of_The_Stars
+sleep 1
+mass tp XYZ(-17487.087890625, 8285.8203125, -810.6478271484375)
+sleep 2
+mass tp XYZ(-15.563039779663086, 8715.783203125, 353.8575744628906)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange from Celestia/CL_Z03_District_Of_The_Stars
+sleep 1
+mass tp XYZ(5791.125, 12634.2333984375, 3.0517578125e-05)
+print BEGINNING 7 SECOND SLEEP
+sleep 7
+mass sendkey END, 0.3
+mass waitforzonechange to Celestia/CL_Hub
+sleep 1
+mass tp XYZ(6234.41064453125, 7657.8408203125, -702.584228515625)
+mass waitforzonechange from Celestia/CL_Hub
+sleep 1
+mass tp XYZ(-1349.3106689453125, -5332.6064453125, -1543.002685546875)
+sleep 2
+mass tp XYZ(-10627.626953125, 162.19961547851562, -1603.6328125)
+sleep 2
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange to Celestia/CL_Z07_Storm_Lord_Temple
+sleep 1
+mass tp XYZ(8375.923828125, -850.5218505859375, 0.0)
+print 14 SECOND SLEEP INCOMING
+sleep 14
+mass sendkey END, 0.3
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-650.5797119140625, 11095.814453125, -899.699951171875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4930.05712890625, 10081.51171875, -1187.51708984375)
+sleep 2
+mass tp XYZ(-1.071532964706421, -699.8046875, -0.3732300102710724)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+sleep 1
+mass sendkey ENTER, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4432.75146484375, 12427.931640625, -974.624267578125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-11263.697265625, 29784.02734375, -738.7706298828125)
+sleep 2
+mass tp XYZ(-1544.028076171875, -7058.56103515625, -159.75106811523438)
+mass waitforzonechange completion
+mass tp XYZ(2631.3095703125, 16227.5390625, -948.283447265625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1621.114501953125, 37018.28515625, -90.10148620605469)
+sleep 2
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO AVALON
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ABBEY ROAD
+mass tp XYZ(6332.8388671875, -2732.61669921875, -509.6000061035156)
+mass waitforzonechange completion
+sleep 1
+
+#AbbeyRoad
+mass tp XYZ(-5123.494140625, 1951.14111328125, -199.80003356933594)
+sleep 2
+mass walkto XYZ(-5326.4794921875, 2071.597412109375, -199.8000030517578)
+sleep 2
+mass tp XYZ(-6200.04248046875, -41.617218017578125, -34.45298767089844)
+mass walkto XYZ(-7107.48876953125, 45.66978073120117, 241.41070556640625)
+mass waitforzonechange completion
+sleep 1
+
+#Caliburn
+mass tp XYZ(-5892.72119140625, 3603.935546875, -393.40350341796875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1557.459228515625, -141.64097595214844, 1.819854736328125)
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(237.0022735595703, 5159.96435546875, -509.6251220703125)
+sleep 2
+mass walkto XYZ(443.40325927734375, 6007.17236328125, -508.5841979980469)
+mass waitforzonechange completion
+sleep 1
+
+#HighRoad
+mass tp XYZ(-178.29806518554688, 13083.98046875, 4.295623779296875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1205.3660888671875, -1033.35400390625, 3041.9658203125)
+sleep 2
+mass walkto XYZ(-1462.9190673828125, -1390.593017578125, 3059.035888671875)
+sleep 2
+mass tp XYZ(202.89634704589844, -1359.9481201171875, -3.0517578125e-05)
+mass walkto XYZ(63.71754837036133, -1619.942626953125, -3.0517578125e-05)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-815.5188598632812, 14020.646484375, 157.31082153320312)
+mass waitforzonechange completion
+sleep 1
+
+#CaerLyon
+mass tp XYZ(2605.041015625, 3745.98828125, 522.3007202148438)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 4
+mass tp XYZ(-967.6546020507812, -86.12068176269531, 3009.7333984375)
+sleep 2
+mass walkto XYZ(-1185.1875, -750.41015625, 3023.893310546875)
+sleep 2
+mass tp XYZ(40.961421966552734, -1261.4625244140625, 0.0)
+mass walkto XYZ(6.206022262573242, -1614.59912109375, 0.0)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-7193.16943359375, 14836.5458984375, 1126.0401611328125)
+sleep 2
+mass walkto XYZ(-7697.43896484375, 14839.8798828125, 1126.0401611328125)
+mass waitforzonechange completion
+sleep 1
+
+#TheWild
+mass tp XYZ(3858.842529296875, -1087.3184814453125, 8.073455810546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 8 
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(2051.51513671875, 2549.734130859375, 300.20001220703125)
+sleep 2
+mass walkto XYZ(2463.508544921875, 2361.398193359375, 300.2000427246094)
+sleep 2
+mass tp XYZ(-10.606626510620117, -3478.5029296875, 329.7908020019531)
+mass walkto XYZ(-57.89622497558594, -4530.44189453125, 401.7042236328125)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-4057.094482421875, 8704.5078125, 202.7200927734375)
+sleep 2
+mass walkto XYZ(-4190.5615234375, 9643.0634765625, 225.51065063476562)
+mass waitforzonechange completion
+sleep 1
+
+#TheWyrd
+mass tp XYZ(-7050.81005859375, 2009.4434814453125, -1309.041015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-2368.581298828125, 1049.281982421875, -0.0069580078125)
+sleep 0.5
+mass walkto XYZ(-2826.162353515625, 1103.645751953125, -0.00701904296875)
+sleep 3
+mass tp XYZ(1917.25, 206.03118896484375, -0.006866455078125)
+mass walkto XYZ(2239.343017578125, 12.543344497680664, -0.007080078125)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(8900.0068359375, -972.4801635742188, -1292.149169921875)
+mass walkto XYZ(9137.4501953125, -1047.460693359375, -1291.15673828125)
+mass waitforzonechange completion
+sleep 1
+
+#DunDara
+mass tp XYZ(-968.879150390625, 7296.9345703125, -34.29913330078125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(27.442169189453125, 1269.0162353515625, 1.58392333984375)
+mass walkto XYZ(-242.07635498046875, 1460.5794677734375, 1.5838623046875)
+sleep 2
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(768.1925048828125, -1732.2706298828125, -9.311248779296875)
+mass walkto XYZ(979.8766479492188, -2237.00390625, 0.399871826171875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(1103.748046875, 23552.80078125, 1090.171142578125)
+sleep 2
+mass walkto XYZ(1129.3704833984375, 24062.166015625, 1126.0401611328125)
+mass waitforzonechange completion
+sleep 1
+
+#OuterYard
+sleep 2
+mass tp XYZ(-4923.84375, -3815.060791015625, 485.19091796875)
+mass walkto XYZ(-4795.380859375, -4262.25537109375, 485.19085693359375)
+sleep 3
+mass tp XYZ(6229.09228515625, 1067.5819091796875, 310.0465087890625)
+sleep 2
+mass walkto XYZ(6676.78466796875, 1072.457763671875, 310.0723571777344)
+mass waitforzonechange completion
+sleep 2
+
+#LakeShore
+mass tp XYZ(-118.46216583251953, 1139.5335693359375, -104.30831909179688)
+mass walkto XYZ(357.70599365234375, 1285.3687744140625, -84.86309814453125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(616.212890625, 1979.111328125, -1.25799560546875)
+mass walkto XYZ(825.4496459960938, 1931.0994873046875, -1.34075927734375)
+sleep 1
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO AZTECA
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS AZTECA BOT
+mass tp XYZ(-2648.22216796875, -445.0337829589844, 876.294677734375)
+sleep 2
+mass tp XYZ(12.524325370788574, 9757.2177734375, 276.0054626464844)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-96.73818969726562, 12968.4404296875, 3003.7880859375)
+sleep 2
+mass tp XYZ(-5291.64306640625, 7387.4130859375, 102.6947021484375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(2004.26220703125, -8675.4384765625, -324.9542236328125)
+sleep 6
+mass sendkey END, 0.3
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4125.2314453125, 2909.13330078125, 276.17822265625)
+sleep 2
+mass walkto XYZ(4555.98291015625, 2915.466796875, 276.1781921386719)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(14071.5869140625, -835.1268310546875, 0.0)
+sleep 2
+mass tp XYZ(15051.603515625, 2376.4326171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3899.291748046875, -5001.98876953125, 670.5902099609375)
+sleep 2
+mass tp XYZ(-10538.5859375, -985.834716796875, 389.255126953125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1524.16650390625, 191.80030822753906, -9.13677978515625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-8390.4130859375, 4434.05419921875, 30.49517822265625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3025.439453125, -6491.29052734375, -597.4652099609375)
+sleep 2
+mass tp XYZ(-1312.5986328125, 8266.85546875, -976.8299560546875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(7315.87353515625, 6049.0224609375, -647.8104248046875)
+sleep 2
+mass tp XYZ(-7348.97802734375, 2919.009765625, 9.1612548828125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1303.9129638671875, 1128.1820068359375, 293.8151550292969)
+sleep 2
+mass tp XYZ(-4542.70849609375, 5231.18310546875, 493.7998962402344)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-8633.1337890625, -1045.5989990234375, 4.5281982421875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-802.544677734375, -1447.129638671875, 2454.1728515625)
+sleep 2
+mass tp XYZ(8364.8095703125, 5147.310546875, 2977.009521484375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-7348.97802734375, 2919.009765625, 9.1612548828125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1581.8653564453125, 6497.1953125, 874.5487060546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-6984.55517578125, -690.6617431640625, 1486.6051025390625)
+sleep 2
+mass tp XYZ(12710.2919921875, -3591.5703125, 3737.3310546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-7809.28662109375, 282.09552001953125, 601.0300903320312)
+sleep 1
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO KHRYSALIS
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKhrysalis']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS KHYRSALIS BOT PART 2
+mass tp XYZ(-6911.958984375, -3985.988525390625, 482.0235290527344)
+sleep 1
+mass walkto XYZ(-7421.357421875, -4303.025390625, 424.7894592285156)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(3648.20751953125, 3944.8466796875, -81.30068969726562)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(9824.7294921875, 3979.06494140625, -3759.32373046875)
+sleep 1
+mass tp XYZ(6533.78515625, -4556.1162109375, -580.1491088867188)
+sleep 0.5
+mass walkto XYZ(6669.81689453125, -4764.6748046875, -555.6644897460938)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(16831.595703125, -8866.2880859375, -528.7227783203125)
+sleep 1
+mass tp XYZ(13913.9697265625, -16069.4501953125, -497.4159851074219)
+sleep 0.5
+print 5 SECOND SLEEP INCOMING
+mass walkto XYZ(14425.3193359375, -16982.8515625, -472.1698303222656)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-3899.22998046875, 5876.71240234375, -9.1552734375e-05)
+mass sendkey END, 1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-6911.958984375, -3985.988525390625, 482.0235290527344)
+sleep 1
+mass walkto XYZ(-7421.357421875, -4303.025390625, 424.7894592285156)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(2201.701904296875, 6374.02685546875, -81.3009033203125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1 
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+print 15 SECOND SLEEP INCOMING
+mass tp XYZ(7650.6318359375, 7615.30419921875, 1265.4591064453125)
+sleep 15
+mass sendkey END, 1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-6911.958984375, -3985.988525390625, 482.0235290527344)
+sleep 1
+mass walkto XYZ(-7421.357421875, -4303.025390625, 424.7894592285156)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(858.7015380859375, 5449.9140625, 4.9996337890625)
+sleep 0.5
+mass tp XYZ(-382.296142578125, 9723.2705078125, 193.18453979492188)
+sleep 1
+mass walkto XYZ(-418.8792724609375, 10123.6025390625, 193.08169555664062)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(8806.9306640625, 7615.74609375, 462.0630798339844)
+sleep 0.5
+mass walkto XYZ(9419.2001953125, 7993.01123046875, 472.19573974609375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-17010.783203125, -14413.3525390625, -867.0607299804688)
+sleep 0.5
+mass walkto XYZ(-17493.328125, -13711.16796875, -866.9715576171875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(5445.60888671875, 8939.8447265625, -55.14202880859375)
+sleep 0.5
+mass walkto XYZ(4371.4814453125, 10254.9326171875, -14.10186767578125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1156.2529296875, -582.3853759765625, 75.00003051757812)
+sleep 1
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO POLARIS
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS POLARIS BOT
+mass tp XYZ(26.415489196777344, 4907.68994140625, 536.6236572265625)
+sleep 0.5
+mass walkto XYZ(9.496406555175781, 5117.60791015625, 536.6452026367188)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1226.2462158203125, 584.6133422851562, 0.0)
+sleep 1
+mass tp XYZ(7.771097660064697, -4632.05322265625, 3.0517578125e-05)
+sleep 0.5
+mass walkto XYZ(7.426584720611572, -4802.4541015625, 0.0)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(6046.283203125, -7296.47802734375, -824.2223510742188)
+sleep 1
+mass tp XYZ(-4503.15771484375, 938.0371704101562, 525.14892578125)
+sleep 0.5
+mass walkto XYZ(-5040.375, 931.8767700195312, 537.328369140625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(13333.16796875, -2974.481689453125, -467.5594482421875)
+sleep 1
+mass tp XYZ(-459.4389953613281, -3595.01318359375, 14.665313720703125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1270.0037841796875, -934.9439086914062, 5.767913818359375)
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4015.89501953125, -1859.5989990234375, -114.956787109375)
+sleep 0.5 
+mass walkto XYZ(4563.2568359375, -1924.1739501953125, -114.956787109375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4728.869140625, -23838.060546875, 969.6385498046875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-331.7843933105469, 3545.840576171875, -54.08697509765625)
+sleep 0.5
+mass walkto XYZ(-328.0308532714844, 3865.617919921875, -77.18984985351562)
+sleep 4
+mass tp XYZ(1523.8182373046875, 1404.315185546875, -41.450958251953125)
+sleep 1
+mass tp XYZ(94.24092864990234, 3563.57568359375, -37.025787353515625)
+sleep 0.5
+mass walkto XYZ(-272.7444763183594, 4074.111328125, -79.47164916992188)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass sendkey ENTER, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1495.4017333984375, -27190.021484375, 1207.554931640625)
+sleep 1
+mass tp XYZ(-24.217857360839844, -25039.517578125, 1321.957275390625)
+sleep 0.5
+mass walkto XYZ(-321.45709228515625, -25160.076171875, 1346.68408203125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1130.8873291015625, -894.7774658203125, 6.979644775390625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(9741.9287109375, -15882.6826171875, 1198.926025390625)
+sleep 1
+mass tp XYZ(-2525.565673828125, -2511.864013671875, 318.8751525878906)
+sleep 1
+mass tp XYZ(58.877140045166016, -100.90950012207031, 22.51025390625)
+sleep 0.5
+mass walkto XYZ(-46.90003967285156, 1066.1068115234375, -36.898651123046875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(432.2119140625, -30.24697494506836, 6.9796142578125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(16059.8662109375, -12902.240234375, 30.143585205078125)
+sleep 0.5
+mass walkto XYZ(16594.52734375, -13127.865234375, 30.143157958984375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(3597.707763671875, -8241.7177734375, -524.7032470703125)
+sleep 1
+mass tp XYZ(-2207.77001953125, -18752.537109375, -862.6248779296875)
+sleep 1
+mass tp XYZ(-1032.1322021484375, -18554.572265625, -860.0081176757812)
+sleep 0.5
+mass walkto XYZ(-205.85382080078125, -20053.447265625, -731.88037109375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(6808.9345703125, 2010.19970703125, -4608.9580078125)
+sleep 1
+mass tp XYZ(-7205.58740234375, -2427.213623046875, -1548.8714599609375)
+sleep 1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1358.254638671875, 2612.53759765625, -129.3435516357422)
+sleep 2
+mass sendkey X, 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(470.80615234375, -3131.65771484375, 42.206390380859375)
+print 20 second sleep incoming
+sleep 20
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO MIRAGE
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS MIRAGE BOT 
+mass tp XYZ(3442.7939453125, -4867.24658203125, 684.22314453125)
+sleep 1
+mass tp XYZ(-13593.55078125, 5343.0830078125, 80.69708251953125)
+sleep 1
+mass tp XYZ(15011.201171875, -121.05918884277344, 156.32101440429688)
+sleep 0.5
+mass walkto XYZ(15970.783203125, -12.935054779052734, 251.3944091796875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-4870.21728515625, 7141.515625, -375.474853515625)
+sleep 1
+mass tp XYZ(-26332.091796875, 11924.583984375, -902.4864501953125)
+print 10 SECOND SLEEP INCOMING
+sleep 10
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(2364.218994140625, 10112.5, -104.50173950195312)
+sleep 0.5
+mass walkto XYZ(2423.4580078125, 12508.88671875, -70.27993774414062)
+mass waiforzonechange completion
+sleep 1
+mass tp XYZ(9331.1435546875, -8368.8193359375, 4722.6904296875)
+sleep 1
+mass tp XYZ(-11186.4775390625, -11977.220703125, -4351.51171875)
+print 22 SECOND SLEEP INCOMING
+sleep 22
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-4981.0498046875, -17408.09375, 78.213623046875)
+sleep 0.5
+mass walkto XYZ(-5051.3173828125, -18383.572265625, 43.350799560546875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-156.2105712890625, 11449.6015625, -133.81922912597656)
+sleep 1
+mass tp XYZ(4316.3232421875, 231.0681915283203, -2014.223876953125)
+sleep 1
+mass tp XYZ(9840.09765625, 876.111328125, 77.46051025390625)
+sleep 0.5
+mass walkto XYZ(9862.48828125, 1241.3878173828125, 97.89630126953125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3798.68505859375, 8938.552734375, -3846.165283203125)
+sleep 1
+mass tp XYZ(3021.5849609375, 1912.1561279296875, -4480.46337890625)
+print 15 SECOND SLEEP INCOMING
+sleep 15
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-4788.208984375, -882.0403442382812, 0.051910400390625)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1347.924560546875, -5399.60693359375, -4768.51904296875)
+print 22 SECOND SLEEP INCOMING
+sleep 22
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(2122.190185546875, 11801.470703125, -86.8172607421875)
+sleep 0.5
+mass walkto XYZ(2311.711181640625, 12785.3828125, -45.54400634765625)
+mass waitforzonechange completion
+mass tp XYZ(-405.79290771484375, -12528.419921875, 4003.643310546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-1925.355224609375, -2246.741455078125, 10.06011962890625)
+print 7 SECOND SLEEP INCOMING
+sleep 7
+mass sendkey END, 0.1
+sleep 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-6378.3212890625, -1069.77294921875, 0.05194091796875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1 
+mass sendkey X, 0.1 
+mass sendkey X, 0.1 
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(9281.353515625, -8389.28125, 4722.92626953125)
+print 22 SECOND SLEEP INCOMING
+sleep 22
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO EMPYREA
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS EMPYREA BOT
+mass tp XYZ(3705.88134765625, 1221.802001953125, -60.655364990234375)
+sleep 1
+mass tp XYZ(-3751.9375, 1420.111328125, -137.97244262695312)
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(6673.47314453125, -10437.634765625, -29.35089111328125)
+sleep 0.5
+mass walkto XYZ(7026.20263671875, -11014.1376953125, -13.75189208984375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-4409.8115234375, -2760.29150390625, -10.006317138671875)
+sleep 1
+mass tp XYZ(-5483.43115234375, 501.6200866699219, -10.006317138671875)
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+print 10 SECOND SLEEP INCOMING
+sleep 10
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4665.76904296875, -4024.740478515625, -29.49945068359375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-12094.103515625, -6862.5166015625, 1602.3297119140625)
+sleep 1
+mass tp XYZ(17183.982421875, 2925.445068359375, -451.90618896484375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(1783.594970703125, 58.08544158935547, -9.1552734375e-05)
+sleep 0.5
+mass walkto XYZ(1451.3099365234375, 32.85332489013672, -0.0001220703125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-9045.4052734375, -7782.88623046875, -1355.0570068359375)
+print 10 SECOND SLEEP INCOMING
+sleep 10
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4640.111328125, -4089.693603515625, -29.4993896484375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(12258.6884765625, -2376.92236328125, 901.001708984375)
+sleep 1
+mass tp XYZ(1991.495361328125, 969.3455810546875, 1.00335693359375)
+sleep 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-42.517601013183594, -1593.7774658203125, 49.53082275390625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-15491.7470703125, 2943.820556640625, 0.96282958984375)
+sleep 1
+mass tp XYZ(-8988.0166015625, 6665.39990234375, -599.0372314453125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(162.51683044433594, 167.100341796875, -24.0372314453125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(5095.8369140625, 1301.9764404296875, 759.7702026367188)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-2845.862060546875, -2313.479736328125, -59.836090087890625)
+sleep 1
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO KARAMELLE 
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKaramelle']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS KARAMELLE BOT 
+mass tp XYZ(-3979.394287109375, -8524.71484375, -340.4630126953125)
+sleep 1
+mass tp XYZ(988.685546875, -9753.2587890625, -364.45318603515625)
+sleep 1
+mass tp XYZ(-8252.43359375, 468.77801513671875, 1378.478271484375)
+sleep 0.5
+mass walkto XYZ(-8855.2958984375, 451.616943359375, 1378.478271484375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1 
+mass sendkey X, 0.3
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(9128.416015625, -2971.267822265625, 183.22622680664062)
+sleep 1
+mass tp XYZ(-902.66064453125, 1996.2041015625, 881.7332153320312)
+sleep 1
+mass tp XYZ(40.87828826904297, -6564.24560546875, 301.6167297363281)
+sleep 0.5
+mass walkto XYZ(-147.12074279785156, -7699.8017578125, 301.6167297363281)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2698.45751953125, 8811.1630859375, 795.927001953125)
+sleep 1
+mass tp XYZ(1235.694091796875, 5126.0703125, 114.33837890625)
+sleep 1
+mass sendkey END, 0.1
+mass waitforzonechange completion 
+sleep 1
+mass tp XYZ(5222.98046875, -1563.4876708984375, 9.8472900390625)
+sleep 1
+mass walkto XYZ(5850.203125, -1726.2626953125, 9.847381591796875)
+mass waitforzonechange completion 
+sleep 1
+mass tp XYZ(15560.322265625, -14691.73828125, -1142.884765625)
+sleep 1
+mass tp XYZ(5496.82763671875, -17332.326171875, -284.59210205078125)
+sleep 1
+mass tp XYZ(-1439.7373046875, 364.6940612792969, 148.46234130859375)
+sleep 0.5
+mass walkto XYZ(-2191.308837890625, 523.0797119140625, 156.49127197265625)
+mass waitforzonechange completion 
+sleep 1
+mass tp XYZ(24.123104095458984, -10207.6796875, -356.6072998046875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-5355.77685546875, 2429.029296875, 88.58584594726562)
+sleep 1
+mass tp XYZ(5799.7783203125, -6708.5322265625, 63.56121826171875)
+sleep 2
+mass tp XYZ(466.98760986328125, -1898.5345458984375, 17.497894287109375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4917.208984375, -1092.0565185546875, 16.503936767578125)
+sleep 1
+mass tp XYZ(-1823.341796875, -7242.119140625, 16.503997802734375)
+sleep 1
+mass tp XYZ(-6161.2548828125, -1350.81640625, 1051.5367431640625)
+sleep 0.5
+mass walkto XYZ(-6233.42919921875, -1478.040771484375, 1051.5367431640625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1745.794921875, -2977.3095703125, 5.46087646484375)
+sleep 1
+mass tp XYZ(14035.869140625, -16217.3974609375, -2352.806640625)
+sleep 2
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(52.487831115722656, -10267.6181640625, -356.4884033203125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2005.46044921875, 5890.47705078125, 17.997589111328125)
+sleep 1
+mass tp XYZ(-5657.19921875, -4369.11474609375, 71.22998046875)
+sleep 1
+mass tp XYZ(1309.18212890625, 6508.49609375, 35.150238037109375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4207.142578125, 17596.03125, -268.2436828613281)
+sleep 1
+mass tp XYZ(-11141.7177734375, 15449.568359375, -891.7283325195312)
+sleep 1
+mass tp XYZ(-8230.390625, 11711.146484375, -891.725830078125)
+sleep 0.5
+mass walkto XYZ(-9207.61328125, 11014.70703125, -891.725830078125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2360.8271484375, 7122.00146484375, 19.408935546875)
+sleep 1
+mass tp XYZ(7456.01171875, 4261.8994140625, 303.93310546875)
+sleep 2
+mass tp XYZ(-1574.5274658203125, -2750.7353515625, 2.999969482421875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(5838.466796875, 1060.7138671875, 229.107421875)
+sleep 1
+mass tp XYZ(-441.1947937011719, 7419.3544921875, 801.2183837890625)
+sleep 1
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO NOVUS
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS NOVUS BOT
+mass tp XYZ(-438.9828796386719, -11058.1982421875, 103.2987060546875)
+sleep 1
+mass tp XYZ(6357.802734375, 5865.8642578125, 139.76986694335938)
+sleep 1
+mass tp XYZ(-15309.7412109375, -2518.74609375, 3223.996826171875)
+sleep 1
+mass walkto XYZ(-15868.958984375, -2574.470703125, 3355.726806640625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-4780.14208984375, 26360.81640625, 820.0347290039062)
+sleep 1
+mass tp XYZ(-8924.25390625, 21456.083984375, -1656.415283203125)
+sleep 1
+mass tp XYZ(-19015.2421875, 19505.626953125, -1876.03564453125)
+sleep 0.5
+mass walkto XYZ(-19685.91796875, 19008.751953125, -1563.8167724609375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-29131.689453125, 14988.9716796875, -2065.9248046875)
+sleep 1
+mass tp XYZ(-20561.998046875, 5157.54541015625, -1681.852783203125)
+sleep 1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-16574.36328125, -1091.4537353515625, 3532.391357421875)
+sleep 0.5
+mass walkto XYZ(-16885.318359375, -1027.7445068359375, 3547.27099609375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(12605.599609375, 9828.720703125, -270.8006896972656)
+sleep 1
+mass tp XYZ(-14739.6923828125, -950.6585693359375, -211.14678955078125)
+sleep 1
+mass tp XYZ(34.09868240356445, -3304.3369140625, -270.7997131347656)
+sleep 0.5
+mass walkto XYZ(-2.2498228549957275, -3785.618896484375, -270.7997131347656)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-15290.36328125, 1964.1580810546875, 3242.79736328125)
+sleep 0.5
+mass walkto XYZ(-15719.9150390625, 2283.255126953125, 3306.19775390625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(8809.876953125, -13765.2607421875, 3999.3779296875)
+sleep 1
+mass tp XYZ(-1287.4168701171875, -2717.04931640625, 214.870849609375)
+sleep 1
+mass tp XYZ(535.7684936523438, -2499.606689453125, 127.0325927734375)
+sleep 0.5
+mass walkto XYZ(355.8315124511719, -2258.202392578125, 127.0325927734375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-16544.953125, 749.5107421875, 3508.77490234375)
+sleep 0.5
+mass walkto XYZ(-16875.06640625, 886.5635375976562, 3541.246826171875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(6110.70654296875, 14287.7294921875, 244.5697021484375)
+sleep 1
+mass tp XYZ(-11216.5380859375, 7088.20361328125, 294.80499267578125)
+sleep 1
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO WALLARU
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#MATTS WALLARU BOT
+mass tp XYZ(9053.046875, 7037.17041015625, 2.000030517578125)
+sleep 1
+mass tp XYZ(-10304.630859375, 15039.9462890625, 1.999969482421875)
+sleep 1
+mass tp XYZ(-7805.2060546875, 18195.439453125, 2.0)
+sleep 0.5
+mass walkto XYZ(-7725.00439453125, 18495.287109375, 2.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-9375.3046875, 4561.4248046875, 2.489837646484375)
+sleep 0.5
+mass walkto XYZ(-9498.9150390625, 4822.72900390625, 2.4898681640625)
+sleep 1
+mass tp XYZ(11.791089057922363, -2809.067138671875, 16.222442626953125)
+sleep 0.5
+mass walkto XYZ(-14.751598358154297, -3127.088134765625, 21.22052001953125)
+sleep 1
+mass tp XYZ(1751.491943359375, 15825.650390625, 1289.6070556640625)
+sleep 0.5
+mass walkto XYZ(2852.33447265625, 16993.623046875, 1313.69482421875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(18604.859375, -7993.81494140625, 162.68856811523438)
+sleep 0.5
+mass walkto XYZ(18415.16796875, -7568.044921875, 158.16082763671875)
+sleep 1
+mass tp XYZ(-22071.087890625, -36094.546875, 330.2610168457031)
+sleep 0.5
+mass walkto XYZ(-21953.69921875, -36258.39453125, 335.94451904296875)
+sleep 1
+mass tp XYZ(12122.2353515625, -33342.5078125, 278.42633056640625)
+sleep 0.5
+mass walkto XYZ(12171.5625, -33040.1484375, 303.6070251464844)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2774.95849609375, -2532.43408203125, 168.07183837890625)
+sleep 1
+mass walkto XYZ(-3218.450439453125, -2553.669921875, 181.20736694335938)
+sleep 1
+mass tp XYZ(-4989.10986328125, 7503.50146484375, 211.98690795898438)
+sleep 0.5
+mass walkto XYZ(-5235.0185546875, 7496.796875, 211.95358276367188)
+sleep 1
+mass tp XYZ(5299.2158203125, -7939.1767578125, 192.18746948242188)
+sleep 0.5
+mass walkto XYZ(5034.056640625, -7586.98046875, 193.70767211914062)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-100.17353820800781, -11902.85546875, -513.3704833984375)
+sleep 0.5
+mass walkto XYZ(-436.90997314453125, -12012.0556640625, -513.3704833984375)
+sleep 1
+mass tp XYZ(3131.0625, -1711.5555419921875, -547.9486083984375)
+sleep 0.5
+mass walkto XYZ(3493.840087890625, -1639.78759765625, -547.9486694335938)
+sleep 1
+mass tp XYZ(1563.3778076171875, -1447.2803955078125, -547.9486694335938)
+sleep 0.5
+mass walkto XYZ(1165.735595703125, -1412.3602294921875, -547.9486694335938)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(9991.2802734375, 9130.5478515625, 1505.7286376953125)
+sleep 0.5
+mass walkto XYZ(9804.0, 9216.0, 1436.0)
+sleep 1
+mass tp XYZ(-2758.9833984375, 8581.4013671875, 952.6915283203125)
+sleep 0.5
+mass walkto XYZ(-2774.882568359375, 8328.708984375, 969.9868774414062)
+sleep 1
+mass tp XYZ(5934.35791015625, -7247.93994140625, 871.5852661132812)
+sleep 0.5
+mass walkto XYZ(5625.80615234375, -7074.412109375, 894.99169921875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3971.257568359375, 7765.7451171875, 22.00030517578125)
+sleep 0.5
+mass walkto XYZ(-3678.911376953125, 7582.55419921875, 22.000274658203125)
+sleep 1
+mass tp XYZ(-3695.51513671875, 28654.685546875, 21.99981689453125)
+sleep 0.5
+mass walkto XYZ(-3507.391845703125, 28744.38671875, 21.999786376953125)
+kill

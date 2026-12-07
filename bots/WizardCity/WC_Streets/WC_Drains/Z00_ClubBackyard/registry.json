@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/WC_Streets/WC_Drains/Z00_ClubBackyard",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "King Detritus 4 player bot (alchemical extract farm)",
+      "zone": "WizardCity/WC_Streets/WC_Drains/Z00_ClubBackyard",
+      "world": "WizardCity",
+      "author": "Discord: Seras32",
+      "format": "bot",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_Drains/Z00_ClubBackyard/King Detritus 4 player bot (alchemical extract farm).txt"
+    }
+  ]
+}

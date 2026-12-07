@@ -1,0 +1,37 @@
+{
+  "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+  "world": "Grizzleheim",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)",
+      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "world": "Grizzleheim",
+      "author": "Discord: Shirayuki",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed) - FROST FLOWER FASTER.txt"
+    },
+    {
+      "name": "Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)",
+      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "world": "Grizzleheim",
+      "author": "Discord: Shirayuki",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed) - Helgrind Warren.txt"
+    },
+    {
+      "name": "Winterdeep Warren (Stone, Frost Flower)",
+      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "world": "Grizzleheim",
+      "author": "Discord: Shirayuki",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Winterdeep Warren (Stone, Frost Flower).txt"
+    }
+  ]
+}

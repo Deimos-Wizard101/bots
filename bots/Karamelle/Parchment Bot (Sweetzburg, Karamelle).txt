@@ -1,0 +1,619 @@
+# @name: Parchment Bot (Sweetzburg, Karamelle)
+# @zone: Karamelle
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: == 1
+
+### PARCHMENT BOT###
+
+#go to sweetzenburg in karamelle
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+log "Waiting for realm change cooldown"
+sleep 14
+p1 sendkey ESC, 0.1
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 0.2
+log "Changing realms"
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+log "Realm change complete, grabbing parchments"
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+log "Waiting for realm change cooldown"
+sleep 14
+p1 sendkey ESC, 0.1
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 0.2
+log "Changing realms"
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+log "Realm change complete, grabbing parchments"
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+log "Waiting for realm change cooldown"
+sleep 14
+p1 sendkey ESC, 0.1
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 0.2
+log "Changing realms"
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+log "Realm change complete, grabbing parchments"
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+log "Waiting for realm change cooldown"
+sleep 14
+p1 sendkey ESC, 0.1
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 0.2
+log "Changing realms"
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+log "Realm change complete, grabbing parchments"
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+log "Waiting for realm change cooldown"
+sleep 14
+p1 sendkey ESC, 0.1
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 0.2
+log "Changing realms"
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+log "Realm change complete, grabbing parchments"
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+log "Waiting for realm change cooldown"
+sleep 14
+p1 sendkey ESC, 0.1
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 0.2
+log "Changing realms"
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+log "Realm change complete, grabbing parchments"
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+log "Waiting for realm change cooldown"
+sleep 14
+p1 sendkey ESC, 0.1
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.2
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.5
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.2
+p1 waitforwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 0.2
+log "Changing realms"
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+log "Realm change complete, grabbing parchments"
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2878.285888671875, -4866.92578125, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-5054.0419921875, -3035.802978515625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-2492.160888671875, 2765.967041015625, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(-1095.4239501953125, 406.6184997558594, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1243.6070556640625, -3501.5029296875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+p1 tp XYZ(1787.2430419921875, 6642.84716796875, -200)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2

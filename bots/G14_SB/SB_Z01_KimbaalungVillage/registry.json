@@ -1,0 +1,37 @@
+{
+  "zone": "G14_SB/SB_Z01_KimbaalungVillage",
+  "world": "G14_SB",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Hollow Mountain",
+      "zone": "G14_SB/SB_Z01_KimbaalungVillage",
+      "world": "G14_SB",
+      "author": "Discord: Gorm Auslander",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/G14_SB/SB_Z01_KimbaalungVillage/Hollow Mountain.txt"
+    },
+    {
+      "name": "Pagoda of Harmony (1-4)",
+      "zone": "G14_SB/SB_Z01_KimbaalungVillage",
+      "world": "G14_SB",
+      "author": "Discord: justincredible",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/G14_SB/SB_Z01_KimbaalungVillage/Pagoda of Harmony (1-4).txt"
+    },
+    {
+      "name": "Tsutsui bot, (cool looking robes for stitch) 4p",
+      "zone": "G14_SB/SB_Z01_KimbaalungVillage",
+      "world": "G14_SB",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/G14_SB/SB_Z01_KimbaalungVillage/Tsutsui bot, (cool looking robes for stitch) 4p.txt"
+    }
+  ]
+}

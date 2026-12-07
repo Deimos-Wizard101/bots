@@ -1,0 +1,107 @@
+{
+  "zone": "Darkmoor",
+  "world": "Darkmoor",
+  "count": 10,
+  "bots": [
+    {
+      "name": "Castle Darkmoor MASTERY AMULET (Duel Box)",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: Pluto",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Darkmoor/Castle Darkmoor MASTERY AMULET (Duel Box).txt"
+    },
+    {
+      "name": "Darkmoor Scholomance Heretical Academy pick up swords only",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: grave",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Darkmoor Scholomance Heretical Academy pick up swords only.txt"
+    },
+    {
+      "name": "Darkmoor Zeke + Eloise",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: Jonnathanks",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Darkmoor Zeke + Eloise - 19darkmoorelozeke.txt"
+    },
+    {
+      "name": "Darkmoor Zeke + Eloise",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: Jonnathanks",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Darkmoor Zeke + Eloise - darkmoorsleeps.txt"
+    },
+    {
+      "name": "Hierophant Of Destruction (Outsider Relic Farm)",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) - Darkmoore Outsider Relic Farm.txt"
+    },
+    {
+      "name": "Hierophant Of Destruction (Outsider Relic Farm)",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) - Outsiderelicbot.txt"
+    },
+    {
+      "name": "Hierophant Of Destruction (Outsider Relic Farm)",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) - PART 1.txt"
+    },
+    {
+      "name": "Shane Von Shane SKIP [Darkmoor]",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Shane Von Shane SKIP [Darkmoor].txt"
+    },
+    {
+      "name": "Yevgeny Only Farming (Darkmoor Lvl 100)",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: Pat",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/Yevgeny Only Farming (Darkmoor Lvl 100).txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

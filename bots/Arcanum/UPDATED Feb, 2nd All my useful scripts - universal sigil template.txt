@@ -1,0 +1,282 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: Arcanum, WizardCity
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+loadplaystyle `
+	### p1
+
+	### p2
+
+    ### p3
+
+    ### p4
+`
+
+# Wisps (Mana, Health)
+setvar WispsSpawnAfterFight = False
+setvar WispsSpawnOutside = False
+
+# Entry and Exit methods
+setvar UseMarks = False
+setvar SigilXYZ = XYZ(0, 0, 0) # Sigil XYZ
+setvar ExitXYZ = XYZ(0, 0, 0) # Exit XYZ
+
+# Fighting
+setvar UseClosestMob = False
+setvar UseStandIn = False
+
+setvar AmountOfFights = 1
+setvar FightXYZ_1 = XYZ(0, 0, 0)
+setvar FightXYZ_2 = XYZ(0, 0, 0)
+setvar FightXYZ_3 = XYZ(0, 0, 0)
+
+# Potions
+setvar UsePotions = False
+setvar RefillPotions = False
+setvar GetManaWhenBuyingPotions = False
+setvar IsArcanumUnlocked = False
+setvar DoorXYZ = XYZ(0, 0, 0)
+
+block WaitToLoad {
+    until not mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+}
+
+block HandleCombat {
+    until mass incombat {
+        if any windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','rightButton'] {
+            print "Clearing dungeon warning"
+            mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','rightButton']
+        }
+
+        if UseClosestMob == True {
+            mass teleport closestmob
+        }
+        elif UseStandIn == True {
+            mass entitytp StandIn
+        }
+        else {
+            if FightIndex == 1 {
+                mass teleport FightXYZ_1
+            }
+            elif FightIndex == 2 {
+                mass teleport FightXYZ_2
+            }
+            elif FightIndex == 3 {
+                mass teleport FightXYZ_3
+            }
+            else {
+                return
+            }
+        }
+    }
+
+    mass waitforcombat completion
+    mass waitforfree
+
+    if FightIndex == 1 {
+        if AmountOfFights == 1 {
+            return
+        }
+
+        setvar FightIndex = 2
+    }
+    elif FightIndex == 2 {
+        if AmountOfFights == 2 {
+            return
+        }
+
+        setvar FightIndex = 3
+    }
+    elif FightIndex == 3 {
+        if AmountOfFights == 3 {
+            return
+        }
+
+        setvar FightIndex = 4
+    }
+
+    call HandleCombat
+}
+
+block HandlePotionBuying {
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    call Loading_Method2
+
+    until mass windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "world gate" or mass inzone Arcanum/AR_Z01_Hub or mass inzone WizardCity/WC_Ravenwood or mass inzone WizardCity/WC_Hub or mass inzone WizardCity/WC_Ravenwood_Teleporter {
+        until mass hasxyz DoorXYZ {
+            mass teleport DoorXYZ
+        }
+    }
+
+    if not mass inzone Arcanum/AR_Z01_Hub or not mass inzone WizardCity/WC_Ravenwood {
+        while mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass presskey X
+        }
+
+        if IsArcanumUnlocked == True {
+            until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+            }
+
+            while mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        else {
+            until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+            }
+
+            while mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+    }
+
+    if mass potioncountabove 0 {
+        mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+
+    if mass inzone Arcanum/AR_Z01_Hub {
+        until mass hasxyz XYZ(-1172.883, -7040.768, -105.600) and mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass teleport XYZ(-1172.883, -7040.768, -105.600)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Ravenwood_Teleporter {
+        until mass hasxyz XYZ(4.700, -3249.994, 244.027) {
+            mass teleport XYZ(4.700, -3249.994, 244.027)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Ravenwood {
+        until mass hasxyz XYZ(-25.073, -2202.244, -156.501) {
+            mass teleport XYZ(-25.073, -2202.244, -156.501)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Hub {
+        until mass hasxyz XYZ(-4278.863, 1041.604, 229.000) and mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass teleport XYZ(-4278.863, 1041.604, 229.000)
+        }
+    }
+
+    if mass hasxyz XYZ(-4278.863, 1041.604, 229.000) or mass hasxyz XYZ(-1172.883, -7040.768, -105.600) {
+        until mass windowvisible ['WorldView', 'main'] and not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass presskey X
+        }
+
+        while any potioncount 0 {
+            mass clickwindow ['WorldView', 'main', 'fillallpotions']
+            mass clickwindow ['WorldView', 'main', 'buyAction']
+        }
+
+        mass clickwindow ['WorldView', 'main', 'exit']
+
+        if GetManaWhenBuyingPotions == True {
+            until mass mana 100% {
+                mass entitytp Mana
+            }
+        }
+    }
+}
+
+loop {
+    if UseMarks == True {
+        print "Setting recall mark"
+        mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','MarkButton']
+    }
+
+    if WispsSpawnOutside == True {
+        while any healthbelow 100% {
+            print "Getting Health"
+            mass entitytp Health
+        }
+    }
+
+    if UsePotions == True {
+        mass usepotion 85, 5
+    }
+
+    while mass inrange "Teleport Semi Circle 4 Player Generic" {
+        print "Going to sigil"
+
+        until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            if UseMarks == True {
+                mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until mass hasxyz SigilXYZ {
+                    mass teleport SigilXYZ
+                }
+            }
+        }
+
+        print "Entering instance"
+        until not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] and not mass inrange "Teleport Semi Circle 4 Player Generic" {
+            mass presskey X
+        }
+    }
+
+    print "Starting Fights"
+    setvar FightIndex = 1
+    call HandleCombat
+
+    if WispsSpawnAfterFight == True {
+        print "Getting Wisps after fight"
+        
+        while any inrange "Health" and any healthbelow 100% {
+            mass entitytp Health
+        }
+        while any inrange "Mana" and any manabelow 100% {
+            mass entitytp Mana
+        }
+    }
+
+	if any manabelow 15 {
+        print "Getting mana"
+		until mass inrange "Mana" {
+			mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+			call WaitToLoad
+		}
+
+		while mass manabelow 100% {
+			mass entitytp Mana
+		}
+
+		mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+		call WaitToLoad
+	}
+    elif any potioncount 0 and RefillPotions == True {
+        call HandlePotionBuying
+    }
+    else {
+        print "Waiting to be outside"
+        until mass inrange "Teleport Semi Circle 4 Player Generic" {
+            if UseMark == True {
+                mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until mass hasxyz ExitXYZ {
+                    mass teleport ExitXYZ
+                }
+                while mass windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton'] {
+                    mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton']
+                }
+            }
+
+            call WaitToLoad
+        }
+    }
+}

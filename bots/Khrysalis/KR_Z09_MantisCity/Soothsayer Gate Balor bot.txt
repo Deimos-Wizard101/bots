@@ -1,0 +1,68 @@
+# @name: Soothsayer Gate Balor bot
+# @zone: Khrysalis/KR_Z09_MantisCity
+# @author: Discord: Small pasta dude
+# @format: bot
+# @clients: > 1
+
+mass buypotions ifneeded
+
+# teleport to dungeon sigil
+mass teleport XYZ(-4993.279296875, 5388.20849609375, 3.0517578125e-05)
+sleep 1
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+
+# wait for zone change to soothsayer gate
+mass waitforzonechange to Khrysalis/Interiors/KR_Z09_I14_TroikaPalaceSoothsayerGate
+sleep 3
+
+# talk to zarzonia
+p1 tp quest
+sleep 3
+mass sendkey X, 0.1
+sleep 1
+mass waitforfree
+sleep 1
+
+# start combat
+p1 tp quest
+sleep 2.0
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+
+# talk to lady of the lake
+mass tp quest
+sleep 3
+mass sendkey X, 0.1
+sleep 1
+mass waitforfree
+sleep 2
+
+# walk to door
+mass walkto XYZ(22.619497299194336, 3781.3837890625, 142.20706176757812)
+
+#wait for internal zone change
+mass waitforzonechange to Khrysalis/Interiors/KR_Z09_I19_TroikaPalaceDungeon
+sleep 3.0
+
+# talk to NPC
+p1 tp XYZ(519.1451416015625, 887.2120971679688, 2.6331787109375)
+mass sendkey X, 0.1
+sleep 1
+mass waitforfree
+sleep 2
+
+# kill balor
+p1 tp closestmob
+sleep 2.0
+except p1 tp p1
+mass waitforcombat completion
+sleep 2.0
+
+# wait for you to leave soothsayer gate
+mass tp XYZ(-96.95379638671875, -1883.121826171875, 59.893096923828125)
+mass waitforzonechange to Khrysalis/KR_Z09_MantisCity
+sleep 3.0

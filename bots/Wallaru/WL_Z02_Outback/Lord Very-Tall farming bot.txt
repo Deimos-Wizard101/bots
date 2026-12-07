@@ -1,0 +1,28 @@
+# @name: Lord Very-Tall farming bot
+# @zone: Wallaru/WL_Z02_Outback
+# @author: Discord: vinse.e
+# @format: bot
+# @clients: >= 1
+
+#Lord-VeryTallFARMING
+
+mass buypotions ifneeded
+sleep 2
+mass usepotion 50, 30
+sleep 2
+mass tp XYZ(16975.822265625, -7474.5673828125, 150.7283935546875)
+sleep 2
+mass sendkey X, 0,1
+mass sendkey X, 0,1
+mass sendkey X, 0,1
+sleep 2
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-4201.70458984375, -1413.2991943359375, -498.8675537109375)
+sleep 2
+mass waitforcombat completion
+sleep 4
+mass tp XYZ(-1068.117919921875, -1942.3306884765625, -301.2380065917969)
+sleep 2
+mass waitforzonechange completion 
+sleep 1

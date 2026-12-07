@@ -1,0 +1,25 @@
+# @name: Avalon - [SOLO] Owl Tower First Boss Farming
+# @zone: Avalon
+# @author: Discord: Monkeyman18
+# @format: bot
+# @clients: == 1
+
+#Start in front of sigil
+p1 buypotions ifneeded
+p1 usepotion 25 5
+p1 tp XYZ(7309.80029296875, -542.4171142578125, 6.02166748046875)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+p1 waitforzonechange from Avalon/AV_Z04_TheWild
+sleep 1
+p1 tp closestmob
+sleep 1
+mass waitforcombat completion
+sleep 1.5
+p1 tp XYZ(-2158.617919921875, 452.7493591308594, -362.67608642578125)
+sleep 1
+mass sendkey ENTER, 0.5
+p1 waitforzonechange from Avalon/Interiors/AV_Z04_WOwlGarden
+sleep 1

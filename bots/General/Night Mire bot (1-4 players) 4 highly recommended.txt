@@ -1,0 +1,111 @@
+# @name: Night Mire bot (1-4 players) 4 highly recommended
+# @zone: General
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: > 1
+
+mass usepotion 30,10
+sleep 0.5
+mass friendtp Emil
+sleep 0.5
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(1742.48388671875, -12046.302734375, -1434.9267578125)
+sleep 0.5
+mass walkto XYZ(1581.6640625, -11154.4130859375, -1425.737060546875)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-599.798095703125, 2348.58935546875, 1018.7694091796875)
+sleep 0.5
+mass tp XYZ(208.7584686279297, 282.978515625, 1392.4112548828125)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 3
+mass tp XYZ(777.8615112304688, 1425.4068603515625, 833.769287109375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 10
+mass tp XYZ(-331.19537353515625, 18313.255859375, 1379.37255859375)
+sleep 3
+p1 walkto XYZ(-305.7578125, 16646.115234375, 1388.0765380859375)
+sleep 0.5
+mass walkto XYZ(-305.7578125, 16646.115234375, 1388.0765380859375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-6779.1337890625, 16663.498046875, 1453.438720703125)
+sleep 3
+p1 walkto XYZ(-7716.78515625, 17163.212890625, 1461.390869140625)
+sleep 0.5
+mass walkto XYZ(-7716.78515625, 17163.212890625, 1461.390869140625)
+sleep 0.5 
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-13849.6904296875, 18933.505859375, 1076.396484375)
+sleep 3
+p1 walkto XYZ(-14728.1552734375, 19957.07421875, 1123.6309814453125)
+sleep 0.5
+mass walkto XYZ(-14728.1552734375, 19957.07421875, 1123.6309814453125)
+sleep 0.5
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-11662.3828125, 24140.234375, 1300.85009765625)
+sleep 3 
+p1 walkto XYZ(-10477.3466796875, 23972.48046875, 1304.035400390625)
+sleep 0.5 
+mass tp XYZ(-10477.3466796875, 23972.48046875, 1304.035400390625)
+sleep 0.5 
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-9189.451171875, 25143.0078125, 1304.7265625)
+sleep 0.5
+mass walkto XYZ(-8981.685546875, 25574.35546875, 1251.878662109375)
+sleep 0.5
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(-7036.91552734375, 26257.546875, 1298.4696044921875)
+sleep 3
+p1 walkto XYZ(-6042.7900390625, 25670.833984375, 1215.077392578125)
+sleep 0.5
+mass tp XYZ(-6042.7900390625, 25670.833984375, 1215.077392578125)
+sleep 0.5
+mass waitforcombat completion
+sleep 1
+
+
+
+### p1
+{1} mass
+{2} any<trap>[potent] @ boss
+{3} any<blade>[sharpen] @ ally(2)
+
+### p2
+{1} mass
+{2} any<trap> @ boss
+{3} any<trap> @ boss
+
+
+### p3
+{1} phoenix[epic] 
+{2} any<trap>[potent] @ boss
+{3} any<trap>[potent] @ boss
+
+### p4
+{1} bunyips[epic]
+{2} tempest[epic]
+{3} kraken[epic] @ boss

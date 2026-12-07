@@ -1,0 +1,217 @@
+###deimos_expertmode
+# @name: GRAND TOURNEY ARENA MARCH 2025 EXPERTMODE
+# @zone: MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02
+# @author: Discord: The Mystic
+# @format: expertmode
+# @clients: == 1
+
+block Speed_Delay {
+	sleep 1
+}
+
+block Quick_Health_And_Mana_Refill {
+	times 2 {
+		p1 entitytp health
+		p1 entitytp mana
+	}
+}
+
+
+block Go_to_Gauntlet {
+	p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+	p1 waitforzonechange completion
+	p1 waitforfree
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X 0.1
+    until windowvisible ['WorldView', 'CastleToursVisitCastleWindow', 'FriendsButton'] {
+        p1 waitforpath ['WorldView', 'CastleToursMainWindow', 'VisitCastleButton']
+        p1 clickwindow ['WorldView', 'CastleToursMainWindow', 'VisitCastleButton']
+        p1 sleep 1
+    }
+    until windowvisible  ['WorldView', 'CastleToursSelectTopCastle', 'Line3', 'HouseButton'] {
+        p1 waitforpath ['WorldView', 'CastleToursVisitCastleWindow', 'FriendsButton']
+        p1 clickwindow ['WorldView', 'CastleToursVisitCastleWindow', 'FriendsButton']
+        p1 sleep 3
+    }
+    p1 sleep 3
+    p1 waitforpath ['WorldView', 'CastleToursSelectTopCastle', 'Line3', 'HouseButton']
+	p1 clickwindow ['WorldView', 'CastleToursSelectTopCastle', 'Line3', 'HouseButton']
+	p1 waitforzonechange completion
+
+	p1 tp XYZ(-6179.8505859375, 783.2135620117188, 26.610137939453125)
+	p1 sleep 1
+}
+
+block fight_lyonel {
+    if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Grand Tourney Arena" {
+        p1 sendkey X 0.1
+    }
+    p1 waitforzonechange completion
+    until p1 hasxyz XYZ(-92.6590347290039, -657.7304077148438, -12.37091064453125) {
+        p1 tp XYZ(-92.6590347290039, -657.7304077148438, -12.37091064453125)
+        call Speed_Delay
+        
+    }
+    p1 waitforfree
+    until p1 incombat {
+        p1 tp XYZ(-759.9042358398438, -1341.926025390625, 9.32861328125)
+        call Speed_Delay
+    }
+    p1 waitforcombat completion
+    sleep 2
+    call Speed_Delay
+    until p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_02 {
+        p1 tp XYZ(-1356.087646484375, -3392.5224609375, -11.208831787109375)
+        p1 waitforzonechange completion
+        call Speed_Delay
+    }
+    p1 waitforfree 
+    until p1 hasxyz XYZ(-2824.537841796875, 260.5719909667969, 2.20001220703125) {
+        p1 tp XYZ(-2824.537841796875, 260.5719909667969, 2.20001220703125)
+        call Speed_Delay
+    }
+    if p1 hasquest "Hedging Bets" {
+        if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Sir Lyonel Laughingstorm" {
+            p1 sendkey X 0.1
+            call Speed_Delay
+        }
+        p1 waitforfree
+    until p1 hasxyz XYZ(-2826.6875, -759.9702758789062, 2.200042724609375) {
+        p1 tp XYZ(-2826.6875, -759.9702758789062, 2.200042724609375)
+        p1 sleep 2
+    }
+
+        p1 waitforzonechange completion
+        call Speed_Delay
+    }
+    p1 waitforfree
+}
+
+
+block fight_lady_tanselle {
+    if p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_01 {
+        until p1 incombat {
+            p1 tp XYZ(-885.5079345703125, -1623.5693359375, 9.328582763671875)
+            call Speed_Delay
+        }
+    }
+    p1 waitforcombat completion
+    call Speed_Delay
+    until p1 inzone  Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_03 {
+        p1 tp XYZ(-2193.738525390625, -3026.471923828125, -6.152862548828125)
+        p1 waitforzonechange completion
+        call Speed_Delay
+    }
+    p1 waitforfree
+    until p1 hasxyz XYZ(31.284029006958008, 274.3851623535156, 2.20001220703125) {
+        p1 tp XYZ(31.284029006958008, 274.3851623535156, 2.20001220703125)
+        call Speed_Delay
+    }
+    p1 waitforpath ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"]
+    if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Lady Tanselle Dreamingstar" {
+            p1 sendkey X 0.1
+            call Speed_Delay
+    }
+    p1 tp XYZ(16.1646728515625, -832.3900756835938, 2.20001220703125)
+    p1 waitforzonechange completion
+    call Speed_Delay
+    print test
+    
+}
+block fight_sir_dunc {
+    if p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_01 {
+        until p1 incombat {
+            p1 tp XYZ(-885.5079345703125, -1623.5693359375, 9.328582763671875)
+            call Speed_Delay
+        }
+    }
+    p1 waitforcombat completion
+    call Speed_Delay
+    if p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_01 {
+    until p1 hasxyz XYZ(-433.8559265136719, -3406.2666015625, -5.482147216796875) {           
+        p1 tp XYZ(-433.8559265136719, -3406.2666015625, -5.482147216796875)
+        call Speed_Delay
+    }
+    p1 waitforzonechange completion
+    call Speed_Delay
+
+    if p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_04 {
+        until p1 windowvisible ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] {
+            p1 tp XYZ(-5582.796875, 102.50053405761719, 2.20001220703125)
+            call Speed_Delay
+        }
+    }
+    p1 waitforfree
+    p1 waitforpath ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"]
+    if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Sir Dunc" {
+        until hasdialogue {
+            p1 sendkey X 0.1
+            call Speed_Delay
+        }
+    }
+    
+    p1 waitforfree
+    p1 tp XYZ(-5602.439453125,-802.0638427734375, 2.200042724609375)
+    p1 waitforzonechange completion
+    call Speed_Delay
+    p1 waitforfree
+
+}
+}
+block sir_steffan_badapple {
+    if p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_01 {
+    until p1 incombat {
+        p1 tp XYZ(-885.5079345703125, -1623.5693359375, 9.328582763671875)
+        call Speed_Delay
+    }
+    }
+    p1 waitforcombat completion
+    p1 waitforfree 
+    call Speed_Delay
+    until p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_05 {
+        p1 tp XYZ(699.8720703125, -1348.48779296875, 2.135498046875)
+        p1 waitforzonechange completion
+    }
+    until p1 hasxyz XYZ(-8395.2392578125, -44.15874099731445, 2.199981689453125) {
+        p1 tp XYZ(-8395.2392578125, -44.15874099731445, 2.199981689453125)
+        call Speed_Delay
+    }
+    p1 waitforfree 
+    p1 waitforpath ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"]
+    if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Sir Claudas D'Agrodolce" {
+        until p1 hasdialogue {
+            p1 sendkey X 0.1
+            call Speed_Delay
+        }
+    }
+    p1 waitforfree
+    until p1 hasxyz XYZ(-8338.689453125, -864.491455078125, 2.20001220703125) {
+        p1 tp XYZ(-8338.689453125, -864.491455078125, 2.20001220703125)
+        call Speed_Delay
+    }
+    
+    p1 waitforzonechange completion
+    call Speed_Delay
+}
+
+
+block final_boss {
+    if p1 inzone Housing_AV_Gauntlet/AV_Gauntlet_80/AV_Gauntlet_80_01 {
+        until p1 incombat {
+            p1 tp XYZ(-885.5079345703125, -1623.5693359375, 9.328582763671875)
+            call Speed_Delay
+        }
+    }
+    p1 waitforcombat completion
+    p1 waitforfree 
+    p1 sleep 5
+}
+
+times 100 {
+    call Go_to_Gauntlet
+    call fight_lyonel
+    call fight_lady_tanselle
+    call fight_sir_dunc
+    call sir_steffan_badapple
+    call final_boss
+}

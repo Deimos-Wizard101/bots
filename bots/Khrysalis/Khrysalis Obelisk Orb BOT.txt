@@ -1,0 +1,156 @@
+# @name: Khrysalis Obelisk Orb BOT
+# @zone: Khrysalis
+# @author: Discord: Ainz Ooal Gown
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(6950.728515625, -329.5714111328125, 371.73321533203125)
+wait 0.5
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-17601.0234375, -13667.634765625, -867.015869140625)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(4234.9853515625, -7966.7216796875, 27.846771240234375)
+wait 1
+mass sendkey X, 0.5
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-1018.8818359375, -128.9393768310547, 68.39517211914062)
+wait 1
+mass sendkey X, 0.5
+wait 0.5
+mass sendkey END, 0.1
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-7400.29345703125, -4305.34326171875, 429.6647644042969)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(2185.216552734375, 6369.5107421875, -81.3009033203125)
+wait 1
+mass sendkey X, 0.5
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(68.70397186279297, 5622.041015625, 144.256103515625)
+wait 1
+mass sendkey X, 0.1
+wait 0.5
+mass tp XYZ(-5.947143077850342, -101.06749725341797, 139.62033081054688)
+wait 1
+mass sendkey X, 0.5
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-4612.65625, -19.139169692993164, 128.22994995117188)
+wait 1
+mass sendkey X, 0.1
+wait 0.5
+mass tp XYZ(40.60456848144531, -236.29495239257812, 117.02008056640625)
+wait 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(4.515350341796875, -1766.6475830078125, 1.600006103515625)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-4085.568603515625, 7691.71630859375, 56.058380126953125)
+wait 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-142.7760772705078, 2541.54248046875, 142.2041015625)
+wait 1
+mass sendkey X, 0.1
+wait 0.5
+mass tp XYZ(2070.40185546875, -75.19184112548828, 597.80029296875)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(7569.37744140625, 8667.3583984375, 399.9999694824219)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(4404.16552734375, -7748.18212890625, -527.8729248046875)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-17.636104583740234, -3249.817626953125, 20.97216796875)
+wait 1
+mass sendkey X, 0.5
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-1226.5491943359375, 831.0894165039062, 6.28948974609375)
+wait 1
+mass sendkey X, 0.1
+wait 0.5
+mass tp XYZ(-8.107828140258789, -1874.982666015625, 6.28948974609375)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(20.561983108520508, 3931.155517578125, 20.648590087890625)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(761.3861083984375, -13778.8759765625, -537.5745239257812)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-7266.43017578125, -7309.10498046875, 2574.375244140625)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(25.030855178833008, 1853.2305908203125, 7.109771728515625)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(1105.9293212890625, -1471.30126953125, -23.9014892578125)
+wait 1
+mass sendkey X, 0.5
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-775.609619140625, 6713.11572265625, 37.324005126953125)
+wait 1
+mass sendkey X, 0.1
+wait 0.5
+mass sendkey END, 0.1
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-643.8985595703125, -6699.34521484375, -159.6999969482422)
+wait 1
+mass sendkey X, 0.1
+mass waitfordialogue
+wait 0.5
+wait 1
+mass sendkey X, 0.1
+mass waitfordialogue
+wait 0.5
+mass tp XYZ(-7327.7275390625, -4256.9912109375, 462.3999938964844)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(2313.106201171875, 7112.5478515625, -81.30093383789062)
+wait 1
+mass sendkey X, 0.5
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(3.071398973464966, -281.6119384765625, 104.5701904296875)
+wait 1
+mass sendkey X, 0.5
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-17.218162536621094, 620.8920288085938, 1.600006103515625)
+wait 1
+mass sendkey X, 0.1
+mass waitfordialogue
+wait 0.5
+mass tp XYZ(8.659384727478027, 2719.94921875, 327.79583740234375)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-3.4784979820251465, -268.1866149902344, 0.15692138671875)
+mass waitfordialogue
+wait 0.5
+mass walkto XYZ(2.011035919189453, -157.3057861328125, 0.156982421875)
+wait 1
+mass sendkey X, 0.1
+mass waitfordialogue
+wait 0.5
+mass tp XYZ(-26.442655563354492, -2075.10888671875, 0.20001220703125)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-9.732192993164062, 595.10498046875, 1.5999755859375)
+wait 1
+mass sendkey X, 0.1
+mass waitfordialogue
+wait 0.5
+stop

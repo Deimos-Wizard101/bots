@@ -1,0 +1,42 @@
+# @name: Ursai village old one artifacts
+# @zone: Lemuria/LM_Z02_UrsaiVillage
+# @author: Discord: beepboopsneepsnoop
+# @format: bot
+# @clients: == 1
+
+p1 tp XYZ(1034.2701416015625, -5755.99072265625, 230.3779296875)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(2232.722900390625, -2934.9384765625, 221.89984130859375)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(-4505.6279296875, -2596.591796875, 386.96636962890625)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(-3968.781982421875, -3708.66015625, 313.3253479003906)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(-8306.748046875, -2775.44189453125, 408.6798400878906)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(238.3389129638672, -1077.85107421875, 147.41632080078125)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(-8286.392578125, -2719.087646484375, 418.174560546875)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(2109.77783203125, -3926.181640625, 148.89724731445312)
+sleep 4
+p1 press X 0.1
+sleep 3
+p1 tp XYZ(1022.6787109375, -4836.97705078125, 139.3564453125)
+sleep 4
+p1 press X 0.1
+sleep 3

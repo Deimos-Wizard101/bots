@@ -1,0 +1,37 @@
+{
+  "zone": "Karamelle/KM_Z00_HUB",
+  "world": "Karamelle",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Gold Farming ((Ratings Board))",
+      "zone": "Karamelle/KM_Z00_HUB",
+      "world": "Karamelle",
+      "author": "Discord: Lind",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Karamelle/KM_Z00_HUB/Gold Farming ((Ratings Board)).txt"
+    },
+    {
+      "name": "Ratings Board (Health & Mana)",
+      "zone": "Karamelle/KM_Z00_HUB",
+      "world": "Karamelle",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Karamelle/KM_Z00_HUB/Ratings Board (Health & Mana).txt"
+    },
+    {
+      "name": "Ratings Board QUESTLINE",
+      "zone": "Karamelle/KM_Z00_HUB",
+      "world": "Karamelle",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Karamelle/KM_Z00_HUB/Ratings Board QUESTLINE.txt"
+    }
+  ]
+}

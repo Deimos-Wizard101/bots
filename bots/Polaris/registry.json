@@ -1,0 +1,77 @@
+{
+  "zone": "Polaris",
+  "world": "Polaris",
+  "count": 7,
+  "bots": [
+    {
+      "name": "Moros Auto Farmer",
+      "zone": "Polaris",
+      "world": "Polaris",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Polaris/Moros Auto Farmer.txt"
+    },
+    {
+      "name": "Polaris Spellements Cantrip Automatic",
+      "zone": "Polaris",
+      "world": "Polaris",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Polaris/Polaris Spellements Cantrip Automatic.txt"
+    },
+    {
+      "name": "Polaris Zeke Bot",
+      "zone": "Polaris",
+      "world": "Polaris",
+      "author": "Discord: AWM",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Polaris/Polaris Zeke Bot.txt"
+    },
+    {
+      "name": "Warlord Minak Bot [Mana+Health Collection]",
+      "zone": "Polaris",
+      "world": "Polaris",
+      "author": "Discord: Disomos customer service",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Polaris/Warlord Minak Bot [Mana+Health Collection] - p1 - WarlordMinak - Bot Farm.txt"
+    },
+    {
+      "name": "Warlord Minak Bot [Mana+Health Collection]",
+      "zone": "Polaris",
+      "world": "Polaris",
+      "author": "Discord: Disomos customer service",
+      "format": "bot",
+      "clients": "== 2",
+      "description": "",
+      "path": "bots/Polaris/Warlord Minak Bot [Mana+Health Collection] - p2 - WarlordMinak - Bot Farm.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Crash
+# @zone: Wallaru/WL_Z05_Wobbegong_JT
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: == 4
+
+# set marker in same spot on all clients away from sigil
+# loading block to replace waitforzonechange completion
+block p1_load {
+    loop {
+        if not p1 loading {
+            sleep 2
+            break
+        }
+    }
+    print p1 loaded
+}
+block p2_load {
+    loop {
+        if not p2 loading {
+            sleep 2
+            break
+        }
+    }
+    print p2 loaded
+}
+block p3_load {
+    loop {
+        if not p3 loading {
+            sleep 2
+            break
+        }
+    }
+    print p3 loaded
+}
+block p4_load {
+    loop {
+        if not p4 loading {
+            sleep 2
+            break
+        }
+    }
+    print p4 loaded
+}
+block load_stall {
+    block p1_stall {
+        times 4 {
+            if p1 loading {
+                print p1 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p2_stall {
+        times 4 {
+            if p2 loading {
+                print p2 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p3_stall {
+        times 4 {
+            if p3 loading {
+                print p3 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p4_stall {
+        times 4 {
+            if p4 loading {
+                print p4 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    call p1_stall
+    if playercountabove 1 {
+        call p2_stall
+    }
+    if playercountabove 2 {
+        call p3_stall
+    }
+    if playercountabove 3 {
+        call p4_stall
+    }
+}
+block load {
+    call load_stall
+    call p1_load 
+    if playercountabove 1 {
+        call p2_load
+    }
+    if playercountabove 2 {
+        call p3_load
+    }
+    if playercountabove 3 {
+        call p4_load
+    }
+}
+
+if inzone Wallaru/WL_Z05_Wobbegong_JT {
+    tp XYZ(-5853.0048828125, -2849.07861328125, 197.03170776367188)
+    sleep 1 
+    tp XYZ(-5861.37890625, -2201.132568359375, 196.9322509765625)
+    times 5 {
+        if windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+            break
+        } else {
+            sleep 1
+        }
+    }
+    while p1 windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+        sendkey X, 0.1
+    }
+    call load
+}
+sleep 1 
+
+if sameplace {
+    while not incombat {
+        entitytp WL_Dingo_Crash_A_01
+    }
+    if incombat {
+        waitforcombat completion
+        sleep 1
+    }
+    entitytp mana 
+    sleep 0.5
+    entitytp health
+    sleep 0.5
+    until hasxyz XYZ(716.7908935546875, -12005.490234375, -976.8974609375) {
+        tp XYZ(716.7908935546875, -12005.490234375, -976.8974609375)
+    }
+    call load
+    sleep 1
+} else {
+    times 10 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call load
+    sleep 1
+}
+
+sleep 0.5 
+
+if not sameplace {
+    times 10 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call load
+    sleep 1
+}

@@ -1,0 +1,490 @@
+###deimos_expertmode
+# @name: EXPERTMODE universal sigil farmer
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+block CustomPlaystyle {
+    loadplaystyle `
+        ### p1
+
+        ### p2
+
+        ### p3
+
+        ### p4
+    `
+}
+
+setvar UseCustomPlaystyle = False
+setvar UseClosestMob = False
+setvar UseStandIn = False
+setvar UseCustomMobEntity = False
+
+# EXAMPLE: setvar CustomMob = FireElf-Red
+setvar CustomMob = None
+setvar AmountOfFights = 1
+setvar FightXYZ_1 = XYZ(0, 0, 0)
+setvar FightXYZ_2 = XYZ(0, 0, 0)
+setvar FightXYZ_3 = XYZ(0, 0, 0)
+setvar ZoneName_Hub = None
+setvar ZoneName_Outside = None
+
+setvar GetManaWhenLow = False
+setvar WispsSpawnAfterFight = False
+setvar WispsSpawnOutside = False
+
+setvar UseMark = False
+setvar UseSigilEntity = False
+setvar SigilXYZ = XYZ(0, 0, 0)
+setvar ExitXYZ = XYZ(0, 0 , 0)
+
+# Yet to be added
+setvar MultiZoneInstance = False
+setvar ZoneXYZ_1 = XYZ(0, 0, 0)
+setvar ZoneXYZ_2 = XYZ(0, 0, 0)
+setvar ZoneXYZ_3 = XYZ(0, 0, 0)
+
+# Only edit these if you know what you are doing
+# --- Method control variables ---
+setvar GettingHealthWispsOutside_Method1 = False
+setvar EnteringSigil_Method1 = False
+setvar GoingToSigil_Method1 = False
+setvar GettingWispsAfterFight_Method1 = False
+setvar GettingWispsAfterFight_Method2 = False
+setvar GettingManaWispsAtHub_Method1 = False
+setvar ExitingSigil_Method1 = False
+
+# 1 = Zone Change | 2 = Menu icon
+setvar Load_Method = 1
+
+# ------------------------------------------------------------
+# --------------- DO NOT TOUCH BELOW THIS LINE ---------------
+# ------------------------------------------------------------
+
+block HandleLoading {
+    print "Loading"
+
+    if Load_Method == 1 {
+        mass waitforzonechange completion
+
+        if any loading {
+            sleep 0.25
+        }
+
+        mass waitforfree
+    }
+    elif Load_Method == 2 {
+        until not mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+            sleep 0.1
+        }
+
+        until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+            sleep 0.1
+        }
+    }
+
+    print "Finished loading"
+}
+
+block ExtraFailSafes {
+    if ExtraFailSafe_Indicator == AntiGrief {
+        print "Checking if every client is in the same place"
+
+        if not mass sameplace {
+            if UseMark == True {
+                mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until mass hasxyz ExitXYZ {
+                    mass teleport ExitXYZ
+                }
+            }
+
+            setvar Load_Method = 2
+            call HandleLoading
+        }
+    }
+    elif ExtraFailSafe_Indicator == AntiRealmHop {
+        print "Yet to be added bleh :p"
+    }
+}
+
+block FailSafes {
+    if FailSafe_Indicator == HealthWispsOutside {
+        print "Getting Health"
+
+        if GettingHealthWispsOutside_Method1 == True {
+            until mass health 100% {
+                mass entitytp Health
+            }
+        }
+        else {
+            while any healthbelow 100% {
+                mass entitytp Health
+            }
+        }
+    }
+    elif FailSafe_Indicator == GoingToSigil {
+        print "Going to sigil"
+
+        if GoingToSigil_Method1 == True {
+            until not mass inrange "Teleport Semi Circle 4 Player Generic" and mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+                if UseMark == True {
+                    mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+                }
+                elif UseSigilEntity == True {
+                    mass entitytp Teleport
+                }
+                else {
+                    until mass hasxyz SigilXYZ {
+                        mass teleport SigilXYZ
+                    }
+                }
+            }
+        }
+        elif GoingToSigil_Method2 == True {
+            while mass inzone ZoneName_Outside {
+                until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+                    if UseMark == True {
+                        mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+                    }
+                    elif UseSigilEntity == True {
+                        mass entitytp Teleport
+                    }
+                    else {
+                        until mass hasxyz SigilXYZ {
+                            mass teleport SigilXYZ
+                        }
+                    }
+                }
+                break
+            }
+        }
+        else {
+            while mass inrange "Teleport Semi Circle 4 Player Generic" {
+                until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+                    if UseMark == True {
+                        mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+                    }
+                    elif UseSigilEntity == True {
+                        mass entitytp Teleport
+                    }
+                    else {
+                        until mass hasxyz SigilXYZ {
+                            mass teleport SigilXYZ
+                        }
+                    }
+                }
+                break
+            }
+        }
+    }
+    elif FailSafe_Indicator == EnteringSigil {
+        print "Entering Instance"
+
+        if EnteringSigil_Method1 == True {
+            while mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] and mass inrange "Teleport Semi Circle 4 Player Generic" {
+                mass presskey X
+            }
+        }
+        elif EnteringSigil_Method1 == True {
+            while mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] and mass inzone ZoneName_Outside {
+                mass presskey X
+            }
+        }
+        else {
+            until not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] and not mass inrange "Teleport Semi Circle 4 Player Generic"{
+                mass presskey X
+            }
+        }
+    }
+    elif FailSafe_Indicator == WispsAfterFight {
+        print "Getting Wisps after fight"
+
+        if GettingWispsAfterFight_Method1 == True {
+            while any inrange "Health" and any healthbelow 100% {
+                mass entitytp Health
+            }
+            while any inrange "Mana" and any manabelow 100% {
+                mass entitytp Mana
+            }
+        }
+        elif GettingWispsAfterFight_Method2 == True {
+            while any inrange "Health" or any inrange "Mana" {
+                if any inrange "Health" and any healthbelow 100% {
+                    mass entitytp Health
+                }
+                elif any inrange "Mana" and any manabelow 100% {
+                    mass entitytp Mana
+                }
+                else {
+                    break
+                }
+            }
+        }
+        else {
+            while healthbelow 100% or any manabelow 100% {
+                if any inrange "Health" and any healthbelow 100% {
+                    mass entitytp Health
+                }
+                elif any inrange "Mana" and any manabelow 100% {
+                    mass entitytp Mana
+                }
+                else {
+                    break
+                }
+            }
+        }
+    }
+    elif FailSafe_Indicator == GettingMana {
+        print "Getting mana"
+
+        if GettingManaWispsAtHub_Method1 == True {
+            while not mass inrange "Mana" {
+                mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+                setvar Load_Method = 1
+                call HandleLoading
+            }
+
+            until mass mana 100% {
+                mass entitytp Mana
+            }
+
+            mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+            setvar Load_Method = 1
+            call HandleLoading
+        }
+        elif GettingManaWispsAtHub_Method2 == True {
+            until mass inzone ZoneName_Hub {
+                mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+                setvar Load_Method = 1
+                call HandleLoading
+            }
+
+            until mass mana 100% {
+                mass entitytp Mana
+            }
+
+            mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+            setvar Load_Method = 1
+            call HandleLoading
+        }
+        else {
+            until mass inrange "Mana" {
+                mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+                setvar Load_Method = 1
+                call HandleLoading
+            }
+
+            while mass manabelow 100% {
+                mass entitytp Mana
+            }
+
+            mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+            setvar Load_Method = 1
+            call HandleLoading
+        }
+    }
+    elif FailSafe_Indicator == Exiting {
+        print "Exiting Instance"
+
+        if ExitingSigil_Method1 == True {
+            while not mass inrange "Teleport Semi Circle 4 Player Generic" {
+                if UseMark == True {
+                    mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+                }
+                else {
+                    until mass hasxyz ExitXYZ {
+                        mass teleport ExitXYZ
+                    }
+
+                    until not mass windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton'] {
+                        mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton']
+                    }
+                }
+
+                setvar Load_Method = 2
+                call HandleLoading
+            }
+        }
+        elif ExitingSigil_Method2 == True {
+            until mass inzone ZoneName_Outside {
+                if UseMark == True {
+                    mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+                }
+                else {
+                    until mass hasxyz ExitXYZ {
+                        mass teleport ExitXYZ
+                    }
+
+                    while mass windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton'] {
+                        mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton']
+                    }
+                }
+
+                setvar Load_Method = 2
+                call HandleLoading
+            }
+        }
+        else {
+            until mass inrange "Teleport Semi Circle 4 Player Generic" {
+                if UseMark == True {
+                    mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+                }
+                else {
+                    until mass hasxyz ExitXYZ {
+                        mass teleport ExitXYZ
+                    }
+
+                    while mass windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton'] {
+                        mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                    }
+                }
+
+                setvar Load_Method = 2
+                call HandleLoading
+            }
+        }
+    }
+}
+
+block HandleCombat {
+    if UseCustomPlaystyle == True {
+        call CustomPlaystyle
+    }
+
+    until mass incombat {
+        if any windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','rightButton'] {
+            print "Clearing dungeon warning"
+            mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','rightButton']
+        }
+
+        if UseClosestMob == True {
+            mass teleport closestmob
+        }
+        elif UseStandIn == True {
+            mass entitytp StandIn
+        }
+        elif UseCustomMobEntity == True {
+            mass entitytp CustomMob
+        }
+        else {
+            if FightIndex == 1 {
+                mass teleport FightXYZ_1
+            }
+            elif FightIndex == 2 {
+                mass teleport FightXYZ_2
+            }
+            elif FightIndex == 3 {
+                mass teleport FightXYZ_3
+            }
+            else {
+                return
+            }
+        }
+    }
+
+    mass waitforcombat completion
+    mass waitforfree
+
+    if FightIndex == 1 {
+        if AmountOfFights == 1 {
+            return
+        }
+        setvar FightIndex = 2
+    }
+    elif FightIndex == 2 {
+        if AmountOfFights == 2 {
+            return
+        }
+        setvar FightIndex = 3
+    }
+    elif FightIndex == 3 {
+        return
+    }
+
+    call HandleCombat
+}
+
+block UserErrorChecking {
+    if AmountOfFights == 0 {
+        print "ERROR: AmountOfFights must be 1 or more"
+        kill
+    }
+
+    if UseCustomMobEntity == True and CustomMob == None {
+        print "ERROR: CustomMob must be set when UseCustomMobEntity is True"
+        kill
+    }
+
+    if UseCustomPlaystyle == True {
+        print "INFO: A valid playstyle has to be in loadplaystyle and Combat has to be enabled on Deimos"
+    }
+
+    if UseCustomMobEntity == False and UseStandIn == False and UseClosestMob == False {
+        print "INFO: Fight XYZs must be set for fight amount when no other method is True"
+    }
+
+    if UseMark == True or GetManaWhenLow == True {
+        print "INFO: A Mark will be placed make sure its near the sigil"
+    }
+
+    if UseClosestMob == True {
+        if UseStandIn == True or UseCustomMobEntity == True {
+            print "INFO: UseClosestMob has priority over StandIn and CustomMob"
+        }
+    }
+    elif UseStandIn == True and UseCustomMobEntity == True {
+        print "INFO: UseStandIn has priority over CustomMob"
+    }
+
+    if UseMark == False {
+        print "INFO: SigilXYZ and ExitXYZ must be set when UseMark is False"
+    }
+}
+
+call UserErrorChecking
+
+setvar FailSafe_Indicator = None
+setvar ExtraFailSafe_Indicator = None
+
+if UseMark == True or GetManaWhenLow == True {
+    print "Setting recall mark"
+    mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','MarkButton']
+}
+
+loop {
+    if WispsSpawnOutside == True {
+        setvar FailSafe_Indicator = HealthWispsOutside
+        call FailSafes
+    }
+
+    setvar FailSafe_Indicator = GoingToSigil
+    call FailSafes
+
+    setvar FailSafe_Indicator = EnteringSigil
+    call FailSafes
+
+    setvar ExtraFailSafe_Indicator = AntiGrief
+    call ExtraFailSafes
+
+    print "Starting Fights"
+    setvar FightIndex = 1
+    call HandleCombat
+
+    if WispsSpawnAfterFight == True {
+        setvar FailSafe_Indicator = WispsAfterFight
+        call FailSafes
+    }
+
+	if any manabelow 15 and GetManaWhenLow == True {
+        setvar FailSafe_Indicator = GettingMana
+        call FailSafes
+	}
+    else {
+        setvar FailSafe_Indicator = Exiting
+        call FailSafes
+    }
+}

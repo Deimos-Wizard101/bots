@@ -1,0 +1,17 @@
+{
+  "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_Gauntlet_5Room",
+  "world": "DragonSpire",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Arc 1 Spiritual Spellements (Scaling)",
+      "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_Gauntlet_5Room",
+      "world": "DragonSpire",
+      "author": "Discord: Jonnathanks",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_Gauntlet_5Room/Arc 1 Spiritual Spellements (Scaling).txt"
+    }
+  ]
+}

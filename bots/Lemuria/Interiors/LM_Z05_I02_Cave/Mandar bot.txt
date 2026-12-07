@@ -1,0 +1,22 @@
+# @name: Mandar bot
+# @zone: Lemuria/Interiors/LM_Z05_I02_Cave
+# @author: Discord: TheFirerBurner5
+# @format: bot
+# @clients: > 1
+
+p1 tp XYZ(6324.792, -3947.368, -1311.695)
+p1 waitforzonechange completion
+sleep 2
+p1 tp closestmob
+mass waitforcombat completion
+
+p1 tp XYZ(899.732, 1877.115, 165.857)
+p1 walkto XYZ(336.161, 3082.029, 166.082)
+p1 waitforzonechange completion
+sleep 1
+p1 entitytp health
+sleep 1
+p1 entitytp health
+sleep 1
+p1 entitytp mana
+sleep 1.5

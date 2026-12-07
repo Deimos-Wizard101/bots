@@ -1,0 +1,27 @@
+{
+  "zone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+  "world": "Housing_Gauntlet_SIT",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Hidden Temple Gauntlet",
+      "zone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "world": "Housing_Gauntlet_SIT",
+      "author": "Discord: vinse.e",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01/Hidden Temple Gauntlet.txt"
+    },
+    {
+      "name": "Secret Boss Hidden Temple Gauntlet (PERM Mount)",
+      "zone": "Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01",
+      "world": "Housing_Gauntlet_SIT",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01/Secret Boss Hidden Temple Gauntlet (PERM Mount).txt"
+    }
+  ]
+}

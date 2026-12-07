@@ -1,0 +1,27 @@
+{
+  "zone": "WizardCity/WC_Golem_Tower",
+  "world": "WizardCity",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Automated King Det",
+      "zone": "WizardCity/WC_Golem_Tower",
+      "world": "WizardCity",
+      "author": "Discord: Funnybunny",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det - King Det Mobs Only.txt"
+    },
+    {
+      "name": "Automated King Det",
+      "zone": "WizardCity/WC_Golem_Tower",
+      "world": "WizardCity",
+      "author": "Discord: Funnybunny",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det - King Det.txt"
+    }
+  ]
+}

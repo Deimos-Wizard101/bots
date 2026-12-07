@@ -1,0 +1,37 @@
+{
+  "zone": "MooShu/MS_Plague/MS_Plague_Hub_FarmVillage",
+  "world": "MooShu",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Shirataki Temple Cattail farm",
+      "zone": "MooShu/MS_Plague/MS_Plague_Hub_FarmVillage",
+      "world": "MooShu",
+      "author": "Discord: WillToLive",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Plague/MS_Plague_Hub_FarmVillage/Shirataki Temple Cattail farm.txt"
+    },
+    {
+      "name": "Shoji farmer (Balance sword wand)",
+      "zone": "MooShu/MS_Plague/MS_Plague_Hub_FarmVillage",
+      "world": "MooShu",
+      "author": "Discord: NOTmikeoxmall(DarkFlameOfDeath)",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Plague/MS_Plague_Hub_FarmVillage/Shoji farmer (Balance sword wand).txt"
+    },
+    {
+      "name": "Shriataki Temple Retriever Farm Spellement Rank(1-5) (WIP)",
+      "zone": "MooShu/MS_Plague/MS_Plague_Hub_FarmVillage",
+      "world": "MooShu",
+      "author": "Discord: ApexDepth",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Plague/MS_Plague_Hub_FarmVillage/Shriataki Temple Retriever Farm Spellement Rank(1-5) (WIP).txt"
+    }
+  ]
+}

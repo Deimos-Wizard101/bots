@@ -1,0 +1,36 @@
+# @name: New updated Triton Avenue Lost pages
+# @zone: WizardCity/WC_Streets/WC_Triton
+# @author: Discord: Tempest
+# @format: bot
+# @clients: >= 1
+
+mass buypotions ifneeded
+mass usepotion 35 10
+
+mass tp XYZ(-38391.140625, 2050.8857421875, 28.6929931640625)
+sleep 5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange from WizardCity/WC_Streets/WC_Triton
+sleep 1
+mass tp XYZ(-5.811287879943848, 981.7227783203125, 1.613067626953125)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange from WizardCity/WC_Streets/Interiors/WC_PageEvent_LandingRoom
+mass tp XYZ(3.1138651371002197, 1150.131103515625, 1.624176025390625)
+mass waitforzonechange from WizardCity/WC_Streets/Interiors/WC_PageEvent_MobRoom
+sleep 1
+mass tp closestmob
+sleep 1
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(38.036964416503906, 723.621337890625, 1.599395751953125)
+mass sendkey X, 1
+mass sendkey X, 1
+mass sendkey X, 1
+mass sendkey ENTER, 1
+mass waitforzonechange from WizardCity/WC_Streets/Interiors/WC_PageEvent_BossRoom
+sleep 1

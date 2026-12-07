@@ -1,0 +1,72 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+# Change "4/6" after 'contains' to the page you want to use
+
+block SelectRealmPage {
+    until mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'txtRealmPage'] contains "4/6" {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+    }
+}
+
+# DO NOT TOUCH BELOW
+
+setvar SelectedRealmButton = None
+
+block SelectNextRealm {
+    while not any windowvisible ['WorldView','DeckConfiguration','SettingPage','TabWindow','RealmsButton'] {
+        sameany presskey ESC, 0.1
+    }
+
+    until mass windowvisible ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel'] {
+        mass clickwindow ['WorldView','DeckConfiguration','SettingPage','TabWindow','RealmsButton']
+    }
+
+    call SelectRealmPage
+
+    if SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm0'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm1']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm1'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm2']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm2'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm3']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm3'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm4']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm4'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm5']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm5'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm0']
+    }
+    else {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm0']
+    }
+
+    mass clickwindow SelectedRealmButton
+
+    until not mass windowvisible ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnGoToRealm','txtTransferTimerRealm'] {
+        sleep 0.1
+    }
+
+    mass clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnGoToRealm']
+
+    until not mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    mass waitforfree
+}
+
+call SelectNextRealm

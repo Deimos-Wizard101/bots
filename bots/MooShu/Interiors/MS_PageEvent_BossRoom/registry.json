@@ -1,0 +1,17 @@
+{
+  "zone": "MooShu/Interiors/MS_PageEvent_BossRoom",
+  "world": "MooShu",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Tomugawa Bot (Death Katana Solo Fight)",
+      "zone": "MooShu/Interiors/MS_PageEvent_BossRoom",
+      "world": "MooShu",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/MooShu/Interiors/MS_PageEvent_BossRoom/Tomugawa Bot (Death Katana Solo Fight).txt"
+    }
+  ]
+}

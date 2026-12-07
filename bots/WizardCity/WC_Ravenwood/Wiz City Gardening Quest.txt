@@ -1,0 +1,146 @@
+###deimos_expertmode
+# @name: Wiz City Gardening Quest
+# @zone: WizardCity/WC_Ravenwood
+# @author: Discord: Cheeto
+# @format: expertmode
+# @clients: == 1
+
+# Must Start in ravenwood with no quests completed
+# Dialogue ON 
+# Accepting Side quests ON
+
+# Green Acres
+p1 tp XYZ(-2862.835, 626.930, 1.715)
+p1 waitforzonechange completion
+until p1 windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+    sleep 0.2
+}
+p1 entitytp WC-RAV-NPC01
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+sleep 2
+if p1 windowvisible ['WorldView', 'NPCTrainingGUI'] {
+    print "You're actually stupid"
+p1 clickwindow ['WorldView', 'NPCTrainingGUI', 'TrainingSelection', 'ExitButton']
+} else {
+    p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+}
+sleep 2
+
+# Goes to grab talk to Farley
+until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+    sleep 0.2
+}
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+p1 waitforzonechange completion
+until p1 windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+    sleep 0.2
+}
+sleep 1
+p1 tp XYZ(-6332.198, 2633.816, 229.000)
+sleep 1
+p1 waitforzonechange completion
+until p1 windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+    sleep 0.2
+}
+p1 tp XYZ(1902.952, 635.922, 30.277)
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+sleep 2
+
+# talk to blossom
+p1 tp XYZ(256.710, -497.402, 0.126)
+p1 waitforzonechange completion
+until p1 windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+    sleep 0.2
+}
+sleep 2
+p1 tp XYZ(-75.846, 1788.959, -27.992)
+p1 waitforzonechange completion
+until p1 windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+    sleep 0.2
+}
+sleep 2
+p1 entitytp WC_RVW_LifeTree
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+sleep 2
+
+# talk to farley
+p1 tp XYZ(7.260, -1980.300, -121.325)
+p1 waitforzonechange completion
+until p1 windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+    sleep 0.2
+}
+sleep 1
+p1 tp XYZ(-6318.897, 2628.294, 229.000)
+p1 waitforzonechange completion
+until p1 windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+    sleep 0.2
+}
+sleep 1
+p1 entitytp WC-SHOP-GARDEN
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+sleep 2
+
+# The facts of Life
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+sleep 2
+p1 tp XYZ(2579.703, 799.854, 30.265)
+sleep 2
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+sleep 2
+p1 tp XYZ(2378.080, 1051.546, 30.220)
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+p1 tp XYZ(2265.713, 1298.901, 30.182)
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+p1 tp XYZ(2129.195, 1566.029, 30.139)
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+sleep 1
+p1 entitytp WC-SHOP-GARDEN
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+sleep 2
+
+# Growing Pains
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+sleep 2
+p1 tp XYZ(2249.283, 145.837, 30.423)
+sleep 2
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+p1 tp XYZ(1931.992, 29.497, 30.473)
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sleep 0.2
+}
+p1 sendkey X, 1
+p1 entitytp WC-SHOP-GARDEN
+sleep 1
+p1 sendkey X, 1
+sleep 2
+Kill

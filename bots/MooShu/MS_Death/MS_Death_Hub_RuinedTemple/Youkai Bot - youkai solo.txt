@@ -1,0 +1,34 @@
+# @name: Youkai Bot
+# @zone: MooShu/MS_Death/MS_Death_Hub_RuinedTemple
+# @author: Discord: Wade
+# @format: bot
+# @clients: == 1
+
+sleep 2
+p1 tp XYZ(22168.0, 16840.0, -337.3476867675781)
+sleep 3
+p1 buypotions ifneeded
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-4439.544921875, 8375.1806640625, 200,10189819335938)
+sleep 2
+p1 tp XYZ(15265.2685546875, 49004.3203125,150.41854858398438)
+p1 walkto XYZ(14965.2685546875, 49005.3203125,150.41854858398438)
+p1 waitforzonechange completion
+sleep 2
+p1 tp closestmob
+sleep 2
+p1 waitforcombat completion
+p1 tp XYZ(-1.9739567041397095, -1836.7474365234375, -0.00103759765625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-4439.544921875, 8375.1806640625, 200,10189819335938)
+sleep 2
+p1 tp XYZ(251.68203735351562, -2013.5419921875, 32.914886474609375)
+sleep 2
+p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']p1 waitforzonechange completion
+p1 waitforzonechange completion

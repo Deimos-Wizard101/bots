@@ -1,0 +1,108 @@
+# @name: Azteca Zeke Bot
+# @zone: Azteca
+# @author: Discord: AWM
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(-2648.22216796875, -445.0337829589844, 876.294677734375)
+sleep 2
+
+mass tp XYZ(12.524325370788574, 9757.2177734375, 276.0054626464844)
+mass waitforzonechange from Azteca/AZ_Z00_Zocalo
+
+mass tp XYZ(-96.73818969726562, 12968.4404296875, 3003.7880859375)
+sleep 2
+
+mass tp XYZ(-5291.64306640625, 7387.4130859375, 102.6947021484375)
+mass waitforzonechange to Azteca/AZ_Z02_Cenote
+
+mass tp XYZ(2004.26220703125, -8675.4384765625, -324.9542236328125)
+sleep 2
+
+mass sendkey END, 0.3
+mass waitforzonechange from Azteca/AZ_Z02_Cenote
+
+mass tp XYZ(4679.052734375, 2938.03564453125, 276.1781921386719)
+mass waitforzonechange to Azteca/AZ_Z03_MangroveMarsh
+
+mass tp XYZ(14071.5869140625, -835.1268310546875, 0.0)
+sleep 2
+
+mass tp XYZ(15051.603515625, 2376.4326171875, 0.0)
+mass waitforzonechange from Azteca/AZ_Z03_MangroveMarsh
+
+mass tp XYZ(-3899.291748046875, -5001.98876953125, 670.5902099609375)
+sleep 2
+
+mass tp XYZ(-10538.5859375, -985.834716796875, 389.255126953125)
+mass waitforzonechange to Azteca/AZ_Z03_MangroveMarsh
+
+mass tp XYZ(-1524.16650390625, 191.80030822753906, -9.13677978515625)
+mass waitforzonechange from Azteca/AZ_Z03_MangroveMarsh
+
+mass tp XYZ(-8390.4130859375, 4434.05419921875, 30.49517822265625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange from Azteca/AZ_Z00_Zocalo
+
+mass tp XYZ(-3025.439453125, -6491.29052734375, -597.4652099609375)
+sleep 2
+
+mass tp XYZ(-1312.5986328125, 8266.85546875, -976.8299560546875)
+mass waitforzonechange to Azteca/AZ_Z06_CloudburstIsland
+
+mass tp XYZ(7315.87353515625, 6049.0224609375, -647.8104248046875)
+sleep 2
+
+mass tp XYZ(-7348.97802734375, 2919.009765625, 9.1612548828125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange from Azteca/AZ_Z06_CloudburstIsland
+
+mass tp XYZ(1303.9129638671875, 1128.1820068359375, 293.8151550292969)
+sleep 2
+
+mass tp XYZ(-4542.70849609375, 5231.18310546875, 493.7998962402344)
+mass waitforzonechange to Azteca/AZ_Z06_CloudburstIsland
+
+mass tp XYZ(-8633.1337890625, -1045.5989990234375, 4.5281982421875)
+mass waitforzonechange from Azteca/AZ_Z06_CloudburstIsland
+
+mass tp XYZ(-802.544677734375, -1447.129638671875, 2454.1728515625)
+sleep 2
+
+mass tp XYZ(8364.8095703125, 5147.310546875, 2977.009521484375)
+mass waitforzonechange to Azteca/AZ_Z06_CloudburstIsland
+
+mass tp XYZ(-7348.97802734375, 2919.009765625, 9.1612548828125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange from Azteca/AZ_Z06_CloudburstIsland
+
+mass tp XYZ(1581.8653564453125, 6497.1953125, 874.5487060546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange to Azteca/AZ_Z10_FloatingMountains
+
+mass tp XYZ(-6984.55517578125, -690.6617431640625, 1486.6051025390625)
+sleep 2
+
+mass tp XYZ(12710.2919921875, -3591.5703125, 3737.3310546875)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange from Azteca/AZ_Z10_FloatingMountains
+
+mass tp XYZ(-7809.28662109375, 282.09552001953125, 601.0300903320312)
+sleep 2
+
+mass sendkey END, 0.3
+mass waitforzonechange to Azteca/AZ_Z00_Zocalo
+
+mass tp XYZ(-5576.7197265625, 6555.5576171875, 275.49505615234375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+kill
+
+
+
+

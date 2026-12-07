@@ -1,0 +1,57 @@
+{
+  "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+  "world": "Celestia",
+  "count": 5,
+  "bots": [
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Arc 2 Spellements (Cantrip Chests) - crustacean empire cantrip.txt"
+    },
+    {
+      "name": "Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: mushplomplom",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions.txt"
+    },
+    {
+      "name": "Silver Trumpet Vine Farm",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm.txt"
+    },
+    {
+      "name": "Vinnie Vicegrip Fire weaving yarn farming (sigil)",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: Senny Sattori",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Vinnie Vicegrip Fire weaving yarn farming (sigil).txt"
+    },
+    {
+      "name": "Warlord Minak",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: MoonExE",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Warlord Minak.txt"
+    }
+  ]
+}

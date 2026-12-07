@@ -1,0 +1,101 @@
+# @name: death oni afk farm (solo)
+# @zone: MooShu/MS_Death/MS_Death_Hub_RuinedTemple
+# @author: Discord: geelee
+# @format: bot
+# @clients: == 1
+
+#buy/use potions if needed
+mass buypotions ifneeded
+mass usepotion 25 10
+sleep 2
+
+#tree of life sigil
+p1 tp XYZ(22168.0, 16840.0, -337.3476867675781)
+sleep 3
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#pick up quest
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(65.09877014160156, 1764.4271240234375, 3.16705322265625)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 2
+
+#go to tree
+p1 tp XYZ(-42.413291931152344, 7715.82763671875, -199.90087890625)
+sleep 2
+
+#pick up next quest
+p1 walkto XYZ(65.14960479736328, 4930.3095703125, 0.101898193359375)
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 2
+
+#teleport to nomoonaga dojo
+p1 tp XYZ(860.7296142578125, 34954.34765625, 86.70230102539062)
+sleep 2
+p1 walkto XYZ(1296.1260986328125, 35007.90234375, 153.52191162109375)
+
+p1 waitforzonechange completion
+sleep 2
+p1 entitytp Pig-Death-Warrior
+sleep 2
+p1 waitforcombat completion
+sleep 1
+
+#exit dojo
+p1 tp XYZ(0.0, -1500.0, -0.000213623046875)
+sleep 1
+p1 walkto XYZ(-6.072549343109131, -1841.3489990234375, -0.001007080078125)
+p1 waitforzonechange completion
+sleep 1
+
+#pick up next quest
+p1 tp XYZ(43.660125732421875, 5104.24755859375, 0.101898193359375)
+sleep 4
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 3
+
+#interact with tree
+p1 tp XYZ(-42.413291931152344, 7715.82763671875, -199.90087890625)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforfree
+sleep 3
+
+#spirit world portal
+p1 tp XYZ(-36.2255744934082, 6267.15576171875, 0.10186767578125)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+
+p1 tp XYZ(51.459136962890625, 3932.28271484375, -0.00042724609375)
+sleep 3
+p1 entitytp Pig-Death-Lord-MSBoss
+p1 waitforcombat completion
+sleep 1
+p1 waitforfree
+p1 sendkey W, 0.2
+sleep 3
+p1 entitytp Oni-Death-MSBoss
+p1 waitforcombat completion
+sleep 1
+
+# leaving
+mass tp XYZ(128.07598876953125, -617.0997314453125, 3.0517578125e-05)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-228.18943786621094, -974.4896240234375, 19.27557373046875)
+mass waitforzonechange completion

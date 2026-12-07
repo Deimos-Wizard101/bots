@@ -1,0 +1,6701 @@
+# @name: Dream Stone Reagent Auto Bot
+# @zone: General
+# @author: Discord: GROOVE
+# @format: bot
+# @clients: >= 1
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+# Click Blossom Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+# Click Centaur Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Diego Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Drake Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Dryad Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Dworgyn Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Falmea Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Ghoul Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Greyrose Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Helephant Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Humongofrog Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Imp Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Ivan Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Kelvin Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Kraken Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Leprechaun Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Lincoln Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Orthrus Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Pheonix Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Pixie Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Satyr Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Scarecrow Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Seraph Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Stormzilla Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Sunbird Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Torrence Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Troll Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Unicorn Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Vampire Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Wraith Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 7
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 7
+
+
+# Click Wu Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 7
+
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+sleep 7
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(5161.8115234375, 1945.7174072265625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4019.308349609375, 19284.40234375, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-5154.822998046875, 7120.8642578125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(4675.757568359375, 12213.4453125, 22.0)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8737.22509765625, 20811.390625, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(5937.324951171875, 7924.81689453125, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-7952.76708984375, 27286.072265625, 22.000152587890625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(7688.31689453125, 24742.587890625, 22.0040283203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(3280.2947998046875, 25963.6796875, 21.999908447265625)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-8479.3310546875, 16072.80078125, 22.000274658203125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(-3007.09326171875, 15999.5966796875, 21.999969482421875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8022.9072265625, 26531.244140625, 21.9998779296875)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(-4783.730712890625, 1620.51220703125, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+
+
+#Chest/Dream Stone
+mass tp XYZ(3849.663330078125, 336.87353515625, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZ(8119.01806640625, 11109.375, 22.00030517578125)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3 
+
+sleep 1
+
+#Chest/Dream Stone
+mass tp XYZXYZ(-1666.7841796875, -1902.802490234375, 22.000335693359375)
+mass entitytp DreamStone
+sleep 1
+
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+sleep 7
+
+
+mass sendkey ESC 0.3
+
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep .5
+
+# Click Bernie Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep .5
+
+# Go to Realm
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+sleep 7
+

@@ -1,0 +1,27 @@
+{
+  "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+  "world": "Empyrea",
+  "count": 2,
+  "bots": [
+    {
+      "name": "UPDATED Secret Tunnel + simplified spider monkeys",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys - SpiderMonkeyBot.txt"
+    },
+    {
+      "name": "UPDATED Secret Tunnel + simplified spider monkeys",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys - spidermonkeys HPONLY.txt"
+    }
+  ]
+}

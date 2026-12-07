@@ -1,0 +1,137 @@
+###deimos_expertmode
+# @name: whirlyburly bot
+# @zone: General
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: == 3
+
+# p3 is the ideal winner 
+# very rng based
+# very slow
+# run with p1 next to the whirlyburly kiosk
+# group all clients up  
+block wait {
+    loop {
+        if p1 windowvisible ['WorldView', 'NPCRangeWin'] {
+            sleep 1
+            break
+        }
+        if windowvisible ['WorldView', 'WhirlyBurlyWindow', 'WhirlyBurlyExitWindow', 'ExitWindow', 'ExitLayoutWindow', 'ExitWindow', 'ExitButton'] {
+            clickwindow ['WorldView', 'WhirlyBurlyWindow', 'WhirlyBurlyExitWindow', 'ExitWindow', 'ExitLayoutWindow', 'ExitWindow', 'ExitButton']
+            sleep 1 
+            break
+        }
+        if p1 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+            sleep 1
+            break
+        }
+        if p2 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+            sleep 1
+            break
+        }
+        if p3 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+            sleep 1
+            break
+        }
+        sleep 1
+    }
+}
+block done {
+    if p1 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        times 3 {
+            p1 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+            call wait
+        }
+    }
+    call wait
+    if p2 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        times 3 {
+            p2 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+            call wait
+        }
+    }
+    call wait
+    if p3 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        times 3 {
+            p3 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+            call wait
+        }
+    }
+    call wait
+}
+
+# Bot 
+# Enter whirlyburly 
+if p1 windowvisible ['WorldView', 'NPCRangeWin'] {
+    p1 sendkey X, 0.1
+    sleep 2 
+    p1 clickwindow ['WorldView', 'WhirlyBurlyKioskWindow', 'PlayGroupGameButton']
+    call wait
+}
+# read for first round 
+if windowtext ['WorldView', 'WhirlyBurlyWindow', 'ScoreWindow', 'RoundBack', 'RoundText'] "<right>1/9</right>" {
+    # send winner characters out in diff directions 
+    # first comp
+    if p1 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        p1 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'rightArrowButton']
+        p1 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    }
+    call wait 
+    # second comp
+    p1 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'leftArrowButton']
+    p1 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    call wait 
+    # third comp
+    p1 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    call wait 
+    # first comp
+    if p2 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        p2 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'rightArrowButton']
+        p2 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    }
+    call wait 
+    # second comp
+    p2 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'leftArrowButton']
+    p2 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    call wait 
+    # third comp
+    p2 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    call wait 
+    call wait
+    # first comp 
+    if p3 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        times 2 {
+            p3 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'leftArrowButton']
+        }
+        p3 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    }
+    call wait
+    # second comp 
+    if p3 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        times 2 {
+            p3 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'leftArrowButton']
+        }
+        p3 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    }
+    call wait
+    # third comp 
+    if p3 windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        times 2 {
+            p3 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'leftArrowButton']
+        }
+        p3 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+    }
+    call wait
+}
+# should be 2nd turn by now 
+# to be safe will call wait again
+call wait 
+call done 
+# exit if complete 
+if windowvisible ['WorldView', 'WhirlyBurlyWindow', 'WhirlyBurlyExitWindow', 'ExitWindow', 'ExitLayoutWindow', 'ExitWindow', 'ExitButton'] {
+    sleep 3
+    times 3 {
+        clickwindow ['WorldView', 'WhirlyBurlyWindow', 'WhirlyBurlyExitWindow', 'ExitWindow', 'ExitLayoutWindow', 'ExitWindow', 'ExitButton']
+        sleep 1
+    }
+}

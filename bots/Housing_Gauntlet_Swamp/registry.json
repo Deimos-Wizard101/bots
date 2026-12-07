@@ -1,0 +1,37 @@
+{
+  "zone": "Housing_Gauntlet_Swamp",
+  "world": "Housing_Gauntlet_Swamp",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Night Mire Gauntlet (Based on BIGMEATYCLOUT's)",
+      "zone": "Housing_Gauntlet_Swamp",
+      "world": "Housing_Gauntlet_Swamp",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Swamp/Night Mire Gauntlet (Based on BIGMEATYCLOUT's) - Night Mire Simple.txt"
+    },
+    {
+      "name": "Night Mire Gauntlet (Based on BIGMEATYCLOUT's)",
+      "zone": "Housing_Gauntlet_Swamp",
+      "world": "Housing_Gauntlet_Swamp",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Swamp/Night Mire Gauntlet (Based on BIGMEATYCLOUT's) - Night Mire.txt"
+    },
+    {
+      "name": "SPIRITUAL Retriever Token farm (Nightmire Gaunlet)",
+      "zone": "Housing_SkyCastle, Housing_Gauntlet_Swamp",
+      "world": "Housing_SkyCastle",
+      "author": "Discord: krzzy_boyz",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Housing_SkyCastle/SPIRITUAL Retriever Token farm (Nightmire Gaunlet).txt"
+    }
+  ]
+}

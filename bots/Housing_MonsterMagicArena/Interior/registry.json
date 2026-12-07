@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_MonsterMagicArena/Interior",
+  "world": "Housing_MonsterMagicArena",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Monstrodome Ghulture Gold Farming",
+      "zone": "Housing_MonsterMagicArena/Interior",
+      "world": "Housing_MonsterMagicArena",
+      "author": "Discord: mat²",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Housing_MonsterMagicArena/Interior/Monstrodome Ghulture Gold Farming.txt"
+    }
+  ]
+}

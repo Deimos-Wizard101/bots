@@ -1,0 +1,17 @@
+{
+  "zone": "MooShu/MS_War/MS_War_BattlefieldA",
+  "world": "MooShu",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Yakedo Bot (LOOPING BOT) (3 players only)",
+      "zone": "MooShu/MS_War/MS_War_BattlefieldA",
+      "world": "MooShu",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_War/MS_War_BattlefieldA/Yakedo Bot (LOOPING BOT) (3 players only).txt"
+    }
+  ]
+}

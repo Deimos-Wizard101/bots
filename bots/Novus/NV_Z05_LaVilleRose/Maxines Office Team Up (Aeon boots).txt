@@ -1,0 +1,38 @@
+# @name: Maxines Office Team Up (Aeon boots)
+# @zone: Novus/NV_Z05_LaVilleRose
+# @author: Discord: Trident
+# @format: bot
+# @clients: > 1
+
+# 1. Must start with wizard in the same zone as the maxines office sigil
+# 2 Must have auto combat turned on
+
+# Buy Potions
+print 'Buying and using potions if needed'
+p1 buypotions ifneeded
+mass usepotion 20 15
+# Tp to sigil
+print 'Teleporting to Sigil'
+p1 tp XYZ(-1594.4571533203125, 4905.802734375, 250.5648193359375)
+# Team up
+sleep 2
+p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 1
+p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep 1
+# Wait for team up
+print 'Waiting for Team up + zone change'
+p1 waitforzonechange from Novus/NV_Z05_LaVilleRose
+print 'Zone Changed, Dungeon started'
+sleep 2
+mass tp XYZ(-163.72235107421875, -552.3895874023438, 4.68017578125) 
+sleep 4
+p1 waitforcombat completion
+sleep 3
+p1 entitytp Mana
+sleep 1
+p1 entitytp Health
+sleep 1
+p1 goto XYZ(7.983889579772949, -1870.1317138671875, 4.680023193359375)
+p1 waitforzonechange Novus/NV_Z05_LaVilleRose
+sleep 5

@@ -1,0 +1,33 @@
+# @name: Sanderson Sister Bot
+# @zone: Darkmoor/DM_Z01_Graveholm
+# @author: Discord: NolimitJay🛅
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(6404.687, 3072.680, 32.000)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-10.800, 1902.314, 0.999)
+sleep 1
+mass waitforcombat completion
+mass entitytp Mana
+sleep 0.5
+mass entitytp Mana
+sleep 2
+mass entitytp Health
+sleep 0.5
+mass entitytp Health
+sleep 2
+mass entitytp Health
+sleep 2
+
+mass tp XYZ(-36.113, 129.015, 1.000)
+mass waitforzonechange completion
+sleep 2
+
+
+

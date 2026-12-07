@@ -1,0 +1,17 @@
+{
+  "zone": "ThePhantomZoneWorld",
+  "world": "ThePhantomZoneWorld",
+  "count": 1,
+  "bots": [
+    {
+      "name": "play dance game",
+      "zone": "WizardCity, ThePhantomZoneWorld",
+      "world": "WizardCity",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/play dance game.txt"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Professor",
+  "world": "Housing_Gauntlet_Professor",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Doomsday Krok Gauntlet - Krokhotep Farming",
+      "zone": "Housing_Gauntlet_Professor",
+      "world": "Housing_Gauntlet_Professor",
+      "author": "Discord: Leaper",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Professor/Doomsday Krok Gauntlet - Krokhotep Farming.txt"
+    }
+  ]
+}

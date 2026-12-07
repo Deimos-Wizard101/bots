@@ -1,0 +1,14 @@
+# @name: FARM ANY MOB (ANTI SUS)
+# @zone: General
+# @author: Discord: 𝓜𝓮𝓭𝓲𝓬𝓪𝓵
+# @format: bot
+# @clients: == 1
+
+p1 usepotion 30 15
+p1 PASTE POSITION HERE
+p1 waitforcombat
+sleep 1
+p1 waitforcombat completion
+p1 sendkey W, 0.1
+sleep 1
+p1 buypotions ifneeded

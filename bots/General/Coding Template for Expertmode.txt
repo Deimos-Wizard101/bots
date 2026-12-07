@@ -1,0 +1,75 @@
+# @name: Coding Template for Expertmode
+# @zone: General
+# @author: Discord: Lvsy
+# @format: bot
+# @clients: >= 1
+
+# --- How to expertmode 101 ---
+
+# Use this to wait to be loaded in after a zonechange (loading screen)
+block WaitToLoad {
+	mass waitforzonechange completion
+
+	if any loading {
+		sleep 0.25
+	}
+
+	mass waitforfree
+}
+
+# Use this to teleport to wisps (Health or Mana) that are IN THE SAME ZONE
+block HandleWisps {
+    while mass inrange "Health" or mass inrange "Mana" or any healthbelow 100% or any manabelow 100% {
+
+        if any inrange "Health" and any healthbelow 100% {
+            mass entitytp Health
+        }
+        elif any inrange "Mana" and any manabelow 100% {
+            mass entitytp Mana
+        }
+        else {
+            break
+        }
+    }
+}
+
+# Use this to teleport into fights
+until mass incombat {
+    mass teleport XYZ(x, y, z) # XYZ of mob
+
+    # ALTERNATIVE 1
+    # WARNING THIS CAN TP YOU TO FURTHER INSIDE ENEMIES DEPENDING ON HOW FAST SPECIFIC ENEMIES LOAD IN
+    mass teleport closestmob
+
+    # ALTERNATIVE 2
+    # ONLY WORKS IF BOSS OR ENEMY EXISTS AS A NPC (No Name or Rank shown)
+    mass entitytp StandIn
+}
+mass waitforcombat completion
+mass waitforfree
+
+# Use this when exiting a dungeon / sigil
+until mass inzone ZONE NAME {
+    mass teleport XYZ(x, y, z) # XYZ OF EXIT
+
+
+    # DO NOT USE WaitToLoad HERE IT WILL BREAK
+    if any loading {
+        sleep 0.25
+    }
+}
+
+# Use this when entering a dungeon / sigil
+until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+    mass teleport XYZ(x, y, z) # XYZ OF SIGIL
+
+    # ALTERNATIVE
+    # MIGHT BREAK IF THERE IS ANOTHER SIGIL CLOSE BY
+    mass entitytp Teleport
+}
+
+# ZONE NAME INSIDE OF THE DUNGEON
+until mass inzone ZONE NAME {
+    mass presskey A, 0.1
+    mass presskey X, 0.1
+}

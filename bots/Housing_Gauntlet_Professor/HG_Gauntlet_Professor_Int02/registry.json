@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
+  "world": "Housing_Gauntlet_Professor",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Cybermanders (Doomsday Krok Gauntlet Mounts)",
+      "zone": "Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02",
+      "world": "Housing_Gauntlet_Professor",
+      "author": "Discord: CRDodger",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02/Cybermanders (Doomsday Krok Gauntlet Mounts).txt"
+    }
+  ]
+}

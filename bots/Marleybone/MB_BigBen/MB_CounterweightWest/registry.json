@@ -1,0 +1,17 @@
+{
+  "zone": "Marleybone/MB_BigBen/MB_CounterweightWest",
+  "world": "Marleybone",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Counterweight West Gold & Reagent Farm",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightWest",
+      "world": "Marleybone",
+      "author": "Discord: Ramzee",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightWest/Counterweight West Gold & Reagent Farm.txt"
+    }
+  ]
+}

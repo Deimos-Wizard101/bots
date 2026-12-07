@@ -1,0 +1,22 @@
+# @name: Weft Yarn Farmer Bot (Fire Weaving Boss)
+# @zone: Krokotopia/KT_Pyramid/KT_PalaceOfFire
+# @author: Discord: Kaii
+# @format: bot
+# @clients: > 1
+
+p1 tp XYZ(12004.5390625, -7496.18994140625, 100.0)
+log "TP TO ROOM"
+p1 waitforzonechange completion
+
+sleep 0.2
+p1 tp XYZ(-70.2304916381836, 158.5840301513672, -222.0225067138672)
+log "TP TO BOSS"
+
+sleep 0.2
+mass waitforcombat completion
+sleep 0.2
+
+p1 tp XYZ(-153.8048553466797, 3551.136474609375, 138.09359741210938)
+log "LEAVING AREA"
+p1 waitforzonechange completion
+sleep 0.2

@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Train",
+  "world": "Housing_Gauntlet_Train",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Sky Train Robbery Gauntlet",
+      "zone": "Housing_Gauntlet_Train",
+      "world": "Housing_Gauntlet_Train",
+      "author": "Discord: BIGMEATYCL0UT",
+      "format": "bot",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Train/Sky Train Robbery Gauntlet.txt"
+    }
+  ]
+}

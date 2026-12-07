@@ -1,0 +1,17 @@
+{
+  "zone": "Novus/NV_Z02_StoneOfHeaven",
+  "world": "Novus",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Polygon Bot",
+      "zone": "Novus/NV_Z02_StoneOfHeaven",
+      "world": "Novus",
+      "author": "Discord: slackaduts (pls don't ping me)",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Novus/NV_Z02_StoneOfHeaven/Polygon Bot.txt"
+    }
+  ]
+}

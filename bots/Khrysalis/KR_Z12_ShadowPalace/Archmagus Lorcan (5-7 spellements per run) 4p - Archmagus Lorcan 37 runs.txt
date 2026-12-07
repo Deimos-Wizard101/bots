@@ -1,0 +1,1184 @@
+# @name: Archmagus Lorcan (5-7 spellements per run) 4p
+# @zone: Khrysalis/KR_Z12_ShadowPalace
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: > 4
+
+mass friendtp Emil
+mass waitforzonechange completion
+mass waitforfree
+sleep 5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass waitforfree
+sleep 1
+mass walkto XYZ(-478.81829833984375, -1389.2939453125, 0.3055419921875)
+sleep 3
+p1 sendkey X, 0.1
+sleep 2
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+p2 sendkey X, 0.1
+sleep 2
+p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+p3 sendkey X, 0.1
+sleep 2
+p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+p4 sendkey X, 0.1
+sleep 2
+p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+mass friendtp Nico
+sleep 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion
+sleep 2 
+mass walkto XYZ(-1243.9193115234375, -833.0171508789062, 7.10980224609375)
+sleep 0.5
+mass walkto XYZ(-1727.771728515625, -1091.890625, 7.10980224609375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-58.774253845214844, 896.3857421875, -1.099700927734375) 
+sleep 0.5
+p1 walkto XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5
+mass tp XYZ(-23.991653442382812, 96.14026641845703, -1.099700927734375)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Health
+sleep 1
+mass entitytp mana
+sleep 1
+mass walkto XYZ(-17.07611846923828, 2142.77880859375, -77.72113037109375)
+sleep 0.5 
+mass waitforzonechange completion

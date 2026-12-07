@@ -1,0 +1,53 @@
+# @name: Gladiator Dimachaerus 1-4 Wizards
+# @zone: Aquila/Interiors/AQ_Z00_I01_GorgonCave
+# @author: Discord: GᛟdOfTheAccᛟrd
+# @format: bot
+# @clients: >= 1
+
+#### # # #  ### # # ### #   #  R
+#    # # #  #   # # #   ##  #  A
+#    ### #  #   ##  ##  # # #  G
+#    # # #  #   # # #   #  ##  E
+#### # # #  ### # # ### #   #  !
+
+### Gladiator Dimachaerus ###
+#Alpha and Omega Ring
+#Enchanted Armament
+#Titanium
+
+# Heal Up
+mass waitforfree 
+mass buypotions ifneeded
+mass usepotion 50 20
+
+#lets get in there shall we?
+mass walkto XYZ(-433.8664855957031, 4241.53125, -89.76168823242188)
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+
+mass tp XYZ(3364.72509765625, 12035.841796875, -238.6778564453125)
+sleep 1
+mass walkto XYZ(3279.501953125, 13446.99609375, -651.3310546875)
+sleep 1
+mass walkto XYZ(1656.687255859375, 13431.5068359375, -979.5352783203125)
+sleep 1
+mass walkto XYZ(176.89637756347656, 13155.5546875, -1290.588134765625)
+sleep 1
+mass tp XYZ(134.48129272460938, 5681.6337890625, -1596.181884765625)
+mass waitforzonechange completion
+sleep 1
+
+
+mass entitytp AQ-Bear-Gladiator
+mass waitforcombat completion
+sleep 1
+
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+
+kill

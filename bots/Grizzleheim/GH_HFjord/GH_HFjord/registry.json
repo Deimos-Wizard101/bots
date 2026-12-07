@@ -1,0 +1,47 @@
+{
+  "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
+  "world": "Grizzleheim",
+  "count": 4,
+  "bots": [
+    {
+      "name": "Nastrond (reagent farmer)",
+      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
+      "world": "Grizzleheim",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - farm nastrong.txt"
+    },
+    {
+      "name": "Nastrond (reagent farmer)",
+      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
+      "world": "Grizzleheim",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - nastrond frostflower.ore.mandrake.stone farmer.txt"
+    },
+    {
+      "name": "Nastrond (reagent farmer)",
+      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
+      "world": "Grizzleheim",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - nastrond no logout.txt"
+    },
+    {
+      "name": "Nastrond Bot 2+ Wizards",
+      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
+      "world": "Grizzleheim",
+      "author": "Discord: GᛟdOfTheAccᛟrd",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond Bot 2+ Wizards.txt"
+    }
+  ]
+}

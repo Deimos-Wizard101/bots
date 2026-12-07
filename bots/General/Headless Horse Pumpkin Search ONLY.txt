@@ -1,0 +1,63 @@
+###deimos_expertmode
+# @name: Headless Horse Pumpkin Search ONLY
+# @zone: General
+# @author: Discord: FadeOutcast
+# @format: expertmode
+# @clients: == 1
+
+#BLOCKS
+
+block pumpkin { 
+while not inrange DM_HeadlessHorseman_Head_PickUp {
+           sleep 0.1
+}
+
+
+entitytp DM_HeadlessHorseman_Head_PickUp
+minustp XYZ(80, 0, 0)
+waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+sendkey X,1
+if incombat {
+	waitforcombat completion
+	entitytp DM_HeadlessHorseman_Head_PickUp
+	minustp XYZ(50, 0, 0)
+	waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	sleep 1
+	sendkey X
+}
+}
+
+
+
+
+
+
+block wisp {
+           sleep .5
+            entitytp health
+           sleep .5
+}
+
+
+
+
+
+
+
+
+
+
+#PUMPKIN HEAD
+tp XYZ(-7103.112, -4552.236, -114.909)
+sleep 2
+if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+	sleep 1
+	sendkey X, 1
+	call wisp
+	restartbot
+}
+
+call pumpkin
+#HEAL
+call wisp

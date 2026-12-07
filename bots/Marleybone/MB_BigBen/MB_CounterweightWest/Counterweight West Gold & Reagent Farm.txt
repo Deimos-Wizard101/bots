@@ -1,0 +1,105 @@
+# @name: Counterweight West Gold & Reagent Farm
+# @zone: Marleybone/MB_BigBen/MB_CounterweightWest
+# @author: Discord: Ramzee
+# @format: bot
+# @clients: >= 1
+
+# walk to counterweight west dungeon sigil
+mass walkto XYZ(-860.6163330078125, 5954.396484375, 250.1561279296875)
+sleep 1
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+sleep 1
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# wait for zone change to dungeon
+mass waitforzonechange Marleybone/MB_BigBen/MB_CounterweightWest
+sleep 1
+
+# teleport to quest giver
+mass teleport XYZ(-982.4366455078125, -2545.948974609375, 0.0)
+sleep 0.5
+
+# talk to quest giver
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.5
+
+# ANTI FIGHT TELEPORT FIX I HAVE TO TELEPORT HERE OR IT TPS INTO A FIGHT?
+mass teleport XYZ(29.672903060913086, -3717.58056640625, 0.0)
+sleep 0.3
+
+# teleport to reagents
+mass entitytp Wood
+sleep 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.2
+mass entitytp Wood
+sleep 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.2
+mass entitytp Scrap
+sleep 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.2
+mass entitytp Scrap
+sleep 0.2
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.2
+
+# teleport to quest lever #1
+mass teleport XYZ(76.43898010253906, -2180.6591796875, 0.0)
+sleep 0.3
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.3
+
+# teleport to quest lever #2
+mass teleport XYZ(-1720.08642578125, -163.24415588378906, 1100.0)
+sleep 0.3
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.3
+
+# teleport to quest lever #3
+mass teleport XYZ(140.7123565673828, 1464.481689453125, 2200.0)
+sleep 0.3
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.3
+
+# teleport to quest lever #4
+mass teleport XYZ(1720.982421875, -384.3155822753906, 3300.0)
+sleep 0.3
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 0.3
+
+
+# teleport to front door to leave
+mass teleport XYZ(4.398855209350586, -4768.951171875, 0.0)
+sleep 0.3
+
+# walk through front door
+mass walkto XYZ(4.398855209350586, -5250, 0.0)
+sleep 0.3
+
+# wait for zone change to museum
+mass waitforzonechange Marleybone/MB_BigBen/MB_Museum
+sleep 2

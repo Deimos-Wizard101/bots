@@ -1,0 +1,17 @@
+{
+  "zone": "Krokotopia/KT_Tomb/KT_Barracks",
+  "world": "Krokotopia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Pink Dandelion Drop Farm",
+      "zone": "Krokotopia/KT_Tomb/KT_Barracks",
+      "world": "Krokotopia",
+      "author": "Discord: Verethragna",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Tomb/KT_Barracks/Pink Dandelion Drop Farm - Taskmaster Djal.txt"
+    }
+  ]
+}

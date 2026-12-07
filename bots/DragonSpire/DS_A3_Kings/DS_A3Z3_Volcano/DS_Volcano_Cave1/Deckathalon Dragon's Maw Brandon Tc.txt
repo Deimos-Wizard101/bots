@@ -1,0 +1,52 @@
+###deimos_expertmode
+# @name: Deckathalon Dragon's Maw Brandon Tc
+# @zone: DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Cave1
+# @author: Discord: jz♡
+# @format: expertmode
+# @clients: >= 1
+
+# Requirements: Must have Dragon's Maw unlocked.
+# All accounts must be in Dragon's Roost.
+# Looped version: removed windowvisible check, kept while True for repeat farming.
+
+while True {
+    # 1. Mass TP all windows to the Sigil coordinates
+    mass tp XYZ(-1745.010, 5986.261, 99.999)
+    sleep 1.0
+
+    # Enter dungeon without checking TeamUpButton visibility
+    mass sendkey X
+    sleep 15.0
+
+    mass waitforzonechange completion
+    sleep 2.0
+
+    print "Successfully entered Dragon's Maw on all windows. Advancing..."
+
+    # 2. TP to mob
+    mass tp XYZ(1756.092, 2.993, 0.200)
+    sleep 1.2
+
+    mass tp XYZ(558.793, -218.517, 0.000)
+    sleep 1.2
+
+    mass waitforcombat completion
+    sleep 1.0
+
+    # Teleport to health and mana wisps
+    mass tp XYZ(-142.492, 55.721, 0.200)
+    sleep 1.0
+
+    mass tp XYZ(-60.838, -232.952, 0.200)
+    sleep 1.0
+
+    # 3. EXIT dungeon
+    mass tp XYZ(2913.490, -27.317, 0.200)
+
+    mass waitforzonechange completion
+    sleep 2.0
+
+    print "Run completed successfully and exited! Restarting sequence..."
+}
+
+kill

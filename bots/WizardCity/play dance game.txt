@@ -1,0 +1,55 @@
+###deimos_expertmode
+# @name: play dance game
+# @zone: WizardCity, ThePhantomZoneWorld
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: == 1
+
+# plays dance game for you 
+# this version is for people to manually feed snacks. those who want the extra exp. 
+if p1 inzone WizardCity/WC_Streets/Interiors/WC_PET_Park {
+    p1 tp XYZ(-4487.999, -1095.999, -6.769)
+    sleep 0.1 
+}
+if p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] "dance game" {
+    p1 sendkey X 
+    sleep 0.3 
+}
+if p1 windowvisible ['WorldView', 'PetGameTracks', 'wndBkgTracks', 'wndTracks', 'btnTrack0'] {
+    p1 clickwindow ['WorldView', 'PetGameTracks', 'wndBkgTracks', 'wndTracks', 'btnTrack0']
+    sleep 0.1
+}
+if not p1 windowdisabled ['WorldView', 'PetGameTracks', 'btnNext'] {
+    p1 clickwindow ['WorldView', 'PetGameTracks', 'btnNext']
+    sleep 0.1 
+}
+times 100 {
+    if p1 inzone ThePhantomZoneWorld/PetGameDance {
+        sleep 0.2
+        break
+    } else {
+        sleep 0.1
+    }
+}
+p1 autopet 
+if not p1 windowvisible ['WorldView', 'PetGameSplash', '', 'PetGameRewards', 'btnNext'] {
+    sleep 1
+}
+if p1 windowvisible ['WorldView', 'PetGameSplash', '', 'PetGameRewards', 'btnNext'] {
+    p1 clickwindow ['WorldView', 'PetGameSplash', '', 'PetGameRewards', 'btnNext']
+    sleep 0.1 
+}
+while p1 windowvisible ['WorldView', 'PetGameSplash', '', 'PetGameRewards'] {
+    sleep 0.1 
+    if p1 windowvisible ['WorldView', 'PetGameSplash', '', 'PetGameRewards', 'btnPlayAgain'] {
+        p1 clickwindow ['WorldView', 'PetGameSplash', '', 'PetGameRewards', 'btnPlayAgain']
+        sleep 1
+    }
+}
+times 3 {
+    if p1 inzone WizardCity/WC_Streets/Interiors/WC_PET_Park {
+        break
+    } else {
+        sleep 1
+    }
+}

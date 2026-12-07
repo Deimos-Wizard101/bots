@@ -1,0 +1,257 @@
+# @name: Level 5 Bot (Unicorn Way)
+# @zone: WizardCity/WC_Streets/WC_Unicorn
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+# **Enable Combat and Dialogue
+
+# **If you are using multiple char's make sure they are all in the same realm!
+
+# **Start the bot after the Tutorial, and after Ambrose teleports u to Unicorn Way for the first time
+
+# After being teleported from Ambrose to Unicorn, tp to Private Connelly x1
+mass tp XYZ(-2001.130615234375, 8692.9951171875, -140.48062133789062)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport to sidewalk in range of Lost Soul "entitytp" 
+mass tp XYZ(-6627.3681640625, 6453.5263671875, 29.947784423828125)
+sleep 1
+
+# Teleport to Lost Soul
+mass entitytp Ghost-Blue-L01
+mass entitytp Ghost-Blue-L01
+mass entitytp Ghost-Blue-L01
+mass waitforcombat completion
+sleep .7
+mass sendkey D 1
+mass sendkey A 1
+sleep 2
+
+# Teleport to second Lost Soul
+mass entitytp Ghost-Blue-L01
+mass entitytp Ghost-Blue-L01
+mass entitytp Ghost-Blue-L01
+mass waitforcombat completion
+sleep 1
+
+# Teleport to Private Connelly x2
+mass tp XYZ(-2001.130615234375, 8692.9951171875, -140.48062133789062)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport to Ceren Nightchant x1
+mass tp XYZ(-3489.514892578125, 8786.7099609375, -44.733856201171875)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport to sidewalk in range of Skeleton Pirate "entitytp" 
+mass tp XYZ(-11829.7578125, 14740.2705078125, 30.069091796875)
+sleep 1
+
+# Teleport to Skeleton Pirate
+mass entitytp Skeleton-Pirate-L01
+mass entitytp Skeleton-Pirate-L01
+mass entitytp Skeleton-Pirate-L01
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-11829.7578125, 14740.2705078125, 30.069091796875)
+sleep 1
+mass sendkey D 1
+mass sendkey A 1
+sleep 1
+
+# Teleport to second Skeleton Pirate
+mass entitytp Skeleton-Pirate-L01
+mass entitytp Skeleton-Pirate-L01
+mass entitytp Skeleton-Pirate-L01
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-11829.7578125, 14740.2705078125, 30.069091796875)
+sleep 1
+
+# Teleport to Cern Nightchant x2
+mass tp XYZ(-3489.514892578125, 8786.7099609375, -44.733856201171875)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport into Hedge Maze
+mass tp XYZ(-29539.5859375, 19508.091796875, 162.43093872070312)
+mass waitforzonechange
+sleep 1
+
+# Teleport to Lady Oriel
+mass tp XYZ(609.147705078125, 47.78303527832031, -69.9998779296875)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport out of Hedge Maze
+mass tp XYZ(657.20947265625, -3615.085693359375, 162.33966064453125)
+mass waitforzonechange
+sleep 1
+
+# Teleport Bone Cage 1
+mass tp XYZ(-26109.01171875, 20156.234375, 0.070556640625)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport Bone Cage 1
+mass tp XYZ(-25953.34765625, 18904.091796875, 0.057769775390625)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+
+# Teleport to Dark Sprite
+mass entitytp Sprite-Dark-L01
+mass entitytp Sprite-Dark-L01
+mass entitytp Sprite-Dark-L01
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-25953.34765625, 18904.091796875, 0.057769775390625)
+sleep 1
+mass sendkey D 1
+mass sendkey A 1
+sleep 1
+
+# Teleport to second Dark Sprite
+mass entitytp Sprite-Dark-L01
+mass entitytp Sprite-Dark-L01
+mass entitytp Sprite-Dark-L01
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-25953.34765625, 18904.091796875, 0.057769775390625)
+sleep 1
+
+# Teleport to Bone Cage 3
+mass tp XYZ(-21830.87890625, 14460.892578125, -69.93203735351562)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport to Bone Cage 4
+mass tp XYZ(-23760.8984375, 14282.255859375, -86.90423583984375)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport into Hedge Maze
+mass tp XYZ(-29536.86328125, 19406.04296875, 162.43087768554688)
+mass waitforzonechange
+sleep 1 
+
+# Teleport to Lady Oriel
+mass tp XYZ(614.2154541015625, 108.48731231689453, -69.9998779296875)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport out of Hedge Maze
+mass tp XYZ(629.5242919921875, -3614.088134765625, 162.33966064453125)
+mass waitforzonechange
+sleep 1
+
+# Teleport to Cern Nightchant x3
+mass tp XYZ(-3567.45703125, 8939.9287109375, -45.301422119140625)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport into Rattlebones
+mass tp XYZ(-16452.1875, 19067.955078125, 33.5001220703125)
+mass waitforzonechange
+sleep 1
+
+# Fail-Safe Rattlebones teleport
+mass tp XYZ(-26.678199768066406, -744.11767578125, 1.6075439453125)
+sleep 1
+
+# Teleport into Rattlebones fight
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+# Teleport out of Rattlebones
+mass tp XYZ(-16.82549285888672, -1236.125732421875, 1.621246337890625)
+mass waitforzonechange
+sleep 1
+
+# Teleport to Cern Nightchant x4
+mass tp XYZ(-3526.3369140625, 8789.0458984375, -40.699615478515625)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport out of Unicorn Way
+mass tp XYZ(-1.705487012863159, -1367.8408203125, 0.614837646484375)
+mass waitforzonechange
+sleep 1
+
+# Teleport into Library
+mass tp XYZ(9692.912109375, 2240.544677734375, 175.354736328125)
+mass waitforzonechange
+sleep 1
+
+# Teleport to Harold Argleston
+mass tp XYZ(-7.110783576965332, 190.7769317626953, 1.500213623046875)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport out of Library
+mass tp XYZ(-10.426900863647461, -611.2955322265625, 104.71401977539062)
+mass waitforzonechange
+sleep 1
+
+# Teleport into Headmaster House
+mass tp XYZ(-949.626953125, -2535.084228515625, 124.865966796875)
+mass waitforzonechange
+sleep 1
+
+# Teleport to Headmaster Ambrose
+mass tp XYZ(-320.9623107910156, 174.1926727294922, 0.0)
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 1
+
+# Teleport out of Headmaster House
+mass tp XYZ(-22.584238052368164, -772.4266357421875, -3.0517578125e-05)
+mass waitforzonechange
+sleep 1
+
+# End the bot
+kill
+

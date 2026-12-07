@@ -1,0 +1,153 @@
+# @name: Grand Tourney Arena (Pixie Energy Gear)
+# @zone: MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02
+# @author: Discord: BIGMEATYCL0UT
+# @format: bot
+# @clients: >= 1
+
+mass usepotion 30,10
+sleep 2
+mass friendtp Matthew MagmaWand
+sleep 7
+mass sendkey X, 0.3
+mass waitforzonechange
+sleep 6
+
+mass entitytp health
+sleep 1
+mass entitytp health
+sleep 1
+mass entitytp mana
+sleep 1
+
+#TELEPORT TO CONTINUE QUEST
+mass tp XYZ(-90.81456756591797, -473.85565185546875, -2.250213623046875)
+sleep 1
+
+#MOB FIGHT 1
+mass tp closestmob
+mass sendkey S, 0.3
+mass sendkey W, 0.3
+mass waitforcombat completion
+sleep 2
+
+#TELEPORT AFTER MOB FIGHT 1 INTO TENT
+mass tp XYZ(-1352.7149658203125, -3394.864501953125, -10.522857666015625)
+mass waitforzonechange
+sleep 2
+
+#TELEPORT TO PICK UP QUEST
+mass tp XYZ(-2857.210205078125, 305.3408508300781, 2.20001220703125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#TELEPORT TO LEAVE TENT 
+mass tp XYZ(-2784.2177734375, -758.8468627929688, 2.200042724609375)
+mass waitforzonechange
+sleep 2
+
+mass entitytp health
+sleep 1
+mass entitytp health
+sleep 1
+
+#MOB FIGHT 2
+mass tp closestmob
+mass sendkey S, 0.3
+mass sendkey W, 0.3
+mass waitforcombat completion
+sleep 2
+
+#TELEPORT INTO TENT 2
+mass tp XYZ(-2181.1083984375, -2969.722900390625, -13.615814208984375)
+mass waitforzonechange
+sleep 2
+
+#TELEPORT TO PICK UP QUEST
+mass tp XYZ(44.19540023803711, 369.6182861328125, 20.628570556640625)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#TELEPORT TO LEAVE TENT 2
+mass tp XYZ(-8.021524429321289, -747.7781982421875, 2.20001220703125)
+mass waitforzonechange
+sleep 2
+
+mass entitytp health
+sleep 1
+mass entitytp health
+sleep 1
+
+#MOB FIGHT 3
+mass tp closestmob
+mass sendkey S, 0.3
+mass sendkey W, 0.3
+mass waitforcombat completion
+sleep 2
+
+#TELEPORT INTO TENT 3
+mass tp XYZ(-482.8317565917969, -3413.667724609375, -7.61962890625)
+mass waitforzonechange
+sleep 2
+
+#PICK UP QUEST
+mass tp XYZ(-5598.22021484375, 178.66038513183594, 17.1033935546875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#TP TO LEAVE TENT 3
+mass tp XYZ(-5608.90576171875, -781.3291625976562, 2.200042724609375)
+mass waitforzonechange
+sleep 2
+
+mass entitytp health
+sleep 1
+mass entitytp health
+sleep 1
+
+#BOSS FIGHT
+mass tp closestmob
+mass sendkey S, 0.3
+mass sendkey W, 0.3
+mass waitforcombat completion
+sleep 2
+
+#TELEPORT INTO TENT 4
+mass tp XYZ(678.9548950195312, -1392.2064208984375, 1.287261962890625)
+mass waitforzonechange
+sleep 2
+
+#TELEPORT TO QUEST PICKUP
+mass tp XYZ(-8384.048828125, 11.724716186523438, 2.199981689453125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#TELEPORT TO LEAVE TENT 4
+mass tp XYZ(-8423.267578125, -750.5757446289062, 2.20001220703125)
+mass waitforzonechange
+sleep 2
+
+mass entitytp health
+sleep 1
+mass entitytp health
+sleep 1
+
+#FINAL BOSS FIGHT
+mass tp closestmob
+mass sendkey S, 0.3
+mass sendkey W, 0.3
+mass waitforcombat completion
+sleep 2
+
+#TP TO END DUNGEON
+mass tp XYZ(-516.588623046875, -143.5928955078125, -12.37091064453125)
+sleep 2
+
+print "COUNT"

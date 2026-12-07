@@ -1,0 +1,27 @@
+{
+  "zone": "Housing_GHGauntlet",
+  "world": "Housing_GHGauntlet",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Winterbane Snack Bot (3-4 Characters)",
+      "zone": "Housing_GHGauntlet",
+      "world": "Housing_GHGauntlet",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/Housing_GHGauntlet/Winterbane Snack Bot (3-4 Characters) - winterbane v4.txt"
+    },
+    {
+      "name": "Winterbane Snack Bot (3-4 Characters)",
+      "zone": "Housing_GHGauntlet",
+      "world": "Housing_GHGauntlet",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Housing_GHGauntlet/Winterbane Snack Bot (3-4 Characters) - winterbane v5 3-4 players.txt"
+    }
+  ]
+}

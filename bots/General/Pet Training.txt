@@ -1,0 +1,35 @@
+# @name: Pet Training
+# @zone: General
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: >= 1
+
+#START BY YOUR GAME, WITH THE X TO INTERACT OPTION SHOWING
+#HAVE YOUR DESIRED SNACK FOR TRAINING IN THE FIRST SPOT
+#ADJUST IT ACCORDINGLY IF NEED BE
+
+#INTERACT WITH GAME
+print GOODLUCK EVERYONE
+mass sendkey X, 0.1
+sleep 1
+
+#CLICK SKIP GAME
+mass waitforpath ['WorldView', 'PetGameTracks']
+mass clickwindow ['WorldView', 'PetGameTracks', 'SkipGameButton']
+
+#CLICK SNACK IN FIRST SPOT
+mass waitforpath ['WorldView', '', 'PetGameRewards', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+mass clickwindow ['WorldView', '', 'PetGameRewards', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+#^THIS USES THE SNACK IN YOUR FIRST SPOT, ADJUST 0 FROM 0-4 FOR ACCORDING SNACK.
+
+#CLICK FEED PET
+mass clickwindow ['WorldView', '', 'PetGameRewards', 'btnNext']
+sleep 0.1
+
+#CLOSE OUT OF PET LEVEL UP WINDOW IF NEED BE
+mass clickwindow ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'btnPetLevelClose']
+
+#CLICK PLAY AGAIN
+mass waitforpath ['WorldView', '', 'PetGameRewards', 'btnPlayAgain']
+mass clickwindow ['WorldView', '', 'PetGameRewards', 'btnPlayAgain']
+

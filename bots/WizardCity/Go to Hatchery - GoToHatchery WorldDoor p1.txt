@@ -1,0 +1,41 @@
+# @name: Go to Hatchery
+# @zone: WizardCity
+# @author: Discord: AWM
+# @format: bot
+# @clients: == 1
+
+p1 sendkey HOME, 0.3
+p1 waitforzonechange completion
+
+sleep 1
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+
+sleep 1
+
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+
+sleep 1
+
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+
+p1 waitforzonechange to WizardCity/WC_Ravenwood_Teleporter
+
+p1 tp XYZ(-0.5903396606445312, -3229.41748046875, 244.03009033203125)
+p1 waitforzonechange from WizardCity/WC_Ravenwood_Teleporter
+
+p1 tp XYZ(0.2111290842294693, -2206.960693359375, -156.99526977539062)
+p1 waitforzonechange to WizardCity/WC_Hub
+
+p1 tp XYZ(8384.509765625, -2252.0087890625, -27.913787841796875)
+p1 waitforzonechange from WizardCity/WC_Hub
+
+p1 tp XYZ(-1285.5238037109375, -2281.251953125, -9.87890625)
+kill
+
+

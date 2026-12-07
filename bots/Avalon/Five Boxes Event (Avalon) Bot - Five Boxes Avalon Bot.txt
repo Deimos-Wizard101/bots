@@ -1,0 +1,173 @@
+# @name: Five Boxes Event (Avalon) Bot
+# @zone: Avalon
+# @author: Discord: SilentKuudere
+# @format: bot
+# @clients: >= 1
+
+# be in abbey road, turn off speedhack, turn on dialogue and combat.
+
+# use a potion if client falls below 25% health or 20% mana
+mass usepotion 25 20
+
+mass tp XYZ(-657.6060180664062, -2.1769330501556396, -99.79998779296875)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-385.82611083984375, 370.0714111328125, -154.85470581054688)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-2467.1923828125, 613.7732543945312, 202.4609375)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-655.4923095703125, -190.3070068359375, 99.9999771118164)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(2198.387939453125, 21.13348388671875, 300.0)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(635.1445922851562, 2473.73974609375, 207.15597534179688)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-383.7897033691406, -225.90528869628906, 0.0)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(705.279052734375, 17.98373031616211, 0.0)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(2453.935546875, 661.659912109375, 202.29818725585938)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-371.552001953125, 516.2700805664062, 0.00016589979350101203)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(714.7241821289062, 8.453893661499023, 0.0)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-385.82611083984375, 370.0714111328125, -154.85470581054688)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(2495.83251953125, -681.8909912109375, 220.39816284179688)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-358.1859130859375, -228.97329711914062, 0.12349420040845871)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(8.419634819030762, 1389.1673583984375, 0.123565673828125)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-385.82611083984375, 370.0714111328125, -154.85470581054688)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(2405.4140625, 659.0047607421875, 183.46566772460938)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-371.552001953125, 516.2700805664062, 0.00016589979350101203)
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(726.51611328125, 9.831354141235352, 0.0)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(659.1239624023438, 2433.748291015625, 194.316162109375)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-378.1361083984375, -220.55360412597656, 0.00016556969785597175)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(757.7756958007812, -8.913193702697754, 0.0)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(664.791748046875, -2459.1533203125, 204.61508178710938)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(263.6553649902344, -0.9347381591796875, 0.123504638671875)
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(-16.74791717529297, -1662.5404052734375, -39.615142822265625)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(663.6210327148438, 2532.263671875, 232.46115112304688)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-378.1361083984375, -220.55360412597656, 0.00016556969785597175)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(754.5139770507812, 18.924983978271484, 0.0)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(2585.81494140625, -680.951416015625, 254.72174072265625)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-77.08495330810547, -63.848140716552734, 0.12356480211019516)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(17.905975341796875, -1468.178466796875, 0.1234130859375)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(268.51361083984375, 219.02304077148438, 0.123504638671875)
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(6.054776191711426, -1603.897216796875, -21.6934814453125)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-385.82611083984375, 370.0714111328125, -154.85470581054688)
+sleep 2
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-2527.18505859375, -676.8689575195312, 231.8763427734375)
+mass waitforZoneChange completion
+sleep 2
+mass walkto XYZ(32.353294372558594, 1.9603056907653809, 0.123504638671875)
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(-10.021143913269043, 1389.13671875, 0.123504638671875)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(-1.9739272594451904, -63.10769271850586, -3.0517578125e-05)
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(-11.30553150177002, 1466.2181396484375, -3.0517578125e-05)
+mass waitforZoneChange completion
+sleep 2
+mass tp XYZ(1563.7315673828125, -13.276639938354492, -298.4585266113281)
+mass waitforZoneChange completion
+sleep 2
+mass walkto XYZ(-114.88137817382812, -454.509521484375, -99.80000305175781)
+sleep 2

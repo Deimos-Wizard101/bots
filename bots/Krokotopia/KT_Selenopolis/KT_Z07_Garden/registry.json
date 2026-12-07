@@ -1,0 +1,17 @@
+{
+  "zone": "Krokotopia/KT_Selenopolis/KT_Z07_Garden",
+  "world": "Krokotopia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Healing IV Reagent Farmers (Multi-client compatible)",
+      "zone": "Krokotopia/KT_Selenopolis/KT_Z07_Garden",
+      "world": "Krokotopia",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z07_Garden/Healing IV Reagent Farmers (Multi-client compatible) - GardenOfKhonsu reagents.txt"
+    }
+  ]
+}

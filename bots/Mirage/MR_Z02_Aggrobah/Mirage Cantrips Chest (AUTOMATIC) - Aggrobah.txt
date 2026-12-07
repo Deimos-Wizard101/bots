@@ -1,0 +1,468 @@
+###deimos_expertmode
+# @name: Mirage Cantrips Chest (AUTOMATIC) - Aggrobah
+# @zone: Mirage/MR_Z02_Aggrobah
+# @author: Discord: StevenDB
+# @format: expertmode
+# @clients: == 3
+
+# Last Update: 2025-03-13
+
+# Only works for 3 characters.
+# All 3 characters must start in Aggrobah.
+# Have all 3 characters standing anywhere near the portal, ideally in the same place.
+# Make sure Magic Touch is favorited and no other cantrips are.
+# All clients must be set to 1280x720 resolution, with fullscreen off.
+
+block P1_Cast_Magic_Touch_At_Cantrip {
+	until p1 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p1 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep .5
+		} else {
+			sleep .5
+			break
+		}
+	}
+	times 5 {
+		p1 click 639 429
+	}
+	sleep 5.5
+	print "p1 teleported away from chest."
+	p1 tp XYZ(1000, 1000, 1000)
+}
+
+block P2_Cast_Magic_Touch_At_Cantrip {
+	until p2 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p2 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep .5
+		} else {
+			sleep .5
+			break
+		}
+	}
+	times 5 {
+		p2 click 639 429
+	}
+	sleep 5.5
+	print "p2 teleported away from chest."
+	p2 tp XYZ(1000, 1000, 1000)
+}
+
+block P3_Cast_Magic_Touch_At_Cantrip {
+	until p3 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p3 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep .5
+		} else {
+			sleep .5
+			break
+		}
+	}
+	times 5 {
+		p3 click 639 429
+	}
+	sleep 5.5
+	print "p3 teleported away from chest."
+	p3 tp XYZ(1000, 1000, 1000)
+}
+
+block P1_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "p1 checking if cantrip chest is active..."
+		if p1 inrange "MR-Chest-Ritual-003" {
+			print "p1 Casting Magic Touch"
+			p1 entitytp MR-Chest-Ritual-003
+			call P1_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block P2_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "p2 checking if cantrip chest is active..."
+		if p2 inrange "MR-Chest-Ritual-003" {
+			print "p2 Casting Magic Touch"
+			p2 entitytp MR-Chest-Ritual-003
+			call P2_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block P3_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "p3 checking if cantrip chest is active..."
+		if p3 inrange "MR-Chest-Ritual-003" {
+			print "p3 Casting Magic Touch"
+			p3 entitytp MR-Chest-Ritual-003
+			call P3_Cast_Magic_Touch_At_Cantrip
+			sleep 10
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block Travel_To_Cantrip_Locations {
+block Check_Energy {
+		block No_Energy_Message {
+			print "Not all characters have enough energy. Killing bot"
+			kill
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+	}
+	if NOT playercount 3 {
+		print "ONLY 3 clients with cantrips must be connected."
+		kill
+	} else {
+		print "Moving to Aggrobah"
+
+		# Location 1
+		print "Teleporting to location 1"
+		until p1 hasxyz XYZ(9500.817, 4582.674, -1563.614) {
+			p1 tp XYZ(9500.817, 4582.674, -1563.614)
+		}
+		call Check_Energy
+		p1 setcamyaw 0.005
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(9500.817, 4582.674, -1563.614) {
+			p2 tp XYZ(9500.817, 4582.674, -1563.614)
+		}
+		call Check_Energy
+		p2 setcamyaw 0.005
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(9500.817, 4582.674, -1563.614) {
+			p3 tp XYZ(9500.817, 4582.674, -1563.614)
+		}
+		call Check_Energy
+		p3 setcamyaw 0.005
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 2
+		print "Teleporting to location 2"
+		until p1 hasxyz XYZ(6434.281, 7643.033, -1463.541) {
+			p1 tp XYZ(6434.281, 7643.033, -1463.541)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(6434.281, 7643.033, -1463.541) {
+			p2 tp XYZ(6434.281, 7643.033, -1463.541)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(6434.281, 7643.033, -1463.541) {
+			p3 tp XYZ(6434.281, 7643.033, -1463.541)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 3 - Part 1
+		print "Teleporting to location 3 - Part 1"
+		until p1 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p1 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p1 setcamyaw 4.790
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p2 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p2 setcamyaw 4.790
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p3 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p3 setcamyaw 4.790
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 4
+		print "Teleporting to location 4"
+		until p1 hasxyz XYZ(4366.950, 128.852, -1463.541) {
+			p1 tp XYZ(4366.950, 128.852, -1463.541)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(4366.950, 128.852, -1463.541) {
+			p2 tp XYZ(4366.950, 128.852, -1463.541)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(4366.950, 128.852, -1463.541) {
+			p3 tp XYZ(4366.950, 128.852, -1463.541)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 5
+		print "Teleporting to location 5"
+		until p1 hasxyz XYZ(15420.500, 5719.845, -2051.727) {
+			p1 tp XYZ(15420.500, 5719.845, -2051.727)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(15420.500, 5719.845, -2051.727) {
+			p2 tp XYZ(15420.500, 5719.845, -2051.727)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(15420.500, 5719.845, -2051.727) {
+			p3 tp XYZ(15420.500, 5719.845, -2051.727)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 6
+		print "Teleporting to location 6"
+		until p1 hasxyz XYZ(54.347, 5250.395, -1135.260) {
+			p1 tp XYZ(54.347, 5250.395, -1135.260)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(54.347, 5250.395, -1135.260) {
+			p2 tp XYZ(54.347, 5250.395, -1135.260)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(54.347, 5250.395, -1135.260) {
+			p3 tp XYZ(54.347, 5250.395, -1135.260)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 3 - Part 2
+		print "Teleporting to location 3 - Part 2"
+		until p1 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p1 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p1 setcamyaw 4.790
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p2 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p2 setcamyaw 4.790
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p3 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p3 setcamyaw 4.790
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 7
+		print "Teleporting to location 7"
+		until p1 hasxyz XYZ(7458.636, -90.220, -1463.540) {
+			p1 tp XYZ(7458.636, -90.220, -1463.540)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(7458.636, -90.220, -1463.540) {
+			p2 tp XYZ(7458.636, -90.220, -1463.540)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(7458.636, -90.220, -1463.540) {
+			p3 tp XYZ(7458.636, -90.220, -1463.540)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 8
+		print "Teleporting to location 8"
+		until p1 hasxyz XYZ(14494.732, -4424.552, -2051.226) {
+			p1 tp XYZ(14494.732, -4424.552, -2051.226)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(14494.732, -4424.552, -2051.226) {
+			p2 tp XYZ(14494.732, -4424.552, -2051.226)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(14494.732, -4424.552, -2051.226) {
+			p3 tp XYZ(14494.732, -4424.552, -2051.226)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 9
+		print "Teleporting to location 9"
+		until p1 hasxyz XYZ(6355.955, -6000.152, -1732.741) {
+			p1 tp XYZ(6355.955, -6000.152, -1732.741)
+		}
+		call Check_Energy
+		p1 setcamyaw 0.007
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(6355.955, -6000.152, -1732.741) {
+			p2 tp XYZ(6355.955, -6000.152, -1732.741)
+		}
+		call Check_Energy
+		p2 setcamyaw 0.007
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(6355.955, -6000.152, -1732.741) {
+			p3 tp XYZ(6355.955, -6000.152, -1732.741)
+		}
+		call Check_Energy
+		p3 setcamyaw 0.007
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 10
+		print "Teleporting to location 10"
+		until p1 hasxyz XYZ(807.510, 215.502, -1463.541) {
+			p1 tp XYZ(807.510, 215.502, -1463.541)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(807.510, 215.502, -1463.541) {
+			p2 tp XYZ(807.510, 215.502, -1463.541)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(807.510, 215.502, -1463.541) {
+			p3 tp XYZ(807.510, 215.502, -1463.541)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		# Location 3 - Part 3
+		print "Teleporting to location 3 - Part 3"
+		until p1 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p1 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p1 setcamyaw 4.790
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p2 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p2 setcamyaw 4.790
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(7027.931, 842.744, -1463.540) {
+			p3 tp XYZ(7027.931, 842.744, -1463.540)
+		}
+		call Check_Energy
+		p3 setcamyaw 4.790
+		call P3_Check_If_Cantrip_Chest_Is_Active
+		sleep 5
+
+		print "All Locations checked, restarting."
+	}
+}
+
+if NOT playercount 3 {
+	print "3 clients with cantrips required."
+	kill
+} else {
+	sleep 1
+	if NOT inzone Mirage/MR_Z02_Aggrobah {
+		print "Moving all clients to Aggrobah before starting"
+		until inzone Mirage/MR_Z02_Aggrobah {
+			sleep 1
+		}
+	}
+	call Travel_To_Cantrip_Locations
+}

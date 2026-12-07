@@ -1,0 +1,700 @@
+# @name: The ULTIMATE Training Point Bot Zeke Eloise
+# @zone: WizardCity/Interiors/WC_CastleTours
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: >= 1
+
+#HAVE HOUSE WITH A WORLD DOOR DIRECTLY BEHIND YOU EQUIPPED
+#YOU NEED THE WORLDS GRIZZLEHEIM AND WYSTERIA UNLOCKED. THEY'RE TWO EASY SIDE QUESTS IN WIZARD CITY. DONT BE LAZY. 
+#THIS BOT WILL TAKE YOU TO THE ZEKES AND ELOISES WITH QUESTS. YOU WILL HAVE 30 SECONDS EVERY TIME IT BRINGS YOU TO THEM TO EITHER ACCEPT THE QUEST OR TURN IT IN. IF ITS ZEKE AND ELOISE, 15 SECONDS EACH
+#**DIALOGUE OFF** IN DEIMOS. IT WILL BUG IT OUT IF YOU ARE ACCEPTING/TURNING QUESTS IN
+#THIS DOES NOT GO TO GRIZZLEHEIM, WYSTERIA, LEMURIA, OR ZAFARIA.
+#--->Refer to Matts bots if you want Lemuria/Zafaria, I may do GH and WY in the future.
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO WIZARD CITY
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#HEAD TO RAVENWOOD
+mass tp XYZ(-91.9197006225586, -3242.167236328125, 243.96209716796875)
+mass waitforzonechange completion
+sleep 1
+
+#GO COMMONS
+mass tp XYZ(-0.2949833571910858, -2205.273681640625, -156.74124145507812)
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN COMMONS
+mass tp XYZ(4819.45556640625, -1548.3951416015625, 2.5660400390625)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO KROKOTOPIA 
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO THROUGH DOOR AFTER KROK WORLD PORTAL
+mass tp XYZ(6.814879417419434, -2990.1689453125, 627.5947265625)
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN KROKOTOPIA
+mass tp XYZ(1892.2724609375, 5226.6982421875, -220.22216796875)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO MARLEYBONE
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO THROUGH DOOR AFTER WORLD PORTAL 
+mass tp XYZ(1.6016459465026855, -3650.051513671875, -0.000244140625)
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN MARLEYBONE
+mass tp XYZ(-2139.5224609375, 980.8906860351562, 20.0)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO MOOSHU
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO THROUGH DOOR AFTER WORLD PORTAL 
+mass tp XYZ(-0.98193359375, -5220.97802734375, 0.008514404296875)
+mass waitforzonechange completion
+sleep 0.25
+
+#GO TO ZEKE IN MOOSHU 
+mass tp XYZ(38.01523208618164, -3694.97607421875, 1.100341796875)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO DRAGONSPYRE
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN DRAGONSPYRE
+mass tp XYZ(-140.0789794921875, 4339.74462890625, -999.996826171875)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO CELESTIA
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN CELESTIA
+mass tp mass tp XYZ(3733.969970703125, 7683.9228515625, -949.7001342773438)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO AVALON
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ABBEY ROAD
+mass tp XYZ(6332.8388671875, -2732.61669921875, -509.6000061035156)
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN AVALON 
+mass tp XYZ(-573.6244506835938, 4482.42333984375, -199.80001831054688)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO AZTECA
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN AZTECA
+mass tp XYZ(-5576.7197265625, 6555.5576171875, 275.49505615234375)
+sleep 30
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO KHRYSALIS
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKhrysalis']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO SILENT MARKET
+mass tp XYZ(-7125.5029296875, -4242.5048828125, 482.02349853515625)
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN KHRYSALIS
+mass tp XYZ(192.4105987548828, 5494.87353515625, 4.99951171875)
+sleep 30 
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO POLARIS
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN POLARIS
+mass tp XYZ(-168.67544555664062, -277.5346374511719, 6.766876220703125)
+sleep 15
+
+#GO TO ELOISE IN POLARIS
+mass tp XYZ(230.90902709960938, -2185.15966796875, 6.770233154296875)
+sleep 15
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO MIRAGE
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN MIRAGE
+mass tp XYZ(-1952.093505859375, 2248.894287109375, 0.051971435546875)
+sleep 15
+
+#GO TO ELOISE IN MIRAGE
+mass tp XYZ(-1607.80517578125, 2646.75634765625, 0.05194091796875)
+sleep 15
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO EMPYREA
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN EMPYREA
+mass tp XYZ(-8998.2138671875, -6213.92626953125, -24.15057373046875)
+sleep 15
+
+#GO TO ELOISE IN EMPYREA
+mass tp XYZ(-9196.544921875, -6808.7119140625, -29.34307861328125)
+sleep 15
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO KARAMELLE 
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKaramelle']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN KARAMELLE
+mass tp XYZ(-3422.754150390625, 887.4351806640625, 9.846527099609375)
+sleep 15
+
+#GO TO ELOISE IN KARAMELLE
+mass tp XYZ(-3298.001708984375, 1320.375, 9.84625244140625)
+sleep 15
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO NOVUS
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN NOVUS
+mass tp XYZ(-13878.1279296875, -3869.287109375, 2742.642822265625)
+sleep 15
+
+#GO TO ELOISE IN NOVUS
+mass tp XYZ(-7738.56640625, -1280.9039306640625, 360.91827392578125)
+sleep 15
+
+#GO HOME
+mass sendkey HOME, 0.1
+sleep 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#GO TO DOOR
+mass sendkey S, 0.5
+sleep 0.25
+
+#USE DOOR
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.1
+mass sendkey X, 0.1
+sleep 0.25
+
+#GO TO WALLARU
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+
+#GO TO ZEKE IN WALLARU 
+mass tp XYZ(-1503.0709228515625, 158.23834228515625, 67.3594970703125)
+sleep 15
+
+#GO TO ELOISE IN WALLARU 
+mass tp XYZ(-1533.8193359375, 811.7344360351562, 67.35980224609375)
+print ENJOY THE TPS MY LAZY FRIENDS -MON
+kill

@@ -1,0 +1,27 @@
+{
+  "zone": "G14_DM",
+  "world": "G14_DM",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Healing IV Reagent Farmers (Multi-client compatible)",
+      "zone": "G14_DM",
+      "world": "G14_DM",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/G14_DM/Healing IV Reagent Farmers (Multi-client compatible) - Graveyard Reagents.txt"
+    },
+    {
+      "name": "Von Shane Amulets lv 100 farm",
+      "zone": "G14_DM",
+      "world": "G14_DM",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/G14_DM/Von Shane Amulets lv 100 farm.txt"
+    }
+  ]
+}

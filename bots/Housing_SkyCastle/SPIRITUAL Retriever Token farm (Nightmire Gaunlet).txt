@@ -1,0 +1,157 @@
+###deimos_expertmode
+# @name: SPIRITUAL Retriever Token farm (Nightmire Gaunlet)
+# @zone: Housing_SkyCastle, Housing_Gauntlet_Swamp
+# @author: Discord: krzzy_boyz
+# @format: expertmode
+# @clients: > 1
+
+block playstyle {
+    loadplaystyle `
+### p1
+any<aoe>[epic]
+### p4
+backdraft @ boss | feint @ boss
+### p2
+feint[potent trap] @ boss
+### p3
+feint mass | tri blade @ ally(2)
+    `
+}
+
+block waitforfree {
+    times 200 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" { 
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+        while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+            any sendkey ESC 
+            sleep 1
+            while any windowvisible ['WorldView', 'DeckConfiguration'] {
+                any sendkey ESC 
+                sleep 1
+            }
+        }
+    }
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 1
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 1
+        }
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+
+
+block exit {
+    mass friendtp Tavia
+    call waitforfree
+}
+
+# STARTING AT SIGIL
+if any inzone Housing_SkyCastle/Housing_SkyCastle_Ext {
+    print clients entering sigil 
+    minustp XYZ(0, 0, 500)
+    sleep 1 
+    any tp XYZ(-621.299, -2738.860, 538.901)
+    times 20 {
+        if any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break 
+        } else {
+            sleep 0.1 
+        }
+    }
+    times 3 {
+        sendkey X 0.1    
+    }
+    call waitforfree
+}
+
+#INSIDE THE DUNGEON CHECK FOR SAME PLACE
+times 100 {
+    if sameplace {
+        if inzone Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01 {
+            break
+        }
+    } else {
+        sleep 0.1
+    }
+}
+### NOT READY RECALL ###
+
+if not sameplace { 
+    while not any inzone Housing_SkyCastle/Housing_SkyCastle_Ext {
+        call exit
+    }
+    sleep 0.1 
+} else {
+    if any inzone Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01 { 
+        if any hasxyz XYZ(-341.516, 3757.757, 1297.442) and not incombat {
+            tp XYZ(-758.155, 2224.697, 986.566) 
+        }
+        sleep 2
+        tp XYZ(261.461, 192.940, 1392.557) ###this one is the lizard that has the quest ###
+        sleep 2
+        times 10 {
+            sendkey X .1          
+        }
+        while any hasdialogue {
+            sleep 1
+        }
+        sleep 1
+    }
+
+# make p2,p3,p4 go to the boat and zonechange thru pressing X
+
+    until NOT  except p1 inzone Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01 {
+        except p1 minustp XYZ(0, 0, 500)
+        sleep 1 
+        except p1 tp XYZ(802.289, 1404.740, 833.638)
+        sleep 1
+        times 3 {
+            except p1 sendkey X, 0.2
+        }
+    }
+    waitforfree
+
+#here p1 checks if the other players are in a new zone, if they are he comes to the boat too
+
+    if except p1 inzone Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02 {
+        until p1 inzone Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02 {
+            p1 minustp XYZ(0, 0, 500)
+            sleep 1 
+            p1 tp XYZ(802.289, 1404.740, 833.638)
+            sleep 1
+            times 3 {
+                p1 sendkey X, 0.2
+            }
+        }
+    }
+    waitforfree
+    sleep 3
+ 
+#this is just the combat part and recall part 
+
+    if  hasxyz XYZ(3030.993, 17056.390, 1111.517) and not incombat {
+        tp XYZ(-14531.767, 19984.744, 1123.630)
+        call playstyle
+        waitforcombat completion
+        waitforfree
+    }
+    if not any hasxyz XYZ(3030.993, 17056.390, 1111.517) and not any incombat {
+        while any inzone Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02 {
+            call exit
+            call waitforfree
+            usepotion 10 5
+        }
+    }
+}

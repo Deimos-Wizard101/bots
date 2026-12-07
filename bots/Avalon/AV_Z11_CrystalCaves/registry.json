@@ -1,0 +1,27 @@
+{
+  "zone": "Avalon/AV_Z11_CrystalCaves",
+  "world": "Avalon",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Arc 2 Spellements (Cantrip Chests) - crystal caves cantrip.txt"
+    },
+    {
+      "name": "GUILD MUSEUM CRYSTAL CAVES",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: Lind",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/GUILD MUSEUM CRYSTAL CAVES.txt"
+    }
+  ]
+}

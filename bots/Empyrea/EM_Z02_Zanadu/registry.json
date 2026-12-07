@@ -1,0 +1,27 @@
+{
+  "zone": "Empyrea/EM_Z02_Zanadu",
+  "world": "Empyrea",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Alphoiled Again Badge",
+      "zone": "Empyrea/EM_Z02_Zanadu",
+      "world": "Empyrea",
+      "author": "Discord: BalanceKing",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z02_Zanadu/Alphoiled Again Badge.txt"
+    },
+    {
+      "name": "Barkigham Palace Wand Badge Farm",
+      "zone": "Empyrea/EM_Z02_Zanadu",
+      "world": "Empyrea",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z02_Zanadu/Barkigham Palace Wand Badge Farm.txt"
+    }
+  ]
+}

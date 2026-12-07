@@ -1,0 +1,34 @@
+# @name: Askrik Farmer (Vestrilund)
+# @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+# teleport to the sigil
+mass tp  XYZ(-4337.48193359375, -13736.685546875, -348.5143127441406)
+
+# Wait for for sigil popup to appear 
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']  
+mass sendkey X 0.1
+
+# everyone follows mass into cave
+except mass waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 1.0
+
+# teleport mass to the closest mob
+mass tp closestmob
+sleep 1.0
+
+# wait for combat to finish
+mass waitforcombat completion
+
+# walk all clients to the door
+mass tp XYZ(-163.26220703125, -1290.5970458984375, 1.949981689453125)
+mass tp XYZ(-259.6371262207031, -1626.850830078125, 1.940887451171875)
+
+mass waitforzonechange from Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 0.5
+
+#get back to sigil
+mass tp XYZ(-4337.48193359375, -13736.685546875, -348.5143127441406)
+sleep 0.1

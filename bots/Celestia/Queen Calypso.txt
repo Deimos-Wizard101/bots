@@ -1,0 +1,96 @@
+###deimos_expertmode
+# @name: Queen Calypso
+# @zone: Celestia
+# @author: Discord: IdealUsername
+# @format: expertmode
+# @clients: > 1
+
+# Enable Auto-Dialogue
+# p1 is max wiz
+# go to queen calypso sigil and press run script
+# This script is intended for farming the new level 60 gear, not spellements.
+# You can add the scaling potion to the clients if you want
+
+##################################################
+block Tele_To_Main {                             #
+    except p1 friendtp NAME       # <----- All accounts need to be friends with the max wizard.
+}                                                 #
+##################################################
+
+block enter {
+    # runs one time
+    # Enter Cave
+    p1 tp XYZ(450.902, 28636.333, -290.101)
+    sleep 1
+    if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        print Pressing X...
+        sendkey X, 0.1
+        sendkey X, 0.1
+        sendkey X, 0.1
+        sleep 13
+    }
+
+}
+
+
+block useLever {
+    p1 tp XYZ(3256.328, -10063.184, -1014.337)
+    sleep 1
+    # first press
+    print "First Press"
+    p1 sendkey X, 0.1
+    sleep 1
+    p1 sendkey X, 0.1
+    sleep 1
+    # teleport away for 2nd press
+    p1 tp XYZ(3213.051, -10547.151, -1015.581)
+    sleep 1
+    # teleport back
+    p1 tp XYZ(3256.328, -10063.184, -1014.337)
+    print "Second Press"
+    sleep 1
+    p1 sendkey X, 0.1
+    sleep 1
+    p1 sendkey X, 0.1
+    sleep 1
+    p1 sendkey X, 0.1
+    sleep 1
+}
+
+block farm {
+    # use lever
+    print "Spawning boss..."
+    call useLever
+    # teleport back to boss
+    print "Teleporting back to boss..."
+    mass entitytp CL-UndeadMaiden-Boss-R10
+    print "In Combat..."
+    waitforcombat completion
+    print "Combat Complete"
+    sleep 1
+    mass presskey A, 0.5
+    sleep 0.5
+    mass presskey D, 0.5
+    sleep 0.5
+       if any healthbelow 30% {
+            times 30 {
+                if mass healthabove 30% {
+                    break
+                }
+                print Waiting for p1 to heal...
+                mass buypotions ifneeded
+                mass usepotion
+                sleep 1
+            }
+        }
+}
+
+if p1 inzone Celestia/CL_Z10_Kingdom_Of_The_Crabs {
+    call enter
+    print "Teleporting Clients to p1"
+    call Tele_To_Main
+    sleep 1
+}
+if p1 inzone Celestia/Interiors/CL_Z10i3_Kingdom_Of_The_Crabs {
+    call farm
+}

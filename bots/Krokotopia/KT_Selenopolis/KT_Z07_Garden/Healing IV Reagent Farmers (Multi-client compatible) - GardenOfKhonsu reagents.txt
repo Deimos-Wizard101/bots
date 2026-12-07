@@ -1,0 +1,53 @@
+###deimos_expertmode
+# @name: Healing IV Reagent Farmers (Multi-client compatible)
+# @zone: Krokotopia/KT_Selenopolis/KT_Z07_Garden
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: >= 1
+
+#Start in Garden of Khonsu, Selenopolis
+#Collects: Parchment, Deep Mushroom, Cat Tail
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X, 0.1
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+block reagent {
+	sleep 0.25
+	if any inrange "Cattail" {
+		any entitytp Cattail
+		call x
+	}
+	if any inrange "Parchment" {
+		any entitytp Parchment
+		call x
+	}
+	if any inrange "Mushroom" {
+		any entitytp Mushroom
+		call x
+	}
+}
+
+block tps { 
+	mass tp XYZ(6777.666, 4532.270, -1738.423)
+	call reagent
+
+	mass tp XYZ(1189.837, 4775.617, -543.600)
+	call reagent
+	
+	mass tp XYZ(-3259.315, 5405.931, -543.601)
+	call reagent
+
+	mass tp XYZ(-162.885, 8590.607, -543.616)
+	call reagent
+}
+
+call tps

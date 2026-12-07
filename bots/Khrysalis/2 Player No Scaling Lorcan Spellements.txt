@@ -1,0 +1,31 @@
+# @name: 2 Player No Scaling Lorcan Spellements
+# @zone: Khrysalis
+# @author: Discord: Jonnathanks
+# @format: bot
+# @clients: > 2
+
+# Go to dungeon sigil, set playstyle then run bot
+mass tp XYZ(-1577.5501708984375, -1243.6339111328125, 7.109801769256592)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.1
+mass sendkey X 0.1
+mass waitforzonechange to Khrysalis/Interiors/KR_Z11_I12_MagiHouseChamb05
+mass waitforfree
+
+#fight lorcan
+p2 tp closestmob
+sleep 1
+p1 tp closestmob
+mass waitforcombat completion
+
+#grab wisps
+mass entitytp Mana
+sleep 1
+mass entitytp Health
+sleep 1
+
+#leave
+mass tp XYZ(8.808138847351074, 1925.7242431640625, -32.7720947265625)
+mass waitforzonechange to Khrysalis/Interiors/KR_Z11_I07_MagiHouseMain
+mass waitforfree

@@ -1,0 +1,105 @@
+# @name: Grizzleheim Zeke Bot
+# @zone: Grizzleheim
+# @author: Discord: andrew
+# @format: bot
+# @clients: >= 1
+
+	#to Zeke
+mass tp XYZ(-2675.307373046875, -3598.642822265625, -260.75750732421875)
+sleep 3
+
+	#yardbird 1 (Northguard)
+mass tp XYZ(-3851.88720703125, 5297.40869140625, 800.199462890625)
+sleep 2
+
+    #to savarstaad pass
+mass tp XYZ(10800, 3750.248046875, 543.1056518554688)
+mass waitforzonechange completion
+
+	#yardbird 2 (Savarstaad Pass #1)
+mass tp XYZ(-24605.890625, 17961.650390625, 501.5216369628906)
+sleep 2
+
+    #yardbird 3 (Savarstaad Pass #2)
+mass tp XYZ(16779.62890625, 19241.857421875, 1039.9423828125)
+sleep 2
+
+    #back to northguard
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+
+    #to vigrid roughland
+mass tp XYZ(-9935.7373046875, 6569.15234375, 995.6232299804688)
+mass waitforzonechange completion
+
+    #yardbird 4 (Vigrid Roughland #1)
+mass tp XYZ(6742.3935546875, -7281.39453125, -299.0152893066406)
+sleep 2
+
+    #yardbird 5 (Vigrid Roughland #2)
+mass tp XYZ(4542.54443359375, 22923.701171875, 2598.498046875)
+sleep 20
+
+    #back to northguard, but we can't use END because it's not recharged yet
+mass sendkey END, 0.1
+mass waitforzonechange completion
+
+    #to mirkholm keep
+mass tp XYZ(8998.408203125, 6013.0087890625, 727.6954956054688)
+mass waitforzonechange completion
+
+    #yardbird 6 (Mirkholm Keep #1)
+mass tp XYZ(18320.732421875, 28298.349609375, -652.5234375)
+sleep 2
+
+    #yardbird 7 (Mirkholm Keep #2)
+mass tp XYZ(8966.7587890625, 37943.796875, -1262.586669921875)
+sleep 20
+
+    #back to northguard
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+
+    #to nivadellir
+mass tp XYZ(6383.16455078125, -5395.11181640625, -1099.801025390625)
+mass waitforzonechange completion
+
+    #to helgrind warren
+mass tp XYZ(-2908.71435546875, 8434.39453125, -199.99990844726562)
+sleep 2
+mass sendkey X, 0.5
+mass waitforzonechange completion
+
+    #yardbird 8 (Helgrind Warren)
+mass tp XYZ(-120.90502166748047, -3007.031494140625, -100.0)
+sleep 2
+
+    #back to northguard
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+
+    #to ravenscar
+mass tp XYZ(-8598.6962890625, 1812.59228515625, 200.20004272460938)
+mass waitforzonechange completion
+
+    #yardbird 9 (Ravenscar)
+mass tp XYZ(-11017.130859375, 26638.154296875, 2554.37939453125)
+sleep 2
+
+    #yardbird 10 (last one!!!!) (Ravenscar)
+mass tp XYZ(-42102.86328125, 33596.7421875, 3230.7060546875)
+sleep 2
+
+ #back to northguard
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+
+    #back to Zeke
+mass tp XYZ(-2675.307373046875, -3598.642822265625, -260.75750732421875)
+
+    kill
+

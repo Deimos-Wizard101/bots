@@ -1,0 +1,97 @@
+{
+  "zone": "MonthlyEvents",
+  "world": "MonthlyEvents",
+  "count": 9,
+  "bots": [
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - EXAMPLE.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - NOleverNOninja.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1 ONLY - Portal of Peril - Spiral Cup Gauntlet.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1 TO P4 - Portal of Peril - Spiral Cup Gauntlet.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1-P4 - Portal of Peril - Fantastic Voyage Expedition.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Fantastic Voyage Expedition.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Grand Tourney Arena.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Spiral Cup Gauntlet.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - The Great Clock.txt"
+    }
+  ]
+}

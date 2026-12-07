@@ -1,0 +1,27 @@
+{
+  "zone": "Grizzleheim/GH_HFjord/GH_Austrilund",
+  "world": "Grizzleheim",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Hod's Cave farm",
+      "zone": "Grizzleheim/GH_HFjord/GH_Austrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: TheEast",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Austrilund/Hod's Cave farm.txt"
+    },
+    {
+      "name": "ReagentFarmer",
+      "zone": "Grizzleheim/GH_HFjord/GH_Austrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: Bocek",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Austrilund/ReagentFarmer.txt"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "zone": "Mirage/MR_Z00_Hub",
+  "world": "Mirage",
+  "count": 7,
+  "bots": [
+    {
+      "name": "Fulgurite and Sandstone",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/Fulgurite and Sandstone - Fulgurite - Caravan.txt"
+    },
+    {
+      "name": "Fulgurite and Sandstone",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/Fulgurite and Sandstone - FulguriteSandstone.txt"
+    },
+    {
+      "name": "Ghulture Farm",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/Ghulture Farm.txt"
+    },
+    {
+      "name": "Healing IV Reagent Farmers (Multi-client compatible)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/Healing IV Reagent Farmers (Multi-client compatible) - Caravan more reagents.txt"
+    },
+    {
+      "name": "pierce jewel farmer (the real one)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) - Mirage Pierce Jewel Farmer 1P-4P.txt"
+    },
+    {
+      "name": "pierce jewel farmer (the real one)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) - piercefarmerallclient.txt"
+    },
+    {
+      "name": "pierce jewel farmer (the real one)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) - piercejewelfarmer.txt"
+    }
+  ]
+}

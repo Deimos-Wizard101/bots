@@ -1,0 +1,217 @@
+# @name: Doomsday Krok Gauntlet - Krokhotep Farming
+# @zone: Housing_Gauntlet_Professor
+# @author: Discord: Leaper
+# @format: bot
+# @clients: > 2
+
+##################################################
+# File: DoomsDay KrokHotep Farming v1.3
+#
+# Description: This bot will farm Krokhotep from
+# the Doomsday Krok Gauntlet (3rd battle)
+# 3 fights totals, logs out and back then starts
+# over
+#
+#
+# This is my first bot ever. Much support was needed!
+#
+# Credits:
+# This bot is based on a BIGMEATYCLOUT#5675 script
+# with support in the discord from:
+#
+# ~~#5811
+# Dione#6105
+# Ultimate314#3926
+# Laudy#1300
+# wizprofessional2k#6898
+#
+##################################################
+# Important Script Notes below:
+##################################################
+# Dungeon warnings need to be off (settings) for both wizards
+# Wizards do not need to be in a group
+# P1 wizard should be the boosted wizard. If not boosting, just farming/questing Hitter should be P1
+# Must enable Combat and Dialogue options before running bot
+# Gear set selection can be commented out if not changing gear or deck for boss fight
+# Tons of debugging enabled for troubleshooting, etc. 
+# *** Wizards must be friends; change the friendtp <your friends name> below. ***
+#
+# Player desiginations (P1, P2, P3, etc.) are set buy window elevation. 
+# The game window most in the foreground or in front will be P1.
+# The next game window behind it will be P2, etc. 
+#
+# Let's begin!
+#
+# check all players for health and mana
+print '#############################################'
+print 'Using or refilling potions if needed'
+print '#############################################'
+print ' '
+mass buypotions ifneeded
+sleep 2
+mass usepotion 35 25
+sleep 2
+
+# Go to Doomsday Krok Gauntlet
+print '#############################################'
+print 'TP Player 1 to Gauntlet Home'
+print '#############################################'
+print ' '
+p1 sendkey HOME, 0.1
+sleep 4
+print '#############################################'
+print 'TP Player 1 to Gauntlet Sigil'
+print '#############################################'
+print ' '
+p1 tp XYZ(1248.7645263671875, -2368.876220703125, 142.0)
+sleep 2
+print '#############################################'
+print 'TP Player 2 to Player 1'
+print '#############################################'
+print ' '
+# **********************************************
+# Must chang this friends name for the TP to work
+# **********************************************
+p2 friendtp Morgrim
+sleep 5
+
+#Set hitter equippement set to Quest
+print '#############################################'
+print 'Setting hitter (p2) wizard equippement set'
+print '#############################################'
+print ' '
+p2 sendkey B, .1
+p2 clickwindow ['WorldView' 'DeckConfiguration' 'InventorySpellbookPage' 'EquipmentManager']
+sleep 1
+p2 clickwindow ['WorldView' 'DeckConfiguration' 'EquipmentManager' '' 'equippedIcon1']
+p2 clickwindow ['WorldView' 'DeckConfiguration' 'EquipmentManager' '' 'equippedIcon1']
+p2 sendkey ESC, .1
+sleep 2
+
+#Hop on sigils
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange to Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int01
+sleep 2
+
+#WALKTO ACTIVATE DUNGEON
+print '#############################################'
+print 'WALKTO ACTIVATE DUNGEON'
+print '#############################################'
+print ' '
+mass walkto XYZ(1266.2149658203125, -3062.3154296875, 406.2078857421875)
+
+#ZONE CHANGE FOR FIGHT 1
+print '#############################################'
+print 'ZONE CHANGE FOR FIGHT 1'
+print '#############################################'
+print ' '
+mass tp XYZ(-4.645037651062012, 1744.4117431640625, -298.45855712890625)
+mass waitforzonechange to Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02
+sleep 2
+
+#TELEPORT TO PICK UP DIALOGUE
+print '#############################################'
+print 'TELEPORT TO PICK UP DIALOGUE'
+print '#############################################'
+print ' '
+mass tp XYZ(16.673824310302734, 444.5067443847656, 9.100830078125)
+sleep 1
+
+#MOB FIGHT 1
+print '#############################################'
+print 'TP to MOB FIGHT 1'
+print '#############################################'
+print ' '
+#mass tp closestmob
+p1 tp closestmob
+sleep 0.3
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+
+#UNLOCK CAGE QUEST
+print '#############################################'
+print 'UNLOCK CAGE QUEST'
+print '#############################################'
+print ' '
+mass tp XYZ(2642.781494140625, 3002.783935546875, 29.35870361328125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 2
+
+#CONTINUE QUEST TP
+mass tp XYZ(-3379.79638671875, 4218.4775390625, -12.46044921875)
+sleep 2
+
+#MOB FIGHT 2
+print '#############################################'
+print 'TP to MOB FIGHT 2'
+print '#############################################'
+print ' '
+#mass tp closestmob
+p1 tp closestmob
+sleep 0.3
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+
+#ZONE CHANGE AFTER FIGHT 2 - TP to TeleBox
+print '#############################################'
+print 'TP to TeleBox'
+print '#############################################'
+print ' '
+mass tp XYZ(-6.216860294342041, -109.03369140625, -56.9805908203125)
+sleep 2
+#p1 sendkey W, 0.3
+#p2 sendkey W, 0.3
+#sleep 2
+
+mass waitforzonechange to Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int01
+sleep 2
+
+#TELEPORT TO PICKUP QUEST - TP to Professor
+mass tp XYZ(-0.6135520935058594, 572.0932006835938, -154.8546142578125)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#TELEPORT INTO NEW ZONE - TP to Boss Fight #1 Zone - Valley of the Sun
+print '#############################################'
+print 'TP to Boss Fight #1 Zone - Valley of the Sun'
+print '#############################################'
+print ' '
+mass tp XYZ(-2766.316162109375, -705.3556518554688, 326.26824951171875)
+mass waitforzonechange to Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int03
+sleep 2
+
+#TELEPORT TO PICKUP QUEST - TP to get Quest from Professor for Boss Fight
+mass tp XYZ(-188.0, -396.0, 68.0)
+sleep 1
+
+#BOSS FIGHT - Fight KrokHotep
+print '#############################################'
+print 'TP to BOSS FIGHT - Fight KrokHotep'
+print '#############################################'
+print ' '
+#mass tp closestmob
+p1 tp closestmob
+sleep 0.3
+except p1 tp p1
+mass waitforcombat completion
+sleep 3
+
+print '#############################################'
+print 'Attempting to relog...'
+print '#############################################'
+print ' '
+mass sendkey ESC, 0.1
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow', 'btnPlay']
+sleep 0.5
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 3

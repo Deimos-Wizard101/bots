@@ -1,0 +1,17 @@
+{
+  "zone": "Heroic_Dungeons_01/AQ_HEROIC_Zeus_100",
+  "world": "Heroic_Dungeons_01",
+  "count": 1,
+  "bots": [
+    {
+      "name": "cronus solo",
+      "zone": "Heroic_Dungeons_01/AQ_HEROIC_Zeus_100",
+      "world": "Heroic_Dungeons_01",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Heroic_Dungeons_01/AQ_HEROIC_Zeus_100/cronus solo.txt"
+    }
+  ]
+}

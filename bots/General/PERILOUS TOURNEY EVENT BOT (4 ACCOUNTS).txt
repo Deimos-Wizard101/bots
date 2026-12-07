@@ -1,0 +1,130 @@
+###deimos_expertmode
+# @name: PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS)
+# @zone: General
+# @author: Discord: vinse.e
+# @format: expertmode
+# @clients: > 4
+
+#PerilousTourneye.event 
+
+block load_playstyle_1 {
+   loadplaystyle `
+     any<aoe>[epic] @ enemy | any<damage> @ enemy
+     `
+}
+
+block load_playstyle_2 {
+  loadplaystyle `
+      ### p1
+      {1} any<blade>[sharp] @ ally(2)
+      {2} any<blade> @ ally(2)
+	  any<damage> @ enemy
+
+      ### p2
+      {1} any<blade>[sharp] @ ally(2)
+      {2} any<blade> @ ally(2)
+      any<damage> @ enemy
+
+      ### p3
+      {1} feint mass @ enemy | feint[potent] @ boss | feint @ boss
+      {2} any<blade>[sharp] @ ally(2) | any<blade> @ ally(2)
+      any<damage> @ enemy
+
+      ### p4
+      {1} Frenzy @ self
+      {2} Dragon[epic] @ enemy | Lord[epic] @ enemy | Nova[epic] @ enemy | any<aoe>[epic] @ enemy
+	  any<damage> @ enemy
+      `
+}
+
+block sleep_1 {
+  sleep 1.0
+}
+
+block sleep_2 {
+  sleep 2.0
+}
+
+block press_x {
+    P1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    mass sendkey X, 0.1
+    mass sendkey X, 0.1
+    mass sendkey X, 0.1
+    mass sendkey X, 0.1
+    call sleep_2
+}
+
+
+
+
+#mass buypotions ifneeded
+#call sleep_2
+#mass usepotion 50, 30
+#call sleep_2
+call load_playstyle_1
+mass tp XYZ(-5768.46044921875, -304.4999694824219, 229.00082397460938)
+call press_x
+mass waitforzonechange completion
+call sleep_2
+mass waitforfree
+call sleep_2
+mass tp XYZ(197.934, -347.420, -6.313)
+call sleep_2
+mass tp XYZ(-1095.616, -1615.188, 9.328)
+mass waitforcombat completion
+call sleep_2
+p1 tp XYZ(-1337.637, -3388.233, -13.075)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+call sleep_2
+p1 tp XYZ(-2820.483, 293.387, 2.200)
+call press_x
+p1 tp XYZ(-2814.473, -857.370, 2.200)
+p1 waitforzonechange completion
+call sleep_2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+call sleep_2
+p1 tp XYZ(-2103.295, -2947.090, -13.615)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+call sleep_1
+p1 tp XYZ(22.083, 353.117, 20.750)
+call press_x
+p1 tp XYZ(22.363, -766.809, 2.200)
+p1 waitforzonechange completion
+call sleep_2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+call load_playstyle_2
+call sleep_2
+p1 tp XYZ(-408.499, -3404.821, -3.601)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+call sleep_1
+p1 tp XYZ(-5554.915, 319.427, 58.825)
+call press_x
+p1 tp XYZ(-5602.851, -771.078, 2.200)
+p1 waitforzonechange completion
+call sleep_2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+call sleep_1
+p1 tp XYZ(570.734, -1383.605, -8.743)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+call sleep_2
+p1 tp XYZ(-8385.982, 109.695, 22.020)
+call sleep_2
+call press_x
+p1 tp XYZ(-8388.833, -858.205, 2.200)
+p1 waitforzonechange completion
+call sleep_2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+call sleep_2
+mass tp XYZ(-984.841, 443.825, 2.135)
+call sleep_2
+call sleep_2
+mass waitforfree
+call sleep_2

@@ -1,0 +1,354 @@
+###deimos_expertmode
+# @name: All School Rank 7-10 & King Art Spellements (Bosses)
+# @zone: Khrysalis
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: == 4
+
+#DIALOGUE & COMBAT (ENABLED).
+#START ANYWHERE IN KHRYSALIS.
+#LOCK ALL ELIXIR IN BAGPACKS.
+#DORMS EQUIPPED.
+#USE SIGIL GROUP.
+
+
+
+loadplaystyle `
+{1} Backdraft[Potent] @ boss | Backdraft @ boss | Feint Mass | Meteor[Colossal]
+{2} Tempest[Colossal] | Sunbird[Colossal] @ boss | Sunbird[Colossal] @ enemy | FrostBeetleFire[Colossal] @ boss | FrostBeetleFire[Colossal] @ enemy
+{3} Backdraft[Potent] @ boss | Backdraft @ boss | Feint Mass | Meteor[Colossal] | Tempest[Colossal] | Sunbird[Colossal] @ boss | Sunbird[Colossal] @ enemy | FrostBeetleFire[Colossal] @ boss | FrostBeetleFire[Colossal] @ enemy
+`
+
+
+
+
+#P1 TO P4
+block load {
+             p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+         times 10 {
+                   p1:p2:p3:p4 sendkey X, 0.1
+}
+  sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, 0.1
+}
+
+
+
+
+
+block elixir { 
+               p1:p2:p3:p4 sendkey B, .1
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+               p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+               p1:p2:p3:p4 sendkey B, .1
+}
+
+
+
+
+block scale {
+#AREA
+if not p1:p2:p3:p4 inzone Khrysalis/Interiors/KR_Z12_I02_Entry {
+                                                                 until p1:p2:p3:p4 inzone Khrysalis/KR_Z00_Hub {
+                                                                                                                 p1:p2:p3:p4 sendkey END, .1
+ }
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+if p1:p2:p3:p4 inzone Khrysalis/KR_Z00_Hub {
+                                             #BASTION to SILENT MARKET
+                                             p1:p2:p3:p4 tp XYZ(-7283.878, -4302.379, 464.148)
+                                             call load
+
+                                             #SILENT MARKET to THE HIVE
+                                             p1:p2:p3:p4 tp XYZ(3534.006, 3916.079, -81.300)
+                                             p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p1:p2:p3:p4 sendkey X
+                                             p1:p2:p3:p4 sendkey X, .1
+                                             p1:p2:p3:p4 sendkey X, .1
+                                             call load
+
+                                             #THE HIVE to THE HIVE1
+                                             p1:p2:p3:p4 tp XYZ(-7253.824, -7316.642, 2574.375)
+                                             call load
+
+                                             #THE HIVE1 to SHADOW PALACE
+                                             p1:p2:p3:p4 tp XYZ(-11.154, 1978.961, 7.109)
+                                             call load
+
+                                             #SHADOW PALACE to SHADOW PALACE1
+                                             p1:p2:p3:p4 tp XYZ(10.815, -9772.476, 223.259)
+                                             call load
+}
+
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(0.110, -2317.863, -0.000) {
+ times 2 {
+                                                             p1:p2:p3:p4 tp XYZ(0.110, -2317.863, -0.000)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X, .1
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call x
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call load
+
+
+
+#SCALE OF KNOWLEDGE
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                   call elixir
+
+         sleep .5
+         p1 tp XYZ(-576.927, -1382.701, 0.305)
+         p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p1 sendkey X
+         p1 sendkey X, 0.1
+         p1 sendkey X, 0.1
+         p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p2 tp XYZ(-576.927, -1382.701, 0.305)
+         p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p2 sendkey X
+         p2 sendkey X, 0.1
+         p2 sendkey X, 0.1
+         p2 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p3 tp XYZ(-576.927, -1382.701, 0.305)
+         p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p3 sendkey X
+         p3 sendkey X, 0.1
+         p3 sendkey X, 0.1
+         p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p4 tp XYZ(-576.927, -1382.701, 0.305)
+         p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p4 sendkey X
+         p4 sendkey X, 0.1
+         p4 sendkey X, 0.1
+         p4 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         sleep 1
+}
+
+until p1:p2:p3:p4 inzone Khrysalis/KR_Z00_Hub {
+                                                p1:p2:p3:p4 sendkey END, .1
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+
+
+block dungeon {
+#POTIONS
+p1:p2:p3:p4 buypotions ifneeded
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+if p1 healthbelow 40% {
+     p1 usepotion
+}
+if p2 healthbelow 40% {
+     p2 usepotion
+}
+if p3 healthbelow 40% {
+     p3 usepotion
+}
+if p4 healthbelow 40% {
+     p4 usepotion
+}
+
+if p1 manabelow 9% {
+     p1 usepotion
+}
+if p2 manabelow 9% {
+     p2 usepotion
+}
+if p3 manabelow 9% {
+     p3 usepotion
+}
+if p4 manabelow 9% {
+     p4 usepotion
+}
+
+
+
+#TYRIAN GORGE
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                   call scale
+} elif not p1:p2:p3:p4 inzone Khrysalis/KR_Z04_TyrianGorge {
+                                                             until p1:p2:p3:p4 inzone Khrysalis/KR_Z00_Hub {
+                                                                                                             p1:p2:p3:p4 sendkey END, 0.1
+ }
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+              p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+if p1:p2:p3:p4 inzone Khrysalis/KR_Z00_Hub {
+                                             #BASTION to TYRIAN GORGE
+                                             p1:p2:p3:p4 tp XYZ(7044.598, -759.200, 371.733)
+                                             p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                             p1:p2:p3:p4 sendkey X
+                                             p1:p2:p3:p4 sendkey X, .1
+                                             p1:p2:p3:p4 sendkey X, .1
+                                             call load
+}
+
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(6734.486, 1434.887, -973.241) {
+ times 2 {
+                                                                 p1:p2:p3:p4 tp XYZ(6734.486, 1434.887, -973.241)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X, 0.1
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call x
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call load
+
+
+
+#FIGHT1
+while not p1:p2:p3:p4 hasxyz XYZ(-1019.891, -4882.932, -703.632) {
+ times 2 {
+                                                                   p1:p2:p3:p4 tp XYZ(-1019.891, -4882.932, -703.632)
+ }
+}
+
+sleep .5
+
+while not p1:p2:p3:p4 hasxyz XYZ(-581.541, -3219.143, -1086.470) {
+ times 2 {
+                                                                   p1:p2:p3:p4 tp XYZ(-581.541, -3219.143, -1086.470)
+ }
+}
+
+sleep .25
+
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1:p2:p3:p4 tp XYZ(617.862, -659.499, -1220.338)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+
+
+#REMAINS
+p1 tp XYZ(-137.392, -223.263, -1220.338)
+p2 tp XYZ(1087.050, 37.634, -1220.338)
+p3 tp XYZ(1722.588, -815.773, -1220.338)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3 sendkey X
+p1:p2:p3 sendkey X, .1
+p1:p2:p3 sendkey X, .1
+
+
+
+#ATLACH-LENG
+while not p1:p2:p3:p4 hasxyz XYZ(5400.599, 3986.379, -1117.793) {
+ times 2 {
+                                                                  p1:p2:p3:p4 tp XYZ(5400.599, 3986.379, -1117.793)
+ }
+}
+
+sleep 1.25
+
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1:p2:p3:p4 tp XYZ(7355.040, 5593.046, -1215.326)
+                                 p1:p2:p3:p4 tp XYZ(8141.902, 5684.088, -1215.326)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+
+
+#EXIT
+if not p1:p2:p3:p4 incombat {
+                              while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+                                         p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+}
+
+while not p1:p2:p3:p4 hasxyz XYZ(-1447.736, -5547.513, -464.704) {
+ times 2 {
+                                                                   p1:p2:p3:p4 tp XYZ(-1447.736, -5547.513, -464.704)
+ }
+}
+
+while not p1:p2:p3:p4 inzone Khrysalis/KR_Z04_TyrianGorge {
+                                                            p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+}
+
+}
+
+
+
+
+
+###START HERE###
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                   call scale
+} else { 
+         call dungeon
+}

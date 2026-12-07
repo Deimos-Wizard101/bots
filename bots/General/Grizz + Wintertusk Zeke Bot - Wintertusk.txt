@@ -1,0 +1,62 @@
+# @name: Grizz + Wintertusk Zeke Bot
+# @zone: General
+# @author: Discord: DylanLD
+# @format: bot
+# @clients: >= 1
+
+mass tp XYZ(-2413.473876953125, -5129.63623046875, -280.3895263671875)
+wait 3
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-5285.20703125, -649.4804077148438, 400.0)
+wait 3
+mass tp XYZ(750.9827880859375, 11409.5595703125, -200.0000457763672)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(4219.2890625, 2989.539794921875, 437.5888977050781)
+wait 3
+mass tp XYZ(-2220.93310546875, 476.8844299316406, 7.97882080078125)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-15521.4462890625, 1880.005859375, -900.0)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-10435.16796875, -12899.16796875, 618.227294921875)
+wait 3
+mass tp XYZ(3802.895263671875, -261.480712890625, 12.376953125)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-3795.508056640625, -716.1651000976562, 400.0)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(7034.001953125, -6498.599609375, 31.89337158203125)
+wait 3
+mass tp XYZ(-6111.75146484375, 8442.1416015625, -988.7218017578125)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-1715.291748046875, 16776.794921875, -1111.29296875)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-7380.0, 3034.215087890625, -1568.3880615234375)
+wait 3
+mass tp XYZ(-164.752197265625, -1131.2147216796875, 1113.0740966796875)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-12559.6630859375, 10870.2431640625, -2400.0)
+wait 3
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(12201.32421875, -16424.58203125, -104.02104187011719)
+wait 3
+mass tp XYZ(-28.582286834716797, 311.721923828125, -45.966339111328125)
+wait 3
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+wait 3
+mass sendkey END, 0.1
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-2700.1259765625, -3606.42724609375, -261.2310485839844)
+kill

@@ -1,0 +1,24 @@
+# @name: rententen teamup {aeon boots}
+# @zone: Novus/NV_Z05_LaVilleRose
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: > 1
+
+p1 buypotions ifneeded
+mass usepotion 50 20
+sleep 1
+p1 tp XYZ(1074.952880859375, 18245.451171875, 288.2548828125)
+sleep 1
+p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 1
+p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep 1
+p1 waitforzonechange from Novus/NV_Z05_LaVilleRose
+sleep 2
+p1 tp closestmob
+sleep 1
+mass waitforcombat completion
+sleep 3
+p1 goto XYZ(66.05682373046875, -1880.455322265625, 4.680084228515625)
+p1 waitforzonechange Novus/NV_Z05_LaVilleRose
+sleep 5

@@ -1,0 +1,36 @@
+# @name: Polygon Bot
+# @zone: Novus/NV_Z02_StoneOfHeaven
+# @author: Discord: slackaduts (pls don't ping me)
+# @format: bot
+# @clients: == 1
+
+p1 teleport XYZ(5576.99072265625, -7427.05029296875, -287.0075988769531)
+p1 press D 0.1
+p1 entitytp Polygon
+sleep 0.5
+p1 press X 0.1
+p1 teleport XYZ(1238.4942626953125, -3133.026611328125, 127.0325927734375)
+p1 press D 0.1
+p1 entitytp Polygon
+sleep 0.5
+p1 press X 0.1
+p1 teleport XYZ(2261.51171875, -12253.439453125, -287.0074768066406)
+p1 press D 0.1
+p1 entitytp Polygon
+sleep 0.5
+p1 press X 0.1
+p1 teleport XYZ(8177.00341796875, -12408.2802734375, 3999.3779296875)
+p1 press D 0.1
+p1 entitytp Polygon
+sleep 0.5
+p1 press X 0.1
+p1 teleport XYZ(4261.42822265625, -10108.37109375, 3999.37744140625)
+p1 press D 0.1
+p1 entitytp Polygon
+sleep 0.5
+p1 press X 0.1
+p1 teleport XYZ(6584.65576171875, -11435.22265625, 8747.259765625)
+p1 press D 0.1
+p1 entitytp Polygon
+sleep 0.5
+p1 press X 0.1

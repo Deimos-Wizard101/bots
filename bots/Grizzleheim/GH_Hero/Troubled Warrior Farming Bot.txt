@@ -1,0 +1,11 @@
+# @name: Troubled Warrior Farming Bot
+# @zone: Grizzleheim/GH_Hero
+# @author: Discord: Aleks
+# @format: bot
+# @clients: >= 1
+
+mass buypotions ifneeded
+mass tozone Grizzleheim/GH_Hero
+mass tp XYZ(3059.21,3107.41,502,16)
+mass walkto XYZ(-2183.83,3404.23,502.16)
+mass usepotion 0,5

@@ -1,0 +1,17 @@
+{
+  "zone": "Novus/NV_Z01_Conatus",
+  "world": "Novus",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Mr. Montgomery Bot Solo",
+      "zone": "Novus/NV_Z01_Conatus",
+      "world": "Novus",
+      "author": "Discord: Kaii",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Novus/NV_Z01_Conatus/Mr. Montgomery Bot Solo.txt"
+    }
+  ]
+}

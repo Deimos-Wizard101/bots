@@ -1,0 +1,97 @@
+{
+  "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+  "world": "Grizzleheim",
+  "count": 9,
+  "bots": [
+    {
+      "name": "Askrik Farmer (Vestrilund)",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Askrik Farmer (Vestrilund).txt"
+    },
+    {
+      "name": "Askrik Gold Farming",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: doolittle",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Askrik Gold Farming.txt"
+    },
+    {
+      "name": "Asrik Bot + Teleport in (2P)",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: jackson",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Asrik Bot + Teleport in (2P).txt"
+    },
+    {
+      "name": "Asrik Gold Farmer (No Potions Needed)",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: Raising Kaine's",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Asrik Gold Farmer (No Potions Needed).txt"
+    },
+    {
+      "name": "Gold Farming Asrik Cave",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Gold Farming Asrik Cave.txt"
+    },
+    {
+      "name": "halfang bot",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot - Halfang Solo less bugs.txt"
+    },
+    {
+      "name": "halfang bot",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot - halffangs cave release.txt"
+    },
+    {
+      "name": "Thurnir Farm Bot",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: doolittle",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Thurnir Farm Bot.txt"
+    },
+    {
+      "name": "Updated Askrik Farmer (Vestrilund)",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: IdealUsername",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Updated Askrik Farmer (Vestrilund).txt"
+    }
+  ]
+}

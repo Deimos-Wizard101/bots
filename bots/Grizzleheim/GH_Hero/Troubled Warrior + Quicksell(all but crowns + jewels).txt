@@ -1,0 +1,125 @@
+###deimos_expertmode
+# @name: Troubled Warrior + Quicksell(all but crowns + jewels)
+# @zone: Grizzleheim/GH_Hero
+# @author: Discord: t_jh
+# @format: expertmode
+# @clients: == 1
+
+# Troubled Warrior Couch Potatoes Bot with Auto-Quicksell
+
+block check_area {
+    if not p1 inzone Grizzleheim/GH_Hero {
+        log "Not in the correct area. Please move to the required location."
+        kill
+    }
+    # Teleport to combat area after checking zone
+    p1 teleport XYZ(534.1366577148438, 5417.470703125, 502.1950988769531)
+}
+
+block health_mana_check {
+    if p1 healthbelow 50% {
+        if p1 inrange "KT_WispHealth" {
+            while p1 healthbelow 100% {
+                if p1 incombat {
+                    break
+                }
+                p1 entitytp KT_WispHealth
+                sleep 1
+            }
+            # Return to combat area if health was refilled
+            if not p1 incombat {
+                log "Teleporting back to combat area after health refill..."
+                p1 teleport XYZ(534.1366577148438, 5417.470703125, 502.1950988769531)
+            }
+        }
+    }
+    if p1 manabelow 15% {
+        log "Mana is low, using a potion..."
+        p1 teleport XYZ(968.7381591796875, 6470.87451171875, 502.1577453613281)  # Teleport to safe area before using potion
+        p1 buypotions ifneeded
+        p1 usepotion
+        sleep 1
+        log "Teleporting back to combat area after mana refill..."
+        p1 teleport XYZ(534.1366577148438, 5417.470703125, 502.1950988769531)
+    }
+}
+
+block sell {
+    log "Bag is full! Running quicksell (Keeping Crowns/Jewels)..."
+    
+    # Open Bag
+    p1 sendkey B, .1
+
+    # QUICKSELL BUTTON
+    p1 waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item']
+    p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item']
+
+    # ALL
+    p1 waitforpath ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_All']
+    p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_All']
+    p1 waitforpath ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+    # Clicks 'No' on the select-all Crowns warning so they don't get selected
+    p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+
+    # HOUSING TAB
+    p1 waitforpath ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+    p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+
+    # JEWELS TAB
+    p1 waitforpath ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+    p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+
+    # ALL JEWELS (Toggles them off so they don't sell)
+    p1 waitforpath ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+    p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+    p1 waitforpath ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+
+    # CLICK SELL
+    p1 waitforpath ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+
+    # CONFIRM SELL
+    p1 waitforpath ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+    p1 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+
+    # CROWNS CONFIRM (Failsafe)
+    p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+    # PET CONFIRM (Failsafe)
+    p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+    # MAX GOLD (Failsafe)
+    p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+    # CLOSE BAG
+    p1 waitforpath ['WorldView', 'windowHUD', 'btnSpellbook']
+    p1 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+
+    p1 waitforfree
+    log "Quicksell complete. Resuming farming..."
+}
+
+block main_loop {
+    loop {
+        if not p1 incombat {
+            # Check if bag is full before doing anything else
+            # IMPORTANT: Change '140' to roughly 5-10 slots below your max backpack size!
+            if  p1 bagcountabove 130 {
+                call sell
+                
+            }
+            
+            call health_mana_check
+            call check_area
+            
+            p1 presskey A, 0.5
+            sleep 0.5
+            p1 presskey D, 0.5
+            sleep 0.5
+        }
+    }
+}
+
+call main_loop

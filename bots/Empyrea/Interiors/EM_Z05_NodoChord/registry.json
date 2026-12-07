@@ -1,0 +1,17 @@
+{
+  "zone": "Empyrea/Interiors/EM_Z05_NodoChord",
+  "world": "Empyrea",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Medulla (Brain Basher)",
+      "zone": "Empyrea/Interiors/EM_Z05_NodoChord",
+      "world": "Empyrea",
+      "author": "Discord: tonedeaftrance",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Empyrea/Interiors/EM_Z05_NodoChord/Medulla (Brain Basher).txt"
+    }
+  ]
+}

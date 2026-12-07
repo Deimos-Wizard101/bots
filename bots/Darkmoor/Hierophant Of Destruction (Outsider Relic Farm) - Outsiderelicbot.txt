@@ -1,0 +1,138 @@
+###deimos_expertmode
+# @name: Hierophant Of Destruction (Outsider Relic Farm)
+# @zone: Darkmoor
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: >= 1
+
+block playstyle {
+    loadplaystyle `
+### p1
+feint[potent trap] @ boss | tri blade[sharp] @ ally(2)
+### p4
+Phantasmania[epic] @ enemy 
+### p3
+feint mass @ boss | tri blade @ ally(2)
+### p2
+backdraft @ boss | fire blade @ ally(2)
+    `
+}
+
+block waitforfree_1 {
+    times 200 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+}
+
+block waitforfree {
+    times 200 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" { 
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+        while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+            any sendkey ESC 
+            sleep 2
+            while any windowvisible ['WorldView', 'DeckConfiguration'] {
+                any sendkey ESC 
+                sleep 2 
+            }
+        }
+    }
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+
+if any inzone Darkmoor/DM_Z04_BlackLagoon {
+    print clients entering sigil 
+    print anyplayerlist 
+    any minustp XYZ(0, 0, 500)
+    sleep 1 
+    any tp XYZ(-9087.090, -2061.239, 57.069)
+    times 50 {
+        if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break 
+        } else {
+            sleep 0.1 
+        }
+    }
+    times 3 {
+        any sendkey X
+    }
+    call waitforfree_1
+    times 100 {
+        if sameplace {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+if not sameplace {
+    while any inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {
+        any minustp XYZ(0, 0, 500)
+        sleep 1 
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+        waitforfree
+        sleep 1
+    }
+    sleep 0.1 
+} else {
+    if inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {
+        if any hasxyz XYZ(-1019.807, 2932.834, 371.009) and not incombat {
+            any tp XYZ(-280.388, 1995.532, 371.009)
+            sleep 1 
+            call playstyle
+        }
+        times 100 {
+            if incombat {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        waitforfree 
+        sleep 0.5
+        times 2 {
+            if any inrange "health" {
+                any tp XYZ(-315.916, 1788.084, 371.009)
+                any tp XYZ(200.205, 1799.323, 371.009)
+                any tp XYZ(109.021, 1984.981, 371.009)
+            }
+        }
+        if not any hasxyz XYZ(-1019.807, 2932.834, 371.009) and not any incombat {
+            while any inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {
+                any minustp XYZ(0, 0, 500)
+                sleep 1 
+                any tp XYZ(-1251.784, 3176.639, 371.009) 
+                call waitforfree
+                sleep 1
+            }
+            sleep 0.1
+        }
+    }
+}
+

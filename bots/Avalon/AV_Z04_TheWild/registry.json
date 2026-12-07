@@ -1,0 +1,17 @@
+{
+  "zone": "Avalon/AV_Z04_TheWild",
+  "world": "Avalon",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Healing IV Reagent Farmers (Multi-client compatible)",
+      "zone": "Avalon/AV_Z04_TheWild",
+      "world": "Avalon",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Avalon/AV_Z04_TheWild/Healing IV Reagent Farmers (Multi-client compatible) - TheWild reagents.txt"
+    }
+  ]
+}

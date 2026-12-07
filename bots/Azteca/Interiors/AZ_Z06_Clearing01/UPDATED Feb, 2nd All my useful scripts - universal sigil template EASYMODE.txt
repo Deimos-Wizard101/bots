@@ -1,0 +1,91 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: Azteca/Interiors/AZ_Z06_Clearing01
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: >= 1
+
+# ===== VARIABLES =====
+setvar UseClosestMob = False     # Teleport to nearest mob if True
+setvar FightXYZ_1 = XYZ(0,0,0)   # Main fight/boss location
+
+# ===== BLOCKS =====
+block WaitToLoad {
+    mass waitforzonechange completion
+
+    if any loading {
+        sleep 0.25
+    }
+
+    mass waitforfree
+}
+
+block HandleCombat {
+    until mass incombat {
+        if any windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+            print "Clearing dungeon warning"
+            mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+        }
+
+        if UseClosestMob == True {
+            mass teleport closestmob
+        }
+        else {
+            mass teleport FightXYZ_1
+        }
+    }
+
+    mass waitforcombat completion
+    mass waitforfree
+}
+
+# Required mark placement
+print "Setting recall mark"
+mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','MarkButton']
+
+# ===== MAIN LOOP =====
+loop {
+    # Move to sigil/instance
+    while mass inrange "Teleport Semi Circle 4 Player Generic" {
+        print "Going to sigil"
+
+        until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass entitytp Teleport
+        }
+
+        print "Entering instance"
+        until not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] and not mass inrange "Teleport Semi Circle 4 Player Generic" {
+            mass presskey X
+        }
+    }
+
+    # Fight phase
+    print "Starting fight"
+    call HandleCombat
+
+    # Get Mana
+    if any manabelow 15 {
+        print "Getting mana"
+		until mass inrange "Mana" {
+			mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+			call WaitToLoad
+		}
+
+		while mass manabelow 100% {
+			mass entitytp Mana
+		}
+
+		mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+		call WaitToLoad
+	}
+
+    # Exit / return
+    print "Waiting to be outside"
+    until mass inrange "Teleport Semi Circle 4 Player Generic" {
+        mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+        
+        if any loading {
+            sleep 0.25
+        }
+    }
+}

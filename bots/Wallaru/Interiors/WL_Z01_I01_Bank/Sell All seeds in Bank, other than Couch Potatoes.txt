@@ -1,0 +1,144 @@
+###deimos_expertmode
+# @name: Sell All seeds in Bank, other than Couch Potatoes
+# @zone: Wallaru/Interiors/WL_Z01_I01_Bank
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: == 1
+
+############################
+#-SELL PHASE-#
+############################
+p1 sendkey B 0.1
+sleep 0.5
+
+if p1 windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item'] {
+    p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item']
+    sleep 0.5
+}
+if p1 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+    p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+    sleep 0.5
+}
+if p1 windowvisible ['WorldView', 'shopGUI', 'bankSellTab'] {
+    p1 clickwindow ['WorldView', 'shopGUI', 'bankSellTab']
+    sleep 0.5
+} 
+if p1 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_Seed'] {
+    p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_Seed']
+    sleep 0.5
+}
+if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'AllAction'] {
+    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+    sleep 0.5
+}
+if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout'] {
+    p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+    sleep 0.5
+}
+############################
+#- CHECKING PHASE-#
+############################
+block couchcheck {
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0']
+        }
+    }
+    
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1']
+        }
+    }
+    
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2']
+        }
+    }
+    
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3']
+        }
+    }
+   
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4']
+        }
+    }
+   
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5']
+        }
+    }
+    
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6']
+        }
+    }
+    
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7']
+        }
+    }
+    
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8']
+        }
+    }
+    
+
+    if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] {
+        if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] contains "couch" {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9']
+        }
+    }
+}
+############################
+#- CHANING PAGE WHILE LOOPING THE CHECK PHASE-#
+############################
+block couchloop {
+    loop {
+        call couchcheck
+        if p1 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll'] {
+            break
+        } else {
+            p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll']
+        }
+    }
+}
+call couchloop
+############################
+#-SELLING GUI PHASE-#
+############################
+if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+    sleep 0.5
+}
+if p1 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton'] {
+    p1 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+    sleep 0.5
+}
+if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+    p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    sleep 0.5
+}
+times 5 {
+    if p1 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+        break
+    } else {
+        sleep 1
+    }
+}
+if p1 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+    p1 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+}
+
+
+

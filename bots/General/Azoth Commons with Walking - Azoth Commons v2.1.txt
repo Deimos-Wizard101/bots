@@ -1,0 +1,265 @@
+# @name: Azoth Commons with Walking
+# @zone: General
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+mass walkto XYZ(-2.480, -1.040, -26.737)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(874.208, -864.584, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1141.296, -2037.562, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3026.618, -2079.834, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5284.788, -886.724, -27.936)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7752.119, -76.989, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7783.458, 1766.620, -26.463)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(6880.356, 2684.607, -18.504)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5253.453, 3345.088, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4095.874, 2864.877, 134.082)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3283.764, 2305.844, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3877.238, 1166.552, 2.351)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4779.441, 868.207, -67.268)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(2085.044, 994.186, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1008.692, -32.373, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(-2.480, -1.040, -26.737)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(874.208, -864.584, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1141.296, -2037.562, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3026.618, -2079.834, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5284.788, -886.724, -27.936)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7752.119, -76.989, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7783.458, 1766.620, -26.463)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(6880.356, 2684.607, -18.504)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5253.453, 3345.088, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4095.874, 2864.877, 134.082)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3283.764, 2305.844, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3877.238, 1166.552, 2.351)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4779.441, 868.207, -67.268)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(2085.044, 994.186, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1008.692, -32.373, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(-2.480, -1.040, -26.737)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(874.208, -864.584, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1141.296, -2037.562, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3026.618, -2079.834, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5284.788, -886.724, -27.936)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7752.119, -76.989, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7783.458, 1766.620, -26.463)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(6880.356, 2684.607, -18.504)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5253.453, 3345.088, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4095.874, 2864.877, 134.082)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3283.764, 2305.844, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3877.238, 1166.552, 2.351)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4779.441, 868.207, -67.268)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(2085.044, 994.186, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1008.692, -32.373, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(-2.480, -1.040, -26.737)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(874.208, -864.584, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1141.296, -2037.562, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3026.618, -2079.834, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5284.788, -886.724, -27.936)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7752.119, -76.989, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(7783.458, 1766.620, -26.463)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(6880.356, 2684.607, -18.504)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(5253.453, 3345.088, -27.913)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4095.874, 2864.877, 134.082)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3283.764, 2305.844, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(3877.238, 1166.552, 2.351)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(4779.441, 868.207, -67.268)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(2085.044, 994.186, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+mass walkto XYZ(1008.692, -32.373, -27.992)
+sleep 1
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 30
+
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+sleep 1
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+sleep 1
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+sleep 1
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+sleep 1
+mass waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+mass clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+sleep 1
+mass waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+sleep 1

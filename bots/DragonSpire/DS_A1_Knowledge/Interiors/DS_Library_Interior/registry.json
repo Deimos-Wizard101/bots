@@ -1,0 +1,17 @@
+{
+  "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior",
+  "world": "DragonSpire",
+  "count": 1,
+  "bots": [
+    {
+      "name": "LoreAzothFarmer",
+      "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior",
+      "world": "DragonSpire",
+      "author": "Discord: Bocek",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior/LoreAzothFarmer.txt"
+    }
+  ]
+}

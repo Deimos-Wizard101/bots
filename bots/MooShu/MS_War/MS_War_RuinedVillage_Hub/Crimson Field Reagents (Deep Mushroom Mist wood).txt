@@ -1,0 +1,116 @@
+# @name: Crimson Field Reagents (Deep Mushroom Mist wood)
+# @zone: MooShu/MS_War/MS_War_RuinedVillage_Hub
+# @author: Discord: Bryce
+# @format: bot
+# @clients: >= 1
+
+#Sigil
+mass tp XYZ(-6920.685, -27692.597, 79.593)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.3
+sleep 7
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass waitforzonechange completion
+sleep 1
+
+
+#Mushroom
+
+mass tp mass tp XYZ(-956.622, 1505.624, 24.782)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-4605.152, 2675.807, 0.000)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-26569.939, 17760.548, 31.473)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(5455.648, 4627.122, 9.999)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-6006.977, 6651.788, 10.002)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-22952.273, 3144.042, 6.351)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-22814.757, -2003.365, 9.999)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1.5
+
+
+
+#Mist Wood
+
+mass tp XYZ(-20997.720, -4180.576, 9.999)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-20487.000, 6250.211, 9.999)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-21507.541, 18844.482, 9.999)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-27424.271, 9683.611, 18.147)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-25185.328, 5147.779, 68.689)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-7984.486, 7613.702, 21.432)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1.5
+
+
+#Black Lotus
+
+mass tp XYZ(-24852.845, 10777.209, 75.938)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-33404.812, 26617.728, 73.468)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+
+mass tp XYZ(-28306.763, 11559.735, 140.416)
+sleep 1.5
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1.5
+
+
+#Exit Instance
+mass tp XYZ(-164.993, -3971.412, 97.180)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 1

@@ -1,0 +1,46 @@
+# @name: Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets)
+# @zone: Empyrea/EM_Z09_NWAeroplains
+# @author: Discord: Pluto
+# @format: bot
+# @clients: > 2
+
+# teleport to sigil
+p1 tp XYZ(-9608.08203125, -8827.5712890625, -446.8115234375)
+
+# wait for the sigil entry popup to appear
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']  
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+
+p2 entitytp Health
+sleep 2
+
+# wait for zone to change FROM northeast aeroplains to a new zone
+p1 waitforzonechange from Empyrea/EM_Z09_NWAeroplains
+
+# everyone except p1 uses the friend list to teleport to the first wizard named (friend) on their friend list
+except p1 friendtp Scot ShadowRider
+sleep 2
+
+# teleport p1 to the closest mob
+p1 tp XYZ(965.9293823242188, -8604.873046875, 1.41424560646875)
+sleep 1
+
+# teleport all other clients to p1's location
+except p1 tp p1
+
+# wait for combat to finish
+mass waitforcombat completion
+
+p1 entitytp Health
+p1 entitytp Mana
+p2 entitytp Health
+p2 entitytp Mana
+sleep 1
+
+# walk all clients to the door
+mass goto XYZ(2335.587890625, -10517.6396484375, 1.413787841796875)
+mass goto XYZ(2725.328125, -11668.8369140625, 124.66534423828125)
+
+mass waitforzonechange from Empyrea/Interious/EM_Z09_VoltergeistCave

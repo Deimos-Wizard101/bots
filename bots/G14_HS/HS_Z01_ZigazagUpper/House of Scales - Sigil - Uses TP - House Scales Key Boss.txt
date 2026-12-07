@@ -1,0 +1,121 @@
+# @name: House of Scales - Sigil - Uses TP
+# @zone: G14_HS/HS_Z01_ZigazagUpper
+# @author: Discord: A$CE
+# @format: bot
+# @clients: > 1
+
+
+# Heal Up
+mass waitforfree 
+mass buypotions ifneeded
+mass usepotion 50 20
+
+# Move to Sigil House Of Scales
+mass walkto XYZ(9721.748046875, -3363.4560546875, 219.38534545898438)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+# First Area, Talk and Fight
+
+mass waitforzonechange zone G14_HS/HS_Z04_HouseOfScales
+sleep 3.0
+mass tp XYZ(2666.7548828125, -3614.44384765625, 242.0391845703125)
+sleep 3
+mass tp XYZ(818.60546875, -3225.251953125, 81.45486450195312)
+sleep 3
+p1 sendkey X, 0.1
+sleep 3
+mass tp XYZ(164.92538452148438, 407.44976806640625, 83.12551879882812)
+sleep 3
+mass walkto XYZ(302.527099609375, 1884.253662109375, 81.46441650390625)
+mass waitforcombat completion 
+sleep 3
+
+# Second Area mob, Stone Key Door
+mass tp XYZ(-16, 6727, 618)
+mass waitforzonechange zone G14_HS/HS_Z05_ChamberOfTheSistrum
+mass tp XYZ(0.09973679482936859, -617.881591796875, 527.5391845703125)
+sleep 3
+mass tp XYZ(69.65438842773438, 3831.63037109375, 242.95608520507812)
+mass waitforcombat completion 
+sleep 3
+mass tp XYZ(66.529052734375, 9272.7216796875, 619.572021484375)
+sleep 3
+
+mass tp XYZ(6500, 9213, 511)
+sleep 3
+
+
+###################################
+#Uncomment These Lines For Bellosh#
+###################################
+#mass sendkey X, 0.1
+#mass sendkey X, 0.1
+#mass sendkey X, 0.1
+#sleep 3.0
+#mass tp XYZ(6910, 9237, 610)
+
+
+# Belloq
+
+#mass waitforzonechange zone G14_HS/Interiors/HS_Z02_SkeletonKey03
+#sleep 3
+#mass tp XYZ(-2338, 107, -6)
+#mass waitforcombat completion 
+#sleep 3
+
+# Ifzt
+#mass tp XYZ(534.71337890625, -72.03628540039062, 456.7317199707031)
+#mass waitforzonechange G14_HS/HS_Z05_ChamberOfTheSistrum
+####################################
+#This Is The End Of Bellosh Section#
+####################################
+
+
+
+mass tp XYZ(4718.69482421875, 9218.98828125, 132.52862548828125)
+sleep 3
+mass tp XYZ(4769.05615234375, 12070.783203125, 97.22842407226562)
+sleep 3
+mass entitytp G14-HS-Ifzt
+mass waitforcombat completion 
+sleep 3
+
+# Pit Viper
+mass tp XYZ(6453.677734375, 14499.8486328125, 147.48199462890625)
+mass waitforzonechange G14_HS/HS_Z06_ChamberOfReeds
+mass tp XYZ(-3187.14990234375, -5.518348693847656, 72.81521606445312)
+sleep 3
+mass tp XYZ(-337.4617919921875, 88.35267639160156, -49.576019287109375)
+mass waitforcombat completion 
+sleep 3
+
+# Apep
+mass tp XYZ(3291.091064453125, 1.5715675354003906, 330.33380126953125)
+sleep 3
+mass tp XYZ(6598.1748046875, 68.5323486328125, -49.576019287109375)
+mass waitforcombat completion 
+sleep 3
+mass tp XYZ(6614.8701171875, -2504.513916015625, 455.9473876953125)
+
+# Ammit
+mass waitforzonechange G14_HS/HS_Z07_HallOfJustice
+sleep 3
+mass tp XYZ(-1098.33349609375, -3071.090576171875, -230.6470947265625)
+sleep 3
+mass tp XYZ(-2083.404052734375, -7891.4423828125, -1411.589111328125)
+sleep 3
+mass tp XYZ(-4687.62158203125, -5111.52978515625, -2968.9541015625)
+sleep 3
+mass entitytp G14-HS-Ammit
+mass waitforcombat completion 
+sleep 3
+mass tp XYZ(19.251129150390625, -211.1220703125, -4.808990478515625)
+mass waitforzonechange
+sleep 3
+
+#remove or comment out if looping
+#Kill

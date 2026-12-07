@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01",
+  "world": "Housing_Gauntlet_Sinbad",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Sinbad Gauntlet - Metallossus Rank 7",
+      "zone": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01",
+      "world": "Housing_Gauntlet_Sinbad",
+      "author": "Discord: Khan",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01/Sinbad Gauntlet - Metallossus Rank 7.txt"
+    }
+  ]
+}

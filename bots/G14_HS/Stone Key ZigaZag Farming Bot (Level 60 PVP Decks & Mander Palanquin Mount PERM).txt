@@ -1,0 +1,53 @@
+# @name: Stone Key ZigaZag Farming Bot (Level 60 PVP Decks & Mander Palanquin Mount PERM)
+# @zone: G14_HS
+# @author: Discord: Jasper is Grim
+# @format: bot
+# @clients: >= 1
+
+# Teleport to Sigil House Of Scales
+
+mass tp XYZ(9752, -3534, 220)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+# First Area, Talk and Fight
+
+mass waitforzonechange zone G14_HS/HS_Z04_HouseOfScales
+sleep 1.0
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(726, -3182, 81)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2.0
+mass tp XYZ(73, 2512, 82)
+mass waitforcombat completion
+sleep 2.0
+mass tp XYZ(-16, 6727, 618)
+
+
+# Second Area, Stone Key Door
+
+mass waitforzonechange zone G14_HS/HS_Z05_ChamberOfTheSistrum
+mass tp XYZ(6500, 9213, 511)
+sleep 2.0
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1.0
+mass tp XYZ(6910, 9237, 610)
+
+
+# Belloq
+
+mass waitforzonechange zone G14_HS/Interiors/HS_Z02_SkeletonKey03
+sleep 2.0
+mass tp XYZ(-2338, 107, -6)
+mass waitforcombat completion 
+sleep 2.0
+mass sendkey END, 0.1
+sleep 5.0

@@ -1,0 +1,73 @@
+# @name: Shane Von Shane SKIP [Darkmoor]
+# @zone: Darkmoor
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+#beginning sigil tp
+mass tp XYZ(-2086.112060546875, 1909.4248046875, 755.5137939453125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+
+#tp to first dialogue
+mass tp XYZ(-1993.60888671875, 5901.88037109375, 755.5133056640625)
+mass waitforfree
+sleep 2
+
+#tp to first hallway
+mass tp XYZ(-1978.7791748046875, 15313.3955078125, 755.51806640625)
+mass waitforzonechange completion
+sleep 3
+
+#tp to second dialogue
+mass tp XYZ(2641.71630859375, 8277.6455078125, 755.5134887695312)
+mass waitforfree
+sleep 2
+
+#tp to second hallway door
+mass tp XYZ(2637.29931640625, 19247.841796875, 755.521484375)
+mass waitforzonechange completion
+sleep 3
+
+#tp to staircase door
+mass tp XYZ(-461.9855651855469, -250.43533325195312, 1100.19970703125)
+mass waitforzonechange completion
+sleep 3
+
+#tp to last hallway door
+mass tp XYZ(-1934.6512451171875, 4783.76025390625, 755.513671875)
+mass waitforzonechange completion
+sleep 3
+
+#shane von shane fight
+mass tp closestmob
+mass waitforcombat completion
+sleep 3
+
+#go to castle darkmoor spawn
+mass sendkey END, 0.3
+mass waitforzonechange completion
+sleep 3
+
+#upper hall tp to sigil area
+mass tp XYZ(-5044.568359375, -1584.9488525390625, -118.68168640136719)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+
+#grab orbs before sigil
+mass entitytp health
+sleep 1
+mass entitytp health
+sleep 1
+mass entitytp health
+sleep 1
+mass entitytp mana
+sleep 2

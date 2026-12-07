@@ -1,0 +1,67 @@
+{
+  "zone": "Empyrea/EM_Z01_Jungle",
+  "world": "Empyrea",
+  "count": 6,
+  "bots": [
+    {
+      "name": "Flying Squid Ink - Secret Tunnel",
+      "zone": "Empyrea/EM_Z01_Jungle",
+      "world": "Empyrea",
+      "author": "Discord: Abir",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z01_Jungle/Flying Squid Ink - Secret Tunnel.txt"
+    },
+    {
+      "name": "Kalamar-Raider Bot [Health+Mana]",
+      "zone": "Empyrea/EM_Z01_Jungle",
+      "world": "Empyrea",
+      "author": "Discord: Disomos customer service",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z01_Jungle/Kalamar-Raider Bot [Health+Mana].txt"
+    },
+    {
+      "name": "Secret Tunnel Farming",
+      "zone": "Empyrea/EM_Z01_Jungle",
+      "world": "Empyrea",
+      "author": "Discord: minemidnight",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming - SecretTunnel.txt"
+    },
+    {
+      "name": "Secret Tunnel Farming",
+      "zone": "Empyrea/EM_Z01_Jungle",
+      "world": "Empyrea",
+      "author": "Discord: minemidnight",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming - SecretTunnelAriel JungleFlying Squid Ink.txt"
+    },
+    {
+      "name": "Secret Tunnel with health gathering",
+      "zone": "Empyrea/EM_Z01_Jungle",
+      "world": "Empyrea",
+      "author": "Discord: zoumaldo",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel with health gathering.txt"
+    },
+    {
+      "name": "UPDATED Secret Tunnel + simplified spider monkeys",
+      "zone": "Empyrea/EM_Z01_Jungle",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z01_Jungle/UPDATED Secret Tunnel + simplified spider monkeys - tunnelbot.txt"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int02",
+  "world": "Housing_Gauntlet_Highlands",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Loch & Key Knight (Farming)",
+      "zone": "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int02",
+      "world": "Housing_Gauntlet_Highlands",
+      "author": "Discord: Yormi",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int02/Loch & Key Knight (Farming).txt"
+    }
+  ]
+}

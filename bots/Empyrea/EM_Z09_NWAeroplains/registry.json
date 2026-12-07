@@ -1,0 +1,47 @@
+{
+  "zone": "Empyrea/EM_Z09_NWAeroplains",
+  "world": "Empyrea",
+  "count": 4,
+  "bots": [
+    {
+      "name": "Storage-Based Gold Farming Bot",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: LaffyxTaffy13",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Storage-Based Gold Farming Bot.txt"
+    },
+    {
+      "name": "Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets)",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: Pluto",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist Bot for 1-2+ players (Lord of Squall tc, Couch potatoes, & Mastery amulets).txt"
+    },
+    {
+      "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: Pluto",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets) - mother.txt"
+    },
+    {
+      "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
+      "zone": "Empyrea/EM_Z09_NWAeroplains",
+      "world": "Empyrea",
+      "author": "Discord: Pluto",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets) - volt.txt"
+    }
+  ]
+}

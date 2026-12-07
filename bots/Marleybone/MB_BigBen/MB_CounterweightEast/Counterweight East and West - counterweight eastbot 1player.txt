@@ -1,0 +1,27 @@
+# @name: Counterweight East and West
+# @zone: Marleybone/MB_BigBen/MB_CounterweightEast
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: == 1
+
+p1 tp XYZ(976.819091796875, 5947.20068359375, 250.1224365234375)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+p1 sendkey X, 1
+sleep 7 
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(3305.135009765625, -1582.2099609375, 3300.0)
+sleep 1
+p1 walkto XYZ(193.1890869140625, -1684.56201171875, 4400.0419921875)
+sleep 1
+p1 tp XYZ(263.6086730957031, -255.29940795898438, 4341.0859375)
+p1 waitforcombat completion
+sleep 1
+p1 tp XYZ(-10.660659790039062, -5285.1328125, 10.01129150390625)
+p1 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+p1 sendkey ENTER, 1
+sleep 0.25
+p1 sendkey ENTER, 0.1
+p1 waitforzonechange completion
+sleep 1

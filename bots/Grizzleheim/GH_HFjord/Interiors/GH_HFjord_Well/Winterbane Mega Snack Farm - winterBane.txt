@@ -1,0 +1,19 @@
+# @name: Winterbane Mega Snack Farm
+# @zone: Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: >= 1
+
+mass usepotion 25 15
+log "Tap Bot - POTION CHECK"
+
+mass tp XYZ(3249.240966796875, -18.235492706298828, -103.80691528320312)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(157.82847595214844, 15.295411109924316, 18.863372802734375)
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass tp  XYZ(-2748.64111328125, 205.38186645507812, 15.12359619140625)
+mass waitforzonechange completion
+sleep 2

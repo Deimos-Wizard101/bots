@@ -1,0 +1,32 @@
+# @name: Kravenly only galleries bot
+# @zone: Khrysalis/Interiors/KR_Z12_I03_Galleries
+# @author: Discord: Small pasta dude
+# @format: bot
+# @clients: > 1
+
+mass buypotions ifneeded
+
+# teleport to dungeon sigil
+mass teleport XYZ(-942.419677734375, -3344.1337890625, 0.000213623046875)
+sleep 1
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+
+# wait for zone change to boss room
+mass waitforzonechange to Khrysalis/Interiors/KR_Z12_I03_Galleries
+sleep 3
+
+# start combat
+p1 tp closestmob
+sleep 2.0
+except p1 tp p1
+mass waitforcombat completion
+sleep 1.0
+mass waitforfree
+sleep 2.0
+
+# relog
+mass relog
+sleep 3

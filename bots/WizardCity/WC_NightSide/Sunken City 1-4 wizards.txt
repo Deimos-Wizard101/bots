@@ -1,0 +1,155 @@
+# @name: Sunken City 1-4 wizards
+# @zone: WizardCity/WC_NightSide
+# @author: Discord: funkyarmadillo
+# @format: bot
+# @clients: >= 1
+
+
+#    ____              _                 ____ _ _         
+#   / ___| _   _ _ __ | | _____ _ __    / ___(_) |_ _   _ 
+#   \___ \| | | | '_ \| |/ / _ \ '_ \  | |   | | __| | | |
+#    ___) | |_| | | | |   <  __/ | | | | |___| | |_| |_| |
+#   |____/ \__,_|_| |_|_|\_\___|_| |_|  \____|_|\__|\__, |
+#    v1.0
+# -------------------------------------------------------------------
+#                            README
+# -------------------------------------------------------------------
+# - Enable Auto Dialogue
+# - Enable Auto Combat
+# - Supports 1 to 4 wizards
+# - Gathers mana/health in Tower
+# - Go to Nightshade before starting bot
+# - Bot will enter, exit, and reenter to ensure group sync
+# -------------------------------------------------------------------
+
+log 'Preperation'
+mass usepotion 30 20
+mass buypotions ifneeded
+
+log 'Entering Sunken City Dungeon'
+mass tp XYZ(2054.031494140625, -538.95068359375, -28.682342529296875)
+wait 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 2
+
+log 'Talk to Marla Stinger in Sunken City'
+mass tp XYZ(-4436.3994140625, 1285.6533203125, -377.7703857421875)
+wait 2
+mass sendkey X, 0.1
+wait 1
+
+log 'Find Magic Item Within the Tower In Sunken City'
+mass tp XYZ(-11071.169921875, 44.07032775878906, -374.2796936035156)
+mass waitforzonechange completion
+wait 1
+mass tp XYZ(3.0264599323272705, -1200.018798828125, 1.61383056640625)
+mass waitforzonechange completion
+wait 1
+mass tp XYZ(-11071.169921875, 44.07032775878906, -374.2796936035156)
+mass waitforzonechange completion
+wait 1
+mass entitytp Banshee
+mass waitforcombat completion
+wait 2
+mass tp XYZ(251.34307861328125, 728.3868408203125, 1.60797119140625)
+wait 2
+mass sendkey X, 0.1
+wait 2
+
+log 'Talk to Marla Stinger in Sunken City'
+mass tp XYZ(3.0264599323272705, -1200.018798828125, 1.61383056640625)
+mass waitforzonechange completion
+wait 1
+mass tp XYZ(-4436.3994140625, 1285.6533203125, -377.7703857421875)
+wait 2
+mass sendkey X, 0.1
+wait 1
+
+log 'Use Tome on Gate of Durden in Sunken City'
+mass tp XYZ(-5452.7939453125, 2708.605712890625, -407.7694091796875)
+wait 2
+
+log 'Talk to Marla Stinger in Sunken City'
+mass tp XYZ(2413.281982421875, 10839.1875, -377.7821960449219)
+wait 1
+mass sendkey X, 0.1
+wait 1
+
+log 'Default Paulson and Collect Magic Item in Sunken City'
+mass tp XYZ(5800.91796875, 12057.892578125, -374.2908020019531)
+mass waitforzonechange completion
+wait 1
+mass tp XYZ(1.2790539264678955, -1200.0765380859375, 1.814361572265625)
+mass waitforzonechange completion
+wait 1
+mass tp XYZ(5800.91796875, 12057.892578125, -374.2908020019531)
+mass waitforzonechange completion
+wait 1
+mass entitytp Ghost-Red-WCBoss-L31
+mass waitforcombat completion
+wait 2
+
+log 'Talk to Marla Stinger in Suken City'
+mass tp XYZ(1.2790539264678955, -1200.0765380859375, 1.814361572265625)
+mass waitforzonechange completion
+wait 1
+mass tp XYZ(2413.281982421875, 10839.1875, -377.7821960449219)
+wait 2
+mass sendkey X, 0.1
+wait 1
+
+log 'Use Knock Scroll on Paulsons Gate in Sunken City'
+mass tp XYZ(269.34967041015625, 14649.4873046875, -407.78118896484375)
+wait 1
+
+log 'Talk to Marla Stinger in Suken City'
+mass tp XYZ(-5288.14501953125, 33021.9140625, -413.9634704589844)
+wait 2
+mass sendkey X, 0.1
+wait 1
+
+log 'Defeat Norton and Collect Skeleton Key in Sunken City'
+mass tp XYZ(-11200.1064453125, 24094.861328125, -374.2880859375)
+mass waitforzonechange completion
+wait 1
+mass tp XYZ(-43.720218658447266, 44192.84375, 1001.5972290039062)
+wait 1
+mass entitytp WispHealth
+mass entitytp WispMana
+mass entitytp WispMana
+mass entitytp WispMana
+wait 1
+mass tp XYZ(-14.27580642700195, 58827.87890625, -998.3695678710938)
+wait 1
+mass entitytp Skeleton-Gold-WCBoss-L31
+mass waitforcombat completion
+wait 1
+
+log 'Talk to Marla Stinger in Sunken City'
+mass tp XYZ(-18.27580642700195, 58750.87890625, -998.3695678710938)
+wait 1
+mass tp XYZ(-5288.14501953125, 33021.9140625, -413.9634704589844)
+wait 2
+mass sendkey X, 0.1
+wait 1
+
+log 'Defeat Grubb and Collect Grubbs Medallion in Sunken City'
+mass tp XYZ(3164.280029296875, 34597.3984375, -245.43606567382812)
+wait 2
+mass walkto XYZ(3993.142333984375, 34554.3828125, -245.41067504882812)
+wait 2
+mass entitytp Ghoul-Red-WCBoss-L37
+mass waitforcombat completion
+wait 1
+
+log 'For the Life Wizards'
+mass tp XYZ(6731.96435546875, 32316.53125, -245.37637329101562)
+wait 2
+mass sendkey X, 0.1
+wait 1
+
+log 'Exit Sunken City'
+mass tp XYZ(4100.20166015625, 31.306549072265625, -407.76708984375)
+mass waitforzonechange completion
+wait 2

@@ -1,0 +1,17 @@
+{
+  "zone": "Zafaria/ZF_Z06_Zamunda",
+  "world": "Zafaria",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Arc 2 Spellements (Cantrip Chests)",
+      "zone": "Zafaria/ZF_Z06_Zamunda",
+      "world": "Zafaria",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z06_Zamunda/Arc 2 Spellements (Cantrip Chests) - zamunda cantrip.txt"
+    }
+  ]
+}

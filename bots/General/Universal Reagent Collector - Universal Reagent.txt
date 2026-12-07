@@ -1,0 +1,77 @@
+###deimos_expertmode
+# @name: Universal Reagent Collector
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: == 1
+
+# 1 = On (Farming when spawned) 0 = Off (Ignoring when spawned)
+
+setvar AetherOre_Farm = 0
+setvar Agave_Farm = 0
+setvar Antiquity_Farm = 0
+setvar Artifacts_Farm = 0
+setvar AvalonRose_Farm = 0
+setvar BlackLotus_Farm = 0
+setvar CatTail_Farm = 0
+setvar CometTail_Farm = 0
+setvar Common_Farm = 0
+setvar DreamStone_Farm = 0
+setvar FrostFlower_Farm = 0
+setvar FrostedFlax_Farm = 0
+setvar Fulgurite_Farm = 0
+setvar Ichor_Farm = 0
+setvar Kelp_Farm = 0
+setvar LavaLilly_Farm = 0
+setvar Mandrake_Farm = 0
+setvar Mushroom_Farm = 0
+setvar Ore_Farm = 0
+setvar Parchment_Farm = 0
+setvar Pearl_Farm = 0
+setvar Polygons_Farm = 0
+setvar PretzelSticks_Farm = 0
+setvar Sandstone_Farm = 0
+setvar Scraplron_Farm = 0
+setvar Shell_Farm = 0
+setvar Stone_Farm = 0
+setvar Wood_Farm = 0
+
+block Reagent {
+	if p1 inrange "AetherOre" or "Agave" or "Antiquity" or "Artifacts" or "AvalonRose" or "Black Lotus" or "CatTail" or "CometTail" or "Common" or "DreamStone" or "Frost Flower" or "FrostedFlax" or "Fulgurite" or "Slime" or "Kelp" or "Lava Lilly" or "Mandrake" or "Mushroom" or "Ore" or "Parchment" or "Pearl" or "Polygons" or "PretzelSticks" or "Sandstone" or "Scraplron" or "Shell" or "Stone" or "Wood" {
+		if AetherOre_Farm = 1 { p1 entitytp AetherOre }
+		if Agave_Farm = 1 { p1 entitytp Agave }
+		if Antiquity_Farm = 1 { p1 entitytp Antiquity }
+		if Artifacts_Farm = 1 { p1 entitytp Artifacts }
+		if AvalonRose_Farm = 1 { p1 entitytp AvalonRose }
+		if BlackLotus_Farm = 1 { p1 entitytp "Black Lotus" }
+		if CatTail_Farm = 1 { p1 entitytp CatTail }
+		if CometTail_Farm = 1 { p1 entitytp CometTail }
+		if Common_Farm = 1 { p1 entitytp Common }
+		if DreamStone_Farm = 1 { p1 entitytp DreamStone }
+		if FrostFlower_Farm = 1 { p1 entitytp "Frost Flower" }
+		if FrostedFlax_Farm = 1 { p1 entitytp FrostedFlax }
+		if Fulgurite_Farm = 1 { p1 entitytp Fulgurite }
+		if Ichor_Farm = 1 { p1 entitytp Slime }
+		if Kelp_Farm = 1 { p1 entitytp Kelp }
+		if LavaLilly_Farm = 1 { p1 entitytp "Lava Lilly" }
+		if Mandrake_Farm = 1 { p1 entitytp Mandrake }
+		if Mushroom_Farm = 1 { p1 entitytp Mushroom }
+		if Ore_Farm = 1 { p1 entitytp Ore }
+		if Parchment_Farm = 1 { p1 entitytp Parchment }
+		if Pearl_Farm = 1 { p1 entitytp Pearl }
+		if Polygons_Farm = 1 { p1 entitytp Polygons }
+		if PretzelSticks_Farm = 1 { p1 entitytp PretzelSticks }
+		if Sandstone_Farm = 1 { p1 entitytp Sandstone }
+		if Scraplron_Farm = 1 { p1 entitytp Scraplron }
+		if Shell_Farm = 1 { p1 entitytp Shell }
+		if Stone_Farm = 1 { p1 entitytp Stone }
+		if Wood_Farm = 1 { p1 entitytp Wood }
+	}
+	
+	if p1 windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "<center>press <image;gui/art/art_keyboard_x.dds> <image;gui/art/art_mouse_left_click.dds>" {
+		p1 sendkey X, 0.2
+		sleep 0.1
+	}
+}
+
+call Reagent

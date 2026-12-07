@@ -1,0 +1,51 @@
+# @name: Feb 2025 Do Daga Farming bot
+# @zone: MooShu/MS_Hub
+# @author: Discord: MoothsMan
+# @format: bot
+# @clients: == 1
+
+# Meeting Do Daga
+p1 tozone MooShu/MS_Hub
+sleep 2
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 tp XYZ(3124.736328125, 3857.860595703125, 1.100311279296875)
+p1 waitforzonechange completion
+p1 tp XYZ(-44873.5, -48213.96, 149.27)
+p1 tp XYZ(-44873.5, -48213.96, 149.27)
+p1 tp XYZ(-44873.5, -48213.96, 149.27)
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 entitytp wisp
+sleep 2.3
+p1 tp XYZ(-44873.5, -48213.96, 149.27)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+p1 sendkey X, 0.1
+sleep 1
+p1 sendkey X, 0.1
+sleep 13
+p1 waitforfree
+# Fighting Do Daga
+p1 tp closestmob
+p1 waitforcombat completion
+p1 tp XYZ(14.69, -1840.35, -0.001)
+p1 waitforzonechange completion
+

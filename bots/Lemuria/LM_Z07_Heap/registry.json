@@ -1,0 +1,17 @@
+{
+  "zone": "Lemuria/LM_Z07_Heap",
+  "world": "Lemuria",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Synthonium Bot (2 Accounts)",
+      "zone": "Lemuria/LM_Z07_Heap",
+      "world": "Lemuria",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Lemuria/LM_Z07_Heap/Synthonium Bot (2 Accounts).txt"
+    }
+  ]
+}
