@@ -5,10 +5,11 @@ name: Sync zones
 # the source of truth for "does this zone exist"; wizpatch reads it straight off
 # the patch server, with no game install involved.
 #
-# KingsIsle publishes no hook for "a new revision shipped", so this polls hourly
+# KingsIsle publishes no hook for "a new revision shipped", so this polls daily
 # instead. An idle run costs a cached binary and one file-list fetch, and stops
 # without a PR as soon as the reconcile finds every zone already covered -- so
-# the run that matters is the first one after a revision bumps.
+# the run that matters is the first one after a revision bumps. Dispatch it by
+# hand on patch day if a day's wait is too long.
 #
 # Changes land as a PR, never straight on main. zones.config.json decides which
 # wads count as zones, and a human should see what a new game revision brought
@@ -23,7 +24,7 @@ name: Sync zones
 # (Settings > Actions > General > Workflow permissions).
 on:
   schedule:
-    - cron: "17 * * * *" # hourly
+    - cron: "17 7 * * *" # daily, 07:17 UTC
   workflow_dispatch:
 
 permissions:
