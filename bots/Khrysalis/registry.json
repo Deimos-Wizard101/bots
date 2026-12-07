@@ -1,47 +1,17 @@
 {
   "zone": "Khrysalis",
   "world": "Khrysalis",
-  "count": 23,
+  "count": 17,
   "bots": [
     {
       "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
+      "zone": "Khrysalis",
+      "world": "Khrysalis",
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 2",
       "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (2).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (3).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (4).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots.txt"
+      "path": "bots/Khrysalis/(EXPERTMODE) ARC 2 Main Quest Tree Bots - KhrysalisMainQuestTreeP2-Client.txt"
     },
     {
       "name": "(EXPERTMODE) Lorcan",
@@ -81,7 +51,7 @@
       "format": "expertmode",
       "clients": "== 4",
       "description": "",
-      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses) (2).txt"
+      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses) - 4 Scales Down All Schools Rank 7-10 King Art Spellement (2).txt"
     },
     {
       "name": "All School Rank 7-10 & King Art Spellements (Bosses)",
@@ -91,17 +61,7 @@
       "format": "expertmode",
       "clients": "== 4",
       "description": "",
-      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses).txt"
-    },
-    {
-      "name": "Khrysalis Fort Rachias Spellement Retriever bot",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: mapby",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot (2).txt"
+      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses) - 4 Scales Down All Schools Rank 7-10 King Art Spellement.txt"
     },
     {
       "name": "Khrysalis Fort Rachias Spellement Retriever bot",
@@ -111,7 +71,17 @@
       "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot.txt"
+      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot - KhrysalisRetrieverTemplate.txt"
+    },
+    {
+      "name": "Khrysalis Fort Rachias Spellement Retriever bot",
+      "zone": "Khrysalis",
+      "world": "Khrysalis",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot - KhrysalisRetrieverTemplateNEW.txt"
     },
     {
       "name": "Khrysalis Obelisk Orb BOT",
@@ -141,7 +111,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards) (2).txt"
+      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards) - TitaniumBotSolo.txt"
     },
     {
       "name": "Khrysalis, Fort Rachias Titanium Farm (2 Wizards)",
@@ -151,7 +121,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards).txt"
+      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards) - TitaniumFarm.txt"
     },
     {
       "name": "morganthe (khrysalis) (p1 set to go in battle first)",
@@ -174,26 +144,6 @@
       "path": "bots/Khrysalis/Morganthe Bot.txt"
     },
     {
-      "name": "Moros Auto Farmer",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/Khrysalis/Moros Auto Farmer (2).txt"
-    },
-    {
-      "name": "Moros Auto Farmer",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/Khrysalis/Moros Auto Farmer.txt"
-    },
-    {
       "name": "Tree Root bot",
       "zone": "Khrysalis",
       "world": "Khrysalis",
@@ -212,16 +162,6 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
-    },
-    {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
-      "world": "WizardCity",
-      "author": "Discord: kiki the wart",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
     {
       "name": "All ZekeEloise quests with toggles",

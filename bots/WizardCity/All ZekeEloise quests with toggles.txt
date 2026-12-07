@@ -101,7 +101,7 @@ setvar DoZafaria = True                       # True = Does World
 
 #AVALON TOGGLES
 
-setvar AcceptAvalonQuest = False              # True = talk to Zeke to accept "Crowology"
+setvar AcceptAvalonQuest = True               # True = talk to Zeke to accept "Crowology"
 setvar TurnInAvalonQuest = True               # True = go back to Zeke at the end
 setvar DoAvalon = True                        # True = Does World
 
@@ -670,6 +670,24 @@ block teleporter7 {
     mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
     sleep 0.25
     call teleport_world
+}
+
+block to_main {
+    sleep 4
+    mass sendkey ESC, .01
+    sleep 1
+    mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+    sleep 1
+    mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+    sleep 8
+    sleep 0.5
+    mass sendkey ENTER, 0.05
+    sleep 0.1
+    mass sendkey ENTER, 0.05
+    sleep 0.1
+    mass sendkey ENTER, 0.05
+    mass waitforzonechange completion
+    sleep 1
 }
 
 # ---------------------------------------------------------
@@ -4490,25 +4508,19 @@ if DoZeke = True {
     print 'Traveling to Mausoleum West'
     mass tp XYZ(1232.829, 60.670, -0.009)
     call dungeon
-    call combat
 #Mausoleum West<->Next Room
     print 'Traveling to Next Room'
-    mass tp XYZ(1648.651, -60.455, -0.001)
+    mass tp XYZ(1640.275, 135.272, -0.002)
     mass waitforzonechange completion
     sleep 1
-#Next Room Combat
-    sleep 1
-    call combat
 #Bastion Khrycket
     print 'Collecting: Bastion Khrycket'
     mass tp XYZ(1640.275, 135.272, -0.002)
     sleep 1
     call collect
-#Mausoleum West<->Mausoleum
-    print 'Traveling to Mausoleum'
-    mass tp XYZ(-1623.157, 27.104, 0.000)
-    mass waitforzonechange completion
-    sleep 1
+#Back to Menu
+    print 'Going to main menu to avoid combat'
+    call to_main
 #Mausoleum<->HUB
     print 'Traveling to HUB'
     mass tp XYZ(-1.548, 1866.033, -0.002)
@@ -6338,16 +6350,8 @@ if DoEloise = True {
     print 'Traveling to Gaurd Complex'
     mass tp XYZ(-5667.968, -6649.770, -62.654)
     call dungeon
-#COMBAT
-    print 'Entering Combat'
+    sleep 1
     call space
-    call combat
-    sleep 1
-#Gaurd Complex - To NEXT ROOM
-    print 'Traveling to NEXT ROOM'
-    mass tp XYZ(-4804.223, 21.632, 428.864)
-    call collect
-    sleep 1
 #Sky City LED Zeppelin
     print 'Collecting: Sky City LED Zeppelin'
     mass tp XYZ(4377.555, -393.269, 1410.707)

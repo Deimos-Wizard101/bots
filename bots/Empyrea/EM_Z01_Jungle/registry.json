@@ -29,9 +29,9 @@
       "world": "Empyrea",
       "author": "Discord: minemidnight",
       "format": "bot",
-      "clients": "> 1",
+      "clients": ">= 1",
       "description": "",
-      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming (2).txt"
+      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming - SecretTunnel.txt"
     },
     {
       "name": "Secret Tunnel Farming",
@@ -39,9 +39,9 @@
       "world": "Empyrea",
       "author": "Discord: minemidnight",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
-      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming.txt"
+      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming - SecretTunnelAriel JungleFlying Squid Ink.txt"
     },
     {
       "name": "Secret Tunnel with health gathering",
@@ -61,7 +61,7 @@
       "format": "bot",
       "clients": "> 4",
       "description": "",
-      "path": "bots/Empyrea/EM_Z01_Jungle/UPDATED Secret Tunnel + simplified spider monkeys.txt"
+      "path": "bots/Empyrea/EM_Z01_Jungle/UPDATED Secret Tunnel + simplified spider monkeys - tunnelbot.txt"
     }
   ]
 }

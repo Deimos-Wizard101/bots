@@ -19,7 +19,7 @@ p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
 sleep 2
 p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
 sleep 2
-mass waitforzonechange cpmpletion
+mass waitforzonechange completion
 sleep 2
 
 #tp to first fight

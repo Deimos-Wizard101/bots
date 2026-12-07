@@ -1,7 +1,7 @@
 {
   "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
   "world": "Marleybone",
-  "count": 7,
+  "count": 6,
   "bots": [
     {
       "name": "Counterweight East and West",
@@ -11,7 +11,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West (2).txt"
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West - Bellows.txt"
     },
     {
       "name": "Counterweight East and West",
@@ -21,7 +21,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West.txt"
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West - counterweight eastbot 1player.txt"
     },
     {
       "name": "Counterweight East Farm",
@@ -51,17 +51,7 @@
       "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0 (2).txt"
-    },
-    {
-      "name": "FoolProofPeppers_Counterweight_East Version 1.0",
-      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
-      "world": "Marleybone",
-      "author": "Discord: Apollo",
-      "format": "expertmode",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0.txt"
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0 - Single Player.txt"
     },
     {
       "name": "Scrap Iron Farm - Counterweight East",

@@ -1,7 +1,7 @@
 {
   "zone": "Mirage",
   "world": "Mirage",
-  "count": 13,
+  "count": 12,
   "bots": [
     {
       "name": "Epic Opal farm (Sand of Time)",
@@ -39,9 +39,9 @@
       "world": "Mirage",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 4",
       "description": "",
-      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) (2).txt"
+      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulture CPbot 4players.txt"
     },
     {
       "name": "Ghulture Couch Potato Bot (4 Players Only)",
@@ -49,9 +49,9 @@
       "world": "Mirage",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "> 4",
+      "clients": ">= 1",
       "description": "",
-      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only).txt"
+      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulturescps.txt"
     },
     {
       "name": "King Art - Mirage Spellement Farm Dumoozid",
@@ -61,7 +61,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid (2).txt"
+      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid - Mr.Clean Spellements.txt"
     },
     {
       "name": "King Art - Mirage Spellement Farm Dumoozid",
@@ -71,7 +71,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid.txt"
+      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid - dumoozid.txt"
     },
     {
       "name": "Mirage Couch Potato Bot (1-4 Players)",
@@ -112,16 +112,6 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
-    },
-    {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
-      "world": "WizardCity",
-      "author": "Discord: kiki the wart",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
     {
       "name": "All ZekeEloise quests with toggles",

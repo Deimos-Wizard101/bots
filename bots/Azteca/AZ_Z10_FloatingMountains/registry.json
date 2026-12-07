@@ -19,9 +19,19 @@
       "world": "Azteca",
       "author": "Discord: Lvsy",
       "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - HatchPepper.txt"
+    },
+    {
+      "name": "Hatch Pepper Farm",
+      "zone": "Azteca/AZ_Z10_FloatingMountains",
+      "world": "Azteca",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm (2).txt"
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - Multiclient MultiWizard HatchPepper.txt"
     },
     {
       "name": "Hatch Pepper Farm",
@@ -31,17 +41,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm (3).txt"
-    },
-    {
-      "name": "Hatch Pepper Farm",
-      "zone": "Azteca/AZ_Z10_FloatingMountains",
-      "world": "Azteca",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm.txt"
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - message.txt"
     },
     {
       "name": "Tutorial Character Creation Bot",

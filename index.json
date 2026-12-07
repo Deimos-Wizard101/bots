@@ -1,6 +1,6 @@
 {
   "generated_by": "scripts/registry.py",
-  "count": 787,
+  "count": 704,
   "worlds": [
     "Ahmarra",
     "Aquila",
@@ -49,30 +49,30 @@
   "zones": {
     "Ahmarra/AH_Z10_DarkWaterTrench": 1,
     "Aquila": 3,
-    "Aquila/AQ_Z00_Hub": 18,
+    "Aquila/AQ_Z00_Hub": 16,
     "Aquila/Interiors/AQ_Z00_I01_GorgonCave": 2,
     "Arcanum": 3,
-    "Avalon": 24,
+    "Avalon": 17,
     "Avalon/AV_Z02_HighRoad": 4,
     "Avalon/AV_Z03_CaerLyon": 2,
     "Avalon/AV_Z04_TheWild": 1,
     "Avalon/AV_Z11_CrystalCaves": 2,
     "Avalon/Interiors/AV_Z10_TombOfArtorius_Ruined": 1,
-    "Azteca": 17,
+    "Azteca": 12,
     "Azteca/AZ_Z03_MangroveMarsh": 1,
     "Azteca/AZ_Z10_FloatingMountains": 5,
     "Azteca/AZ_Z11_TwinGiants": 4,
     "Azteca/Interiors/AZ_Z06_Clearing01": 2,
-    "Celestia": 34,
-    "Celestia/CL_Hub": 9,
-    "Celestia/CL_Z10_Kingdom_Of_The_Crabs": 6,
-    "Darkmoor": 12,
-    "Darkmoor/DM_Z01_Graveholm": 5,
+    "Celestia": 17,
+    "Celestia/CL_Hub": 6,
+    "Celestia/CL_Z10_Kingdom_Of_The_Crabs": 5,
+    "Darkmoor": 10,
+    "Darkmoor/DM_Z01_Graveholm": 3,
     "Darkmoor/DM_Z02_MortalPlain": 3,
-    "Darkmoor/DM_Z03_HowlingLands": 4,
-    "Darkmoor/DM_Z04_BlackLagoon": 6,
-    "Darkmoor/DM_Z05_ScholomanceEntrance": 4,
-    "DragonSpire": 43,
+    "Darkmoor/DM_Z03_HowlingLands": 1,
+    "Darkmoor/DM_Z04_BlackLagoon": 4,
+    "Darkmoor/DM_Z05_ScholomanceEntrance": 1,
+    "DragonSpire": 26,
     "DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library": 2,
     "DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza": 1,
     "DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_Gauntlet_5Room": 1,
@@ -81,42 +81,42 @@
     "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena": 4,
     "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone": 1,
     "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Cave1": 1,
-    "Empyrea": 17,
+    "Empyrea": 16,
     "Empyrea/EM_Z01_Jungle": 6,
     "Empyrea/EM_Z02_Zanadu": 2,
     "Empyrea/EM_Z03_OuterAthanor": 1,
     "Empyrea/EM_Z04_InnerAthanor": 1,
-    "Empyrea/EM_Z07_NimbusCitadel": 4,
+    "Empyrea/EM_Z07_NimbusCitadel": 2,
     "Empyrea/EM_Z09_NWAeroplains": 4,
     "Empyrea/EM_Z14_ChaosJungle": 1,
     "Empyrea/EM_Z15_Nexus": 1,
-    "Empyrea/EM_Z16_Husk": 4,
+    "Empyrea/EM_Z16_Husk": 3,
     "Empyrea/Interiors/EM_Z01_RaiderTunnels": 2,
     "Empyrea/Interiors/EM_Z05_NodoChord": 1,
     "G14_DM": 2,
     "G14_DM/DM_Z01_CastleDarkmoor": 3,
     "G14_DM/DM_Z06_Bridge": 1,
-    "G14_DM/DM_Z07_Graveyard": 5,
+    "G14_DM/DM_Z07_Graveyard": 3,
     "G14_HS": 1,
-    "G14_HS/HS_Z01_ZigazagUpper": 5,
+    "G14_HS/HS_Z01_ZigazagUpper": 4,
     "G14_SB/SB_Z01_KimbaalungVillage": 3,
-    "General": 98,
-    "Grizzleheim": 29,
+    "General": 85,
+    "Grizzleheim": 11,
     "Grizzleheim/GH_AbandCity/GH_EntranceHall": 3,
     "Grizzleheim/GH_HFjord/GH_Austrilund": 2,
-    "Grizzleheim/GH_HFjord/GH_HFjord": 7,
+    "Grizzleheim/GH_HFjord/GH_HFjord": 4,
     "Grizzleheim/GH_HFjord/GH_Vestrilund": 9,
     "Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well": 3,
     "Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04": 1,
     "Grizzleheim/GH_Hero": 4,
     "Grizzleheim/GH_MainHub": 1,
-    "Grizzleheim/GH_Wolf": 4,
+    "Grizzleheim/GH_Wolf": 2,
     "Heroic_Dungeons_01/AQ_HEROIC_Zeus_100": 1,
-    "Housing": 6,
+    "Housing": 5,
     "Housing_AR_Dormroom": 1,
     "Housing_AV_Gauntlet/AV_Gauntlet_01/AV_Gauntlet_01_01": 1,
     "Housing_GHGauntlet": 2,
-    "Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01": 2,
+    "Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01": 1,
     "Housing_Gauntlet_Highlands": 1,
     "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int02": 1,
     "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03": 1,
@@ -128,69 +128,68 @@
     "Housing_Gauntlet_Swamp": 3,
     "Housing_Gauntlet_Train": 1,
     "Housing_Guild/GuildStarter_Ext": 1,
-    "Housing_MonsterMagicArena/Interior": 2,
+    "Housing_MonsterMagicArena/Interior": 1,
     "Housing_PA_Gauntlet/PA_Gauntlet_01/PA_Gauntlet_01_01": 1,
     "Housing_SkyCastle": 1,
-    "Karamelle": 10,
+    "Karamelle": 9,
     "Karamelle/KM_Z00_HUB": 3,
     "Karamelle/KM_Z04_Sweetzburg": 2,
-    "Khrysalis": 23,
+    "Khrysalis": 17,
     "Khrysalis/Interiors/KR_Z12_I03_Galleries": 1,
     "Khrysalis/KR_Z01_SilentMarket": 1,
-    "Khrysalis/KR_Z02_MoonCliffs": 1,
     "Khrysalis/KR_Z06_CrescentBeach": 1,
     "Khrysalis/KR_Z07_RuinedAlcazar": 1,
     "Khrysalis/KR_Z09_MantisCity": 4,
     "Khrysalis/KR_Z11_TheHive": 1,
     "Khrysalis/KR_Z12_ShadowPalace": 5,
-    "Krokotopia": 36,
+    "Krokotopia": 12,
     "Krokotopia/KT_Krokosphinx/KT_EntranceHall": 1,
     "Krokotopia/KT_Pyramid/KT_Hall": 2,
     "Krokotopia/KT_Pyramid/KT_PalaceOfFire": 2,
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I08_Storage_A_Int": 1,
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z05I09_Storage_B_Int": 1,
-    "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium": 6,
+    "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium": 5,
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I02_Gutter": 1,
     "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis": 4,
     "Krokotopia/KT_Selenopolis/KT_Z07_Garden": 1,
     "Krokotopia/KT_Tomb/Interiors/KT_Crypt06_Map02_Ice": 1,
     "Krokotopia/KT_Tomb/KT_Barracks": 1,
     "Krokotopia/KT_Tomb/KT_WellOfSpirits": 2,
-    "Lemuria": 9,
+    "Lemuria": 8,
     "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner": 1,
     "Lemuria/Interiors/LM_Z05_I02_Cave": 1,
     "Lemuria/LM_Z01_WildLands": 1,
     "Lemuria/LM_Z02_UrsaiVillage": 1,
     "Lemuria/LM_Z07_Heap": 1,
-    "Marleybone": 41,
+    "Marleybone": 14,
     "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom": 3,
     "Marleybone/G14_Gauntlet/MB_Z06_Rooftop": 2,
-    "Marleybone/MB_BigBen/MB_CounterweightEast": 7,
+    "Marleybone/MB_BigBen/MB_CounterweightEast": 6,
     "Marleybone/MB_BigBen/MB_CounterweightWest": 1,
     "Marleybone/MB_BigBen/MB_Museum_XTRA_C04": 1,
-    "Marleybone/MB_Hub": 3,
-    "Marleybone/MB_ScotlandYard/MB_Roof": 7,
+    "Marleybone/MB_Hub": 2,
+    "Marleybone/MB_ScotlandYard/MB_Roof": 6,
     "Marleybone/MB_Station/MB_Airport_Instance01": 3,
     "Marleybone/MB_Station/MB_HydePark": 1,
-    "Mirage": 13,
-    "Mirage/Interiors/MR_Z04_BaronsAudienceChamber": 3,
-    "Mirage/MR_Z00_Hub": 9,
+    "Mirage": 12,
+    "Mirage/Interiors/MR_Z04_BaronsAudienceChamber": 2,
+    "Mirage/MR_Z00_Hub": 7,
     "Mirage/MR_Z02_Aggrobah": 1,
     "Mirage/MR_Z07_ThievesDen": 1,
     "MonthlyEvents": 9,
     "MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02": 2,
     "MonthlyEvents/ME_Sinbad/ME_Sinbad_Int02": 2,
-    "MooShu": 40,
+    "MooShu": 16,
     "MooShu/Interiors/MS_PageEvent_BossRoom": 1,
     "MooShu/MS_Catmandu": 2,
-    "MooShu/MS_Death/MS_Death_Hub_RuinedTemple": 10,
+    "MooShu/MS_Death/MS_Death_Hub_RuinedTemple": 9,
     "MooShu/MS_Death/MS_Death_Zone1_BurialGround": 1,
     "MooShu/MS_Death/MS_Death_Zone2_HauntedVillage": 1,
     "MooShu/MS_Hub": 6,
     "MooShu/MS_Plague/MS_Plague_Hub_FarmVillage": 3,
     "MooShu/MS_Plague/MS_Plague_Zone1_WaterfallCave": 2,
     "MooShu/MS_War/MS_War_BattlefieldA": 1,
-    "MooShu/MS_War/MS_War_RuinedVillage_Hub": 4,
+    "MooShu/MS_War/MS_War_RuinedVillage_Hub": 3,
     "Novus": 6,
     "Novus/NV_Z01_Conatus": 1,
     "Novus/NV_Z02_StoneOfHeaven": 1,
@@ -198,19 +197,19 @@
     "Novus/NV_Z05_LaVilleRose": 2,
     "Novus/NV_Z06_NucleusGallery": 3,
     "Polaris": 7,
-    "Polaris/PL_Z04_UrvilleStation": 2,
-    "Polaris/PL_Z07_BorealisPeaks": 4,
+    "Polaris/PL_Z04_UrvilleStation": 1,
+    "Polaris/PL_Z07_BorealisPeaks": 3,
     "ThePhantomZoneWorld": 1,
-    "Wallaru": 13,
+    "Wallaru": 12,
     "Wallaru/Interiors/WL_Z01_I01_Bank": 2,
-    "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon": 5,
+    "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon": 3,
     "Wallaru/WL_Z01_Hub": 2,
-    "Wallaru/WL_Z02_Outback": 3,
+    "Wallaru/WL_Z02_Outback": 2,
     "Wallaru/WL_Z04_TheDreaming": 1,
     "Wallaru/WL_Z05_Wobbegong_JT": 5,
     "Wallaru/WL_Z06_CollieRanch": 1,
     "Wallaru/WL_Z08_BillabongResort": 1,
-    "WizardCity": 55,
+    "WizardCity": 40,
     "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01": 2,
     "WizardCity/Interiors/WC_CastleTours": 4,
     "WizardCity/Interiors/WC_Housing_Dorm_Interior": 1,
@@ -224,17 +223,17 @@
     "WizardCity/WC_Streets/Interiors/WC_Unicorn_T2": 1,
     "WizardCity/WC_Streets/WC_Catacombs": 2,
     "WizardCity/WC_Streets/WC_Catacombs_B": 1,
-    "WizardCity/WC_Streets/WC_Cyclops": 2,
+    "WizardCity/WC_Streets/WC_Cyclops": 1,
     "WizardCity/WC_Streets/WC_Drains/Z00_ClubBackyard": 1,
     "WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB": 1,
     "WizardCity/WC_Streets/WC_HauntedCave": 1,
     "WizardCity/WC_Streets/WC_OldeTown": 4,
     "WizardCity/WC_Streets/WC_Triton": 3,
     "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater": 8,
-    "WizardCity/WC_Streets/WC_Unicorn": 10,
-    "Wysteria": 23,
-    "Zafaria": 10,
-    "Zafaria/ZF_Z00_Hub": 19,
+    "WizardCity/WC_Streets/WC_Unicorn": 7,
+    "Wysteria": 4,
+    "Zafaria": 6,
+    "Zafaria/ZF_Z00_Hub": 18,
     "Zafaria/ZF_Z03_Savannah": 1,
     "Zafaria/ZF_Z05_Zamunda_Outskirts": 2,
     "Zafaria/ZF_Z06_Zamunda": 1,
@@ -309,27 +308,27 @@
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
       "author": "Discord: trevor",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus (2).txt"
-    },
-    {
-      "name": "mount olympus",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: trevor",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus (3).txt"
-    },
-    {
-      "name": "mount olympus",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: trevor",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus.txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - Mount Olympus Final.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - mount 3.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - mount elephant.txt"
     },
     {
       "name": "Mount Olympus Bot (1-4 Players)",
@@ -341,22 +340,13 @@
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot (1-4 Players).txt"
     },
     {
-      "name": "Mount Olympus Bot [1-4 Wizards]",
+      "name": "Mount Olympus GOTY Edition",
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
-      "author": "Discord: JeFe",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards] (2).txt"
-    },
-    {
-      "name": "Mount Olympus Bot [1-4 Wizards]",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: JeFe",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards].txt"
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition - 100 hp loop dialogue fix Mount Olympus.txt"
     },
     {
       "name": "Mount Olympus GOTY Edition",
@@ -365,16 +355,7 @@
       "author": "Discord: 라툴",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition (2).txt"
-    },
-    {
-      "name": "Mount Olympus GOTY Edition",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: 라툴",
-      "format": "expertmode",
-      "clients": "> 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition.txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition - MountOlympus.txt"
     },
     {
       "name": "My Tartarus bot",
@@ -383,7 +364,7 @@
       "author": "Discord: Hoss",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot (2).txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot - TartarusSt.txt"
     },
     {
       "name": "My Tartarus bot",
@@ -392,7 +373,7 @@
       "author": "Discord: Hoss",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot.txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot - message.txt"
     },
     {
       "name": "Sand Squid Tentacle bot, (amber & Mastery Amulets)",
@@ -446,7 +427,7 @@
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Aquila/Interiors/AQ_Z00_I01_GorgonCave/Gladiator Dimachaerus 1-4 Wizards (2).txt"
+      "path": "bots/Aquila/Interiors/AQ_Z00_I01_GorgonCave/Gladiator Dimachaerus 1-4 Wizards - Gladiator Dimachaerus amber farm.txt"
     },
     {
       "name": "Gladiator Dimachaerus 1-4 Wizards",
@@ -455,7 +436,7 @@
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Aquila/Interiors/AQ_Z00_I01_GorgonCave/Gladiator Dimachaerus 1-4 Wizards.txt"
+      "path": "bots/Aquila/Interiors/AQ_Z00_I01_GorgonCave/Gladiator Dimachaerus 1-4 Wizards - Gladiator Dimachaerus.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -464,7 +445,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts (2).txt"
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - Buypotions.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -473,7 +454,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "> 4",
-      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts (3).txt"
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - universal sigil template EXPERTMODE.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -482,7 +463,16 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - universal sigil template.txt"
+    },
+    {
+      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
+      "zone": "Avalon",
+      "world": "Avalon",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "path": "bots/Avalon/(EXPERTMODE) ARC 2 Main Quest Tree Bots - AvalonMainQuestTreeP2-Client.txt"
     },
     {
       "name": "Avalon - [SOLO] Jabberwock Farming",
@@ -509,7 +499,7 @@
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Avalon/Avalon - Zeke Bot (2).txt"
+      "path": "bots/Avalon/Avalon - Zeke Bot - 8 Avalon Zeke Fix.txt"
     },
     {
       "name": "Avalon - Zeke Bot",
@@ -518,7 +508,7 @@
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Avalon/Avalon - Zeke Bot (3).txt"
+      "path": "bots/Avalon/Avalon - Zeke Bot - 8 Avalon Zeke.txt"
     },
     {
       "name": "Avalon - Zeke Bot",
@@ -527,16 +517,7 @@
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Avalon/Avalon - Zeke Bot (4).txt"
-    },
-    {
-      "name": "Avalon - Zeke Bot",
-      "zone": "Avalon",
-      "world": "Avalon",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Avalon/Avalon - Zeke Bot.txt"
+      "path": "bots/Avalon/Avalon - Zeke Bot - message.txt"
     },
     {
       "name": "Avalon Cantrip Chests",
@@ -572,16 +553,7 @@
       "author": "Discord: SilentKuudere",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Avalon/Five Boxes Event (Avalon) Bot (2).txt"
-    },
-    {
-      "name": "Five Boxes Event (Avalon) Bot",
-      "zone": "Avalon",
-      "world": "Avalon",
-      "author": "Discord: SilentKuudere",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Avalon/Five Boxes Event (Avalon) Bot (3).txt"
+      "path": "bots/Avalon/Five Boxes Event (Avalon) Bot - Five Boxes Avalon Bot.txt"
     },
     {
       "name": "Five Boxes Event (Avalon) Bot",
@@ -590,16 +562,7 @@
       "author": "Discord: SilentKuudere",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Avalon/Five Boxes Event (Avalon) Bot (4).txt"
-    },
-    {
-      "name": "Five Boxes Event (Avalon) Bot",
-      "zone": "Avalon",
-      "world": "Avalon",
-      "author": "Discord: SilentKuudere",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Avalon/Five Boxes Event (Avalon) Bot.txt"
+      "path": "bots/Avalon/Five Boxes Event (Avalon) Bot - message.txt"
     },
     {
       "name": "Lambent Fire Bot",
@@ -617,7 +580,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Avalon/Stone Skeleton Keys (Bane Wyrm) (2).txt"
+      "path": "bots/Avalon/Stone Skeleton Keys (Bane Wyrm) - STONE KEY DROP - Avalon - Lair of the Bane Wyrm Sigil.txt"
     },
     {
       "name": "Stone Skeleton Keys (Bane Wyrm)",
@@ -626,7 +589,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Avalon/Stone Skeleton Keys (Bane Wyrm) (3).txt"
+      "path": "bots/Avalon/Stone Skeleton Keys (Bane Wyrm) - STONE KEY DROP P1 TO P4 QUICKSELLS ALL-ExceptSTONEkeys - Avalon - Lair of th.txt"
     },
     {
       "name": "Stone Skeleton Keys (Bane Wyrm)",
@@ -635,7 +598,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Avalon/Stone Skeleton Keys (Bane Wyrm).txt"
+      "path": "bots/Avalon/Stone Skeleton Keys (Bane Wyrm) - STONE KEY DROP P1 TO P4 QUICKSELLS ALL-NOcrowns-NOjewels - Avalon - Lair of.txt"
     },
     {
       "name": "Jabberwock (rewrite)",
@@ -698,7 +661,7 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Avalon/AV_Z04_TheWild/Healing IV Reagent Farmers (Multi-client compatible).txt"
+      "path": "bots/Avalon/AV_Z04_TheWild/Healing IV Reagent Farmers (Multi-client compatible) - TheWild reagents.txt"
     },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -707,7 +670,7 @@
       "author": "Discord: Emily",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Avalon/AV_Z11_CrystalCaves/Arc 2 Spellements (Cantrip Chests).txt"
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Arc 2 Spellements (Cantrip Chests) - crystal caves cantrip.txt"
     },
     {
       "name": "GUILD MUSEUM CRYSTAL CAVES",
@@ -726,6 +689,15 @@
       "format": "bot",
       "clients": "> 1",
       "path": "bots/Avalon/Interiors/AV_Z10_TombOfArtorius_Ruined/Spellucher.txt"
+    },
+    {
+      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
+      "zone": "Azteca",
+      "world": "Azteca",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "path": "bots/Azteca/(EXPERTMODE) ARC 2 Main Quest Tree Bots - AztecaMainQuestTreeP2-Client.txt"
     },
     {
       "name": "(EXPERTMODE) Axantho Crab LVL95+ Jewel Farming Bot",
@@ -761,7 +733,7 @@
       "author": "Discord: AWM",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Azteca/Azteca Zeke Bot (2).txt"
+      "path": "bots/Azteca/Azteca Zeke Bot - Azteca Zeke Bot.txt"
     },
     {
       "name": "Azteca Zeke Bot",
@@ -770,7 +742,7 @@
       "author": "Discord: DooF",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Azteca/Azteca Zeke Bot.txt"
+      "path": "bots/Azteca/Azteca Zeke Bot - Azteca.txt"
     },
     {
       "name": "Bone Dragon Azteca (SOLO)",
@@ -791,13 +763,13 @@
       "path": "bots/Azteca/Potent TrapSharpen Blade TC Farming Bot.txt"
     },
     {
-      "name": "Shatter TC Farming for Azteca Raid",
+      "name": "The Lost Pages - Azteca Bone Dragon Mount",
       "zone": "Azteca",
       "world": "Azteca",
-      "author": "Discord: Lind",
-      "format": "bot",
+      "author": "Discord: Cheeto",
+      "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Azteca/Shatter TC Farming for Azteca Raid.txt"
+      "path": "bots/Azteca/The Lost Pages - Azteca Bone Dragon Mount - The Lost Pages - Bone Dragon Farmer p1-4 updated.txt"
     },
     {
       "name": "The Lost Pages - Azteca Bone Dragon Mount",
@@ -806,16 +778,7 @@
       "author": "Discord: Cheeto",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Azteca/The Lost Pages - Azteca Bone Dragon Mount (2).txt"
-    },
-    {
-      "name": "The Lost Pages - Azteca Bone Dragon Mount",
-      "zone": "Azteca",
-      "world": "Azteca",
-      "author": "Discord: Cheeto",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/Azteca/The Lost Pages - Azteca Bone Dragon Mount.txt"
+      "path": "bots/Azteca/The Lost Pages - Azteca Bone Dragon Mount - The Lost Pages - Bone Dragon Farmer p1-4.txt"
     },
     {
       "name": "Agave Leaves Mangrove Marsh Reagent Farm (+ Black Lotus, Deep Mushroom, and Red Mandrake)",
@@ -841,8 +804,17 @@
       "world": "Azteca",
       "author": "Discord: Lvsy",
       "format": "expertmode",
+      "clients": ">= 1",
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - HatchPepper.txt"
+    },
+    {
+      "name": "Hatch Pepper Farm",
+      "zone": "Azteca/AZ_Z10_FloatingMountains",
+      "world": "Azteca",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm (2).txt"
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - Multiclient MultiWizard HatchPepper.txt"
     },
     {
       "name": "Hatch Pepper Farm",
@@ -851,16 +823,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm (3).txt"
-    },
-    {
-      "name": "Hatch Pepper Farm",
-      "zone": "Azteca/AZ_Z10_FloatingMountains",
-      "world": "Azteca",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm.txt"
+      "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm - message.txt"
     },
     {
       "name": "Tutorial Character Creation Bot",
@@ -877,8 +840,8 @@
       "world": "Azteca",
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions (2).txt"
+      "clients": ">= 1",
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions - xibalba no hitter.txt"
     },
     {
       "name": "XIBALBA - 2 Versions",
@@ -886,17 +849,8 @@
       "world": "Azteca",
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions.txt"
-    },
-    {
-      "name": "Xibalba Bot (only the first 3 bosses)",
-      "zone": "Azteca/AZ_Z11_TwinGiants",
-      "world": "Azteca",
-      "author": "Discord: vinse.e",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses) (2).txt"
+      "clients": "> 2",
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions - xibalba.txt"
     },
     {
       "name": "Xibalba Bot (only the first 3 bosses)",
@@ -905,7 +859,16 @@
       "author": "Discord: vinse.e",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses).txt"
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses) - STORMRIDER HARE MOUNT - DuringHoliday-Levels90 P1 TO P4 QUICKSELLS ALL.txt"
+    },
+    {
+      "name": "Xibalba Bot (only the first 3 bosses)",
+      "zone": "Azteca/AZ_Z11_TwinGiants",
+      "world": "Azteca",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses) - Xibalba.txt"
     },
     {
       "name": "EASYMODE universal sigil farmer",
@@ -923,7 +886,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Azteca/Interiors/AZ_Z06_Clearing01/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/Azteca/Interiors/AZ_Z06_Clearing01/UPDATED Feb, 2nd All my useful scripts - universal sigil template EASYMODE.txt"
     },
     {
       "name": "(EXPERT MODE) Big Salgio [ Rank 7 Spellements ] [2 wizards]",
@@ -950,15 +913,6 @@
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 3",
-      "path": "bots/Celestia/Celestia Cantrip Chest Farm (2).txt"
-    },
-    {
-      "name": "Celestia Cantrip Chest Farm",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 3",
       "path": "bots/Celestia/Celestia Cantrip Chest Farm.txt"
     },
     {
@@ -967,26 +921,8 @@
       "world": "Celestia",
       "author": "Discord: syrup",
       "format": "bot",
-      "clients": "> 3",
-      "path": "bots/Celestia/Celestia Main Quest Tree (2).txt"
-    },
-    {
-      "name": "Celestia Main Quest Tree",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: syrup",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Celestia/Celestia Main Quest Tree (3).txt"
-    },
-    {
-      "name": "Celestia Main Quest Tree",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: syrup",
-      "format": "bot",
       "clients": "> 1",
-      "path": "bots/Celestia/Celestia Main Quest Tree (4).txt"
+      "path": "bots/Celestia/Celestia Main Quest Tree - CELESTIA.txt"
     },
     {
       "name": "Celestia Main Quest Tree",
@@ -995,16 +931,7 @@
       "author": "Discord: syrup",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Celestia/Celestia Main Quest Tree (5).txt"
-    },
-    {
-      "name": "Celestia Main Quest Tree",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: syrup",
-      "format": "bot",
-      "clients": "> 4",
-      "path": "bots/Celestia/Celestia Main Quest Tree.txt"
+      "path": "bots/Celestia/Celestia Main Quest Tree - message.txt"
     },
     {
       "name": "Celestia Pearl Bot",
@@ -1039,17 +966,8 @@
       "world": "Celestia",
       "author": "Discord: Capybara Onsen",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer (2).txt"
-    },
-    {
-      "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: Capybara Onsen",
-      "format": "bot",
       "clients": "> 1",
-      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer (3).txt"
+      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer - Portico with fixed dungeon exit.txt"
     },
     {
       "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
@@ -1058,7 +976,16 @@
       "author": "Discord: Capybara Onsen",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer.txt"
+      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer - portico shell.clam.pearl.kelp.chest farmer.faster.txt"
+    },
+    {
+      "name": "Portico ( aether,pearl,kelp,shell,clam,chest) farmer",
+      "zone": "Celestia",
+      "world": "Celestia",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Celestia/Portico ( aether,pearl,kelp,shell,clam,chest) farmer - portico shell.clam.pearl.kelp.chest farmer.txt"
     },
     {
       "name": "Queen Calpyso Badge Farm",
@@ -1079,42 +1006,6 @@
       "path": "bots/Celestia/Queen Calypso.txt"
     },
     {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (2).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (3).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (4).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots.txt"
-    },
-    {
       "name": "[P1 Only + Scale] Big Salgio (BOSS) - All Schools Ranks 3-7 Spellements - Celestia - The Chancel (Sigil)",
       "zone": "Celestia/CL_Hub",
       "world": "Celestia",
@@ -1122,24 +1013,6 @@
       "format": "expertmode",
       "clients": "==1",
       "path": "bots/Celestia/CL_Hub/[P1 Only + Scale] Big Salgio (BOSS) - All Schools Ranks 3-7 Spellements - Celestia - The Chancel (Sigil).txt"
-    },
-    {
-      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
-      "zone": "Celestia/CL_Hub",
-      "world": "Celestia",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Celestia/CL_Hub/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus) (2).txt"
-    },
-    {
-      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
-      "zone": "Celestia/CL_Hub",
-      "world": "Celestia",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Celestia/CL_Hub/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus) (3).txt"
     },
     {
       "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
@@ -1157,7 +1030,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED (2).txt"
+      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED - message.txt"
     },
     {
       "name": "Tempus stormfist SCALED",
@@ -1166,7 +1039,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": "> 3",
-      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED.txt"
+      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED - stormfist 3scale TESTED.txt"
     },
     {
       "name": "Trial of the Spheres Bot (Level Scaled)",
@@ -1175,7 +1048,7 @@
       "author": "Discord: ChubbleBlubber",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) (2).txt"
+      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) - Trial of Spheres Bot.txt"
     },
     {
       "name": "Trial of the Spheres Bot (Level Scaled)",
@@ -1184,16 +1057,7 @@
       "author": "Discord: ChubbleBlubber",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) (3).txt"
-    },
-    {
-      "name": "Trial of the Spheres Bot (Level Scaled)",
-      "zone": "Celestia/CL_Hub",
-      "world": "Celestia",
-      "author": "Discord: ChubbleBlubber",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled).txt"
+      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) - TrialSpheres.txt"
     },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -1202,7 +1066,7 @@
       "author": "Discord: Emily",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Arc 2 Spellements (Cantrip Chests).txt"
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Arc 2 Spellements (Cantrip Chests) - crustacean empire cantrip.txt"
     },
     {
       "name": "Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions",
@@ -1220,15 +1084,6 @@
       "author": "Discord: manny",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm (2).txt"
-    },
-    {
-      "name": "Silver Trumpet Vine Farm",
-      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
-      "world": "Celestia",
-      "author": "Discord: manny",
-      "format": "bot",
-      "clients": ">= 1",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm.txt"
     },
     {
@@ -1274,7 +1129,7 @@
       "author": "Discord: Jonnathanks",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Darkmoor/Darkmoor Zeke + Eloise (2).txt"
+      "path": "bots/Darkmoor/Darkmoor Zeke + Eloise - 19darkmoorelozeke.txt"
     },
     {
       "name": "Darkmoor Zeke + Eloise",
@@ -1283,16 +1138,7 @@
       "author": "Discord: Jonnathanks",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Darkmoor/Darkmoor Zeke + Eloise (3).txt"
-    },
-    {
-      "name": "Darkmoor Zeke + Eloise",
-      "zone": "Darkmoor",
-      "world": "Darkmoor",
-      "author": "Discord: Jonnathanks",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/Darkmoor/Darkmoor Zeke + Eloise.txt"
+      "path": "bots/Darkmoor/Darkmoor Zeke + Eloise - darkmoorsleeps.txt"
     },
     {
       "name": "Hierophant Of Destruction (Outsider Relic Farm)",
@@ -1301,7 +1147,7 @@
       "author": "Discord: 1stalen",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) (2).txt"
+      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) - Darkmoore Outsider Relic Farm.txt"
     },
     {
       "name": "Hierophant Of Destruction (Outsider Relic Farm)",
@@ -1310,7 +1156,7 @@
       "author": "Discord: 1stalen",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) (3).txt"
+      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) - Outsiderelicbot.txt"
     },
     {
       "name": "Hierophant Of Destruction (Outsider Relic Farm)",
@@ -1319,7 +1165,7 @@
       "author": "Discord: 1stalen",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm).txt"
+      "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) - PART 1.txt"
     },
     {
       "name": "Shane Von Shane SKIP [Darkmoor]",
@@ -1340,22 +1186,13 @@
       "path": "bots/Darkmoor/Yevgeny Only Farming (Darkmoor Lvl 100).txt"
     },
     {
-      "name": "Darkmoor cantrip bots",
+      "name": "Sanderson Sister Bot",
       "zone": "Darkmoor/DM_Z01_Graveholm",
       "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z01_Graveholm/Darkmoor cantrip bots (2).txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z01_Graveholm",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z01_Graveholm/Darkmoor cantrip bots.txt"
+      "author": "Discord: NolimitJay🛅",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot - Sister Sanderson Sigil.txt"
     },
     {
       "name": "Sanderson Sister Bot",
@@ -1364,7 +1201,7 @@
       "author": "Discord: NolimitJay🛅",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot (2).txt"
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot - sanderon sister teamup.txt"
     },
     {
       "name": "Sanderson Sister Bot",
@@ -1373,16 +1210,7 @@
       "author": "Discord: NolimitJay🛅",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot (3).txt"
-    },
-    {
-      "name": "Sanderson Sister Bot",
-      "zone": "Darkmoor/DM_Z01_Graveholm",
-      "world": "Darkmoor",
-      "author": "Discord: NolimitJay🛅",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot.txt"
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot - sanderson sister teamup.txt"
     },
     {
       "name": "Darkmoor cantrip bots",
@@ -1400,7 +1228,7 @@
       "author": "Discord: Haaris",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Darkmoor/DM_Z02_MortalPlain/Ichor bots Darkmoor.txt"
+      "path": "bots/Darkmoor/DM_Z02_MortalPlain/Ichor bots Darkmoor - Ichor farm Mortal Plain.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -1409,34 +1237,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "> 4",
-      "path": "bots/Darkmoor/DM_Z02_MortalPlain/UPDATED Feb, 2nd All my useful scripts.txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z03_HowlingLands",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z03_HowlingLands/Darkmoor cantrip bots (2).txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z03_HowlingLands",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z03_HowlingLands/Darkmoor cantrip bots.txt"
-    },
-    {
-      "name": "Headless Horseman (upto4P) Pumpkins, Fights & Heals",
-      "zone": "Darkmoor/DM_Z03_HowlingLands",
-      "world": "Darkmoor",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/Darkmoor/DM_Z03_HowlingLands/Headless Horseman (upto4P) Pumpkins, Fights & Heals (2).txt"
+      "path": "bots/Darkmoor/DM_Z02_MortalPlain/UPDATED Feb, 2nd All my useful scripts - universal realmhop reagent multi.txt"
     },
     {
       "name": "Headless Horseman (upto4P) Pumpkins, Fights & Heals",
@@ -1446,24 +1247,6 @@
       "format": "expertmode",
       "clients": "== 4",
       "path": "bots/Darkmoor/DM_Z03_HowlingLands/Headless Horseman (upto4P) Pumpkins, Fights & Heals.txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z04_BlackLagoon",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z04_BlackLagoon/Darkmoor cantrip bots (2).txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z04_BlackLagoon",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z04_BlackLagoon/Darkmoor cantrip bots.txt"
     },
     {
       "name": "Hierophant of Destruction",
@@ -1502,40 +1285,31 @@
       "path": "bots/Darkmoor/DM_Z04_BlackLagoon/Hierophant_of_Destruction_SingleClient.txt"
     },
     {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Darkmoor cantrip bots (2).txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Darkmoor cantrip bots (3).txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Darkmoor cantrip bots.txt"
-    },
-    {
       "name": "Ichor bots Darkmoor",
       "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
       "world": "Darkmoor",
       "author": "Discord: Haaris",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Ichor bots Darkmoor.txt"
+      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Ichor bots Darkmoor - Ichor farm Scholomance.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "path": "bots/DragonSpire/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Dragonspyre Main Quest Tree.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - DragonspyreMainQuestTreeP1-Client.txt"
     },
     {
       "name": "Ascendant Staff - Gurtok Firebender",
@@ -1562,7 +1336,7 @@
       "author": "Discord: Geeked",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4) (2).txt"
+      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4) - Gurtok demons AFK.txt"
     },
     {
       "name": "Malistaire Skip AFK bot (Dragonspyre 1 - 4)",
@@ -1571,7 +1345,16 @@
       "author": "Discord: Geeked",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4) (3).txt"
+      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4) - Malistaire Gurtok AFK.txt"
+    },
+    {
+      "name": "Malistaire Skip AFK bot (Dragonspyre 1 - 4)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: Geeked",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4) - Malistaire Skip AFK.txt"
     },
     {
       "name": "Malistaire Skip AFK bot (Dragonspyre 1 - 4)",
@@ -1580,16 +1363,7 @@
       "author": "Discord: Geeked",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4) (4).txt"
-    },
-    {
-      "name": "Malistaire Skip AFK bot (Dragonspyre 1 - 4)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: Geeked",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4).txt"
+      "path": "bots/DragonSpire/Malistaire Skip AFK bot (Dragonspyre 1 - 4) - maligurtoks logout.txt"
     },
     {
       "name": "Mushoo finished required.( lv 35-40 ) Arc 1 (elemental) spellments Farm",
@@ -1606,89 +1380,8 @@
       "world": "DragonSpire",
       "author": "Discord: homeyo",
       "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (10).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (11).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 3",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (2).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (3).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (4).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "> 3",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (5).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "> 4",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (6).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "> 1",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (7).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (8).txt"
-    },
-    {
-      "name": "Spellements Rank 2-6 (Boss Farming)",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) (9).txt"
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - 4 Scales Down All Schools Rank 2-6 Spellements - Dragonspyre - Zarathaxs.txt"
     },
     {
       "name": "Spellements Rank 2-6 (Boss Farming)",
@@ -1697,7 +1390,88 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 2",
-      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming).txt"
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Elemental Rank 2-6 Spellements 1 Scales Down - Dragonspyre - Plaza of Co.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 3",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Elemental Rank 2-6 Spellements 2 Scales Down - Dragonspyre - Plaza of Co.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 4",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Elemental Rank 2-6 Spellements 3 Scales Down - Dragonspyre - Plaza of Co.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Elemental Rank 2-6 Spellements Completely Solo - Dragonspyre - Plaza of.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Elemental Rank 2-6 Spellements Solo Merc or Friend - Dragonspyre - Plaza.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "> 3",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Spiritual Rank 2-6 Spellements 1 Scales Down - Dragonspyre - Vault 1933.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "> 3",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Spiritual Rank 2-6 Spellements 2 Scales Down - Dragonspyre - Vault 1933.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "> 4",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Spiritual Rank 2-6 Spellements 3 Scales Down - Dragonspyre - Vault 1933.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Spiritual Rank 2-6 Spellements Completely Solo - Dragonspyre - Vault 193.txt"
+    },
+    {
+      "name": "Spellements Rank 2-6 (Boss Farming)",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "> 1",
+      "path": "bots/DragonSpire/Spellements Rank 2-6 (Boss Farming) - Spiritual Rank 2-6 Spellements Solo Merc or Friend - Dragonspyre - Vault.txt"
     },
     {
       "name": "Spellements Tier 2 - Tier 6 Level Scaled",
@@ -1714,8 +1488,8 @@
       "world": "DragonSpire",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/DragonSpire/Zarathax bot (2).txt"
+      "clients": "> 4",
+      "path": "bots/DragonSpire/Zarathax bot - Zarathax Bot - 4p v2.txt"
     },
     {
       "name": "Zarathax bot",
@@ -1723,8 +1497,8 @@
       "world": "DragonSpire",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "> 4",
-      "path": "bots/DragonSpire/Zarathax bot.txt"
+      "clients": ">= 1",
+      "path": "bots/DragonSpire/Zarathax bot - Zarathax Bot.txt"
     },
     {
       "name": "Loremaster Bot",
@@ -1733,7 +1507,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot (2).txt"
+      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot - 2p loremaster.txt"
     },
     {
       "name": "Loremaster Bot",
@@ -1742,7 +1516,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot.txt"
+      "path": "bots/DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library/Loremaster Bot - Loremaster Bot 1-4 Players.txt"
     },
     {
       "name": "Earth Elemental Farming",
@@ -1777,17 +1551,8 @@
       "world": "DragonSpire",
       "author": "Discord: hail{legend}",
       "format": "bot",
-      "clients": "== 1",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (2).txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
-      "world": "DragonSpire",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
       "clients": "> 1",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (3).txt"
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - DS Reagents.txt"
     },
     {
       "name": "labyrinth reagents bot",
@@ -1796,7 +1561,7 @@
       "author": "Discord: hail{legend}",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (4).txt"
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - LavalilyOreMushroom.txt"
     },
     {
       "name": "labyrinth reagents bot",
@@ -1805,7 +1570,16 @@
       "author": "Discord: hail{legend}",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot.txt"
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - faster laybrinth.txt"
+    },
+    {
+      "name": "labyrinth reagents bot",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "world": "DragonSpire",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - labrinth reagents.txt"
     },
     {
       "name": "Arc 1 Elemental Spellements (Scaling)",
@@ -1868,7 +1642,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys] (2).txt"
+      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys] - MonkeyJewelFarmer.txt"
     },
     {
       "name": "(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys]",
@@ -1877,7 +1651,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys].txt"
+      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys] - message.txt"
     },
     {
       "name": "Aethyr Ore POST-UPDATE bot",
@@ -1949,7 +1723,7 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Empyrea/Healing IV Reagent Farmers (Multi-client compatible).txt"
+      "path": "bots/Empyrea/Healing IV Reagent Farmers (Multi-client compatible) - AerialShore reagents.txt"
     },
     {
       "name": "Jewel Farmer (10% PIP & ACC Pips!) 1-4 Players",
@@ -1993,8 +1767,8 @@
       "world": "Empyrea",
       "author": "Discord: minemidnight",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming (2).txt"
+      "clients": ">= 1",
+      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming - SecretTunnel.txt"
     },
     {
       "name": "Secret Tunnel Farming",
@@ -2002,8 +1776,8 @@
       "world": "Empyrea",
       "author": "Discord: minemidnight",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming.txt"
+      "clients": "> 1",
+      "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming - SecretTunnelAriel JungleFlying Squid Ink.txt"
     },
     {
       "name": "Secret Tunnel with health gathering",
@@ -2021,7 +1795,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Empyrea/EM_Z01_Jungle/UPDATED Secret Tunnel + simplified spider monkeys.txt"
+      "path": "bots/Empyrea/EM_Z01_Jungle/UPDATED Secret Tunnel + simplified spider monkeys - tunnelbot.txt"
     },
     {
       "name": "Alphoiled Again Badge",
@@ -2057,25 +1831,7 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Empyrea/EM_Z04_InnerAthanor/Healing IV Reagent Farmers (Multi-client compatible).txt"
-    },
-    {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea/EM_Z07_NimbusCitadel",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (2).txt"
-    },
-    {
-      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
-      "zone": "Empyrea/EM_Z07_NimbusCitadel",
-      "world": "Empyrea",
-      "author": "Discord: Monkeyman18",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (3).txt"
+      "path": "bots/Empyrea/EM_Z04_InnerAthanor/Healing IV Reagent Farmers (Multi-client compatible) - InnerAthanor reagents.txt"
     },
     {
       "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
@@ -2084,7 +1840,7 @@
       "author": "Discord: Monkeyman18",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (4).txt"
+      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming - Aethyr Ore bot.txt"
     },
     {
       "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
@@ -2093,7 +1849,7 @@
       "author": "Discord: Monkeyman18",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming.txt"
+      "path": "bots/Empyrea/EM_Z07_NimbusCitadel/Agave Nectar Aethyr Ore Comet Tail Reagent Farming - Empyria Reagent Farmer.txt"
     },
     {
       "name": "Storage-Based Gold Farming Bot",
@@ -2120,7 +1876,7 @@
       "author": "Discord: Pluto",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Master (2).txt"
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets) - mother.txt"
     },
     {
       "name": "Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets)",
@@ -2129,7 +1885,7 @@
       "author": "Discord: Pluto",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Master.txt"
+      "path": "bots/Empyrea/EM_Z09_NWAeroplains/Voltergeist bot for 1-2+ players (Lord of the Squall tc, Couch pots, Evil Magma Ps, Mastery amulets) - volt.txt"
     },
     {
       "name": "Empyrea spellements Cantrip Automatic",
@@ -2156,15 +1912,6 @@
       "author": "Discord: syrup",
       "format": "expertmode",
       "clients": "> 2",
-      "path": "bots/Empyrea/EM_Z16_Husk/(EXPERTMODE) Elemental Forest Arc 3 Spellements (2).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Elemental Forest Arc 3 Spellements",
-      "zone": "Empyrea/EM_Z16_Husk",
-      "world": "Empyrea",
-      "author": "Discord: syrup",
-      "format": "expertmode",
-      "clients": "> 4",
       "path": "bots/Empyrea/EM_Z16_Husk/(EXPERTMODE) Elemental Forest Arc 3 Spellements.txt"
     },
     {
@@ -2192,7 +1939,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys (2).txt"
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys - SpiderMonkeyBot.txt"
     },
     {
       "name": "UPDATED Secret Tunnel + simplified spider monkeys",
@@ -2201,7 +1948,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys.txt"
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys - spidermonkeys HPONLY.txt"
     },
     {
       "name": "Medulla (Brain Basher)",
@@ -2219,7 +1966,7 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/G14_DM/Healing IV Reagent Farmers (Multi-client compatible).txt"
+      "path": "bots/G14_DM/Healing IV Reagent Farmers (Multi-client compatible) - Graveyard Reagents.txt"
     },
     {
       "name": "Von Shane Amulets lv 100 farm",
@@ -2272,25 +2019,7 @@
       "world": "G14_DM",
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
-      "clients": "> 4",
-      "path": "bots/G14_DM/DM_Z07_Graveyard/Graveyard (4PLAYER) (FULL DUNGEON) (2).txt"
-    },
-    {
-      "name": "Graveyard (4PLAYER) (FULL DUNGEON)",
-      "zone": "G14_DM/DM_Z07_Graveyard",
-      "world": "G14_DM",
-      "author": "Discord: unfilteredwater {retired member}",
-      "format": "bot",
       "clients": "> 1",
-      "path": "bots/G14_DM/DM_Z07_Graveyard/Graveyard (4PLAYER) (FULL DUNGEON) (3).txt"
-    },
-    {
-      "name": "Graveyard (4PLAYER) (FULL DUNGEON)",
-      "zone": "G14_DM/DM_Z07_Graveyard",
-      "world": "G14_DM",
-      "author": "Discord: unfilteredwater {retired member}",
-      "format": "bot",
-      "clients": "> 4",
       "path": "bots/G14_DM/DM_Z07_Graveyard/Graveyard (4PLAYER) (FULL DUNGEON).txt"
     },
     {
@@ -2336,15 +2065,6 @@
       "author": "Discord: Capybara Onsen",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of scales (team up) (2).txt"
-    },
-    {
-      "name": "House of scales (team up)",
-      "zone": "G14_HS/HS_Z01_ZigazagUpper",
-      "world": "G14_HS",
-      "author": "Discord: Capybara Onsen",
-      "format": "bot",
-      "clients": "> 1",
       "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of scales (team up).txt"
     },
     {
@@ -2354,7 +2074,7 @@
       "author": "Discord: A$CE",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP (2).txt"
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP - House Scales Key Boss.txt"
     },
     {
       "name": "House of Scales - Sigil - Uses TP",
@@ -2363,7 +2083,7 @@
       "author": "Discord: A$CE",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP.txt"
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP - house of scales.txt"
     },
     {
       "name": "Hollow Mountain",
@@ -2426,7 +2146,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (2).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - JadeOni.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -2435,7 +2155,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (3).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Krokopatra.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -2444,7 +2164,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (4).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Malistare.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -2453,7 +2173,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (5).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Meowiarty.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -2462,7 +2182,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Nightshade.txt"
     },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -2471,7 +2191,7 @@
       "author": "Discord: Emily",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests).txt"
+      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) - saltmeadow cantrip.txt"
     },
     {
       "name": "Astraeus Farming (No Level Scaling) - Silver Trumpet Vines, Sunstone, Sandstone, Sea Dragon Pet)",
@@ -2498,7 +2218,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/Azoth Commons with Walking (2).txt"
+      "path": "bots/General/Azoth Commons with Walking - Azoth Commons Walking.txt"
     },
     {
       "name": "Azoth Commons with Walking",
@@ -2507,7 +2227,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/Azoth Commons with Walking.txt"
+      "path": "bots/General/Azoth Commons with Walking - Azoth Commons v2.1.txt"
     },
     {
       "name": "Azoth Scout Bots",
@@ -2588,34 +2308,7 @@
       "author": "Discord: GROOVE",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (2).txt"
-    },
-    {
-      "name": "Dream Stone Reagent Auto Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GROOVE",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (3).txt"
-    },
-    {
-      "name": "Dream Stone Reagent Auto Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GROOVE",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (4).txt"
-    },
-    {
-      "name": "Dream Stone Reagent Auto Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GROOVE",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (5).txt"
+      "path": "bots/General/Dream Stone Reagent Auto Bot - dreamstone.txt"
     },
     {
       "name": "Dream Stone Reagent Auto Bot",
@@ -2624,7 +2317,7 @@
       "author": "Discord: GROOVE",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (6).txt"
+      "path": "bots/General/Dream Stone Reagent Auto Bot - fixed dreamstone mass.txt"
     },
     {
       "name": "Dream Stone Reagent Auto Bot",
@@ -2632,8 +2325,8 @@
       "world": "General",
       "author": "Discord: GROOVE",
       "format": "bot",
-      "clients": "== 1",
-      "path": "bots/General/Dream Stone Reagent Auto Bot.txt"
+      "clients": ">= 1",
+      "path": "bots/General/Dream Stone Reagent Auto Bot - message.txt"
     },
     {
       "name": "Elemental Spellement Farm (Boris Blackrock)",
@@ -2661,15 +2354,6 @@
       "format": "expertmode",
       "clients": "==1",
       "path": "bots/General/Fantastic Fight Fest - Team Up Badges.txt"
-    },
-    {
-      "name": "Farm Any Mob",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/General/Farm Any Mob (2).txt"
     },
     {
       "name": "Farm Any Mob",
@@ -2723,7 +2407,7 @@
       "author": "Discord: DylanLD",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/Grizz + Wintertusk Zeke Bot (2).txt"
+      "path": "bots/General/Grizz + Wintertusk Zeke Bot - Wintertusk.txt"
     },
     {
       "name": "Grizz + Wintertusk Zeke Bot",
@@ -2732,7 +2416,7 @@
       "author": "Discord: DylanLD",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/Grizz + Wintertusk Zeke Bot.txt"
+      "path": "bots/General/Grizz + Wintertusk Zeke Bot - grizz zeke.txt"
     },
     {
       "name": "Headless Horse Pumpkin Search ONLY",
@@ -2758,8 +2442,8 @@
       "world": "General",
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
-      "clients": "> 2",
-      "path": "bots/General/Improved Lorcan Bots (2).txt"
+      "clients": "> 1",
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1.txt"
     },
     {
       "name": "Improved Lorcan Bots",
@@ -2767,8 +2451,8 @@
       "world": "General",
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/General/Improved Lorcan Bots (3).txt"
+      "clients": "> 2",
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1p2.txt"
     },
     {
       "name": "Improved Lorcan Bots",
@@ -2777,7 +2461,7 @@
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
       "clients": "> 3",
-      "path": "bots/General/Improved Lorcan Bots.txt"
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1p2p3.txt"
     },
     {
       "name": "Jade Oni Scaled Simplifed",
@@ -2858,33 +2542,6 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/General/NEW Universal Sigil Farmer (2).txt"
-    },
-    {
-      "name": "NEW Universal Sigil Farmer",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/General/NEW Universal Sigil Farmer (3).txt"
-    },
-    {
-      "name": "NEW Universal Sigil Farmer",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/General/NEW Universal Sigil Farmer (4).txt"
-    },
-    {
-      "name": "NEW Universal Sigil Farmer",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
       "path": "bots/General/NEW Universal Sigil Farmer.txt"
     },
     {
@@ -2911,17 +2568,8 @@
       "world": "General",
       "author": "Discord: Thedoctor147",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (2).txt"
-    },
-    {
-      "name": "One Client Zarathaz Scaling Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Thedoctor147",
-      "format": "bot",
       "clients": ">= 1",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (3).txt"
+      "path": "bots/General/One Client Zarathaz Scaling Bot - Zarathax repeat no pot.txt"
     },
     {
       "name": "One Client Zarathaz Scaling Bot",
@@ -2930,25 +2578,7 @@
       "author": "Discord: Thedoctor147",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (4).txt"
-    },
-    {
-      "name": "One Client Zarathaz Scaling Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Thedoctor147",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (5).txt"
-    },
-    {
-      "name": "One Client Zarathaz Scaling Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Thedoctor147",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/General/One Client Zarathaz Scaling Bot.txt"
+      "path": "bots/General/One Client Zarathaz Scaling Bot - Zarathax.txt"
     },
     {
       "name": "parchment afk bot",
@@ -2966,7 +2596,7 @@
       "author": "Discord: vinse.e",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/General/PERILOUS CLOCK EVENT BOT (2).txt"
+      "path": "bots/General/PERILOUS CLOCK EVENT BOT - PERILOUSCLOACKe.eVent2clients.txt"
     },
     {
       "name": "PERILOUS CLOCK EVENT BOT",
@@ -2975,7 +2605,7 @@
       "author": "Discord: vinse.e",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/General/PERILOUS CLOCK EVENT BOT.txt"
+      "path": "bots/General/PERILOUS CLOCK EVENT BOT - PerilousCLOCKe.eVent.txt"
     },
     {
       "name": "PERILOUS CLOCK EVENT BOT (for 4 clients)",
@@ -2992,15 +2622,6 @@
       "world": "General",
       "author": "Discord: vinse.e",
       "format": "expertmode",
-      "clients": "> 4",
-      "path": "bots/General/PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS) (2).txt"
-    },
-    {
-      "name": "PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: vinse.e",
-      "format": "bot",
       "clients": "> 4",
       "path": "bots/General/PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS).txt"
     },
@@ -3038,15 +2659,6 @@
       "author": "Discord: vinse.e",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/General/Portal of Peril (Perilous Cup) (2).txt"
-    },
-    {
-      "name": "Portal of Peril (Perilous Cup)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: vinse.e",
-      "format": "bot",
-      "clients": "> 1",
       "path": "bots/General/Portal of Peril (Perilous Cup).txt"
     },
     {
@@ -3066,15 +2678,6 @@
       "format": "expertmode",
       "clients": "> 4",
       "path": "bots/General/Reagent collector (Includes Realm Hopper) + Works for Multiple clients at the same time.txt"
-    },
-    {
-      "name": "Rocc mount farmer (3% power pip) [Sinbad gauntlet]",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Nenad",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/General/Rocc mount farmer (3% power pip) [Sinbad gauntlet] (2).txt"
     },
     {
       "name": "Rocc mount farmer (3% power pip) [Sinbad gauntlet]",
@@ -3137,7 +2740,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/General/Universal Reagent Collector (2).txt"
+      "path": "bots/General/Universal Reagent Collector - Universal Reagent Index Realmhopper.txt"
     },
     {
       "name": "Universal Reagent Collector",
@@ -3146,7 +2749,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/General/Universal Reagent Collector.txt"
+      "path": "bots/General/Universal Reagent Collector - Universal Reagent.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -3155,7 +2758,16 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (2).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - HatchPepper SingleWizard.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - Realmhopper.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -3164,7 +2776,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (3).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - WhirlyBurly.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -3173,7 +2785,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (4).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - breadcrumbs.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -3182,16 +2794,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (5).txt"
-    },
-    {
-      "name": "UPDATED Feb, 2nd All my useful scripts",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (6).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - universal mob farmer.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -3200,7 +2803,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - universal reagent.txt"
     },
     {
       "name": "uwe bot",
@@ -3227,7 +2830,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "== 3",
-      "path": "bots/General/whirlyburly bot (2).txt"
+      "path": "bots/General/whirlyburly bot - whirlyburly.txt"
     },
     {
       "name": "whirlyburly bot",
@@ -3236,7 +2839,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "== 3",
-      "path": "bots/General/whirlyburly bot.txt"
+      "path": "bots/General/whirlyburly bot - whirlyburlyrevised.txt"
     },
     {
       "name": "WhirlyBurly Win Farm",
@@ -3281,7 +2884,7 @@
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Grizzleheim/(EXPERTMODE) Grizzleheim Main Quest Tree (2).txt"
+      "path": "bots/Grizzleheim/(EXPERTMODE) Grizzleheim Main Quest Tree - EXPERTMODE GrizzleheimMainQuestTree SOLO.txt"
     },
     {
       "name": "(EXPERTMODE) Grizzleheim Main Quest Tree",
@@ -3290,7 +2893,7 @@
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 2",
-      "path": "bots/Grizzleheim/(EXPERTMODE) Grizzleheim Main Quest Tree.txt"
+      "path": "bots/Grizzleheim/(EXPERTMODE) Grizzleheim Main Quest Tree - EXPERTMODE GrizzleheimMainQuestTree.txt"
     },
     {
       "name": "(EXPERTMODE)Troubled Warrior Couch Potato Farm",
@@ -3317,7 +2920,7 @@
       "author": "Discord: andrew",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/Grizzleheim Zeke Bot (2).txt"
+      "path": "bots/Grizzleheim/Grizzleheim Zeke Bot - Grizzleheim Zeke Bot.txt"
     },
     {
       "name": "Grizzleheim Zeke Bot",
@@ -3326,7 +2929,7 @@
       "author": "Discord: andrew",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/Grizzleheim Zeke Bot.txt"
+      "path": "bots/Grizzleheim/Grizzleheim Zeke Bot - quete dzeke grizzleheim.txt"
     },
     {
       "name": "Halfang Bot (example)",
@@ -3338,13 +2941,13 @@
       "path": "bots/Grizzleheim/Halfang Bot (example).txt"
     },
     {
-      "name": "Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)",
-      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "name": "Shatter TC Farming for Azteca Raid",
+      "zone": "Grizzleheim",
       "world": "Grizzleheim",
-      "author": "Discord: Shirayuki",
+      "author": "Discord: Lind",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed) (2).txt"
+      "path": "bots/Grizzleheim/Shatter TC Farming for Azteca Raid.txt"
     },
     {
       "name": "Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)",
@@ -3353,7 +2956,16 @@
       "author": "Discord: Shirayuki",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed).txt"
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed) - FROST FLOWER FASTER.txt"
+    },
+    {
+      "name": "Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)",
+      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "world": "Grizzleheim",
+      "author": "Discord: Shirayuki",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed) - Helgrind Warren.txt"
     },
     {
       "name": "Winterdeep Warren (Stone, Frost Flower)",
@@ -3389,7 +3001,7 @@
       "author": "Discord: Capybara Onsen",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) (2).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - farm nastrong.txt"
     },
     {
       "name": "Nastrond (reagent farmer)",
@@ -3398,7 +3010,7 @@
       "author": "Discord: Capybara Onsen",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) (3).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - nastrond frostflower.ore.mandrake.stone farmer.txt"
     },
     {
       "name": "Nastrond (reagent farmer)",
@@ -3407,7 +3019,7 @@
       "author": "Discord: Capybara Onsen",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - nastrond no logout.txt"
     },
     {
       "name": "Nastrond Bot 2+ Wizards",
@@ -3416,34 +3028,7 @@
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond Bot 2+ Wizards (2).txt"
-    },
-    {
-      "name": "Nastrond Bot 2+ Wizards",
-      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
-      "world": "Grizzleheim",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
-      "clients": "> 1",
       "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond Bot 2+ Wizards.txt"
-    },
-    {
-      "name": "nastrond bot for azoth",
-      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
-      "world": "Grizzleheim",
-      "author": "Discord: deicomos support hotline",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/nastrond bot for azoth (2).txt"
-    },
-    {
-      "name": "nastrond bot for azoth",
-      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
-      "world": "Grizzleheim",
-      "author": "Discord: deicomos support hotline",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/nastrond bot for azoth.txt"
     },
     {
       "name": "Askrik Farmer (Vestrilund)",
@@ -3496,8 +3081,8 @@
       "world": "Grizzleheim",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot (2).txt"
+      "clients": "> 1",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot - Halfang Solo less bugs.txt"
     },
     {
       "name": "halfang bot",
@@ -3505,8 +3090,8 @@
       "world": "Grizzleheim",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot.txt"
+      "clients": ">= 1",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot - halffangs cave release.txt"
     },
     {
       "name": "Thurnir Farm Bot",
@@ -3533,7 +3118,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Mega Snack Farm.txt"
+      "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Mega Snack Farm - winterBane.txt"
     },
     {
       "name": "Winterbane Snack Bot (3-4 Characters)",
@@ -3542,7 +3127,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Snack Bot (3-4 Characters) (2).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Snack Bot (3-4 Characters) - winterbane 4 players.txt"
     },
     {
       "name": "Winterbane Snack Bot (3-4 Characters)",
@@ -3551,7 +3136,7 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": "== 3",
-      "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Snack Bot (3-4 Characters).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well/Winterbane Snack Bot (3-4 Characters) - winterbane.txt"
     },
     {
       "name": "halfang bristlecrown sigil bot script",
@@ -3614,7 +3199,7 @@
       "author": "Discord: Grumbles",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot (2).txt"
+      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot - grendel grotto frost flower cat tail reagent farm.txt"
     },
     {
       "name": "(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot",
@@ -3623,25 +3208,7 @@
       "author": "Discord: Grumbles",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot (3).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot",
-      "zone": "Grizzleheim/GH_Wolf",
-      "world": "Grizzleheim",
-      "author": "Discord: Grumbles",
-      "format": "expertmode",
-      "clients": "> 1",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot (4).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot",
-      "zone": "Grizzleheim/GH_Wolf",
-      "world": "Grizzleheim",
-      "author": "Discord: Grumbles",
-      "format": "expertmode",
-      "clients": "> 1",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot.txt"
+      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot - grendel grotto reagents.txt"
     },
     {
       "name": "cronus solo",
@@ -3689,22 +3256,13 @@
       "path": "bots/Housing/[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt"
     },
     {
-      "name": "Golden Coffee Table Farming Bot (Housing Item)",
-      "zone": "Housing",
-      "world": "Housing",
-      "author": "Discord: Pěrçy",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Housing/Golden Coffee Table Farming Bot (Housing Item).txt"
-    },
-    {
       "name": "Winterbane Mega Snack Farm",
       "zone": "Housing",
       "world": "Housing",
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Housing/Winterbane Mega Snack Farm.txt"
+      "path": "bots/Housing/Winterbane Mega Snack Farm - bot script winterbane.txt"
     },
     {
       "name": "Grand Tourney Arena (Pixie Energy Gear)",
@@ -3713,16 +3271,7 @@
       "author": "Discord: BIGMEATYCL0UT",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Housing_AV_Gauntlet/AV_Gauntlet_01/AV_Gauntlet_01_01/Grand Tourney Arena (Pixie Energy Gear).txt"
-    },
-    {
-      "name": "Winterbane Snack Bot (3-4 Characters)",
-      "zone": "Housing_GHGauntlet",
-      "world": "Housing_GHGauntlet",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Housing_GHGauntlet/Winterbane Snack Bot (3-4 Characters) (2).txt"
+      "path": "bots/Housing_AV_Gauntlet/AV_Gauntlet_01/AV_Gauntlet_01_01/Grand Tourney Arena (Pixie Energy Gear) - deimos grand tourney 80.txt"
     },
     {
       "name": "Winterbane Snack Bot (3-4 Characters)",
@@ -3731,16 +3280,16 @@
       "author": "Discord: Deleted User",
       "format": "bot",
       "clients": "> 3",
-      "path": "bots/Housing_GHGauntlet/Winterbane Snack Bot (3-4 Characters).txt"
+      "path": "bots/Housing_GHGauntlet/Winterbane Snack Bot (3-4 Characters) - winterbane v4.txt"
     },
     {
-      "name": "Midnight Sun Pagoda (Bosses Only, 2-4 Players)",
-      "zone": "Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01",
-      "world": "Housing_Gauntlet",
-      "author": "Discord: CRDodger",
+      "name": "Winterbane Snack Bot (3-4 Characters)",
+      "zone": "Housing_GHGauntlet",
+      "world": "Housing_GHGauntlet",
+      "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01/Midnight Sun Pagoda (Bosses Only, 2-4 Players) (2).txt"
+      "clients": ">= 1",
+      "path": "bots/Housing_GHGauntlet/Winterbane Snack Bot (3-4 Characters) - winterbane v5 3-4 players.txt"
     },
     {
       "name": "Midnight Sun Pagoda (Bosses Only, 2-4 Players)",
@@ -3830,7 +3379,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Housing_Gauntlet_Swamp/Night Mire Gauntlet (Based on BIGMEATYCLOUT's) (2).txt"
+      "path": "bots/Housing_Gauntlet_Swamp/Night Mire Gauntlet (Based on BIGMEATYCLOUT's) - Night Mire Simple.txt"
     },
     {
       "name": "Night Mire Gauntlet (Based on BIGMEATYCLOUT's)",
@@ -3839,7 +3388,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Housing_Gauntlet_Swamp/Night Mire Gauntlet (Based on BIGMEATYCLOUT's).txt"
+      "path": "bots/Housing_Gauntlet_Swamp/Night Mire Gauntlet (Based on BIGMEATYCLOUT's) - Night Mire.txt"
     },
     {
       "name": "Sky Train Robbery Gauntlet",
@@ -3866,15 +3415,6 @@
       "author": "Discord: mat²",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Housing_MonsterMagicArena/Interior/Monstrodome Ghulture Gold Farming (2).txt"
-    },
-    {
-      "name": "Monstrodome Ghulture Gold Farming",
-      "zone": "Housing_MonsterMagicArena/Interior",
-      "world": "Housing_MonsterMagicArena",
-      "author": "Discord: mat²",
-      "format": "bot",
-      "clients": "== 1",
       "path": "bots/Housing_MonsterMagicArena/Interior/Monstrodome Ghulture Gold Farming.txt"
     },
     {
@@ -4004,6 +3544,15 @@
       "path": "bots/Karamelle/KM_Z04_Sweetzburg/Pretzel Sticks.txt"
     },
     {
+      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
+      "zone": "Khrysalis",
+      "world": "Khrysalis",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "path": "bots/Khrysalis/(EXPERTMODE) ARC 2 Main Quest Tree Bots - KhrysalisMainQuestTreeP2-Client.txt"
+    },
+    {
       "name": "(EXPERTMODE) Lorcan",
       "zone": "Khrysalis",
       "world": "Khrysalis",
@@ -4037,7 +3586,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses) (2).txt"
+      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses) - 4 Scales Down All Schools Rank 7-10 King Art Spellement (2).txt"
     },
     {
       "name": "All School Rank 7-10 & King Art Spellements (Bosses)",
@@ -4046,16 +3595,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses).txt"
-    },
-    {
-      "name": "Khrysalis Fort Rachias Spellement Retriever bot",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: mapby",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot (2).txt"
+      "path": "bots/Khrysalis/All School Rank 7-10 & King Art Spellements (Bosses) - 4 Scales Down All Schools Rank 7-10 King Art Spellement.txt"
     },
     {
       "name": "Khrysalis Fort Rachias Spellement Retriever bot",
@@ -4064,7 +3604,16 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot.txt"
+      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot - KhrysalisRetrieverTemplate.txt"
+    },
+    {
+      "name": "Khrysalis Fort Rachias Spellement Retriever bot",
+      "zone": "Khrysalis",
+      "world": "Khrysalis",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Khrysalis/Khrysalis Fort Rachias Spellement Retriever bot - KhrysalisRetrieverTemplateNEW.txt"
     },
     {
       "name": "Khrysalis Obelisk Orb BOT",
@@ -4091,7 +3640,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards) (2).txt"
+      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards) - TitaniumBotSolo.txt"
     },
     {
       "name": "Khrysalis, Fort Rachias Titanium Farm (2 Wizards)",
@@ -4100,7 +3649,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards).txt"
+      "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards) - TitaniumFarm.txt"
     },
     {
       "name": "morganthe (khrysalis) (p1 set to go in battle first)",
@@ -4119,24 +3668,6 @@
       "format": "bot",
       "clients": "> 1",
       "path": "bots/Khrysalis/Morganthe Bot.txt"
-    },
-    {
-      "name": "Moros Auto Farmer",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 4",
-      "path": "bots/Khrysalis/Moros Auto Farmer (2).txt"
-    },
-    {
-      "name": "Moros Auto Farmer",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 4",
-      "path": "bots/Khrysalis/Moros Auto Farmer.txt"
     },
     {
       "name": "Tree Root bot",
@@ -4163,16 +3694,7 @@
       "author": "Discord: DooF",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Khrysalis/KR_Z01_SilentMarket/Khrys Part One and Two Zeke Bot.txt"
-    },
-    {
-      "name": "Gobblerton Throne Room Solo Farm",
-      "zone": "Khrysalis/KR_Z02_MoonCliffs",
-      "world": "Khrysalis",
-      "author": "Discord: TheFirerBurner5",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Khrysalis/KR_Z02_MoonCliffs/Gobblerton Throne Room Solo Farm.txt"
+      "path": "bots/Khrysalis/KR_Z01_SilentMarket/Khrys Part One and Two Zeke Bot - Khrys part one.txt"
     },
     {
       "name": "white razor farm (drops titanium)",
@@ -4208,7 +3730,7 @@
       "author": "Discord: DooF",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Khrysalis/KR_Z09_MantisCity/Khrys Part One and Two Zeke Bot.txt"
+      "path": "bots/Khrysalis/KR_Z09_MantisCity/Khrys Part One and Two Zeke Bot - Khrys part two.txt"
     },
     {
       "name": "SardonyxComet Tails, Stardust",
@@ -4235,7 +3757,7 @@
       "author": "Discord: Emily",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Khrysalis/KR_Z11_TheHive/Arc 2 Spellements (Cantrip Chests).txt"
+      "path": "bots/Khrysalis/KR_Z11_TheHive/Arc 2 Spellements (Cantrip Chests) - the hive cantrip.txt"
     },
     {
       "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
@@ -4244,7 +3766,7 @@
       "author": "Discord: Medjuda",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p (2).txt"
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p - Archmagus Lorcan 37 runs.txt"
     },
     {
       "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
@@ -4253,7 +3775,7 @@
       "author": "Discord: Medjuda",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p (3).txt"
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p - Archmagus Lorcan.txt"
     },
     {
       "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
@@ -4262,7 +3784,7 @@
       "author": "Discord: Medjuda",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p.txt"
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p - Archmagus no 2 alts.txt"
     },
     {
       "name": "Galleries Shadow Palace",
@@ -4283,6 +3805,51 @@
       "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Moros' Tree Roots bot (9 spellements of all schools per run) 4P.txt"
     },
     {
+      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "path": "bots/Krokotopia/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Krokotopia Main Quest Tree.txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "> 2",
+      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) - Power Leveling 1-25 - Lxghtend.txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "> 2",
+      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) - Power Leveling 1-25 V1.4 - Lxghtend.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Krokotopia/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - KrokotopiaMainQuestTreeALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Krokotopia/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - KrokotopiaMainQuestTreeP1-Client.txt"
+    },
+    {
       "name": "Full Auto Krokotopia Beetle Collector",
       "zone": "Krokotopia",
       "world": "Krokotopia",
@@ -4298,7 +3865,7 @@
       "author": "Discord: Funnybunny",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Krokotopia/Krokotopia Zeke Bot (2).txt"
+      "path": "bots/Krokotopia/Krokotopia Zeke Bot - Krok Zeke.txt"
     },
     {
       "name": "Krokotopia Zeke Bot",
@@ -4307,101 +3874,11 @@
       "author": "Discord: Funnybunny",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Krokotopia/Krokotopia Zeke Bot.txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (2).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (3).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (10).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (4).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (5).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (6).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (7).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (8).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
-      "world": "Krokotopia",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Krokotopia/1-25 Power Leveling Bot (WIP) (9).txt"
+      "path": "bots/Krokotopia/Krokotopia Zeke Bot - krok zeke (2).txt"
     },
     {
       "name": "Level 1 - 25 Power Leveling Bot (Requires Carry Account)",
-      "zone": "Krokotopia, Marleybone, MooShu, Celestia",
+      "zone": "Krokotopia",
       "world": "Krokotopia",
       "author": "Discord: tap",
       "format": "bot",
@@ -4423,8 +3900,8 @@
       "world": "Krokotopia",
       "author": "Discord: TheEast",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Krokotopia/KT_Pyramid/KT_Hall/Biti Nrini Farm (2).txt"
+      "clients": "> 1",
+      "path": "bots/Krokotopia/KT_Pyramid/KT_Hall/Biti Nrini Farm - Biti Nirini Farm.txt"
     },
     {
       "name": "Biti Nrini Farm",
@@ -4432,8 +3909,8 @@
       "world": "Krokotopia",
       "author": "Discord: TheEast",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Krokotopia/KT_Pyramid/KT_Hall/Biti Nrini Farm.txt"
+      "clients": ">= 1",
+      "path": "bots/Krokotopia/KT_Pyramid/KT_Hall/Biti Nrini Farm - biti nirini farm (2).txt"
     },
     {
       "name": "Pink Dandelion Drop Farm",
@@ -4442,7 +3919,7 @@
       "author": "Discord: Verethragna",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Krokotopia/KT_Pyramid/KT_PalaceOfFire/Pink Dandelion Drop Farm.txt"
+      "path": "bots/Krokotopia/KT_Pyramid/KT_PalaceOfFire/Pink Dandelion Drop Farm - pink dandelion.txt"
     },
     {
       "name": "Weft Yarn Farmer Bot (Fire Weaving Boss)",
@@ -4487,7 +3964,7 @@
       "author": "Discord: StevenDB",
       "format": "expertmode",
       "clients": "== 3",
-      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Selenopolis Cantrips Chest (AUTOMATIC) - Vivarium (2).txt"
+      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Selenopolis Cantrips Chest (AUTOMATIC) - Vivarium - Selenopolis Cantrips Vivarium.txt"
     },
     {
       "name": "Selenopolis Cantrips Chest (AUTOMATIC) - Vivarium",
@@ -4496,25 +3973,7 @@
       "author": "Discord: StevenDB",
       "format": "expertmode",
       "clients": "== 3",
-      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Selenopolis Cantrips Chest (AUTOMATIC) - Vivarium.txt"
-    },
-    {
-      "name": "Taking Tree Bot (any amount of players possible)",
-      "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
-      "world": "Krokotopia",
-      "author": "Discord: Medjuda",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Taking Tree Bot (any amount of players possible) (2).txt"
-    },
-    {
-      "name": "Taking Tree Bot (any amount of players possible)",
-      "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
-      "world": "Krokotopia",
-      "author": "Discord: Medjuda",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Taking Tree Bot (any amount of players possible) (3).txt"
+      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Selenopolis Cantrips Chest (AUTOMATIC) - Vivarium - Selenopolis STEVEN VERSION.txt"
     },
     {
       "name": "Taking Tree Bot (any amount of players possible)",
@@ -4523,7 +3982,16 @@
       "author": "Discord: Medjuda",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Taking Tree Bot (any amount of players possible).txt"
+      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Taking Tree Bot (any amount of players possible) - message 3.txt"
+    },
+    {
+      "name": "Taking Tree Bot (any amount of players possible)",
+      "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
+      "world": "Krokotopia",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/Taking Tree Bot (any amount of players possible) - talking tree.txt"
     },
     {
       "name": "The Great One Bot (NEW HIPPO PET)",
@@ -4559,7 +4027,7 @@
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/Selenopolis Main Quest Tree (2).txt"
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/Selenopolis Main Quest Tree - Selenopolis Main Quest Tree All Questing.txt"
     },
     {
       "name": "Selenopolis Main Quest Tree",
@@ -4568,7 +4036,7 @@
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/Selenopolis Main Quest Tree.txt"
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/Selenopolis Main Quest Tree - Selenopolis Main Quest Tree.txt"
     },
     {
       "name": "Healing IV Reagent Farmers (Multi-client compatible)",
@@ -4577,7 +4045,7 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z07_Garden/Healing IV Reagent Farmers (Multi-client compatible).txt"
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z07_Garden/Healing IV Reagent Farmers (Multi-client compatible) - GardenOfKhonsu reagents.txt"
     },
     {
       "name": "Tomb of the Beguiler",
@@ -4595,7 +4063,7 @@
       "author": "Discord: Verethragna",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Krokotopia/KT_Tomb/KT_Barracks/Pink Dandelion Drop Farm.txt"
+      "path": "bots/Krokotopia/KT_Tomb/KT_Barracks/Pink Dandelion Drop Farm - Taskmaster Djal.txt"
     },
     {
       "name": "Krokopatra Bot",
@@ -4715,13 +4183,31 @@
       "path": "bots/Lemuria/LM_Z07_Heap/Synthonium Bot (2 Accounts).txt"
     },
     {
-      "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
+      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
       "zone": "Marleybone",
       "world": "Marleybone",
-      "author": "Discord: Kuriisa",
+      "author": "Discord: KamarJ",
       "format": "expertmode",
+      "clients": "== 4",
+      "path": "bots/Marleybone/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Marleybone Main Quest Tree.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: KamarJ",
+      "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements) (2).txt"
+      "path": "bots/Marleybone/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - MarleyboneMainQuestTreeALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/Marleybone/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - MarleyboneMainQuestTreeP1-Client.txt"
     },
     {
       "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
@@ -4730,7 +4216,16 @@
       "author": "Discord: Kuriisa",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements).txt"
+      "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements) - Jacques the Scratcher.txt"
+    },
+    {
+      "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: Kuriisa",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements) - Jacques.txt"
     },
     {
       "name": "Marleybone - Counterweight Scrap IronMistwood",
@@ -4802,7 +4297,7 @@
       "author": "Discord: GROOVE",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot (2).txt"
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot - Barkinham Rooftops Bot.txt"
     },
     {
       "name": "Barkingham palace rooftop bot",
@@ -4811,16 +4306,7 @@
       "author": "Discord: GROOVE",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot.txt"
-    },
-    {
-      "name": "Barkingham Rooftops",
-      "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
-      "world": "Marleybone",
-      "author": "Discord: TruckstopJuggla",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops (2).txt"
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot - aa.txt"
     },
     {
       "name": "Barkingham Rooftops",
@@ -4829,7 +4315,16 @@
       "author": "Discord: TruckstopJuggla",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops.txt"
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops - barkingham.txt"
+    },
+    {
+      "name": "Barkingham Rooftops",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
+      "world": "Marleybone",
+      "author": "Discord: TruckstopJuggla",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops - rooftoper.txt"
     },
     {
       "name": "Counterweight East and West",
@@ -4838,7 +4333,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West (2).txt"
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West - Bellows.txt"
     },
     {
       "name": "Counterweight East and West",
@@ -4847,7 +4342,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West.txt"
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/Counterweight East and West - counterweight eastbot 1player.txt"
     },
     {
       "name": "Counterweight East Farm",
@@ -4874,16 +4369,7 @@
       "author": "Discord: Apollo",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0 (2).txt"
-    },
-    {
-      "name": "FoolProofPeppers_Counterweight_East Version 1.0",
-      "zone": "Marleybone/MB_BigBen/MB_CounterweightEast",
-      "world": "Marleybone",
-      "author": "Discord: Apollo",
-      "format": "expertmode",
-      "clients": "> 1",
-      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0.txt"
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightEast/FoolProofPeppers_Counterweight_East Version 1.0 - Single Player.txt"
     },
     {
       "name": "Scrap Iron Farm - Counterweight East",
@@ -4910,7 +4396,7 @@
       "author": "Discord: Apollo",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Marleybone/MB_BigBen/MB_Museum_XTRA_C04/FoolProofPeppers_Counterweight_East Version 1.0.txt"
+      "path": "bots/Marleybone/MB_BigBen/MB_Museum_XTRA_C04/FoolProofPeppers_Counterweight_East Version 1.0 - FoolProofPeppers.txt"
     },
     {
       "name": "Sandstonesunstonefrozen flower farmer",
@@ -4928,15 +4414,6 @@
       "author": "Discord: Robyn",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Marleybone/MB_Hub/Simple Scrap Iron Regent's Square (2).txt"
-    },
-    {
-      "name": "Simple Scrap Iron Regent's Square",
-      "zone": "Marleybone/MB_Hub",
-      "world": "Marleybone",
-      "author": "Discord: Robyn",
-      "format": "bot",
-      "clients": ">= 1",
       "path": "bots/Marleybone/MB_Hub/Simple Scrap Iron Regent's Square.txt"
     },
     {
@@ -4991,15 +4468,6 @@
       "author": "Discord: FanaticFroggie",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Smogger + Katzenstein Autofarmer (Logout Version) (2).txt"
-    },
-    {
-      "name": "Smogger + Katzenstein Autofarmer (Logout Version)",
-      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
-      "world": "Marleybone",
-      "author": "Discord: FanaticFroggie",
-      "format": "bot",
-      "clients": ">= 1",
       "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Smogger + Katzenstein Autofarmer (Logout Version).txt"
     },
     {
@@ -5009,16 +4477,7 @@
       "author": "Discord: adams",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) (2).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Marleybone/MB_Station/MB_Airport_Instance01",
-      "world": "Marleybone",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) (3).txt"
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) - kensingintonwolf.txt"
     },
     {
       "name": "1-25 Power Leveling Bot (WIP)",
@@ -5027,7 +4486,16 @@
       "author": "Discord: adams",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP).txt"
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) - message.txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Marleybone/MB_Station/MB_Airport_Instance01",
+      "world": "Marleybone",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "> 2",
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) - ununsed kensington.txt"
     },
     {
       "name": "Cattail farm (simple)",
@@ -5071,8 +4539,8 @@
       "world": "Mirage",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) (2).txt"
+      "clients": "> 4",
+      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulture CPbot 4players.txt"
     },
     {
       "name": "Ghulture Couch Potato Bot (4 Players Only)",
@@ -5080,8 +4548,8 @@
       "world": "Mirage",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "> 4",
-      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only).txt"
+      "clients": ">= 1",
+      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulturescps.txt"
     },
     {
       "name": "King Art - Mirage Spellement Farm Dumoozid",
@@ -5090,7 +4558,7 @@
       "author": "Discord: mat²",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid (2).txt"
+      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid - Mr.Clean Spellements.txt"
     },
     {
       "name": "King Art - Mirage Spellement Farm Dumoozid",
@@ -5099,7 +4567,7 @@
       "author": "Discord: mat²",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid.txt"
+      "path": "bots/Mirage/King Art - Mirage Spellement Farm Dumoozid - dumoozid.txt"
     },
     {
       "name": "Mirage Couch Potato Bot (1-4 Players)",
@@ -5124,27 +4592,18 @@
       "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
       "world": "Mirage",
       "author": "Discord: manny",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm - EXPERTMODE Advisor Francy Fries Bot.txt"
+    },
+    {
+      "name": "Epic Opal Farm",
+      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
+      "world": "Mirage",
+      "author": "Discord: manny",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (2).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
-      "world": "Mirage",
-      "author": "Discord: manny",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (3).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
-      "world": "Mirage",
-      "author": "Discord: manny",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm.txt"
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm - epicopalmulti.txt"
     },
     {
       "name": "Fulgurite and Sandstone",
@@ -5153,7 +4612,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/Mirage/MR_Z00_Hub/Fulgurite and Sandstone (2).txt"
+      "path": "bots/Mirage/MR_Z00_Hub/Fulgurite and Sandstone - Fulgurite - Caravan.txt"
     },
     {
       "name": "Fulgurite and Sandstone",
@@ -5162,7 +4621,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Mirage/MR_Z00_Hub/Fulgurite and Sandstone.txt"
+      "path": "bots/Mirage/MR_Z00_Hub/Fulgurite and Sandstone - FulguriteSandstone.txt"
     },
     {
       "name": "Ghulture Farm",
@@ -5170,15 +4629,6 @@
       "world": "Mirage",
       "author": "Discord: KamarJ",
       "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/Mirage/MR_Z00_Hub/Ghulture Farm (2).txt"
-    },
-    {
-      "name": "Ghulture Farm",
-      "zone": "Mirage/MR_Z00_Hub",
-      "world": "Mirage",
-      "author": "Discord: KamarJ",
-      "format": "bot",
       "clients": ">= 1",
       "path": "bots/Mirage/MR_Z00_Hub/Ghulture Farm.txt"
     },
@@ -5189,16 +4639,7 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Mirage/MR_Z00_Hub/Healing IV Reagent Farmers (Multi-client compatible).txt"
-    },
-    {
-      "name": "pierce jewel farmer (the real one)",
-      "zone": "Mirage/MR_Z00_Hub",
-      "world": "Mirage",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) (2).txt"
+      "path": "bots/Mirage/MR_Z00_Hub/Healing IV Reagent Farmers (Multi-client compatible) - Caravan more reagents.txt"
     },
     {
       "name": "pierce jewel farmer (the real one)",
@@ -5207,7 +4648,16 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "> 4",
-      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) (3).txt"
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) - Mirage Pierce Jewel Farmer 1P-4P.txt"
+    },
+    {
+      "name": "pierce jewel farmer (the real one)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 4",
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) - piercefarmerallclient.txt"
     },
     {
       "name": "pierce jewel farmer (the real one)",
@@ -5216,16 +4666,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) (4).txt"
-    },
-    {
-      "name": "pierce jewel farmer (the real one)",
-      "zone": "Mirage/MR_Z00_Hub",
-      "world": "Mirage",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one).txt"
+      "path": "bots/Mirage/MR_Z00_Hub/pierce jewel farmer (the real one) - piercejewelfarmer.txt"
     },
     {
       "name": "Mirage Cantrips Chest (AUTOMATIC) - Aggrobah",
@@ -5252,7 +4693,7 @@
       "author": "Discord: BIGMEATYCL0UT",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02/Grand Tourney Arena (Pixie Energy Gear).txt"
+      "path": "bots/MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02/Grand Tourney Arena (Pixie Energy Gear) - message.txt"
     },
     {
       "name": "GRAND TOURNEY ARENA MARCH 2025 EXPERTMODE",
@@ -5280,6 +4721,42 @@
       "format": "bot",
       "clients": "> 4",
       "path": "bots/MonthlyEvents/ME_Sinbad/ME_Sinbad_Int02/Sinbad Metallossus Bot (Drops Roc Mount).txt"
+    },
+    {
+      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
+      "zone": "MooShu",
+      "world": "MooShu",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "path": "bots/MooShu/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Mooshu Main Quest Tree.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "MooShu",
+      "world": "MooShu",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/MooShu/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - ARC 1 MainQuestTreePt2P1 Client.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "MooShu",
+      "world": "MooShu",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/MooShu/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - MooshuMainQuestTreeALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "MooShu",
+      "world": "MooShu",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/MooShu/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - MooshuMainQuestTreeP1-Client.txt"
     },
     {
       "name": "Jade oni SCALED by Mon the goat",
@@ -5324,7 +4801,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/MooShu/Spellements Rank 1-5 (Boss Farming) (2).txt"
+      "path": "bots/MooShu/Spellements Rank 1-5 (Boss Farming) - 4 Scales Down Elemental Rank 1-5 Spellements - Mooshu - Do-Dagas Dojo Du.txt"
     },
     {
       "name": "Spellements Rank 1-5 (Boss Farming)",
@@ -5333,7 +4810,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/MooShu/Spellements Rank 1-5 (Boss Farming) (3).txt"
+      "path": "bots/MooShu/Spellements Rank 1-5 (Boss Farming) - 4 Scales Down Spiritual Rank 1-5 Spellements - Mooshu - Throne Room Dung.txt"
     },
     {
       "name": "Spellements Rank 1-5 (Boss Farming)",
@@ -5342,16 +4819,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/MooShu/Spellements Rank 1-5 (Boss Farming) (4).txt"
-    },
-    {
-      "name": "Spellements Rank 1-5 (Boss Farming)",
-      "zone": "MooShu",
-      "world": "MooShu",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/MooShu/Spellements Rank 1-5 (Boss Farming).txt"
+      "path": "bots/MooShu/Spellements Rank 1-5 (Boss Farming) - do-daga fix.txt"
     },
     {
       "name": "Tier 1-5 Elemental Spellements Farm",
@@ -5386,8 +4854,8 @@
       "world": "MooShu",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/MooShu/MS_Catmandu/!!! IMPROVED !!! Polygon Farm [Catmandu] (2).txt"
+      "clients": "== 1",
+      "path": "bots/MooShu/MS_Catmandu/!!! IMPROVED !!! Polygon Farm [Catmandu] - polygonfarmerimproved.txt"
     },
     {
       "name": "!!! IMPROVED !!! Polygon Farm [Catmandu]",
@@ -5395,8 +4863,8 @@
       "world": "MooShu",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": "== 1",
-      "path": "bots/MooShu/MS_Catmandu/!!! IMPROVED !!! Polygon Farm [Catmandu].txt"
+      "clients": "> 1",
+      "path": "bots/MooShu/MS_Catmandu/!!! IMPROVED !!! Polygon Farm [Catmandu] - polygonfarmerimprovednowwithazoth.txt"
     },
     {
       "name": "death oni afk farm (solo)",
@@ -5405,7 +4873,7 @@
       "author": "Discord: geelee",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (2).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - Death Oni.txt"
     },
     {
       "name": "death oni afk farm (solo)",
@@ -5414,7 +4882,7 @@
       "author": "Discord: geelee",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (3).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - death oni solo farm.txt"
     },
     {
       "name": "death oni afk farm (solo)",
@@ -5423,7 +4891,7 @@
       "author": "Discord: geelee",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (4).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - deathoni patched.txt"
     },
     {
       "name": "death oni afk farm (solo)",
@@ -5432,16 +4900,7 @@
       "author": "Discord: geelee",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (5).txt"
-    },
-    {
-      "name": "death oni afk farm (solo)",
-      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
-      "world": "MooShu",
-      "author": "Discord: geelee",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - message.txt"
     },
     {
       "name": "Tree of life mega reagent farmer",
@@ -5467,8 +4926,17 @@
       "world": "MooShu",
       "author": "Discord: Wade",
       "format": "bot",
+      "clients": "> 1",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot - Youkai.txt"
+    },
+    {
+      "name": "Youkai Bot",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: Wade",
+      "format": "bot",
       "clients": "== 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot (2).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot - youkai solo.txt"
     },
     {
       "name": "Youkai Bot",
@@ -5477,16 +4945,7 @@
       "author": "Discord: Wade",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot (3).txt"
-    },
-    {
-      "name": "Youkai Bot",
-      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
-      "world": "MooShu",
-      "author": "Discord: Wade",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot.txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot - youkai team.txt"
     },
     {
       "name": "Mooshu Lost-Pages Under Level 50 For Rewards",
@@ -5522,7 +4981,7 @@
       "author": "Discord: The Mystic",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P (2).txt"
+      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P - dodaga-Expertmode.txt"
     },
     {
       "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
@@ -5531,7 +4990,7 @@
       "author": "Discord: The Mystic",
       "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P.txt"
+      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P - dodaga-ExpertmodeV2.txt"
     },
     {
       "name": "Feb 2025 Do Daga Farming bot",
@@ -5549,7 +5008,7 @@
       "author": "Discord: Owwl",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm) (2).txt"
+      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm) - jade oni 2p farm.txt"
     },
     {
       "name": "Jade Oni (Solo & 2P Farm)",
@@ -5558,7 +5017,7 @@
       "author": "Discord: Owwl",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm).txt"
+      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm) - jade oni solo farm.txt"
     },
     {
       "name": "Shirataki Temple Cattail farm",
@@ -5594,7 +5053,7 @@
       "author": "Discord: Kuriisa",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/MooShu/MS_Plague/MS_Plague_Zone1_WaterfallCave/Blighted Veil Raid - Corrupted Earth Spirit (2).txt"
+      "path": "bots/MooShu/MS_Plague/MS_Plague_Zone1_WaterfallCave/Blighted Veil Raid - Corrupted Earth Spirit - Corrupted Earth Spirit - Mooshu.txt"
     },
     {
       "name": "Blighted Veil Raid - Corrupted Earth Spirit",
@@ -5603,7 +5062,7 @@
       "author": "Discord: Kuriisa",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/MooShu/MS_Plague/MS_Plague_Zone1_WaterfallCave/Blighted Veil Raid - Corrupted Earth Spirit.txt"
+      "path": "bots/MooShu/MS_Plague/MS_Plague_Zone1_WaterfallCave/Blighted Veil Raid - Corrupted Earth Spirit - corrupt earth spirit farm raid.txt"
     },
     {
       "name": "Yakedo Bot (LOOPING BOT) (3 players only)",
@@ -5622,15 +5081,6 @@
       "format": "bot",
       "clients": ">= 1",
       "path": "bots/MooShu/MS_War/MS_War_RuinedVillage_Hub/Crimson Field Reagents (Deep Mushroom Mist wood).txt"
-    },
-    {
-      "name": "Yakedo bot (functional)",
-      "zone": "MooShu/MS_War/MS_War_RuinedVillage_Hub",
-      "world": "MooShu",
-      "author": "Discord: deicomos support hotline",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/MooShu/MS_War/MS_War_RuinedVillage_Hub/Yakedo bot (functional) (2).txt"
     },
     {
       "name": "Yakedo bot (functional)",
@@ -5658,6 +5108,15 @@
       "format": "bot",
       "clients": "> 1",
       "path": "bots/Novus/friendtp Nucleus Gallery Final Boss of Novus 2-4 player.txt"
+    },
+    {
+      "name": "Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)",
+      "zone": "Novus",
+      "world": "Novus",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 3",
+      "path": "bots/Novus/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
     },
     {
       "name": "Prospector Zeke Quest Novus [Conatus, Stones of Heaven, Puerto Nuovo, New Vicorgia, La Ville Rose]",
@@ -5741,6 +5200,15 @@
       "path": "bots/Novus/NV_Z06_NucleusGallery/Manticore teamup bot.txt"
     },
     {
+      "name": "Moros Auto Farmer",
+      "zone": "Polaris",
+      "world": "Polaris",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 4",
+      "path": "bots/Polaris/Moros Auto Farmer.txt"
+    },
+    {
       "name": "Polaris Spellements Cantrip Automatic",
       "zone": "Polaris",
       "world": "Polaris",
@@ -5764,8 +5232,8 @@
       "world": "Polaris",
       "author": "Discord: Disomos customer service",
       "format": "bot",
-      "clients": "== 2",
-      "path": "bots/Polaris/Warlord Minak Bot [Mana+Health Collection] (2).txt"
+      "clients": "== 1",
+      "path": "bots/Polaris/Warlord Minak Bot [Mana+Health Collection] - p1 - WarlordMinak - Bot Farm.txt"
     },
     {
       "name": "Warlord Minak Bot [Mana+Health Collection]",
@@ -5773,17 +5241,8 @@
       "world": "Polaris",
       "author": "Discord: Disomos customer service",
       "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Polaris/Warlord Minak Bot [Mana+Health Collection].txt"
-    },
-    {
-      "name": "Polaris Cantrips Chest (AUTOMATIC) - Urville Station",
-      "zone": "Polaris/PL_Z04_UrvilleStation",
-      "world": "Polaris",
-      "author": "Discord: StevenDB",
-      "format": "expertmode",
-      "clients": "== 3",
-      "path": "bots/Polaris/PL_Z04_UrvilleStation/Polaris Cantrips Chest (AUTOMATIC) - Urville Station (2).txt"
+      "clients": "== 2",
+      "path": "bots/Polaris/Warlord Minak Bot [Mana+Health Collection] - p2 - WarlordMinak - Bot Farm.txt"
     },
     {
       "name": "Polaris Cantrips Chest (AUTOMATIC) - Urville Station",
@@ -5801,15 +5260,6 @@
       "author": "Discord: Small pasta dude",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Polaris/PL_Z07_BorealisPeaks/Jeweled Slopes shortcut bot (2).txt"
-    },
-    {
-      "name": "Jeweled Slopes shortcut bot",
-      "zone": "Polaris/PL_Z07_BorealisPeaks",
-      "world": "Polaris",
-      "author": "Discord: Small pasta dude",
-      "format": "bot",
-      "clients": "> 1",
       "path": "bots/Polaris/PL_Z07_BorealisPeaks/Jeweled Slopes shortcut bot.txt"
     },
     {
@@ -5837,7 +5287,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Wallaru/Cantrip Wallaru (2).txt"
+      "path": "bots/Wallaru/Cantrip Wallaru - CantripWallaru.txt"
     },
     {
       "name": "Cantrip Wallaru",
@@ -5846,7 +5296,16 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Wallaru/Cantrip Wallaru (3).txt"
+      "path": "bots/Wallaru/Cantrip Wallaru - Fixed.txt"
+    },
+    {
+      "name": "Cantrip Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "path": "bots/Wallaru/Cantrip Wallaru - cantrip.txt"
     },
     {
       "name": "Cantrip Wallaru",
@@ -5855,25 +5314,16 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Wallaru/Cantrip Wallaru (4).txt"
+      "path": "bots/Wallaru/Cantrip Wallaru - message.txt"
     },
     {
-      "name": "Cantrip Wallaru",
+      "name": "Golden Coffee Table Farming Bot (Housing Item)",
       "zone": "Wallaru",
       "world": "Wallaru",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/Wallaru/Cantrip Wallaru.txt"
-    },
-    {
-      "name": "Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)",
-      "zone": "Wallaru",
-      "world": "Wallaru",
-      "author": "Discord: JCS",
+      "author": "Discord: Pěrçy",
       "format": "bot",
-      "clients": "> 3",
-      "path": "bots/Wallaru/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
+      "clients": ">= 1",
+      "path": "bots/Wallaru/Golden Coffee Table Farming Bot (Housing Item).txt"
     },
     {
       "name": "Solo Crash the Bandit Coot Farm",
@@ -5900,7 +5350,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/Wallaru/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/Wallaru/UPDATED Feb, 2nd All my useful scripts - Template cantrip.txt"
     },
     {
       "name": "Wallaru ZekeEloise Bot",
@@ -5936,15 +5386,6 @@
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Dream Water Bot Only (2).txt"
-    },
-    {
-      "name": "Nightmare Dream Water Bot Only",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: matt (unhappy to help)",
-      "format": "bot",
-      "clients": "> 1",
       "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Dream Water Bot Only.txt"
     },
     {
@@ -5953,8 +5394,8 @@
       "world": "Wallaru",
       "author": "Discord: JCS",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist (2).txt"
+      "clients": "> 2",
+      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist - Nightmare Standard Mode.txt"
     },
     {
       "name": "Nightmare Standard Mode Dungeon Assist",
@@ -5963,16 +5404,7 @@
       "author": "Discord: JCS",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist (3).txt"
-    },
-    {
-      "name": "Nightmare Standard Mode Dungeon Assist",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist.txt"
+      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist - message.txt"
     },
     {
       "name": "(EXPERTMODE) Dream Stone Farmer",
@@ -5981,7 +5413,7 @@
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Wallaru/WL_Z01_Hub/(EXPERTMODE) Dream Stone Farmer (2).txt"
+      "path": "bots/Wallaru/WL_Z01_Hub/(EXPERTMODE) Dream Stone Farmer - DREAM STONE 4 PLAYERS.txt"
     },
     {
       "name": "(EXPERTMODE) Dream Stone Farmer",
@@ -5990,16 +5422,7 @@
       "author": "Discord: KamarJ",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Wallaru/WL_Z01_Hub/(EXPERTMODE) Dream Stone Farmer.txt"
-    },
-    {
-      "name": "Lord Very-Tall farming bot",
-      "zone": "Wallaru/WL_Z02_Outback",
-      "world": "Wallaru",
-      "author": "Discord: vinse.e",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Wallaru/WL_Z02_Outback/Lord Very-Tall farming bot (2).txt"
+      "path": "bots/Wallaru/WL_Z01_Hub/(EXPERTMODE) Dream Stone Farmer - EXPERTMODE Dream Stone Farmer.txt"
     },
     {
       "name": "Lord Very-Tall farming bot",
@@ -6035,7 +5458,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash (2).txt"
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash - crash 2.txt"
     },
     {
       "name": "(EXPERTMODE) Crash",
@@ -6044,7 +5467,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash.txt"
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash - crash.txt"
     },
     {
       "name": "crash bot",
@@ -6053,7 +5476,7 @@
       "author": "Discord: Medjuda",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/crash bot (2).txt"
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/crash bot - Crash the Bandit Coot bot teamup not tested.txt"
     },
     {
       "name": "crash bot",
@@ -6062,7 +5485,7 @@
       "author": "Discord: Medjuda",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/crash bot.txt"
+      "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/crash bot - Crash the Bandit Coot bot.txt"
     },
     {
       "name": "Crash The Bandit Coot (sigil)",
@@ -6092,6 +5515,15 @@
       "path": "bots/Wallaru/WL_Z08_BillabongResort/Dream Stone (Expert mode).txt"
     },
     {
+      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Wizard City Main Quest Tree.txt"
+    },
+    {
       "name": "[Expert Mode] Backpack Buddy",
       "zone": "WizardCity",
       "world": "WizardCity",
@@ -6099,6 +5531,51 @@
       "format": "expertmode",
       "clients": "== 1",
       "path": "bots/WizardCity/[Expert Mode] Backpack Buddy.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - ARC 1 MainQuestTreeP1-Client.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreeALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreeP1-Client.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreePt2 ALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreePt2 P1-Client.txt"
     },
     {
       "name": "Deckathalon Floor (1-4)",
@@ -6115,26 +5592,8 @@
       "world": "WizardCity",
       "author": "Discord: AWM",
       "format": "bot",
-      "clients": "== 3",
-      "path": "bots/WizardCity/Go to Hatchery (2).txt"
-    },
-    {
-      "name": "Go to Hatchery",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: AWM",
-      "format": "bot",
-      "clients": "== 4",
-      "path": "bots/WizardCity/Go to Hatchery (3).txt"
-    },
-    {
-      "name": "Go to Hatchery",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: AWM",
-      "format": "bot",
       "clients": "== 1",
-      "path": "bots/WizardCity/Go to Hatchery (4).txt"
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p1.txt"
     },
     {
       "name": "Go to Hatchery",
@@ -6143,7 +5602,25 @@
       "author": "Discord: AWM",
       "format": "bot",
       "clients": "== 2",
-      "path": "bots/WizardCity/Go to Hatchery.txt"
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p2.txt"
+    },
+    {
+      "name": "Go to Hatchery",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: AWM",
+      "format": "bot",
+      "clients": "== 3",
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p3.txt"
+    },
+    {
+      "name": "Go to Hatchery",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: AWM",
+      "format": "bot",
+      "clients": "== 4",
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p4.txt"
     },
     {
       "name": "Lord Nightshade Bot (Farming)",
@@ -6152,7 +5629,7 @@
       "author": "Discord: bratsche",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) (2).txt"
+      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) - Event Drops - Wizard City - Lord Nightshade BOSS - Stormdrain Tower Sigil.txt"
     },
     {
       "name": "Lord Nightshade Bot (Farming)",
@@ -6161,7 +5638,7 @@
       "author": "Discord: bratsche",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/WizardCity/Lord Nightshade Bot (Farming).txt"
+      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) - lordnightshade.txt"
     },
     {
       "name": "Triton Lost Pages Farming (Solo)",
@@ -6179,7 +5656,7 @@
       "author": "Discord: Lvsy",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/WizardCity/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/WizardCity/UPDATED Feb, 2nd All my useful scripts - UndeadBadge Farm.txt"
     },
     {
       "name": "Wizard City Lost Pages Farmer",
@@ -6205,25 +5682,7 @@
       "world": "WizardCity",
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
-      "clients": "== 2",
-      "path": "bots/WizardCity/Wizard City Zeke Bot (2).txt"
-    },
-    {
-      "name": "Wizard City Zeke Bot",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
       "clients": "> 2",
-      "path": "bots/WizardCity/Wizard City Zeke Bot (3).txt"
-    },
-    {
-      "name": "Wizard City Zeke Bot",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
-      "clients": "== 2",
       "path": "bots/WizardCity/Wizard City Zeke Bot.txt"
     },
     {
@@ -6233,7 +5692,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/Wizard CityRavenwood Reagents (2).txt"
+      "path": "bots/WizardCity/Wizard CityRavenwood Reagents - 1playerWCRW.txt"
     },
     {
       "name": "Wizard CityRavenwood Reagents",
@@ -6242,7 +5701,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/WizardCity/Wizard CityRavenwood Reagents.txt"
+      "path": "bots/WizardCity/Wizard CityRavenwood Reagents - WCRW reagents.txt"
     },
     {
       "name": "The ULTIMATE Training Point Bot Zeke Eloise",
@@ -6251,7 +5710,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/WizardCity/The ULTIMATE Training Point Bot Zeke Eloise.txt"
+      "path": "bots/WizardCity/The ULTIMATE Training Point Bot Zeke Eloise - ULTIMATE TRAINING POINT BOT.txt"
     },
     {
       "name": "spider monkey farmer that manages ur inventory. keeps couch potatoes and good jewels",
@@ -6281,168 +5740,6 @@
       "path": "bots/WizardCity/(EXPERTMODE) Unforgiven Gauntlet Loch and Key Knights.txt"
     },
     {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (2).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (3).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (4).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (5).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots.txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (10).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (11).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (12).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (13).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (2).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (3).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (4).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (5).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (6).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (7).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (8).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (9).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot].txt"
-    },
-    {
       "name": "Ultimate Training Points 2.0",
       "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
       "world": "WizardCity",
@@ -6450,15 +5747,6 @@
       "format": "expertmode",
       "clients": "> 1",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
-    },
-    {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
-      "world": "WizardCity",
-      "author": "Discord: kiki the wart",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
     {
       "name": "All ZekeEloise quests with toggles",
@@ -6475,62 +5763,26 @@
       "world": "WizardCity",
       "author": "Discord: homeyo",
       "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - EXAMPLE.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - NOleverNOninja.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
       "clients": "> 1",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (2).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (3).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (4).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (5).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (6).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (7).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (8).txt"
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1 ONLY - Portal of Peril - Spiral Cup Gauntlet.txt"
     },
     {
       "name": "Portal of Peril Credit, Team-Up & Sigil",
@@ -6539,7 +5791,7 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "> 4",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (9).txt"
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1 TO P4 - Portal of Peril - Spiral Cup Gauntlet.txt"
     },
     {
       "name": "Portal of Peril Credit, Team-Up & Sigil",
@@ -6548,7 +5800,43 @@
       "author": "Discord: homeyo",
       "format": "expertmode",
       "clients": "> 4",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil.txt"
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1-P4 - Portal of Peril - Fantastic Voyage Expedition.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Fantastic Voyage Expedition.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Grand Tourney Arena.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Spiral Cup Gauntlet.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - The Great Clock.txt"
     },
     {
       "name": "play dance game",
@@ -6584,7 +5872,7 @@
       "author": "Discord: Tranzmuter (Luke)",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm (2).txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm - SpiralSceneBot.txt"
     },
     {
       "name": "Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm",
@@ -6593,7 +5881,7 @@
       "author": "Discord: Tranzmuter (Luke)",
       "format": "expertmode",
       "clients": "== 1",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm.txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm - SpiralSceneHouseTourBot.txt"
     },
     {
       "name": "The ULTIMATE Training Point Bot Zeke Eloise",
@@ -6602,7 +5890,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise (2).txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise - BLVDGRIZZLEANDWYSTERIA.txt"
     },
     {
       "name": "The ULTIMATE Training Point Bot Zeke Eloise",
@@ -6611,7 +5899,7 @@
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise.txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise - GotoZekeandEloise.txt"
     },
     {
       "name": "[BANK] Transfer Reagents & Snacks",
@@ -6629,7 +5917,7 @@
       "author": "Discord: Funnybunny",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det (2).txt"
+      "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det - King Det Mobs Only.txt"
     },
     {
       "name": "Automated King Det",
@@ -6638,7 +5926,7 @@
       "author": "Discord: Funnybunny",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det.txt"
+      "path": "bots/WizardCity/WC_Golem_Tower/Automated King Det - King Det.txt"
     },
     {
       "name": "[SIGIL - P1-P4] - Portal of Peril - (Fantastic Voyage Expedition)",
@@ -6665,7 +5953,7 @@
       "author": "Discord: WizPrincess",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP] (2).txt"
+      "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP] - Accursed Play BOT V8 Friend TP 4 Playe.txt"
     },
     {
       "name": "Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP]",
@@ -6674,7 +5962,7 @@
       "author": "Discord: WizPrincess",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP].txt"
+      "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP] - Edited Accursed Gauntlet.txt"
     },
     {
       "name": "Grand Tourney Gauntlet",
@@ -6782,7 +6070,7 @@
       "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher (2).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher - Whispering Spelucher 2p tp in.txt"
     },
     {
       "name": "Whispering Spelucher",
@@ -6791,7 +6079,7 @@
       "author": "Discord: D҉e҉a҉t҉h҉ C҉r҉o҉w҉",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Catacombs/Whispering Spelucher - Whispering Spelucher.txt"
     },
     {
       "name": "Renegade Druid Skip Bot",
@@ -6809,16 +6097,7 @@
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Cyclops/1-100 Bot (2).txt"
-    },
-    {
-      "name": "1-100 Bot",
-      "zone": "WizardCity/WC_Streets/WC_Cyclops",
-      "world": "WizardCity",
-      "author": "Discord: unfilteredwater {retired member}",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Cyclops/1-100 Bot.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Cyclops/1-100 Bot - 1-100 bot PT. 2.txt"
     },
     {
       "name": "King Detritus 4 player bot (alchemical extract farm)",
@@ -6845,7 +6124,7 @@
       "author": "Discord: mapby",
       "format": "expertmode",
       "clients": ">= 1",
-      "path": "bots/WizardCity/WC_Streets/WC_HauntedCave/Healing IV Reagent Farmers (Multi-client compatible).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_HauntedCave/Healing IV Reagent Farmers (Multi-client compatible) - HauntedCave reagents.txt"
     },
     {
       "name": "Foulgaze",
@@ -6934,17 +6213,8 @@
       "world": "WizardCity",
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
-      "clients": "> 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) (2).txt"
-    },
-    {
-      "name": "Waterworks (the Full Dungeon)",
-      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
-      "world": "WizardCity",
-      "author": "Discord: unfilteredwater {retired member}",
-      "format": "bot",
       "clients": "> 2",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) (3).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) - Waterworks.txt"
     },
     {
       "name": "Waterworks (the Full Dungeon)",
@@ -6953,7 +6223,16 @@
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) - waterworks full v2.txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) - waterworks full.txt"
     },
     {
       "name": "Waterworks Mega Snacks",
@@ -6962,7 +6241,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks (2).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks - Waterworks MegaSnacks p1 hitter.txt"
     },
     {
       "name": "Waterworks Mega Snacks",
@@ -6971,7 +6250,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks - Waterworks Megasnacks Any Number of Wizards.txt"
     },
     {
       "name": "WaterWorks Only Luska Sharmbeak Farm",
@@ -6989,7 +6268,7 @@
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/1-100 Bot.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/1-100 Bot - 1-100 bot PT. 1.txt"
     },
     {
       "name": "Level 5 Bot (Unicorn Way)",
@@ -7007,7 +6286,7 @@
       "author": "Discord: Twizzlers",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) (2).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) - Rattle My Bones v2.txt"
     },
     {
       "name": "Rattlebones Farming (Unicorn Way)",
@@ -7016,16 +6295,7 @@
       "author": "Discord: Twizzlers",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) (3).txt"
-    },
-    {
-      "name": "Rattlebones Farming (Unicorn Way)",
-      "zone": "WizardCity/WC_Streets/WC_Unicorn",
-      "world": "WizardCity",
-      "author": "Discord: Twizzlers",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) - Rattle My Bones.txt"
     },
     {
       "name": "Undead Badge Farm (Lady Blackhope at Unicorn Way)",
@@ -7042,17 +6312,8 @@
       "world": "WizardCity",
       "author": "Discord: V",
       "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) (2).txt"
-    },
-    {
-      "name": "Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium)",
-      "zone": "WizardCity/WC_Streets/WC_Unicorn",
-      "world": "WizardCity",
-      "author": "Discord: V",
-      "format": "bot",
       "clients": "== 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) (3).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) - UgoReagentBot.txt"
     },
     {
       "name": "Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium)",
@@ -7061,16 +6322,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) (4).txt"
-    },
-    {
-      "name": "Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium)",
-      "zone": "WizardCity/WC_Streets/WC_Unicorn",
-      "world": "WizardCity",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) - UgoReagentBotMass.txt"
     },
     {
       "name": "Wysteria Main Quest Tree",
@@ -7089,6 +6341,15 @@
       "format": "bot",
       "clients": ">= 1",
       "path": "bots/Wysteria/Wysteria Zeke Bot.txt"
+    },
+    {
+      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
+      "zone": "Zafaria",
+      "world": "Zafaria",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "path": "bots/Zafaria/(EXPERTMODE) ARC 2 Main Quest Tree Bots - ZafariaMainQuestTreeP2-Client.txt"
     },
     {
       "name": "Iklaw Warrior Bot",
@@ -7113,36 +6374,36 @@
       "zone": "Zafaria/ZF_Z00_Hub",
       "world": "Zafaria",
       "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - ML Savannah Loop.txt"
+    },
+    {
+      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - Mirror Lake Entire - Mirage Version.txt"
+    },
+    {
+      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - Mirror Lake Entire.txt"
+    },
+    {
+      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: lxghtend",
       "format": "expertmode",
       "clients": "== 4",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (2).txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (3).txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (4).txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (5).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - Mirror Lake.txt"
     },
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
@@ -7151,7 +6412,7 @@
       "author": "Discord: lxghtend",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (6).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - MirrorLakeMulti.txt"
     },
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
@@ -7160,7 +6421,7 @@
       "author": "Discord: lxghtend",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (7).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - MirrorLakeSolo.txt"
     },
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
@@ -7169,7 +6430,7 @@
       "author": "Discord: lxghtend",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) -.txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - optimizedmirage.txt"
     },
     {
       "name": "Mirror Lake (Modified)",
@@ -7178,7 +6439,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) - Mirror Lake Teleport.txt"
     },
     {
       "name": "Mirror Lake (Modified)",
@@ -7187,25 +6448,7 @@
       "author": "Discord: V",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) (3).txt"
-    },
-    {
-      "name": "Mirror Lake (Modified)",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified).txt"
-    },
-    {
-      "name": "Mirror Lake Bot (Free Mega Snack)",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: Joe Cowdome",
-      "format": "bot",
-      "clients": "> 3",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) - Mirror Lake.txt"
     },
     {
       "name": "Mirror Lake Bot (Free Mega Snack)",
@@ -7214,7 +6457,16 @@
       "author": "Discord: Joe Cowdome",
       "format": "bot",
       "clients": "> 2",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) (3).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) - mirror lake 2 player.txt"
+    },
+    {
+      "name": "Mirror Lake Bot (Free Mega Snack)",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: Joe Cowdome",
+      "format": "bot",
+      "clients": "> 3",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) - mirror lake 3 player.txt"
     },
     {
       "name": "Mirror Lake Bot (Free Mega Snack)",
@@ -7223,7 +6475,7 @@
       "author": "Discord: Joe Cowdome",
       "format": "bot",
       "clients": "> 4",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) - mirror lake 4 player.txt"
     },
     {
       "name": "Mirror Lake Bot (Team Up)",
@@ -7232,7 +6484,16 @@
       "author": "Discord: S〽ojo",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) - Mirror Lakes Test.txt"
+    },
+    {
+      "name": "Mirror Lake Bot (Team Up)",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: S〽ojo",
+      "format": "bot",
+      "clients": "== 1",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) - mirror Lakes.txt"
     },
     {
       "name": "Mirror Lake Bot (Team Up)",
@@ -7241,16 +6502,7 @@
       "author": "Discord: S〽ojo",
       "format": "bot",
       "clients": "> 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) (3).txt"
-    },
-    {
-      "name": "Mirror Lake Bot (Team Up)",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: S〽ojo",
-      "format": "bot",
-      "clients": "== 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) - mirror lake teamup.txt"
     },
     {
       "name": "Mirror Lake Farming Bot",
@@ -7268,7 +6520,7 @@
       "author": "Discord: Small pasta dude",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version - FINALMIRRORLAKE.txt"
     },
     {
       "name": "Mirror Lake Team Up Walking version",
@@ -7277,7 +6529,7 @@
       "author": "Discord: Small pasta dude",
       "format": "bot",
       "clients": ">= 1",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version.txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version - mirrorlake.txt"
     },
     {
       "name": "SAVANNAH GARDEN(BLACK LOTUS,MANDRAKES, MIST WOOD, ETC.))",
@@ -7294,8 +6546,8 @@
       "world": "Zafaria",
       "author": "Discord: 🪇🪇🪇",
       "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/Zafaria/ZF_Z05_Zamunda_Outskirts/Zafaria Cantrip Chests (2).txt"
+      "clients": "== 3",
+      "path": "bots/Zafaria/ZF_Z05_Zamunda_Outskirts/Zafaria Cantrip Chests - ZamundaOutskirtsAutomatic.txt"
     },
     {
       "name": "Zafaria Cantrip Chests",
@@ -7303,8 +6555,8 @@
       "world": "Zafaria",
       "author": "Discord: 🪇🪇🪇",
       "format": "expertmode",
-      "clients": "== 3",
-      "path": "bots/Zafaria/ZF_Z05_Zamunda_Outskirts/Zafaria Cantrip Chests.txt"
+      "clients": "== 1",
+      "path": "bots/Zafaria/ZF_Z05_Zamunda_Outskirts/Zafaria Cantrip Chests - ZamundaOutskirtsManual.txt"
     },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -7313,7 +6565,7 @@
       "author": "Discord: Emily",
       "format": "bot",
       "clients": "== 1",
-      "path": "bots/Zafaria/ZF_Z06_Zamunda/Arc 2 Spellements (Cantrip Chests).txt"
+      "path": "bots/Zafaria/ZF_Z06_Zamunda/Arc 2 Spellements (Cantrip Chests) - zamunda cantrip.txt"
     },
     {
       "name": "Captain Hookins (Stone Key Boss) AUTOMATED",

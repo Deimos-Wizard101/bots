@@ -2,7 +2,7 @@
 # @zone: Polaris/PL_Z07_BorealisPeaks
 # @author: Discord: Small pasta dude
 # @format: bot
-# @clients: > 1
+# @clients: > 2
 
 mass buypotions ifneeded
 
@@ -27,12 +27,22 @@ mass tp XYZ(2586.546142578125, 4312.61865234375, -0.00299072265625)
 #minak
 mass waitforzonechange to Polaris/Interiors/PL_Z07_JeweledSlopes_P3
 sleep 2
-p1 tp closestmob
+p2 tp closestmob
 sleep 2.0
-except p1 tp p1
+except p2 tp p2
 mass waitforcombat completion
 sleep 1
 mass waitforfree
 sleep 2
 
-mass relog
+mass tp XYZ(-1714.0484619140625, -1523.4515380859375, -11.145721435546875)
+mass waitforzonechange to Polaris/Interiors/PL_Z07_JeweledSlopes_P2
+sleep 2
+mass tp XYZ(-6254.05322265625, 921.6098022460938, -852.6240234375)
+mass waitforzonechange to Polaris/Interiors/PL_Z07_JeweledSlopes
+sleep 2
+mass tp XYZ(-4122.08447265625, 2810.959716796875, 61.609619140625)
+sleep 2
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']p1 waitforzonechange completion
+mass waitforzonechange to Polaris/PL_Z07_BorealisPeaks
+sleep 2

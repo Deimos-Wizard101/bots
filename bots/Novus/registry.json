@@ -14,6 +14,16 @@
       "path": "bots/Novus/friendtp Nucleus Gallery Final Boss of Novus 2-4 player.txt"
     },
     {
+      "name": "Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)",
+      "zone": "Novus",
+      "world": "Novus",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/Novus/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
+    },
+    {
       "name": "Prospector Zeke Quest Novus [Conatus, Stones of Heaven, Puerto Nuovo, New Vicorgia, La Ville Rose]",
       "zone": "Novus",
       "world": "Novus",
@@ -42,16 +52,6 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
-    },
-    {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
-      "world": "WizardCity",
-      "author": "Discord: kiki the wart",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
     {
       "name": "All ZekeEloise quests with toggles",

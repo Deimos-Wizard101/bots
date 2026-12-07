@@ -1,7 +1,7 @@
 {
   "zone": "Marleybone/MB_Hub",
   "world": "Marleybone",
-  "count": 3,
+  "count": 2,
   "bots": [
     {
       "name": "Sandstonesunstonefrozen flower farmer",
@@ -20,16 +20,6 @@
       "author": "Discord: Robyn",
       "format": "bot",
       "clients": "== 1",
-      "description": "",
-      "path": "bots/Marleybone/MB_Hub/Simple Scrap Iron Regent's Square (2).txt"
-    },
-    {
-      "name": "Simple Scrap Iron Regent's Square",
-      "zone": "Marleybone/MB_Hub",
-      "world": "Marleybone",
-      "author": "Discord: Robyn",
-      "format": "bot",
-      "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/MB_Hub/Simple Scrap Iron Regent's Square.txt"
     }

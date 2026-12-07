@@ -1,7 +1,7 @@
 {
   "zone": "Empyrea/EM_Z16_Husk",
   "world": "Empyrea",
-  "count": 4,
+  "count": 3,
   "bots": [
     {
       "name": "(EXPERTMODE) Elemental Forest Arc 3 Spellements",
@@ -10,16 +10,6 @@
       "author": "Discord: syrup",
       "format": "expertmode",
       "clients": "> 2",
-      "description": "",
-      "path": "bots/Empyrea/EM_Z16_Husk/(EXPERTMODE) Elemental Forest Arc 3 Spellements (2).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Elemental Forest Arc 3 Spellements",
-      "zone": "Empyrea/EM_Z16_Husk",
-      "world": "Empyrea",
-      "author": "Discord: syrup",
-      "format": "expertmode",
-      "clients": "> 4",
       "description": "",
       "path": "bots/Empyrea/EM_Z16_Husk/(EXPERTMODE) Elemental Forest Arc 3 Spellements.txt"
     },

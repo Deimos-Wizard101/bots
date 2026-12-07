@@ -29,19 +29,9 @@
       "world": "WizardCity",
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) (2).txt"
-    },
-    {
-      "name": "Waterworks (the Full Dungeon)",
-      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
-      "world": "WizardCity",
-      "author": "Discord: unfilteredwater {retired member}",
-      "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) (3).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) - Waterworks.txt"
     },
     {
       "name": "Waterworks (the Full Dungeon)",
@@ -51,7 +41,17 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) - waterworks full v2.txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) - waterworks full.txt"
     },
     {
       "name": "Waterworks Mega Snacks",
@@ -61,7 +61,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks (2).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks - Waterworks MegaSnacks p1 hitter.txt"
     },
     {
       "name": "Waterworks Mega Snacks",
@@ -71,7 +71,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks - Waterworks Megasnacks Any Number of Wizards.txt"
     },
     {
       "name": "WaterWorks Only Luska Sharmbeak Farm",

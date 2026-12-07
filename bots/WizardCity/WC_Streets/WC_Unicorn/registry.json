@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity/WC_Streets/WC_Unicorn",
   "world": "WizardCity",
-  "count": 10,
+  "count": 7,
   "bots": [
     {
       "name": "1-100 Bot",
@@ -11,7 +11,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/1-100 Bot.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/1-100 Bot - 1-100 bot PT. 1.txt"
     },
     {
       "name": "Level 5 Bot (Unicorn Way)",
@@ -31,7 +31,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) (2).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) - Rattle My Bones v2.txt"
     },
     {
       "name": "Rattlebones Farming (Unicorn Way)",
@@ -41,17 +41,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) (3).txt"
-    },
-    {
-      "name": "Rattlebones Farming (Unicorn Way)",
-      "zone": "WizardCity/WC_Streets/WC_Unicorn",
-      "world": "WizardCity",
-      "author": "Discord: Twizzlers",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Rattlebones Farming (Unicorn Way) - Rattle My Bones.txt"
     },
     {
       "name": "Undead Badge Farm (Lady Blackhope at Unicorn Way)",
@@ -69,19 +59,9 @@
       "world": "WizardCity",
       "author": "Discord: V",
       "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) (2).txt"
-    },
-    {
-      "name": "Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium)",
-      "zone": "WizardCity/WC_Streets/WC_Unicorn",
-      "world": "WizardCity",
-      "author": "Discord: V",
-      "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) (3).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) - UgoReagentBot.txt"
     },
     {
       "name": "Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium)",
@@ -91,17 +71,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) (4).txt"
-    },
-    {
-      "name": "Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium)",
-      "zone": "WizardCity/WC_Streets/WC_Unicorn",
-      "world": "WizardCity",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium).txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Unicorn/Unicorn Way Ugo Kalahad Pet feed Reagent Bot (Titanium) - UgoReagentBotMass.txt"
     }
   ]
 }

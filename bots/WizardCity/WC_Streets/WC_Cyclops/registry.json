@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity/WC_Streets/WC_Cyclops",
   "world": "WizardCity",
-  "count": 2,
+  "count": 1,
   "bots": [
     {
       "name": "1-100 Bot",
@@ -11,17 +11,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Cyclops/1-100 Bot (2).txt"
-    },
-    {
-      "name": "1-100 Bot",
-      "zone": "WizardCity/WC_Streets/WC_Cyclops",
-      "world": "WizardCity",
-      "author": "Discord: unfilteredwater {retired member}",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/WizardCity/WC_Streets/WC_Cyclops/1-100 Bot.txt"
+      "path": "bots/WizardCity/WC_Streets/WC_Cyclops/1-100 Bot - 1-100 bot PT. 2.txt"
     }
   ]
 }

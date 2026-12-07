@@ -5,6 +5,7 @@
 # @clients: >= 1
 
 # teleport to dungeon sigil
+sleep 2
 mass teleport XYZ(-6845.482421875, -27835.19140625, 79.593505859375)
 sleep 1
 
@@ -28,31 +29,32 @@ sleep 3
 
 #wood
 mass tp XYZ(-3073.931640625, 15434.955078125, -153.91250610351562)
-sleep .5
+sleep 2
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 sleep 2
 mass tp XYZ(-6466.03515625, 16863.595703125, -149.61456298828125)
-sleep .5
+sleep 2
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 sleep 2
 mass tp XYZ(-11810.052734375, 17127.9765625, -149.27981567382812)
-sleep .5
+sleep 2
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 sleep 2
 mass tp XYZ(-11022.453125, 14313.994140625, -399.99371337890625)
-sleep .5
+sleep 2
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 sleep 2
 mass tp XYZ(-5914.67822265625, 21879.01953125, 216.47959899902344)
-sleep .5
+sleep 2
+mass sendkey X, 0.1
 mass sendkey X, 0.1
 mass sendkey X, 0.1
 sleep 3
@@ -157,11 +159,15 @@ mass tp XYZ(-6578.458984375, 11385.0556640625, -399.99371337890625)
 mass tp closestmob
 mass waitforcombat completion
 sleep 4
-mass sendkey END, 0.1
-mass sendkey END, 0.1
-mass sendkey END, 0.1
-mass waitforzonechange completion
-sleep 1
-mass tp XYZ(3042.48876953125, 3374.632568359375, 1.100311279296875)
-mass waitforzonechange completion
-sleep 1
+
+#relog and re run
+mass sendkey ESC, .01
+Sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 1.1
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 1.1
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 1.1
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

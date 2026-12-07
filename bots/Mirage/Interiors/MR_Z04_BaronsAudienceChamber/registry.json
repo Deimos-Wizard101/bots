@@ -1,8 +1,18 @@
 {
   "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
   "world": "Mirage",
-  "count": 3,
+  "count": 2,
   "bots": [
+    {
+      "name": "Epic Opal Farm",
+      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
+      "world": "Mirage",
+      "author": "Discord: manny",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm - EXPERTMODE Advisor Francy Fries Bot.txt"
+    },
     {
       "name": "Epic Opal Farm",
       "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
@@ -11,27 +21,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (2).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
-      "world": "Mirage",
-      "author": "Discord: manny",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm (3).txt"
-    },
-    {
-      "name": "Epic Opal Farm",
-      "zone": "Mirage/Interiors/MR_Z04_BaronsAudienceChamber",
-      "world": "Mirage",
-      "author": "Discord: manny",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm.txt"
+      "path": "bots/Mirage/Interiors/MR_Z04_BaronsAudienceChamber/Epic Opal Farm - epicopalmulti.txt"
     }
   ]
 }

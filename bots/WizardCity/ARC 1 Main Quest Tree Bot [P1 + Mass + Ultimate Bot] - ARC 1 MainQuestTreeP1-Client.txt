@@ -1,0 +1,3229 @@
+# @name: ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]
+# @zone: WizardCity
+# @author: Discord: KamarJ
+# @format: bot
+# @clients: > 1
+
+#This is not perfect and truly not recommended with how many unknown circumstances you can run into. Strongly recommend running each world solo as it would be easier to depict apart the code in the event the bot breaks. 
+
+#Combat and Dialogue - ON
+
+#__________ WIZARD CITY __________
+#_________________________________
+#_________________________________
+
+#Begin Triton Avenue
+p1 tp XYZ(-6834.5849609375, -503.5233154296875, -1397.8359375)
+sleep 1
+p1 walkto XYZ(-7385.75634765625, -398.96722412109375, -1397.8359375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-25.359203338623047, 1257.39208984375, 0.11773681640625)
+sleep 2
+p1 tp XYZ(-128.71055603027344, -631.06396484375, 0.117767333984375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2097.466796875, -1824.569580078125, 0.1177978515625)
+sleep 1
+
+#hauted minion - 3
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-2097.466796875, -1824.569580078125, 0.1177978515625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-2097.466796875, -1824.569580078125, 0.1177978515625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-11107.677734375, -3833.4365234375, -674.5452880859375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-10744.5869140625, -4224.15625, -674.5452880859375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-92.38815307617188, -3701.408447265625, 0.117889404296875)
+sleep 1
+
+#electric eel - 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-10752.6494140625, -4196.0205078125, -674.5452880859375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-19183.162109375, -5802.54443359375, -0.161102294921875)
+sleep 1
+
+#rotting fodder - 3
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-19183.162109375, -5802.54443359375, -0.161102294921875)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-19183.162109375, -5802.54443359375, -0.161102294921875)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-10768.0703125, -4235.18798828125, -674.5452880859375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 4
+p1 waitforfree
+p1 tp XYZ(-18205.65234375, -69.00138092041016, 8.93597412109375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-18220.638671875, -6204.39404296875, -0.161163330078125)
+sleep 2
+
+#collect cogs - 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-19622.271484375, -9069.4853515625, -99.66107177734375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-24191.6953125, -7369.68505859375, 1.06439208984375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+#scarlet screamer - 3
+p1 tp XYZ(-30682.025390625, -3546.77783203125, 1.22906494140625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-30682.025390625, -3546.77783203125, 1.22906494140625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-30682.025390625, -3546.77783203125, 1.22906494140625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-18168.3671875, -81.1812973022461, 2.354156494140625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-18951.384765625, -1568.753662109375, -91.28900146484375)
+sleep 2
+p1 tp XYZ(-18526.5234375, -758.0225830078125, 0.270904541015625)
+sleep 1
+p1 walkto XYZ(-18848.228515625, -828.7081298828125, 0.270904541015625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-18162.1015625, -87.08908081054688, 0.847930908203125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-10767.29296875, -4204.6611328125, -674.5452880859375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-37071.68359375, -7196.2744140625, 44.512969970703125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 waitforzonechange completion
+sleep 1
+
+#galvanost tower
+p1 tp XYZ(84.72422790527344, 5.96435546875, 1.781036376953125)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-5.515570640563965, -798.9025268554688, 1.804901123046875)
+sleep 1
+p1 walkto XYZ(-2.600271463394165, -1219.5074462890625, 1.821044921875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-36203.83203125, -6726.48046875, 35.95379638671875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-11346.861328125, -5798.1171875, 137.49514770507812)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(12.842170715332031, 1433.44970703125, 0.117767333984375)
+sleep 1
+p1 walkto XYZ(12.9629487991333, 2500.8515625, 0.1177978515625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(2501.94775390625, 178.2596435546875, 2.0792236328125)
+sleep 1
+p1 walkto XYZ(3104.18310546875, 317.6488037109375, 4.829071044921875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-45.18936538696289, -769.3936157226562, -29.36358642578125)
+sleep 1
+p1 walkto XYZ(-25.504343032836914, 133.3917999267578, -27.717315673828125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-98.31244659423828, 1362.5750732421875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-95.15374755859375, 1894.572265625, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(2610.458740234375, 918.0821533203125, -27.061981201171875)
+sleep 1
+p1 walkto XYZ(2902.80029296875, 644.9486694335938, 1.7139892578125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(870.205078125, -4.604875087738037, 100.0)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 walkto XYZ(-257.7782287597656, 18.567293167114258, 0.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(12.521320343017578, -1523.86669921875, -43.61712646484375)
+sleep 1
+p1 walkto XYZ(-0.674907922744751, -2199.740234375, -155.89596557617188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1348.767578125, -3129.201416015625, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(1413.439453125, -3763.545166015625, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5540.26123046875, -3237.45703125, -29.363555908203125)
+sleep 1
+p1 walkto XYZ(-6288.0595703125, -3261.81494140625, -29.636444091796875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6828.68505859375, -535.500732421875, -1397.8359375)
+sleep 1
+p1 walkto XYZ(-7451.29150390625, -406.55377197265625, -1397.8359375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-11098.4853515625, -6465.2060546875, 137.49508666992188)
+sleep 1
+p1 walkto XYZ(-10763.783203125, -6216.68896484375, 137.4951171875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-11353.1474609375, -5814.79541015625, 137.4951171875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-11115.5634765625, -3844.503662109375, -674.5452880859375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-21.713342666625977, 1557.6700439453125, 0.11810302734375)
+sleep 1
+p1 walkto XYZ(-2.27414870262146, 2502.4853515625, 0.1177978515625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3211.206787109375, -160.67196655273438, -567.8641357421875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2662.853759765625, -133.98536682128906, -597.800048828125)
+sleep 1
+p1 walkto XYZ(-3223.792236328125, -161.28431701660156, -567.85546875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+
+
+
+
+#Begin firecat alley
+p1 tp XYZ(-11619.8876953125, -2402.102294921875, -2198.56884765625)
+sleep 1
+p1 walkto XYZ(-12218.109375, -1886.73095703125, -2195.940185546875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(959.802978515625, -48.4630241394043, 1.00115966796875)
+sleep 2
+p1 tp XYZ(-451.3447265625, -209.71009826660156, 1.000762939453125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1212.0206298828125, -2308.268798828125, 1.0008544921875)
+sleep 1
+
+#haunted minion - 2
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-1212.0206298828125, -2308.268798828125, 1.0008544921875)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-434.7934265136719, -216.47872924804688, 1.000762939453125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 4
+p1 tp XYZ(-8599.0712890625, -12107.1904296875, -1028.909912109375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-13385.859375, -10010.9404296875, 1.004364013671875)
+sleep 1
+
+#fire elf hunter - 2
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-13385.859375, -10010.9404296875, 1.004364013671875)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-8589.39453125, -12120.634765625, -1028.9656982421875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-13242.1083984375, -13717.34765625, 30.984588623046875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15705.8837890625, -6245.7421875, 0.99884033203125)
+sleep 1
+
+#fire elf pathfinder - 2
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-15705.8837890625, -6245.7421875, 0.99884033203125)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-13272.0908203125, -13741.25390625, 30.98486328125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-11329.9921875, -5005.69287109375, -69.00064086914062)
+sleep 1
+p1 walkto XYZ(-11157.521484375, -4804.02783203125, -69.00057983398438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(231.71481323242188, 0.2058597207069397, 3.62847900390625)
+sleep 1
+p1 walkto XYZ(622.7268676757812, -14.373603820800781, 1.9752197265625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-13011.431640625, -3467.178955078125, 1.000518798828125)
+sleep 1
+
+#magma man - 2
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-13011.431640625, -3467.178955078125, 1.000518798828125)
+sleep 1
+p1 waitforcombat completion 
+sleep 1
+
+p1 tp XYZ(-11317.59375, -5018.126953125, -69.00067138671875)
+sleep 1
+p1 walkto XYZ(-11161.4638671875, -4793.59033203125, -69.00054931640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-75.04341125488281, -354.9085693359375, 1.991363525390625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(309.7144775390625, -8.449117660522461, 3.628509521484375)
+sleep 1
+p1 walkto XYZ(619.9138793945312, -7.574811935424805, 1.97540283203125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-7458.53564453125, 3965.63916015625, 1.002044677734375)
+sleep 1
+p1 walkto XYZ(-7392.4921875, 5366.111328125, -23.95233154296875)
+p1 waitforzonechange completion
+sleep 1
+
+#rotting fodder
+p1 tp XYZ(6384.77978515625, 11093.830078125, 2.920318603515625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(12001.2724609375, 11628.9921875, 2.921173095703125)
+sleep 1
+p1 walkto XYZ(11946.607421875, 10561.1875, 81.14840698242188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-11316.9287109375, -5028.115234375, -69.00067138671875)
+sleep 1
+p1 walkto XYZ(-11165.126953125, -4792.91796875, -69.00054931640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-98.67089080810547, -371.392333984375, 1.990509033203125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(264.0075378417969, -11.703939437866211, 3.62847900390625)
+sleep 1
+p1 walkto XYZ(624.006103515625, -13.044885635375977, 1.975128173828125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-25440.708984375, 5559.220703125, 34.491302490234375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 2          
+
+#prima donna    
+p1 tp XYZ(91.1697998046875, -66.6141128540039, 1.78033447265625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(2.2597274780273438, -625.3113403320312, 1.798187255859375)
+sleep 1
+p1 walkto XYZ(-1.9615726470947266, -1213.2965087890625, 1.82098388671875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-11328.94921875, -5013.4111328125, -69.00067138671875)
+sleep 1
+p1 walkto XYZ(-11148.8193359375, -4804.046875, -69.00054931640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-95.0506362915039, -360.1772766113281, 1.991119384765625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(377.0055847167969, -5.78827428817749, 3.628509521484375)
+sleep 1
+p1 walkto XYZ(627.19580078125, -9.18696403503418, 1.97491455078125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1913.3538818359375, 2.5628199577331543, 1.001434326171875)
+sleep 1
+p1 walkto XYZ(2841.822998046875, -6.5876545906066895, 67.18746948242188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-1659.7528076171875, 992.040771484375, -568.224853515625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 4
+p1 tp XYZ(-11683.365234375, -2367.814208984375, -2198.569091796875)
+sleep 1
+p1 walkto XYZ(-12244.4287109375, -1916.693115234375, -2195.940185546875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-11343.169921875, -5025.82080078125, -69.00067138671875)
+sleep 1
+p1 walkto XYZ(-11159.7978515625, -4798.68359375, -69.00054931640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-81.61006927490234, -361.75006103515625, 1.991058349609375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(246.3219757080078, 487.41473388671875, 2.016754150390625)
+sleep 2
+p1 tp XYZ(239.2089385986328, 160.86077880859375, 3.628509521484375)
+sleep 2
+p1 walkto XYZ(289.7762451171875, 507.7644958496094, 2.00360107421875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-89.40605163574219, -357.8551330566406, 1.9912109375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(334.8147277832031, -3.8451056480407715, 3.62847900390625)
+sleep 1
+p1 walkto XYZ(625.7664184570312, -11.151082992553711, 1.97503662109375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-24738.6875, -6002.34521484375, 163.33969116210938)
+sleep 2
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+
+#fire globe theatre
+p1 tp XYZ(6.013883590698242, -1414.9239501953125, -219.07757568359375)
+sleep 2
+p1 tp XYZ(-23.45207977294922, 33.7765998840332, -298.0000305175781)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-3.2308008670806885, 1097.988525390625, -298.0)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-25.269176483154297, -2031.105224609375, 2.0010986328125)
+sleep 1
+p1 walkto XYZ(-8.276291847229004, -2872.148681640625, 2.020538330078125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-11335.6376953125, -4986.2724609375, -69.00064086914062)
+sleep 1
+p1 walkto XYZ(-11158.60546875, -4794.19482421875, -69.00054931640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-84.41221618652344, -359.6103515625, 1.99114990234375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(377.2850036621094, 6.407282829284668, 3.628509521484375)
+sleep 1
+p1 walkto XYZ(627.3817138671875, -4.522797584533691, 1.97491455078125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-454.66265869140625, -218.72161865234375, 1.000762939453125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(1885.7891845703125, -37.673057556152344, 1.001434326171875)
+sleep 1
+p1 walkto XYZ(2826.446533203125, -21.191160202026367, 61.8492431640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3194.327880859375, -151.39694213867188, -567.8823852539062)
+sleep 2
+p1 sendkey X, 0.5
+sleep 4
+
+
+
+
+
+#Begin cyclops lane
+p1 tp XYZ(-4916.72705078125, 2720.070068359375, -598.018310546875)
+sleep 1
+p1 walkto XYZ(-5425.97802734375, 3138.833984375, -595.389892578125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8213.0341796875, 12702.853515625, 0.899993896484375)
+sleep 5
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-495.05303955078125, 4882.3759765625, 0.938507080078125)
+sleep 1
+
+#lumbering troll - 3
+p1 waitforcombat completion
+sleep 1 
+p1 walkto XYZ(-495.05303955078125, 4882.3759765625, 0.938507080078125)
+sleep 1
+p1 waitforcombat completion
+sleep 1 
+p1 walkto XYZ(-495.05303955078125, 4882.3759765625, 0.938507080078125)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-8246.439453125, 12714.833984375, 0.899993896484375)
+sleep 5
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3378.5263671875, 2993.4228515625, 0.886962890625)
+sleep 1
+p1 walkto XYZ(4428.5263671875, 2992.271240234375, 1.471466064453125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(2473.773193359375, 172.0852508544922, 2.0576171875)
+sleep 1
+p1 walkto XYZ(3103.35107421875, 321.0949401855469, 4.82904052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-95.5573501586914, -849.2841796875, -29.363616943359375)
+sleep 1
+p1 walkto XYZ(-25.859708786010742, 153.29617309570312, -27.71661376953125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-113.00956726074219, 1222.8902587890625, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-64.3316421508789, 1904.6085205078125, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3036.064453125, 3789.8125, -28.786041259765625)
+sleep 1
+p1 walkto XYZ(-3542.882568359375, 3898.78515625, 1.714202880859375)
+p1 waitforzonechange completion
+sleep 1
+p1 walkto XYZ(761.468017578125, 7.410897731781006, 99.99996948242188)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 walkto XYZ(-238.5513153076172, 21.17605209350586, 0.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(48.32674789428711, -1414.2738037109375, -28.7860107421875)
+sleep 1
+p1 walkto XYZ(10.423969268798828, -2196.534912109375, -155.30368041992188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1348.5947265625, -3126.649169921875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(1376.3350830078125, -3762.3095703125, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3415.6806640625, -3437.302978515625, -29.363555908203125)
+sleep 1
+p1 walkto XYZ(-3388.998779296875, -3857.603271484375, -0.069610595703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(133.44985961914062, 489.2776184082031, 1.149566650390625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(10.477232933044434, 52.90045928955078, 1.13055419921875)
+sleep 1
+p1 walkto XYZ(-11.038545608520508, -247.142578125, 1.123992919921875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-67.26860809326172, -875.6334838867188, -29.363555908203125)
+sleep 1
+p1 walkto XYZ(-2.2225918769836426, 199.7318572998047, -27.71502685546875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-93.50072479248047, 1376.076171875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-96.21405029296875, 1906.072265625, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-2981.92626953125, 3740.898193359375, -28.786041259765625)
+sleep 1
+p1 walkto XYZ(-3543.20458984375, 3895.2197265625, 1.714202880859375)
+p1 waitforzonechange completion
+sleep 1
+p1 walkto XYZ(788.8507080078125, 10.088371276855469, 99.99996948242188)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 walkto XYZ(-240.30874633789062, 11.170679092407227, 0.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(20.813047409057617, -1463.342529296875, -33.59539794921875)
+sleep 1
+p1 walkto XYZ(-3.5840907096862793, -2193.971923828125, -155.0377197265625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-356.9264221191406, -2392.194580078125, 2.566375732421875)
+sleep 1
+p1 walkto XYZ(-949.2662963867188, -2487.905517578125, 124.86566162109375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-360.11248779296875, 246.49404907226562, 0.0)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-24.19175910949707, -394.64208984375, 0.0)
+sleep 1
+p1 walkto XYZ(-8.858792304992676, -765.1962890625, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-98.27594757080078, 1178.4696044921875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-39.45595169067383, 1905.3126220703125, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-2931.3935546875, 3724.70703125, -28.786041259765625)
+sleep 1
+p1 walkto XYZ(-3536.6611328125, 3906.53125, 1.7142333984375)
+p1 waitforzonechange completion
+sleep 1
+p1 walkto XYZ(757.2354736328125, 6.6872944831848145, 99.99996948242188)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 walkto XYZ(-244.61196899414062, 3.100926160812378, 0.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(24.053640365600586, -1434.5262451171875, -28.823974609375)
+sleep 1
+p1 walkto XYZ(-6.658352375030518, -2196.021728515625, -155.37997436523438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1326.2060546875, -3105.48095703125, -27.992279052734375)
+sleep 1
+p1 walkto XYZ(1353.256591796875, -3772.187744140625, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5260.111328125, -3249.29638671875, -29.36358642578125)
+sleep 1
+p1 walkto XYZ(-6283.826171875, -3228.94873046875, -29.62603759765625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-4892.83544921875, 2649.1640625, -598.01806640625)
+sleep 1
+p1 walkto XYZ(-5398.76416015625, 3161.44970703125, -595.389892578125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8234.29296875, 12701.869140625, 0.899993896484375)
+sleep 5
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-13911.2802734375, 14488.3291015625, 0.900177001953125)
+sleep 1
+
+#legionaire fight - SOMETIMES THE GAME WILL SAY YOU DID NOT KILL
+p1 waitforcombat completion #let the new account kill the legionnaire so the game registers the kill
+sleep 1
+
+p1 tp XYZ(-47.3577880859375, 12888.966796875, 0.90118408203125)
+sleep 1
+p1 walkto XYZ(40.02619934082031, 14020.1806640625, -7.612640380859375)
+p1 waitforzonechange completion
+sleep 1
+
+#rotting fodder - 1
+p1 tp XYZ(6478.58447265625, 11329.953125, 2.920623779296875)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+#free bubbles - 3
+p1 tp XYZ(4885.13623046875, 7164.921875, 32.92034912109375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(7020.51416015625, 12855.8857421875, 32.917236328125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(880.8981323242188, 521.3787231445312, 32.921417236328125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+p1 tp XYZ(-47.93583297729492, -81.39187622070312, 2.92236328125)
+sleep 1
+p1 walkto XYZ(-9.558719635009766, -1012.4013671875, 2.918304443359375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-7978.6484375, 12611.1806640625, 0.900054931640625)
+sleep 5
+p1 sendkey X, 0.5
+sleep 4
+p1 tp XYZ(-21611.984375, 27186.755859375, -99.06143188476562)
+sleep 1
+
+#warhorn fight - 3
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-21611.984375, 27186.755859375, -99.06143188476562)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-21611.984375, 27186.755859375, -99.06143188476562)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-21996.072265625, 36606.57421875, 1.1375732421875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-21990.94921875, 37387.48046875, 163.19964599609375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+
+#Akillies 
+p1 tp XYZ(1865.5806884765625, -2665.93359375, -3166.14892578125)
+sleep 1
+p1 waitforcombat completion
+sleep 3
+
+p1 tp XYZ(1625.474853515625, -2234.87451171875, -3166.14892578125)
+sleep 1
+p1 walkto XYZ(1639.7008056640625, -1754.477783203125, -3166.122314453125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(1628.341552734375, -4683.5478515625, -3166.10009765625)
+sleep 1
+p1 walkto XYZ(1623.2071533203125, -5455.126953125, -3166.10009765625)
+p1 waitforzonechange completion
+sleep 1
+
+#could glitch out here when speaking to Nolan stormgate
+p1 tp XYZ(-8662.1611328125, 12087.1474609375, 0.900054931640625)
+sleep 1
+p1 walkto XYZ(-8343.408203125, 12741.708984375, 0.899993896484375)
+sleep 6 
+#
+
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3227.599365234375, 2958.434326171875, 0.886871337890625)
+sleep 1
+p1 walkto XYZ(4127.9013671875, 2981.656982421875, 0.886322021484375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3240.64697265625, -138.21490478515625, -567.861328125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(2510.369140625, 171.51425170898438, 1.988616943359375)
+sleep 1
+p1 walkto XYZ(3103.001953125, 321.6597900390625, 4.82904052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-9.240467071533203, -665.5070190429688, -29.36358642578125)
+sleep 1
+p1 walkto XYZ(-13.577519416809082, 138.48129272460938, -27.717132568359375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-382.9104309082031, -2392.9873046875, 3.831878662109375)
+sleep 1
+p1 walkto XYZ(-951.7243041992188, -2501.246337890625, 124.86581420898438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-351.62200927734375, 242.05372619628906, 0.0)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-12.888655662536621, -346.3271179199219, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-10.391908645629883, -766.3218994140625, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-65.4617691040039, 1164.455810546875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-64.4010009765625, 1902.455810546875, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(19.002368927001953, 442.21685791015625, -28.786041259765625)
+sleep 2
+p1 tp XYZ(28.906925201416016, -1431.658935546875, -28.7860107421875)
+sleep 1
+p1 walkto XYZ(48.420509338378906, -2207.6025390625, -157.05514526367188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1317.8717041015625, -3141.051513671875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(1372.52099609375, -3759.034912109375, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5344.7763671875, -3247.512939453125, -29.36358642578125)
+sleep 1
+p1 walkto XYZ(-6277.3818359375, -3227.8876953125, -29.61016845703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-9712.0849609375, -5221.595703125, -2167.28466796875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 2
+
+#sapphyra - Foulgaze
+p1 tp XYZ(122.52703857421875, -62.796226501464844, 1.607818603515625) 
+sleep 1
+p1 waitforcombat completion
+sleep 2
+
+p1 tp XYZ(13.862930297851562, -826.9720458984375, 1.608001708984375)
+sleep 1
+p1 walkto XYZ(-11.569883346557617, -1215.645263671875, 1.62054443359375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6937.11328125, -562.690673828125, -1397.8359375)
+sleep 1
+p1 walkto XYZ(-7457.05322265625, -436.30401611328125, -1397.8359375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-36965.01171875, 2078.802001953125, 1.2291259765625)
+sleep 1
+p1 walkto XYZ(-37016.10546875, 3322.753662109375, 1.229095458984375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(942.1792602539062, -929.8598022460938, 29.996612548828125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(9301.953125, 11406.373046875, -133.63504028320312)
+sleep 2
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 2
+
+#stormdrain - lord nightshade 
+p1 tp XYZ(-165.93313598632812, -12.6810941696167, 4.5)
+sleep 1
+p1 waitforcombat completion
+sleep 2
+
+p1 tp XYZ(-829.37548828125, -0.48247575759887695, 4.499969482421875)
+sleep 1
+p1 walkto XYZ(-1301.427490234375, -4.280003547668457, 4.499969482421875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(938.5048828125, -934.9818725585938, 29.996580123901367)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#field guard - 2
+p1 tp XYZ(2447.17578125, -2686.146728515625, -0.00250244140625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(2447.17578125, -2686.146728515625, -0.00250244140625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(940.3901977539062, -926.3674926757812, 29.99664306640625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(8.037811279296875, 309.9988098144531, 0.00146484375)
+sleep 1
+p1 walkto XYZ(1.7031866312026978, 1295.8853759765625, -60.3021240234375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1.736681342124939, 1551.5667724609375, 0.117706298828125)
+sleep 1
+p1 walkto XYZ(-17.81858253479004, 2502.3984375, 0.1177978515625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(2493.532958984375, 179.085205078125, 2.10308837890625)
+sleep 1
+p1 walkto XYZ(3111.347900390625, 286.293212890625, 4.82904052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-30.787416458129883, -708.6516723632812, -29.363555908203125)
+sleep 1
+p1 walkto XYZ(-40.79680252075195, 197.5294952392578, -27.715057373046875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-267.93963623046875, -2381.644287109375, 1.13372802734375)
+sleep 1
+p1 walkto XYZ(-957.5121459960938, -2476.560302734375, 124.86587524414062)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-355.2654724121094, 236.84042358398438, -3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-5.4292378425598145, -456.3544006347656, 0.0)
+sleep 1
+p1 walkto XYZ(-10.438922882080078, -764.720458984375, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(2887.662841796875, 4650.70947265625, 2.5125732421875)
+sleep 1
+p1 walkto XYZ(2647.0693359375, 5009.603515625, 2.51263427734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-836.3106079101562, -1166.951171875, -23.70916748046875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(775.5069580078125, -399.91912841796875, 1.288482666015625)
+sleep 1
+p1 walkto XYZ(523.220458984375, 9.499946594238281, 91.69009399414062)
+p1 waitforzonechange completion
+sleep 6
+p1 waitforfree
+sleep 2
+p1 walkto XYZ(691.6251831054688, 5.506869316101074, 104.22677612304688)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 walkto XYZ(-228.12840270996094, -4.959998607635498, 6.897491455078125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(368.11785888671875, -1901.6356201171875, 1.314239501953125)
+sleep 1
+p1 walkto XYZ(593.4949951171875, -2745.042724609375, 136.9755859375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-314.783935546875, -2379.150634765625, 2.56634521484375)
+sleep 1
+p1 walkto XYZ(-965.3319091796875, -2476.399169921875, 124.86614990234375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-361.84832763671875, 270.97967529296875, -3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-10.357500076293945, -336.4874572753906, 0.0)
+sleep 1
+p1 walkto XYZ(-15.773714065551758, -765.4671630859375, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-82.3385009765625, 1258.9931640625, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-52.279937744140625, 1903.6405029296875, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(18.8826847076416, 188.23419189453125, -28.7860107421875)
+sleep 2
+p1 walkto XYZ(47.31245040893555, 2009.1129150390625, 88.312255859375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(6.7430830001831055, -65.96324157714844, 89.21310424804688)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+#_________________________________
+#_________________________________
+#_________________________________
+
+#Going to krokotopia
+p1 waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p1 waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 0.25
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+p1 waitforzonechange completion
+sleep 3
+#door teleport
+
+#__________ KROKOTOPIA ___________
+#_________________________________
+#_________________________________
+
+p1 tp XYZ(13.898332595825195, -2350.28369140625, 463.3412780761719)
+sleep 1
+p1 walkto XYZ(10.909096717834473, -2988.277587890625, 627.5940551757812)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(697.482666015625, 2348.79833984375, 31.673583984375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-12.096726417541504, 7178.37060546875, 493.58697509765625)
+sleep 1
+p1 walkto XYZ(6.1608476638793945, 8063.3046875, 496.31011962890625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-763.5145263671875, 3812.428466796875, -0.0001220703125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(616.5811157226562, 2202.987060546875, -6.103515625e-05)
+sleep 1
+p1 walkto XYZ(1445.615234375, 2006.501220703125, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1389.4080810546875, -2081.5634765625, 0.0)
+sleep 2
+p1 tp XYZ(15144.654296875, -24457.19140625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(8.633086204528809, 325.4766540527344, 0.90814208984375)
+sleep 1
+p1 walkto XYZ(-1.0816611051559448, 1621.4512939453125, 119.11721801757812)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-763.2630004882812, 3811.27685546875, 0.0001220703125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(469.3570556640625, 2162.142333984375, 0.000152587890625)
+sleep 1
+p1 walkto XYZ(1609.4913330078125, 2019.6846923828125, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+
+#any nirini fight
+p1 tp XYZ(6228.5517578125, -20410.888671875, -3.0517578125e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(9.740257263183594, 461.9833679199219, 1.289093017578125)
+sleep 1
+p1 walkto XYZ(-1.3479429483413696, 1613.938720703125, 118.19784545898438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-754.6129760742188, 3788.83935546875, 9.1552734375e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(659.613525390625, 2144.03564453125, -6.103515625e-05)
+sleep 1
+p1 walkto XYZ(1896.998291015625, 1940.578857421875, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(38245.80859375, -27022.78515625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+
+#biti nirini
+p1 tp XYZ(42.06702423095703, -20.400535583496094, -222.02252197265625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(4.067304611206055, -2453.192138671875, -28.023910522460938)
+sleep 1
+p1 walkto XYZ(14.785526275634766, -3289.8095703125, 99.99990844726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(52.773006439208984, 553.5025634765625, 1.544525146484375)
+sleep 1
+p1 walkto XYZ(-26.550939559936523, 1616.7174072265625, 119.37551879882812)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-751.5159301757812, 3809.056640625, -9.1552734375e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-3259.052978515625, 3610.97412109375, -349.9999694824219)
+sleep 1
+p1 walkto XYZ(-4344.14306640625, 3797.46875, -349.9999694824219)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6478.2001953125, -21996.0390625, 1.099609375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-11900.4267578125, -24795.41796875, 2665.0810546875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-6501.53076171875, -21999.013671875, 1.103240966796875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(489.24676513671875, -152.56658935546875, 1.36767578125)
+sleep 1
+p1 walkto XYZ(1727.516845703125, 63.62099075317383, 130.59774780273438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(316.8470153808594, 2180.09814453125, 3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(1607.3095703125, 2007.150390625, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+
+#collect dirt
+p1 tp XYZ(17526.0703125, -22636.921875, 3.253509521484375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+p1 tp XYZ(24.3686580657959, 382.00323486328125, 1.06591796875)
+sleep 1
+p1 walkto XYZ(16.633689880371094, 1578.978515625, 113.77340698242188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3095.302490234375, 3641.43896484375, -350.0000915527344)
+sleep 1
+p1 walkto XYZ(-4426.91455078125, 3881.0556640625, -349.99993896484375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6468.07080078125, -22019.708984375, 1.110870361328125)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 5
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-29083.220703125, -17982.873046875, 2500.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+
+#fighting nirini dude with a red hat
+p1 tp XYZ(-32.6485595703125, 309.5439453125, -222.02252197265625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+
+p1 tp XYZ(-32.9073600769043, 2542.595947265625, 0.0)
+sleep 1
+p1 walkto XYZ(-92.9858627319336, 3286.142333984375, 99.99990844726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6496.42041015625, -21995.7734375, 1.101104736328125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(525.6793823242188, -19.94271469116211, 1.46978759765625)
+sleep 1
+p1 walkto XYZ(1725.4295654296875, 4.539634704589844, 129.26513671875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-751.7177734375, 3807.847900390625, -0.0001220703125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3342.34814453125, 7043.06591796875, 950.0)
+sleep 1
+p1 walkto XYZ(4542.34130859375, 7047.32421875, 950.0)
+p1 waitforzonechange completion
+sleep 1         
+p1 tp XYZ(-723.2236938476562, -1072.9417724609375, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-18570.423828125, -9507.2509765625, -9.1552734375e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-12609.71875, -21377.0859375, -6.103515625e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(18634.388671875, -9430.3525390625, -9.1552734375e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(12452.2802734375, -19457.01953125, -9.1552734375e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-756.8087158203125, -1061.812255859375, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#Nirini Warrior
+p1 tp XYZ(-6279.47412109375, -7327.2548828125, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-6279.47412109375, -7327.2548828125, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-6279.47412109375, -7327.2548828125, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Health
+sleep 0.5
+
+#Flame guardian - 3
+p1 tp XYZ(-9818.0478515625, -9257.91796875, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-9818.0478515625, -9257.91796875, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-9818.0478515625, -9257.91796875, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Health
+sleep 0.5
+
+p1 tp XYZ(-742.2933349609375, -1060.1727294921875, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(20244.109375, -8979.2265625, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 2
+
+#Edo Nirini boss
+p1 tp XYZ(4.166022300720215, -201.0380859375, -222.02252197265625) 
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-47.49942398071289, -2760.01611328125, 0.0)
+sleep 1
+p1 walkto XYZ(38.83454895019531, -3289.66943359375, 99.99990844726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(11977.0693359375, -23168.935546875, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#akori nirini
+p1 tp XYZ(-58.74629592895508, 456.6554260253906, -222.02252197265625) 
+sleep 1
+p1 waitforcombat completion
+sleep 1    
+
+p1 tp XYZ(-1.0261192321777344, 2625.385498046875, 0.0)
+sleep 1
+p1 walkto XYZ(-87.250732421875, 3283.674560546875, 99.99990844726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-11976.7529296875, -23115.1796875, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#shay nirini
+p1 tp XYZ(-107.79491424560547, 483.1375732421875, -222.02249145507812) 
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(-17.80003547668457, 2560.9013671875, 3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(9.860673904418945, 3286.427490234375, 99.99990844726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-20184.15234375, -8993.15625, -3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#Nebit nirini
+p1 tp XYZ(-14.008179664611816, 353.6865234375, -222.02252197265625) 
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(16.449214935302734, 2511.495361328125, -9.379608154296875)
+sleep 1
+p1 walkto XYZ(-37.263633728027344, 3287.827880859375, 99.99990844726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-736.1946411132812, -1076.0316162109375, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-14.244579315185547, 808.9695434570312, 2.2574462890625)
+sleep 1
+p1 walkto XYZ(2.7745423316955566, 1339.8350830078125, 69.43063354492188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-767.667724609375, 3804.9619140625, 0.0001220703125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3583.202880859375, 7064.705078125, 950.0)
+sleep 1
+p1 walkto XYZ(4565.7841796875, 7026.74072265625, 950.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(2081.2685546875, -14988.212890625, 2.563751220703125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#throne room of fire
+p1 tp XYZ(-8823.921875, 2966.35205078125, -225.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#attempting to bypass stuff and just fight the prince
+p1 tp XYZ(-11933.5556640625, 30123.23046875, -9.1552734375e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-8845.462890625, 2965.052734375, -225.0000457763672)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#fighting krokokahen dude
+p1 tp XYZ(-17109.220703125, -4359.201171875, -6.103515625e-05)
+sleep 3
+p1 tp XYZ(-18090.06640625, -6222.83984375, -9.1552734375e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-8840.2392578125, 2972.7705078125, -225.00003051757812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-7540.97021484375, 4198.85302734375, -91.55401611328125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(69.52759552001953, 3648.989013671875, 1.81097412109375)
+sleep 1
+p1 walkto XYZ(7.341192245483398, 4416.4873046875, 101.26870727539062)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(21.71772003173828, 651.8426513671875, 1.818939208984375)
+sleep 1
+p1 walkto XYZ(-2.80279541015625, 1334.6732177734375, 66.8077392578125)
+p1 waitforzonechange completion
+sleep 1
+
+
+
+
+
+#dev code checkpoint
+p1 tp XYZ(-756.5269775390625, 3794.49755859375, -0.0001220703125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(17.27413558959961, -330.88592529296875, 0.0)
+sleep 1
+p1 walkto XYZ(25.72512435913086, -2526.86962890625, -9.1552734375e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(692.8323974609375, 2347.188720703125, 31.67633056640625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3920.34814453125, 3189.3662109375, 28.47918701171875)
+sleep 1
+p1 walkto XYZ(4520.796875, 3166.9169921875, 25.792205810546875)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 5
+p1 waitforfree
+p1 sendkey X, 0.5
+p1 waitforzonechange completion                                 
+p1 waitforfree
+sleep 2
+
+
+
+#dev code checkpoint
+p1 tp XYZ(14699.4091796875, 1942.962158203125, 1205.5936279296875)
+sleep 1
+p1 walkto XYZ(14156.69921875, 1962.1351318359375, 1139.239013671875)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(700.10546875, -10.978317260742188, 2.0)
+sleep 3
+p1 tp XYZ(1917.438720703125, 1.0532276630401611, 102.00003051757812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-587.2314453125, 27.37157440185547, 2.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(14328.08984375, 3866.67138671875, 1197.7471923828125)
+sleep 1
+p1 walkto XYZ(15485.119140625, 3914.092529296875, 743.231689453125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(6661.53466796875, -953.1204833984375, 0.008270263671875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(4546.0869140625, -3388.98046875, -0.01953125)
+sleep 1
+p1 walkto XYZ(4628.11279296875, -3931.7568359375, -0.019683837890625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-9531.6982421875, -10953.6318359375, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#Sphinx warrior - 4
+p1 tp XYZ(-12576.671875, -6277.33056640625, 0.0)
+p1 waitforcombat completion
+sleep 1  
+p1 walkto XYZ(-12576.671875, -6277.33056640625, 0.0)
+p1 waitforcombat completion
+sleep 1 
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5  
+p1 walkto XYZ(-12576.671875, -6277.33056640625, 0.0)
+p1 waitforcombat completion
+sleep 1   
+p1 walkto XYZ(-12576.671875, -6277.33056640625, 0.0)
+p1 waitforcombat completion
+sleep 1   
+
+p1 tp XYZ(-9549.171875, -10990.5673828125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15023.8447265625, 8167.49755859375, 0.0)
+sleep 3
+p1 sendkey X, 0.5  
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#fighting nekbit
+p1 tp XYZ(-7.803651809692383, 338.301025390625, -222.02249145507812)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(14.746322631835938, 2580.5341796875, 0.0)
+sleep 1
+p1 walkto XYZ(19.05978775024414, 3350.527587890625, 103.44088745117188)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-9543.3046875, -10941.1015625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-24321.97265625, 687.5845947265625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-20969.953125, -14187.2978515625, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#fighting ghost dude forgot name
+p1 tp XYZ(-84.92649841308594, 363.38262939453125, -222.02249145507812) 
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(1.546595573425293, 2448.232666015625, -29.687179565429688)
+sleep 1
+p1 walkto XYZ(31.537677764892578, 3347.898193359375, 102.98208618164062)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-24318.060546875, 671.8959350585938, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-9542.185546875, -10940.6591796875, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-24323.9140625, 683.4944458007812, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#Glacial avenger - 2
+p1 tp XYZ(-14606.494140625, 2412.8671875, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-14606.494140625, 2412.8671875, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-24315.875, 672.5597534179688, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(567.3985595703125, -44.49574279785156, 1.58331298828125)
+sleep 1
+p1 walkto XYZ(1182.522705078125, 22.363229751586914, 12.52581787109375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(6683.70166015625, 0.8174858093261719, 0.00213623046875)
+sleep 1
+p1 walkto XYZ(7685.70166015625, 2.3951385021209717, 20.302154541015625)
+p1 waitforzonechange completion
+sleep 1
+
+#fighting 4 weavers
+p1 tp XYZ(-324.3555908203125, 1126.9307861328125, -6.103515625e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-324.3555908203125, 1126.9307861328125, -6.103515625e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-324.3555908203125, 1126.9307861328125, -6.103515625e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-324.3555908203125, 1126.9307861328125, -6.103515625e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(-1.455741047859192, -455.0455017089844, 1.269744873046875)
+sleep 1
+p1 walkto XYZ(-18.259809494018555, -1354.8883056640625, 77.07894897460938)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(4553.4375, -3271.031005859375, -0.0206298828125)
+sleep 1
+p1 walkto XYZ(4652.12158203125, -3931.02783203125, -0.0201416015625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-24318.166015625, 661.0225830078125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-20444.748046875, -9662.3349609375, -9.1552734375e-05)
+sleep 3
+
+#collecting gemstone in a safe area
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.5
+sleep 3
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.5
+sleep 3
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.5
+sleep 3
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.5
+sleep 3
+
+p1 tp XYZ(-24318.060546875, 654.8848266601562, 0.0) 
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#hall servant
+p1 tp XYZ(-9380.0322265625, -8409.001953125, 3.0517578125e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-24320.15625, 682.6910400390625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#sokkwi crusher
+p1 tp XYZ(-20681.802734375, -7999.28173828125, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-24321.859375, 693.2959594726562, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-35163.171875, -6022.6044921875, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#fighting odji
+p1 tp XYZ(90.16539764404297, -224.8821563720703, -222.02255249023438)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-264.04986572265625, 1560.4029541015625, -222.0225372314453)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(2.927258253097534, -2560.25048828125, 3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(128.04443359375, -3286.397216796875, 99.99990844726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-24316.482421875, 684.872802734375, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(631.8025512695312, 7.801753997802734, 1.7630615234375)
+sleep 1
+p1 walkto XYZ(1183.793212890625, 12.525618553161621, 12.4803466796875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(6639.32080078125, -957.4979248046875, 0.00799560546875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(6669.62451171875, 25.300334930419922, 0.001983642578125)
+sleep 1
+p1 walkto XYZ(7734.0146484375, -11.910167694091797, 20.302154541015625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(4963.1669921875, 9602.8134765625, -3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#arena sokkwi
+p1 tp XYZ(369.4039611816406, 10464.314453125, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(4941.4208984375, 9592.9228515625, -3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-5980.48291015625, 24403.44140625, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#sokkwi ripper
+p1 tp XYZ(-4537.552734375, 23895.806640625, 0.5)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-5963.5556640625, 24399.453125, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1983.2783203125, 32114.169921875, 0.499969482421875)
+sleep 1
+p1 walkto XYZ(-100.278564453125, 32062.0546875, 0.267364501953125)
+p1 waitforzonechange completion
+sleep 1
+
+#fighting wild sunbird
+p1 tp XYZ(99.03892517089844, -146.7209930419922, -222.02255249023438)                  
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-9.665864944458008, -2426.624267578125, -36.53474426269531)
+sleep 1
+p1 walkto XYZ(-4.076276779174805, -3482.60888671875, 73.1611328125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5990.42626953125, 24403.240234375, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#fighting weavers - 2
+p1 tp XYZ(-4253.69140625, 33696.25390625, 0.499908447265625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-4253.69140625, 33696.25390625, 0.499908447265625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-5983.65576171875, 24392.625, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-9935.6865234375, 27017.3359375, 0.499969482421875)
+sleep 1
+p1 walkto XYZ(-11875.4189453125, 27039.01171875, 0.5)
+p1 waitforzonechange completion
+sleep 3
+
+#fighting krag stonechin
+p1 tp XYZ(28.563594818115234, -289.7947692871094, -222.02252197265625) 
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(-2.946147918701172, -2410.1875, -41.79731750488281)
+sleep 1
+p1 walkto XYZ(-25.942243576049805, -3510.94677734375, 68.15090942382812)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5969.6416015625, 24400.572265625, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#fighting 2 sand stalker
+p1 tp XYZ(-7496.56689453125, 34647.16015625, 0.5)
+sleep 1
+p1 waitforcombat completion   
+sleep 1
+p1 walkto XYZ(-7496.56689453125, 34647.16015625, 0.5)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-5973.1982421875, 24405.140625, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-10017.765625, 32117.7421875, 0.5)
+sleep 1
+p1 walkto XYZ(-11535.345703125, 32064.806640625, 0.32330322265625)
+p1 waitforzonechange completion
+sleep 3
+
+#fighting bort malletmane
+p1 tp XYZ(57.433128356933594, -203.05072021484375, -222.02255249023438)         
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-7.810142517089844, -2597.084716796875, 0.0)
+sleep 1
+p1 walkto XYZ(-26.823932647705078, -3598.904541015625, 52.599700927734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5974.755859375, 24405.02734375, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#fighting 2 sokkwi gouger
+p1 tp XYZ(-8183.6845703125, 29171.53515625, 0.5)   
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-8183.6845703125, 29171.53515625, 0.5)   
+sleep 1
+p1 waitforcombat completion
+sleep 1   
+
+p1 tp XYZ(-5975.1748046875, 24403.734375, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-6041.36376953125, 37225.83984375, 0.5)
+sleep 1
+p1 walkto XYZ(-6010.97607421875, 38527.48828125, 0.61383056640625)
+p1 waitforzonechange completion
+sleep 3
+
+#fighting itemu sokkwi
+p1 tp XYZ(-12.93228816986084, -368.40985107421875, -222.0225372314453)    
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-7.435725688934326, -2513.111572265625, -8.83697509765625)
+sleep 1
+p1 walkto XYZ(-10.985628128051758, -3396.107177734375, 88.45492553710938)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5969.92041015625, 24402.24609375, 0.5)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(12007.7548828125, 29134.107421875, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#fighting kai amote or whatever
+p1 tp XYZ(-49.7464599609375, 166.85107421875, -222.02252197265625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(530.4832153320312, -697.6719360351562, -222.0225372314453)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(10.692567825317383, 2554.984375, 0.0)
+sleep 1
+p1 walkto XYZ(16.167041778564453, 3343.973388671875, 102.29721069335938)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-10.382545471191406, -595.9765625, 1.663055419921875)
+sleep 1
+p1 walkto XYZ(5.581555366516113, -1846.874755859375, 138.31890869140625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(6636.7998046875, -986.5872192382812, 0.0081787109375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(8737.8427734375, 11.663454055786133, 850.0484008789062)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-580.0740966796875, 454.1320495605469, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3768.85595703125, 2900.638427734375, -0.0001220703125)
+sleep 3
+
+#fighting keeper of fang
+p1 tp XYZ(6069.0751953125, 2960.587158203125, -3.0517578125e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-553.5255737304688, 459.4775085449219, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-14.588943481445312, -646.5107421875, 1.804046630859375)
+sleep 1
+p1 walkto XYZ(-1.9182026386260986, -1741.4373779296875, 130.32717895507812)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(6647.490234375, -964.22216796875, 0.0081787109375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(4629.93896484375, 3671.084228515625, 0.000579833984375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 3
+
+#emp retreat
+p1 tp XYZ(-42.30865478515625, 597.8916625976562, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-488.10357666015625, 10805.7294921875, 3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-479.6164245605469, 11756.6923828125, 100.0)
+p1 waitforzonechange completion
+sleep 3
+
+#fighting prince suten sokkwi
+p1 tp XYZ(-24.761747360229492, 12.918266296386719, -222.02252197265625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(7.145870685577393, 2469.72021484375, -22.789703369140625)
+sleep 1
+p1 walkto XYZ(17.004619598388672, 3345.68994140625, 102.59671020507812)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(13436.4072265625, 2975.021728515625, 0.0)
+sleep 1
+p1 walkto XYZ(14255.533203125, 2961.698974609375, 100.0)
+p1 waitforzonechange completion
+sleep 3
+
+#fighting prince kebi sokkwi
+p1 tp XYZ(-57.89725875854492, 249.35552978515625, -222.02249145507812)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(9.57087230682373, 2426.477294921875, -36.67314147949219)
+sleep 1
+p1 walkto XYZ(17.16036033630371, 3348.458984375, 103.07992553710938)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-43.46779251098633, 618.0419311523438, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(11541.6376953125, 13933.103515625, -0.0006103515625)
+sleep 2
+p1 tp XYZ(11068.7138671875, 18164.06640625, -72.05569458007812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(12762.220703125, 15070.935546875, -71.80426025390625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(17249.017578125, 15221.1552734375, -72.05569458007812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(16173.4091796875, 18064.484375, -72.05569458007812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(11078.8271484375, 18189.880859375, -72.05569458007812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(265.07952880859375, 16378.251953125, -3.0517578125e-05)
+sleep 2
+
+#fighting overseer paniwi
+p1 tp XYZ(-524.6846923828125, 14542.96484375, -9.1552734375e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(11076.30859375, 18164.7890625, -72.05569458007812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-14451.0244140625, 27001.0234375, 0.0)
+sleep 1
+p1 walkto XYZ(-15222.1533203125, 27031.759765625, 100.0)
+p1 waitforzonechange completion
+sleep 3
+
+#fighting sokkwi keymaster
+p1 tp XYZ(-86.37115478515625, 117.13861846923828, -222.02249145507812)
+sleep 1 
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(27.25477409362793, 2354.326416015625, -59.840240478515625)
+sleep 1
+p1 walkto XYZ(20.39341163635254, 3344.31201171875, 102.35626220703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6469.978515625, 37315.4296875, 0.0)
+sleep 2
+
+#fighting krokotep
+p1 tp XYZ(-6390.98193359375, 39368.8984375, -3.0517578125e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-534.4427490234375, -725.091796875, 2.0234375)
+sleep 1
+p1 walkto XYZ(-526.2734375, -1850.062255859375, 137.92013549804688)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(6639.66748046875, -948.62646484375, 0.007904052734375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3439.375732421875, 1.2248306274414062, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-592.3555908203125, 49.65962600708008, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(14151.6416015625, 1951.01953125, 1139.239013671875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1894.020751953125, -2.96238374710083, 102.00003051757812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-578.4295654296875, -2.2836899757385254, 2.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(11755.4970703125, -190.84530639648438, 1219.797119140625)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 2
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(650.7014770507812, 2374.2216796875, 31.533843994140625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 4
+p1 tp XYZ(-2966.3193359375, -1028.616943359375, -118.4349365234375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-4274.34130859375, -1378.55126953125, -35.3533935546875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 2
+p1 tp XYZ(-4522.32470703125, -2598.97021484375, -35.353363037109375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 2
+p1 tp XYZ(-3306.83984375, -2839.274169921875, -35.352996826171875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 2
+p1 tp XYZ(-2792.66162109375, -1443.632568359375, -117.3282470703125)
+sleep 20
+p1 walkto XYZ(-3342.28515625, -1815.760498046875, -35.354095458984375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-10113.5302734375, -7855.58544921875, -372.9990539550781)
+sleep 1
+p1 walkto XYZ(-10685.787109375, -8567.6875, -372.9990539550781)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(838.2777709960938, 1090.3753662109375, 6.103515625e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1517.7098388671875, 4160.50439453125, -499.9998474121094)
+sleep 1
+p1 walkto XYZ(-2531.7041015625, 4164.26611328125, -494.7909240722656)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-24127.916015625, -7235.50146484375, 0.0)
+sleep 2
+
+#fighting king uro ahnik
+p1 tp XYZ(-25726.916015625, -7230.71044921875, -9.1552734375e-05)
+sleep 1
+p1 waitforcombat completion              
+sleep 1
+
+p1 tp XYZ(410.649658203125, -28.289920806884766, -0.000213623046875)
+sleep 1
+p1 walkto XYZ(1357.048095703125, 38.74101257324219, 18.12005615234375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(824.02294921875, 1078.1468505859375, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(2243.329833984375, 6634.2880859375, 3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(3160.154052734375, 6612.779296875, 2.239990234375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(23918.88671875, 1277.4412841796875, 0.0)
+sleep 2
+
+#fighting king shemet
+p1 tp XYZ(25721.0703125, 1223.048828125, -9.1552734375e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(-620.401123046875, 22.197364807128906, -0.000213623046875)
+sleep 1
+p1 walkto XYZ(-1635.49951171875, -29.86159324645996, 10.563751220703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(815.0457153320312, 1085.58251953125, 6.103515625e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(1468.6248779296875, 6799.21044921875, -658.7398071289062)
+sleep 1
+p1 walkto XYZ(1525.83837890625, 8250.083984375, -994.4935913085938)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-36898.47265625, 23997.53125, 2.5072021484375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-173.42897033691406, -7277.67529296875, 3.0517578125e-05)
+sleep 2
+
+#fighting mkhai kabanahn
+p1 tp XYZ(-1423.9329833984375, -7312.90283203125, 3.0517578125e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(18006.306640625, -7267.95263671875, 3.0517578125e-05)
+sleep 2
+
+#fighting Meti
+p1 tp XYZ(19707.7890625, -7360.462890625, 3.0517578125e-05)    
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(17992.748046875, 7283.13427734375, 0.0)
+sleep 2
+
+#fighting ati karanahn
+p1 tp XYZ(19497.986328125, 7235.3388671875, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(77.06269073486328, 7253.31396484375, 0.0)
+sleep 2
+
+#fighting prince aka karanahn
+p1 tp XYZ(-1419.7198486328125, 7227.7890625, 6.103515625e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-465.49884033203125, 21.160499572753906, 1.298919677734375)
+sleep 1
+p1 walkto XYZ(-1681.4862060546875, 15.27647590637207, 125.60147094726562)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(486.12481689453125, 18.21147346496582, 1.356536865234375)
+sleep 1
+p1 walkto XYZ(1789.933349609375, -37.53838348388672, 133.2242431640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(812.2393188476562, 1103.006103515625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-6.407983779907227, 6467.36572265625, -506.9338073730469)
+sleep 3
+p1 sendkey X, 0.5
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+
+#fighting krokopatra
+p1 tp XYZ(16985.8671875, 20999.50390625, -1000.0)                                                                      
+sleep 3
+p1 tp XYZ(18338.630859375, 21024.689453125, -1000.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(26.53036880493164, 436.81097412109375, 1.21881103515625)
+sleep 1
+p1 walkto XYZ(-41.34425735473633, 1737.0408935546875, 130.86227416992188)
+sleep 3
+p1 sendkey ENTER, 0.5
+sleep 0.5
+p1 waitforzonechange completion
+sleep 1                         
+p1 tp XYZ(840.8408813476562, 1094.2545166015625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(15.783443450927734, -58.99362564086914, 9.1552734375e-05)
+sleep 1
+p1 walkto XYZ(50.27628707885742, -904.8377075195312, -6.103515625e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-9216.6875, -7184.45068359375, -372.9991149902344)
+sleep 1
+p1 walkto XYZ(-8598.3408203125, -6598.1142578125, -292.3704528808594)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(670.5341796875, 2374.02392578125, 31.5506591796875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(23.64652442932129, 677.335693359375, 27.96966552734375)
+sleep 1
+p1 walkto XYZ(-15.236827850341797, -100.24748992919922, -59.308258056640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(23.120174407958984, -98.6875228881836, 134.3668212890625)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+#_________________________________
+#_________________________________
+#_________________________________
+
+#Going to Marleybone
+p1 waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p1 waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 0.25
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+p1 waitforzonechange completion
+sleep 3
+#door teleport
+
+#__________ MARLEYBONE ___________
+#_________________________________
+#_________________________________
+
+p1 tp XYZ(-410.0621032714844, -3482.099853515625, 0.0001220703125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-27.47278594970703, -3084.7373046875, -0.00018310546875)
+sleep 1
+p1 walkto XYZ(-9.716707229614258, -3681.652587890625, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-210.20510864257812, 8648.1943359375, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-213.70095825195312, 9126.1943359375, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-554.2720947265625, 2237.255859375, -350.0227966308594)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-24.128402709960938, -207.25643920898438, 0.014190673828125)
+sleep 1
+p1 walkto XYZ(-11.944396018981934, -644.2169189453125, 0.014190673828125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(9231.671875, -7170.673828125, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(9559.068359375, -7458.1572265625, 29.99932861328125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1402.442626953125, 1697.416259765625, -293.84814453125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1043.8570556640625, 2260.22998046875, -293.8511047363281)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3536.71728515625, 7965.29541015625, -113.5535888671875)
+sleep 1
+p1 walkto XYZ(4886.05224609375, 8383.0166015625, -113.5535888671875)
+p1 waitforzonechange completion
+sleep 5
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-8081.50732421875, 16347.0673828125, -540.52880859375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#fighting oleary napper
+p1 tp XYZ(-7613.3310546875, 22352.0625, -391.23431396484375)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-8083.38671875, 16356.0458984375, -540.52880859375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-18616.935546875, 30633.77734375, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-5.827854156494141, -831.0391235351562, -3.0517578125e-05)
+sleep 4
+p1 walkto XYZ(-21.707103729248047, -1510.9527587890625, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-26219.341796875, 10078.40625, -229.99996948242188)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3  
+p1 tp XYZ(-9.187129020690918, -883.8760375976562, -3.0517578125e-05)
+sleep 4
+p1 walkto XYZ(-33.332916259765625, -1299.66064453125, 0.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(5403.48291015625, 10985.4580078125, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 walkto XYZ(-45.47380065917969, -2339.254638671875, -724.3495483398438)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8068.1728515625, 16367.5283203125, -540.52880859375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(4008.71533203125, 38334.47265625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#fighting willie marks
+p1 tp XYZ(-52.20890808105469, 42.36966323852539, 0.0)         
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-678.0234375, 723.6825561523438, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(1.6204203367233276, -998.925537109375, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(2.9974496364593506, -1400.925537109375, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8081.5859375, 16334.99609375, -540.52880859375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#fighting 3 hooligans
+p1 tp XYZ(-26532.560546875, 11965.84765625, -229.99996948242188)    
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-26532.560546875, 11965.84765625, -229.99996948242188)    
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-26532.560546875, 11965.84765625, -229.99996948242188)    
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(-8080.37255859375, 16351.4443359375, -540.52880859375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-31569.9140625, 15249.2451171875, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#saving baxter and fighting gearhead
+p1 tp XYZ(72.18538665771484, -193.9552001953125, -724.9931640625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-2.071565866470337, -1694.5972900390625, -724.730224609375)
+sleep 1
+p1 walkto XYZ(-3.0310897827148438, -2276.59716796875, -724.3858642578125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8074.49267578125, 16364.185546875, -540.52880859375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(14.035400390625, -3795.48974609375, 0.0)
+sleep 1
+p1 walkto XYZ(927.0223999023438, -3787.476806640625, 0.0)
+p1 waitforzonechange completion
+sleep 5
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-1055.251220703125, 2257.895263671875, -293.8511657714844)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3125.10888671875, 11848.2568359375, -113.55349731445312)
+sleep 1
+p1 walkto XYZ(4408.9482421875, 11432.0869140625, -113.55349731445312)
+p1 waitforzonechange completion
+sleep 5
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-14737.181640625, 4891.58544921875, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(325.80224609375, 14084.158203125, -479.9288024902344)
+sleep 3
+p1 tp XYZ(-14724.3896484375, 4914.69970703125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3481.29296875, 15888.96484375, -479.87335205078125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(26253.5859375, 38012.8203125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#fighting shakes oleary
+p1 tp XYZ(-12.718103408813477, -237.1409912109375, 0.0)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-14.930588722229004, -1081.2091064453125, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-8.95102596282959, -1500.196044921875, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(3452.5615234375, 15877.9375, -479.8733215332031)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(39013.3046875, 14356.4189453125, -240.00003051757812)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#fighting timmy icepick
+p1 tp XYZ(-127.19844818115234, 460.2954406738281, -724.9931640625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(13.579302787780762, -1781.6318359375, -724.6784057617188)
+sleep 1
+p1 walkto XYZ(4.278145790100098, -2279.605712890625, -724.3839111328125) 
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(3468.831787109375, 15852.076171875, -479.8733215332031)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-14736.126953125, 4867.70068359375, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(398.154052734375, 14617.2509765625, -479.9288024902344)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#entering Chelsea clocktower and fighting potbelly
+p1 walkto XYZ(-5.051593780517578, -854.1199951171875, -3.0517578125e-05)
+sleep 3
+p1 tp XYZ(24.883628845214844, -218.84295654296875, 101.96485900878906)
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(464.1521911621094, 856.0001831054688, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(7.1609368324279785, -938.9386596679688, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(4.2792582511901855, -1522.9346923828125, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-14729.95703125, 4889.29296875, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15110.7587890625, 3582.5712890625, 6.103515625e-05)
+sleep 1
+p1 walkto XYZ(-15114.7880859375, 2865.57470703125, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 5
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-1027.793212890625, 2288.732666015625, -293.850830078125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(12.534346580505371, -2208.82373046875, -293.8293762207031)
+sleep 1
+p1 walkto XYZ(2.468733787536621, -2712.78857421875, -285.0504150390625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(8973.560546875, 7907.5322265625, -0.000274658203125)
+sleep 1
+p1 walkto XYZ(8475.615234375, 7920.3291015625, 103.34552001953125)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(56.682098388671875, 192.94932556152344, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(325.99462890625, 301.80950927734375, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(78.80270385742188, 217.68875122070312, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-3.51475191116333, -252.2890625, 0.0)
+sleep 1
+p1 walkto XYZ(-14.718676567077637, -558.2551879882812, 0.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(9282.4375, -7195.26318359375, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(9539.2822265625, -7465.87109375, 30.00042724609375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-1046.73095703125, 2283.965087890625, -293.85101318359375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-4371.5439453125, 8077.33544921875, -113.55352783203125)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion 
+sleep 5
+p1 sendkey X, 0.5
+p1 waitforzonechange completion 
+sleep 3
+p1 tp XYZ(-379.67681884765625, 16238.9375, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 5
+p1 waitforfree
+sleep 2
+
+#fighting pops
+p1 tp XYZ(6833.35302734375, 36138.5390625, 775.259521484375)
+sleep 1
+p1 walkto XYZ(7436.47998046875, 36584.328125, 775.259521484375)
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-357.83270263671875, 139.41653442382812, 0.0)
+sleep 1
+p1 walkto XYZ(925.1885375976562, 138.13047790527344, -3.0517578125e-05)
+sleep 3
+p1 sendkey ENTER, 0.5
+p1 waitforzonechange completion
+sleep 5
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-1048.8494873046875, 2257.85009765625, -293.85113525390625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(21.313173294067383, -2148.45947265625, -293.82940673828125)
+sleep 1
+p1 walkto XYZ(-19.780092239379883, -2715.027587890625, -285.0495910644531)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8919.4755859375, 2289.4951171875, 0.00018310546875)
+sleep 1
+p1 walkto XYZ(-9366.2265625, 2317.7060546875, 0.000518798828125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(14.614737510681152, 1579.3924560546875, 0.000396728515625)
+sleep 1
+p1 walkto XYZ(34.91092300415039, 2045.24072265625, 10.00531005859375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-2875.3583984375, -516.5731811523438, -239.99899291992188)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2193.639892578125, -1985.505859375, -239.99899291992188)
+sleep 1
+p1 walkto XYZ(-2185.7607421875, -2531.49072265625, -239.9990234375)
+p1 waitforzonechange completion
+sleep 1
+
+
+#chasing meowiarty
+p1 tp XYZ(1001.8353881835938, 412.0616149902344, 3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2194.64404296875, 29428.80859375, -191.2489013671875)
+sleep 2
+p1 tp XYZ(-3211.67333984375, 29525.8984375, -239.61651611328125)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#dev note: might have to change tp location
+p1 tp XYZ(-7201.8759765625, 35881.03515625, -375.2560729980469)
+sleep 2
+#
+
+p1 tp XYZ(-8068.16650390625, 37694.87109375, -480.0364685058594)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-14362.21484375, 43483.94140625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-8598.9208984375, 44653.625, -329.1514587402344)
+sleep 2
+p1 tp XYZ(-6594.5625, 47990.71484375, -230.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-329.1404724121094, 54533.11328125, -239.99996948242188)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#Gibson factory
+p1 tp XYZ(43.97856903076172, -1211.134033203125, -724.9931640625)
+sleep 3
+mass waitforfree
+sleep 1
+p1 tp XYZ(43.97840881347656, -158.134033203125, -724.9931640625)
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(4.552304267883301, -1640.9530029296875, -724.7617797851562)
+sleep 1
+p1 walkto XYZ(-7.3788228034973145, -2274.90771484375, -724.3868408203125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-581.348876953125, 59147.44140625, -6.103515625e-05)
+sleep 2
+p1 tp XYZ(3704.005126953125, 58888.4453125, -230.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(8664.7763671875, 59225.5625, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#Great clocktower
+p1 tp XYZ(-44.186119079589844, 11.989913940429688, 0.0)
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-7.095050811767578, -789.3131713867188, 0.0)
+sleep 1
+p1 walkto XYZ(-12.640743255615234, -1371.3021240234375, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(164.98959350585938, -1828.865966796875, -229.99996948242188)
+sleep 1
+p1 walkto XYZ(189.22520446777344, -2278.28076171875, -230.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-2862.666015625, -485.7824401855469, -239.99905395507812)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-6514.0703125, -487.5343933105469, -239.48800659179688)
+sleep 1
+p1 walkto XYZ(-7011.708984375, -453.36383056640625, -239.48800659179688)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-889.8350830078125, -7969.92822265625, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-410.1019592285156, -7280.296875, -229.46453857421875)
+sleep 2
+p1 tp XYZ(683.07177734375, -4781.2939453125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(970.0671997070312, -4378.4345703125, -3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#jacques the scratcher
+p1 tp XYZ(2.5473413467407227, -177.16392517089844, -3.0517578125e-05)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(1.0076026916503906, -791.9136352539062, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-1.2215445041656494, -1372.9122314453125, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-883.8142700195312, -7955.404296875, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#fighting 2 deadly scratcher
+p1 tp XYZ(-3756.0361328125, 5847.37109375, -239.7808837890625)
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-3756.0361328125, 5847.37109375, -239.7808837890625)
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(-892.6275024414062, -7985.0654296875, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-16100.970703125, 2951.495849609375, -3.0517578125e-05)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-890.1122436523438, -7986.0029296875, -240.0)
+sleep 5
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-19427.310546875, -10596.7421875, -230.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-877.6849365234375, -7966.75830078125, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-20058.1640625, -11452.115234375, -230.0)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#amy brookes place
+p1 tp XYZ(0.8370958566665649, -244.73382568359375, 0.0)
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(0.391961932182312, -856.008544921875, 0.0)
+sleep 1
+p1 walkto XYZ(-14.516592025756836, -1370.9285888671875, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-893.4381713867188, -7967.94482421875, -239.99310302734375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-458.6915588378906, -8857.7431640625, -240.0)
+sleep 1
+p1 walkto XYZ(-471.59466552734375, -9413.685546875, -240.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-707.5133666992188, 8.555742263793945, -59.99432373046875)
+sleep 1
+p1 walkto XYZ(-57.570621490478516, -6.09169340133667, -49.982025146484375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8.087940216064453, -88.59473419189453, 0.0)
+sleep 1
+p1 walkto XYZ(-21.178010940551758, -567.5302734375, -9.1552734375e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(753.5392456054688, 3405.91455078125, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(1079.5660400390625, 3736.07861328125, 20.0)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(275.8263244628906, 136.88514709472656, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2.8500328063964844, -422.4581298828125, 3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-13.263240814208984, -806.4254760742188, 0.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8736.439453125, 2277.536865234375, 20.00030517578125)
+sleep 1
+p1 walkto XYZ(-9372.1884765625, 2300.23046875, 0.000518798828125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(19.991561889648438, 1658.4654541015625, 0.000457763671875)
+sleep 1
+p1 walkto XYZ(13.611496925354004, 2043.4547119140625, 10.004638671875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6559.435546875, -463.7464294433594, -239.48800659179688)
+sleep 1
+p1 walkto XYZ(-7019.37939453125, -452.03094482421875, -239.48800659179688)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-884.0927124023438, -7962.59814453125, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(361.0163269042969, 7198.3623046875, -479.9288024902344)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#knights tower or Jacques
+p1 tp XYZ(46.160987854003906, -71.81892395019531, -3.0517578125e-05)
+p1 waitforcombat completion
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+
+p1 tp XYZ(-14.396919250488281, -823.7601928710938, 0.0)
+sleep 1
+p1 walkto XYZ(-9.794425964355469, -1366.7530517578125, 3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-888.7879028320312, -7982.51220703125, -240.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-505.4488525390625, -8997.1025390625, -240.0)
+sleep 1
+p1 walkto XYZ(-501.09051513671875, -9413.0947265625, -240.0)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-2892.48583984375, -511.58935546875, -239.99899291992188)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2228.0458984375, 2316.51220703125, -220.08297729492188)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#katzen lab
+p1 tp XYZ(-274.28802490234375, 12312.3154296875, 0.0)
+sleep 3
+p1 sendkey X, 0.5 
+sleep 3
+
+#katzen fight
+p1 tp XYZ(-15205.7861328125, 53306.98828125, -1450.197021484375)
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-15859.01953125, 53883.12109375, -1450.197021484375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-16984.853515625, 52522.421875, -1049.9840087890625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15541.96484375, 55382.3828125, -649.913818359375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-14008.8779296875, 49907.796875, -761.5347290039062)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15207.0830078125, 52998.82421875, -1450.197021484375)
+sleep 2
+p1 tp XYZ(-15872.12890625, 53929.66796875, -1450.197021484375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-16620.861328125, 53105.0546875, -1049.9840087890625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-13787.59765625, 53226.765625, -1049.9840087890625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15283.9267578125, 54716.140625, -649.9136962890625)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15214.6640625, 53257.70703125, -1450.197021484375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-38.31291961669922, -5364.99755859375, -230.0)
+sleep 1
+p1 walkto XYZ(-5.482868671417236, -5856.0712890625, -230.0)
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(-2858.78466796875, -474.7484436035156, -239.9989776611328)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-531.2025756835938, -3.114299774169922, -59.99281311035156)
+sleep 1
+p1 walkto XYZ(-65.2117691040039, 1.9246782064437866, -49.98304748535156)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-0.5362807512283325, -137.6661834716797, 3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-24.090925216674805, -574.3826904296875, -9.1552734375e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-200.3113250732422, 8606.96484375, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-200.362060546875, 9137.96484375, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(731.7542114257812, 2618.178466796875, -350.02679443359375)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(402.5242919921875, 2727.852294921875, -350.0277404785156)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+##########################
+p1 tp XYZ(885.9675903320312, 5929.96435546875, 250.1490478515625)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#counterweight East
+p1 tp XYZ(907.4474487304688, -2542.0126953125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(9.159690856933594, -2191.50732421875, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+#final fight
+p1 tp XYZ(3259.249755859375, -1671.64208984375, 3300.0) 
+sleep 2
+p1 walkto XYZ(-79.54630279541016, -1688.6976318359375, 4400.0419921875)
+sleep 5
+p1 tp XYZ(164.21302795410156, -430.98846435546875, 4201.01123046875) 
+p1 waitforcombat completion  
+sleep 1
+
+p1 tp XYZ(-9.735359191894531, -4763.71484375, 0.0)
+sleep 1
+p1 walkto XYZ(-3.6907172203063965, -5321.701171875, 10.011322021484375)
+sleep 5
+p1 sendkey ENTER, 0.5
+p1 waitforzonechange completion
+sleep 1
+
+p1 tp XYZ(406.45703125, 2722.551025390625, -350.0277404785156)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-909.2192993164062, 5961.5771484375, 250.14187622070312)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#counterweight west
+p1 tp XYZ(-995.5725708007812, -2484.907470703125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(8.85127067565918, -2236.680908203125, 0.0)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+p1 tp XYZ(3270.21435546875, -1674.4671630859375, 3300.0)
+sleep 3
+p1 walkto XYZ(-66.4337158203125, -1691.34521484375, 4400.0419921875)
+sleep 5 
+
+#final fight
+p1 tp XYZ(-1315.9993896484375, -246.15635681152344, 4200.0419921875)
+sleep 2
+p1 tp XYZ(132.91578674316406, -261.8424072265625, 4201.01123046875)
+p1 waitforcombat completion
+sleep 1       
+
+p1 tp XYZ(-1.1962970495224, -4749.5947265625, 0.0)
+sleep 1
+p1 walkto XYZ(-3.2894887924194336, -5311.5947265625, 10.011322021484375)
+sleep 5
+p1 sendkey ENTER, 0.5
+p1 waitforzonechange completion
+sleep 1
+
+p1 tp XYZ(398.9504089355469, 2701.22412109375, -350.0276794433594)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(718.4436645507812, 2621.5234375, -350.02685546875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-10.62921142578125, 4496.9111328125, -350.0277099609375)
+sleep 3
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 3
+
+#big ben
+p1 tp XYZ(-9664.556640625, 20988.171875, -202.98165893554688) 
+sleep 2
+p1 tp XYZ(26341.46484375, 20985.14453125, -203.00709533691406)
+sleep 2
+p1 tp XYZ(0.0, -1932.0, -276.0)
+sleep 2
+p1 waitforfree
+
+#final fight
+p1 tp XYZ(89.9852066040039, -423.4084167480469, -279.1181945800781)
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-16.760644912719727, -1835.984619140625, -279.1181945800781)
+sleep 1
+p1 walkto XYZ(-7.287499904632568, -2379.902099609375, -269.1960144042969)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(724.9896850585938, 2630.9931640625, -350.0269470214844)
+sleep 3
+p1 sendkey X, 0.5
+
+
+sleep 3
+p1 sendkey END, 0.5
+p1 waitforzonechange completion
+sleep 3
+p1 tp XYZ(13.343151092529297, -4376.90966796875, 0.0)
+sleep 1
+p1 walkto XYZ(-11.15080451965332, -5328.72705078125, 19.990509033203125)
+p1 waitforzonechange completion 
+sleep 1
+p1 tp XYZ(-3.8575992584228516, -52.65890884399414, 59.999908447265625)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']  
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 3
+
+p1 tp XYZ(12.036998748779297, -2433.188232421875, 244.0306396484375)
+sleep 1
+p1 walkto XYZ(1.681587815284729, -3237.15869140625, 244.029296875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(20.96908187866211, -1250.3343505859375, -28.7860107421875)
+sleep 1
+p1 walkto XYZ(61.311946868896484, -2198.634033203125, -155.79638671875)
+p1 waitforzonechange completion
+sleep 1  
+p1 tp XYZ(-109.5690689086914, -2341.927734375, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-956.450439453125, -2497.279541015625, 124.865966796875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-376.65478515625, 279.5632019042969, 0.0008737124735489488)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3   
+p1 tp XYZ(12.947548866271973, -398.6474914550781, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-17.079498291015625, -761.3942260742188, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-149.61370849609375, 1113.096435546875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-114.38325500488281, 1896.5579833984375, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(41.22545623779297, 1029.6915283203125, 62.714111328125)
+sleep 1
+p1 walkto XYZ(20.252866744995117, 1998.4642333984375, 86.87680053710938)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(24.637006759643555, -53.81414794921875, 89.21310424804688)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']          
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+#_________________________________
+#_________________________________
+#_________________________________
+
+#Going to MooShu
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',]
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.2
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+mass waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooshu']
+sleep 0.25
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 3
+
+#__________ MOOSHU _______________
+#_________________________________
+#_________________________________
+
+#Begin part 2 of entire world arc. This is only because at the beginning of this world, Yochimo is very bugged out on when he spawns in. Im not entirely positive but he seems to spawn in randomly when you enter the dojo.

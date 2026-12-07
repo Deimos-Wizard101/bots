@@ -1,7 +1,7 @@
 {
   "zone": "MooShu/MS_War/MS_War_RuinedVillage_Hub",
   "world": "MooShu",
-  "count": 4,
+  "count": 3,
   "bots": [
     {
       "name": "Crimson Field Reagents (Deep Mushroom Mist wood)",
@@ -12,16 +12,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_War/MS_War_RuinedVillage_Hub/Crimson Field Reagents (Deep Mushroom Mist wood).txt"
-    },
-    {
-      "name": "Yakedo bot (functional)",
-      "zone": "MooShu/MS_War/MS_War_RuinedVillage_Hub",
-      "world": "MooShu",
-      "author": "Discord: deicomos support hotline",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/MooShu/MS_War/MS_War_RuinedVillage_Hub/Yakedo bot (functional) (2).txt"
     },
     {
       "name": "Yakedo bot (functional)",

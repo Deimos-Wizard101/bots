@@ -1,18 +1,8 @@
 {
   "zone": "Wallaru/WL_Z02_Outback",
   "world": "Wallaru",
-  "count": 3,
+  "count": 2,
   "bots": [
-    {
-      "name": "Lord Very-Tall farming bot",
-      "zone": "Wallaru/WL_Z02_Outback",
-      "world": "Wallaru",
-      "author": "Discord: vinse.e",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Wallaru/WL_Z02_Outback/Lord Very-Tall farming bot (2).txt"
-    },
     {
       "name": "Lord Very-Tall farming bot",
       "zone": "Wallaru/WL_Z02_Outback",

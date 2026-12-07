@@ -120,6 +120,7 @@ block P3_Check_If_Cantrip_Chest_Is_Active {
 			print "p3 Casting Magic Touch"
 			p3 entitytp PL-Chest-Ritual-004
 			call P3_Cast_Magic_Touch_At_Cantrip
+			sleep 10
 			break
 		} else {
 			sleep 1
@@ -225,7 +226,6 @@ block Travel_To_Cantrip_Locations {
 		call Check_Energy
 		p3 setcamyaw 5.598
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 
 		# Location 2
 		print "Teleporting to location 2"
@@ -244,7 +244,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 
 		# Location 3
 		print "Teleporting to location 3"
@@ -263,7 +262,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 
 		# Location 4
 		print "Teleporting to location 4"
@@ -282,7 +280,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 
 		# Location 5
 		print "Teleporting to location 5"
@@ -301,7 +298,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 
 		# Location 6
 		print "Teleporting to location 6"
@@ -323,7 +319,6 @@ block Travel_To_Cantrip_Locations {
 		call Check_Energy
 		p3 setcamyaw 2.622
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 		
 		# Location 7
 		print "Teleporting to location 7"
@@ -342,7 +337,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 		
 		# Location 8
 		print "Teleporting to location 8"
@@ -361,7 +355,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 		
 		# Location 9
 		print "Teleporting to location 9"
@@ -380,7 +373,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 		
 		# Location 10
 		print "Teleporting to location 10"
@@ -399,7 +391,6 @@ block Travel_To_Cantrip_Locations {
 		}
 		call Check_Energy
 		call P3_Check_If_Cantrip_Chest_Is_Active
-		sleep 4
 		
 		print "All Locations checked, restarting."
 	}

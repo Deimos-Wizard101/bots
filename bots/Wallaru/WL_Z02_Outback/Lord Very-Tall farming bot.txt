@@ -6,6 +6,10 @@
 
 #Lord-VeryTallFARMING
 
+mass buypotions ifneeded
+sleep 2
+mass usepotion 50, 30
+sleep 2
 mass tp XYZ(16975.822265625, -7474.5673828125, 150.7283935546875)
 sleep 2
 mass sendkey X, 0,1

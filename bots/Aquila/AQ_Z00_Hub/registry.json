@@ -1,7 +1,7 @@
 {
   "zone": "Aquila/AQ_Z00_Hub",
   "world": "Aquila",
-  "count": 18,
+  "count": 16,
   "bots": [
     {
       "name": "[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented)",
@@ -38,30 +38,30 @@
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
       "author": "Discord: trevor",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus (2).txt"
-    },
-    {
-      "name": "mount olympus",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: trevor",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus (3).txt"
-    },
-    {
-      "name": "mount olympus",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: trevor",
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus.txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - Mount Olympus Final.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - mount 3.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - mount elephant.txt"
     },
     {
       "name": "Mount Olympus Bot (1-4 Players)",
@@ -74,24 +74,14 @@
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot (1-4 Players).txt"
     },
     {
-      "name": "Mount Olympus Bot [1-4 Wizards]",
+      "name": "Mount Olympus GOTY Edition",
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
-      "author": "Discord: JeFe",
-      "format": "bot",
-      "clients": ">= 1",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
       "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards] (2).txt"
-    },
-    {
-      "name": "Mount Olympus Bot [1-4 Wizards]",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: JeFe",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards].txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition - 100 hp loop dialogue fix Mount Olympus.txt"
     },
     {
       "name": "Mount Olympus GOTY Edition",
@@ -101,17 +91,7 @@
       "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition (2).txt"
-    },
-    {
-      "name": "Mount Olympus GOTY Edition",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: 라툴",
-      "format": "expertmode",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition.txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition - MountOlympus.txt"
     },
     {
       "name": "My Tartarus bot",
@@ -121,7 +101,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot (2).txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot - TartarusSt.txt"
     },
     {
       "name": "My Tartarus bot",
@@ -131,7 +111,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot.txt"
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot - message.txt"
     },
     {
       "name": "Sand Squid Tentacle bot, (amber & Mastery Amulets)",

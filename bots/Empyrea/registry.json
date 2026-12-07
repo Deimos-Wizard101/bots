@@ -1,7 +1,7 @@
 {
   "zone": "Empyrea",
   "world": "Empyrea",
-  "count": 17,
+  "count": 16,
   "bots": [
     {
       "name": "(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys]",
@@ -11,7 +11,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys] (2).txt"
+      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys] - MonkeyJewelFarmer.txt"
     },
     {
       "name": "(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys]",
@@ -21,7 +21,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys].txt"
+      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys] - message.txt"
     },
     {
       "name": "Aethyr Ore POST-UPDATE bot",
@@ -101,7 +101,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Empyrea/Healing IV Reagent Farmers (Multi-client compatible).txt"
+      "path": "bots/Empyrea/Healing IV Reagent Farmers (Multi-client compatible) - AerialShore reagents.txt"
     },
     {
       "name": "Jewel Farmer (10% PIP & ACC Pips!) 1-4 Players",
@@ -152,16 +152,6 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
-    },
-    {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
-      "world": "WizardCity",
-      "author": "Discord: kiki the wart",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
     {
       "name": "All ZekeEloise quests with toggles",

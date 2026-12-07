@@ -2,7 +2,7 @@
 # @zone: Grizzleheim/GH_HFjord/GH_HFjord
 # @author: Discord: GᛟdOfTheAccᛟrd
 # @format: bot
-# @clients: > 1
+# @clients: > 2
 
 #### # # #  ### # # ### #   #  R
 #    # # #  #   # # #   ##  #  A
@@ -10,35 +10,40 @@
 #    # # #  #   # # #   #  ##  E
 #### # # #  ### # # ### #   #  !
 
-#Remember To Set p1's name lines 35, 65 & 199#
+#Remember To Set p2's name lines 35, 65 & 199#
 
 #Heal Up
 mass waitforfree 
-mass buypotions ifneeded
-mass usepotion 70 20
+mass usepotion 60 20
 
 # Walk To Sigil
 mass walkto XYZ(-12452.4072265625, 10948.921875, -2400.0)
 sleep 0.5
 
 # Enter Nodstrond
-mass sendkey X, 0.1
-mass sendkey X, 0.1
-mass sendkey X, 0.1
-mass waitforzonechange completion
+p2 sendkey X, 0.1
+p2 sendkey X, 0.1
+p2 sendkey X, 0.1
+p2 waitforzonechange completion
+
+# CHange the next line to reflect the p2 wizards name
+except p2 friendtp Talon Owldreamer
+except p2 waitforzonechange completion
+sleep 2
+
 
 # Talk to Dulin
 mass tp XYZ(1019.4098510742188, -2668.463134765625, -520.419189453125)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 3
 
 # Fight Mob
-p1 tp quest
+p2 tp quest
 sleep 0.5
 
-# CHange the next line to reflect the p1 wizards name
-except p1 friendtp Talon Owldreamer
+# CHange the next line to reflect the p2 wizards name
+except p2 friendtp Talon Owldreamer
 mass waitforcombat completion
 sleep 2
 
@@ -47,7 +52,7 @@ mass tp XYZ(1303.3856201171875, -2637.353515625, -536.2977294921875)
 sleep 1
 mass walkto XYZ(1019.4098510742188, -2668.463134765625, -520.419189453125)
 sleep 0.5
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Collect Hammer
@@ -64,24 +69,24 @@ mass tp XYZ(-405.7547607421875, -7919.16845703125, -1058.2259521484375)
 sleep 2
 
 # Fight Kulgrim
-p1 tp quest
+p2 tp quest
 sleep 0.5
 
-# CHange the next line to reflect the p1 wizards name
-except p1 friendtp Talon Owldreamer
+# CHange the next line to reflect the p2 wizards name
+except p2 friendtp Talon Owldreamer
 mass waitforcombat completion
 sleep 2
 
 # Talk To Truda
 mass tp XYZ(667.0132446289062, -11236.666015625, -1016.541015625)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Get Hauk's Horn
-p1 tp XYZ(1013.3729248046875, -7764.43310546875, -1024.0069580078125)
+p2 tp XYZ(1013.3729248046875, -7764.43310546875, -1024.0069580078125)
 sleep 1
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 
 # Create Ice Bridge
 mass tp XYZ(4972.52587890625, -4334.8994140625, -420.4064025878906)
@@ -101,7 +106,7 @@ sleep 2
 #talk To Hauk
 mass tp XYZ(11685.0947265625, -5057.22412109375, -320.4999694824219)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Fight Mob
@@ -113,20 +118,20 @@ sleep 2
 #talk To Hauk AGAIN
 mass tp XYZ(11685.0947265625, -5057.22412109375, -320.4999694824219)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Find Flute
 mass tp XYZ(7698.01513671875, -7294.0546875, -253.49224853515625)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 # Avoiding Mobs
 mass tp XYZ(7355.50244140625, -8076.765625, -253.4920654296875)
 sleep 1
 
 # Play That Flute Baby!
-p1 walkto XYZ(7706.5263671875, -8536.984375, -253.49227905273438)
+p2 walkto XYZ(7706.5263671875, -8536.984375, -253.49227905273438)
 sleep 2
 
 # Start Eitri Dialg
@@ -141,28 +146,28 @@ sleep 2
 # Talk To Agnetta
 mass tp XYZ(4575.36328125, -11707.78125, -115.35774230957031)
 sleep 2 
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 #carve Ruins
-p1 tp XYZ(8198.646484375, -11502.4296875, -103.99256896972656)
+p2 tp XYZ(8198.646484375, -11502.4296875, -103.99256896972656)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
-p1 tp XYZ(8319.205078125, -12219.9375, -103.99263000488281)
+p2 tp XYZ(8319.205078125, -12219.9375, -103.99263000488281)
 sleep 1
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
-p1 tp XYZ(7722.46533203125, -13352.103515625, -104.36131286621094)
+p2 tp XYZ(7722.46533203125, -13352.103515625, -104.36131286621094)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
-p1 tp XYZ(7427.14453125, -13392.3916015625, -103.99330139160156)
+p2 tp XYZ(7427.14453125, -13392.3916015625, -103.99330139160156)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Start Son's Dialog
@@ -170,39 +175,39 @@ mass tp XYZ(8760.28515625, -13472.07421875, -100.29893493652344)
 sleep 2
 
 #Onward To Battle Buttercup!
-mass walkto XYZ(9878.2998046875, -14498.7958984375, -143.52932739257812)
+mass walkto XYZ(10196.6416015625, -14743.287109375, -143.529296875)
 mass waitforcombat completion
 Sleep 3
 
 # Nordi's Seal
-p1 tp XYZ(10611.0078125, -15762.8056640625, -143.5291748046875)
+p2 tp XYZ(10611.0078125, -15762.8056640625, -143.5291748046875)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Austri's Seal
-p1 tp XYZ(8879.2666015625, -15182.8759765625, -143.52920532226562)
+p2 tp XYZ(8879.2666015625, -15182.8759765625, -143.52920532226562)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Sundri's Seal
-p1 tp XYZ(9532.8359375, -13501.3701171875, -143.52926635742188)
+p2 tp XYZ(9532.8359375, -13501.3701171875, -143.52926635742188)
 sleep 1
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Vestri's Seal
-p1 tp XYZ(11144.2548828125, -13595.5830078125, -143.52920532226562)
+p2 tp XYZ(11144.2548828125, -13595.5830078125, -143.52920532226562)
 sleep 2
-p1 sendkey X, 0.1
+p2 sendkey X, 0.1
 sleep 2
 
 # Head Back To Dulin
-p1 tp XYZ(11431.087890625, -14624.208984375, -133.7393798828125)
+p2 tp XYZ(11431.087890625, -14624.208984375, -133.7393798828125)
 sleep 2
-p1 sendkey X, 0.1
-except p1 friendtp Talon Owldreamer
+p2 sendkey X, 0.1
+except p2 friendtp Talon Owldreamer
 sleep 3
 
 # COmplete Nodstrond
@@ -211,5 +216,6 @@ sleep 2
 
 # Leave
 mass tp XYZ(21.902061462402344, 262.3114013671875, -40.72528076171875)
+mass waitforzonechange completion
 sleep 2
 

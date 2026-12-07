@@ -1,38 +1,8 @@
 {
   "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
   "world": "Darkmoor",
-  "count": 4,
+  "count": 1,
   "bots": [
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "description": "",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Darkmoor cantrip bots (2).txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "description": "",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Darkmoor cantrip bots (3).txt"
-    },
-    {
-      "name": "Darkmoor cantrip bots",
-      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
-      "world": "Darkmoor",
-      "author": "Discord: Haaris",
-      "format": "expertmode",
-      "clients": "> 3",
-      "description": "",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Darkmoor cantrip bots.txt"
-    },
     {
       "name": "Ichor bots Darkmoor",
       "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
@@ -41,7 +11,7 @@
       "format": "expertmode",
       "clients": "== 4",
       "description": "",
-      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Ichor bots Darkmoor.txt"
+      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Ichor bots Darkmoor - Ichor farm Scholomance.txt"
     }
   ]
 }

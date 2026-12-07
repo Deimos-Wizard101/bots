@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity",
   "world": "WizardCity",
-  "count": 55,
+  "count": 40,
   "bots": [
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -11,7 +11,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts (2).txt"
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - Buypotions.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -21,7 +21,7 @@
       "format": "expertmode",
       "clients": "> 4",
       "description": "",
-      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts (3).txt"
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - universal sigil template EXPERTMODE.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -31,7 +31,17 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - universal sigil template.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Wizard City Main Quest Tree.txt"
     },
     {
       "name": "[Expert Mode] Backpack Buddy",
@@ -42,6 +52,56 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/WizardCity/[Expert Mode] Backpack Buddy.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - ARC 1 MainQuestTreeP1-Client.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreeALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreeP1-Client.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreePt2 ALL Clients.txt"
+    },
+    {
+      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - WizardCityMainQuestTreePt2 P1-Client.txt"
     },
     {
       "name": "Deckathalon Floor (1-4)",
@@ -59,29 +119,9 @@
       "world": "WizardCity",
       "author": "Discord: AWM",
       "format": "bot",
-      "clients": "== 3",
-      "description": "",
-      "path": "bots/WizardCity/Go to Hatchery (2).txt"
-    },
-    {
-      "name": "Go to Hatchery",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: AWM",
-      "format": "bot",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/Go to Hatchery (3).txt"
-    },
-    {
-      "name": "Go to Hatchery",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: AWM",
-      "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/Go to Hatchery (4).txt"
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p1.txt"
     },
     {
       "name": "Go to Hatchery",
@@ -91,7 +131,27 @@
       "format": "bot",
       "clients": "== 2",
       "description": "",
-      "path": "bots/WizardCity/Go to Hatchery.txt"
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p2.txt"
+    },
+    {
+      "name": "Go to Hatchery",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: AWM",
+      "format": "bot",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p3.txt"
+    },
+    {
+      "name": "Go to Hatchery",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: AWM",
+      "format": "bot",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p4.txt"
     },
     {
       "name": "Lord Nightshade Bot (Farming)",
@@ -101,7 +161,7 @@
       "format": "expertmode",
       "clients": "== 4",
       "description": "",
-      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) (2).txt"
+      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) - Event Drops - Wizard City - Lord Nightshade BOSS - Stormdrain Tower Sigil.txt"
     },
     {
       "name": "Lord Nightshade Bot (Farming)",
@@ -111,7 +171,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/WizardCity/Lord Nightshade Bot (Farming).txt"
+      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) - lordnightshade.txt"
     },
     {
       "name": "Triton Lost Pages Farming (Solo)",
@@ -131,7 +191,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/WizardCity/UPDATED Feb, 2nd All my useful scripts - UndeadBadge Farm.txt"
     },
     {
       "name": "Wizard City Lost Pages Farmer",
@@ -159,27 +219,7 @@
       "world": "WizardCity",
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/WizardCity/Wizard City Zeke Bot (2).txt"
-    },
-    {
-      "name": "Wizard City Zeke Bot",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
       "clients": "> 2",
-      "description": "",
-      "path": "bots/WizardCity/Wizard City Zeke Bot (3).txt"
-    },
-    {
-      "name": "Wizard City Zeke Bot",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
-      "clients": "== 2",
       "description": "",
       "path": "bots/WizardCity/Wizard City Zeke Bot.txt"
     },
@@ -191,7 +231,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/WizardCity/Wizard CityRavenwood Reagents (2).txt"
+      "path": "bots/WizardCity/Wizard CityRavenwood Reagents - 1playerWCRW.txt"
     },
     {
       "name": "Wizard CityRavenwood Reagents",
@@ -201,7 +241,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/Wizard CityRavenwood Reagents.txt"
+      "path": "bots/WizardCity/Wizard CityRavenwood Reagents - WCRW reagents.txt"
     },
     {
       "name": "The ULTIMATE Training Point Bot Zeke Eloise",
@@ -211,7 +251,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/WizardCity/The ULTIMATE Training Point Bot Zeke Eloise.txt"
+      "path": "bots/WizardCity/The ULTIMATE Training Point Bot Zeke Eloise - ULTIMATE TRAINING POINT BOT.txt"
     },
     {
       "name": "spider monkey farmer that manages ur inventory. keeps couch potatoes and good jewels",
@@ -244,186 +284,6 @@
       "path": "bots/WizardCity/(EXPERTMODE) Unforgiven Gauntlet Loch and Key Knights.txt"
     },
     {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (2).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (3).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (4).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots (5).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots.txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (10).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (11).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (12).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (13).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (2).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (3).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (4).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (5).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (6).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (7).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (8).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] (9).txt"
-    },
-    {
-      "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
-      "zone": "WizardCity, Krokotopia, Grizzleheim, Marleybone, Wysteria, MooShu, DragonSpire",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot].txt"
-    },
-    {
       "name": "Ultimate Training Points 2.0",
       "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
       "world": "WizardCity",
@@ -441,17 +301,27 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     },
     {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
       "world": "WizardCity",
-      "author": "Discord: kiki the wart",
+      "author": "Discord: homeyo",
       "format": "expertmode",
-      "clients": ">= 1",
+      "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - EXAMPLE.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - NOleverNOninja.txt"
     },
     {
       "name": "Portal of Peril Credit, Team-Up & Sigil",
@@ -461,67 +331,7 @@
       "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (2).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (3).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (4).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (5).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (6).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (7).txt"
-    },
-    {
-      "name": "Portal of Peril Credit, Team-Up & Sigil",
-      "zone": "WizardCity, MonthlyEvents",
-      "world": "WizardCity",
-      "author": "Discord: homeyo",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (8).txt"
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1 ONLY - Portal of Peril - Spiral Cup Gauntlet.txt"
     },
     {
       "name": "Portal of Peril Credit, Team-Up & Sigil",
@@ -531,7 +341,7 @@
       "format": "expertmode",
       "clients": "> 4",
       "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil (9).txt"
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1 TO P4 - Portal of Peril - Spiral Cup Gauntlet.txt"
     },
     {
       "name": "Portal of Peril Credit, Team-Up & Sigil",
@@ -541,7 +351,47 @@
       "format": "expertmode",
       "clients": "> 4",
       "description": "",
-      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil.txt"
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - SIGIL - P1-P4 - Portal of Peril - Fantastic Voyage Expedition.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Fantastic Voyage Expedition.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Grand Tourney Arena.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - Spiral Cup Gauntlet.txt"
+    },
+    {
+      "name": "Portal of Peril Credit, Team-Up & Sigil",
+      "zone": "WizardCity, MonthlyEvents",
+      "world": "WizardCity",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/Portal of Peril Credit, Team-Up & Sigil - TEAM UP - P1 ONLY - Portal of Peril - The Great Clock.txt"
     },
     {
       "name": "play dance game",

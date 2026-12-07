@@ -11,7 +11,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm (2).txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm - SpiralSceneBot.txt"
     },
     {
       "name": "Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm",
@@ -21,7 +21,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm.txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm - SpiralSceneHouseTourBot.txt"
     },
     {
       "name": "The ULTIMATE Training Point Bot Zeke Eloise",
@@ -31,7 +31,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise (2).txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise - BLVDGRIZZLEANDWYSTERIA.txt"
     },
     {
       "name": "The ULTIMATE Training Point Bot Zeke Eloise",
@@ -41,7 +41,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise.txt"
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise - GotoZekeandEloise.txt"
     }
   ]
 }

@@ -1,18 +1,8 @@
 {
   "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
   "world": "Wallaru",
-  "count": 5,
+  "count": 3,
   "bots": [
-    {
-      "name": "Nightmare Dream Water Bot Only",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: matt (unhappy to help)",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Dream Water Bot Only (2).txt"
-    },
     {
       "name": "Nightmare Dream Water Bot Only",
       "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
@@ -29,9 +19,9 @@
       "world": "Wallaru",
       "author": "Discord: JCS",
       "format": "bot",
-      "clients": "> 1",
+      "clients": "> 2",
       "description": "",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist (2).txt"
+      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist - Nightmare Standard Mode.txt"
     },
     {
       "name": "Nightmare Standard Mode Dungeon Assist",
@@ -41,17 +31,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist (3).txt"
-    },
-    {
-      "name": "Nightmare Standard Mode Dungeon Assist",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist.txt"
+      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist - message.txt"
     }
   ]
 }

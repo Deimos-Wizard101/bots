@@ -1,0 +1,307 @@
+# @name: ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]
+# @zone: WizardCity
+# @author: Discord: KamarJ
+# @format: bot
+# @clients: == 1
+
+#Combat and Dialogue - ON
+
+#Starts right after the character creation screen and youre standing in ambrose office
+
+#Best to run solo client and use a 2 or 4 person mount to run the fights quickly. You can try multi client running it but it may or may not work
+
+#When playing as a pet quest, complete the one or 2 quest manually and once you leave the tower, the bot will take over
+
+#You will have to speak with your school teacher manually but once you leave the school, the bot will continue on
+
+#Run and semi-relax! :)
+
+p1 tp XYZ(-352.61865234375, 257.1152648925781, 0.0)
+sleep 2
+p1 sendkey X, 0.5
+sleep 10
+p1 waitforfree
+sleep 1
+p1 tp XYZ(-2038.5792236328125, 8669.8984375, -136.58026123046875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+#lost souls fight - 2
+p1 tp XYZ(-10297.8583984375, 9729.521484375, 0.0689697265625)
+sleep 1
+p1 waitforcombat completion #MUST fight 2 lost souls
+sleep 1
+p1 walkto XYZ(-10297.8583984375, 9729.521484375, 0.0689697265625)
+sleep 1
+p1 waitforcombat completion 
+sleep 1   
+
+
+p1 tp XYZ(-2037.9005126953125, 8691.3310546875, -137.39080810546875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-3501.231689453125, 8876.1025390625, -48.83892822265625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 4
+
+#skeletal pirates fight - 2
+p1 tp XYZ(-16872.09765625, 16605.560546875, 0.031524658203125)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-16872.09765625, 16605.560546875, 0.031524658203125)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-3521.18408203125, 8873.19921875, -46.404541015625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-28544.20703125, 19514.10546875, 30.0321044921875)
+sleep 1
+p1 walkto XYZ(-29535.7734375, 19532.236328125, 162.43093872070312)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(603.64306640625, -2294.83349609375, 30.000030517578125)
+sleep 3
+p1 tp XYZ(594.416259765625, 333.4392395019531, -69.99984741210938)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(579.0089721679688, -3091.859619140625, 162.34017944335938)
+sleep 1
+p1 walkto XYZ(615.9760131835938, -3615.8974609375, 162.33966064453125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-25797.486328125, 18882.306640625, 0.05816650390625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-25895.59765625, 20152.23828125, 0.056396484375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+#dark fairy fight - 2
+p1 tp XYZ(-24532.60546875, 19828.5703125, 0.069000244140625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+p1 walkto XYZ(-24532.60546875, 19828.5703125, 0.069000244140625)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-23725.142578125, 14052.24609375, -99.93115234375)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-22060.376953125, 14201.8193359375, -99.93106079101562)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-29066.837890625, 19517.134765625, 162.43099975585938)
+sleep 1
+p1 walkto XYZ(-29537.265625, 19516.2890625, 162.43093872070312)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(614.71337890625, -1316.3082275390625, 30.0)
+sleep 5
+p1 waitforfree
+p1 tp XYZ(595.7020263671875, 314.59576416015625, -69.99990844726562)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(592.25439453125, -3156.27001953125, 162.340087890625)
+sleep 1
+p1 walkto XYZ(573.1282348632812, -3603.208251953125, 162.33963012695312)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3527.58203125, 8879.708984375, -49.855628967285156)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-16494.767578125, 18837.060546875, 33.5206298828125)
+sleep 1
+p1 walkto XYZ(-16475.146484375, 19092.171875, 33.497894287109375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(7.0899200439453125, -710.6520385742188, 1.608062744140625)
+sleep 2
+
+#rattlebones fight
+p1 tp XYZ(89.44844818115234, -127.85931396484375, 1.607635498046875)
+sleep 1
+p1 waitforcombat completion
+sleep 1
+
+p1 tp XYZ(-3527.58203125, 8879.708984375, -49.855628967285156)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3 
+p1 tp XYZ(-24.68663787841797, -711.234130859375, 1.607879638671875)
+sleep 1
+p1 walkto XYZ(20.43614387512207, -1226.89453125, 1.6209716796875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3527.58203125, 8879.708984375, -49.855628967285156)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-16.363800048828125, -341.5634765625, 0.030975341796875)
+sleep 1
+p1 walkto XYZ(-33.884498596191406, -1388.4349365234375, 0.6156005859375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(9088.06640625, 1889.22265625, 132.67523193359375)
+sleep 1
+p1 walkto XYZ(9713.494140625, 2200.343505859375, 175.35467529296875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(8.808635711669922, 192.67880249023438, 1.500274658203125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 walkto XYZ(2.704005002975464, -608.5567626953125, 104.71401977539062)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-404.82611083984375, -2398.242431640625, 13.681854248046875)
+sleep 1
+p1 walkto XYZ(-954.4107666015625, -2498.215576171875, 124.86590576171875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-364.4763488769531, 251.7046661376953, -3.0517578125e-05)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-5.846534252166748, -359.432861328125, -3.0517578125e-05)
+sleep 1
+p1 walkto XYZ(-16.101205825805664, -770.3566284179688, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-69.37779998779297, 1161.4381103515625, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(-48.56291580200195, 1897.3681640625, -27.992279052734375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(419.4740295410156, -1076.5645751953125, 1.71392822265625)
+sleep 2
+p1 sendkey X, 0.5
+sleep 5
+p1 waitforfree
+
+#speak with your school teacher then leave out of the school. Speak to Mr. Lincoln and the bot will continue on
+p1 waitfordialogue completion
+sleep 1
+p1 waitfordialogue completion
+sleep 1
+
+
+#p1 tp XYZ(397.4486083984375, -1091.9176025390625, 1.7138671875)
+#sleep 2
+#p1 sendkey X, 0.5
+#sleep 3
+p1 tp XYZ(28.349811553955078, -1494.8466796875, -38.81195068359375)
+sleep 1
+p1 walkto XYZ(-17.107158660888672, -2203.346923828125, -156.59820556640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-289.8119201660156, -2370.70947265625, 2.566314697265625)
+sleep 1
+p1 walkto XYZ(-965.2881469726562, -2472.924072265625, 124.86614990234375)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-366.12091064453125, 268.67034912109375, -3.0517578125e-05)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(7.692605495452881, -378.79766845703125, 0.0)
+sleep 1
+p1 walkto XYZ(-12.70407772064209, -768.4152221679688, -3.0517578125e-05)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(1344.2921142578125, -3066.164794921875, -27.9923095703125)
+sleep 1
+p1 walkto XYZ(1383.550048828125, -3764.8876953125, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5492.64501953125, -3238.4443359375, -29.363555908203125)
+sleep 1
+p1 walkto XYZ(-6279.15625, -3212.19921875, -29.614501953125)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-3211.4423828125, -162.3325958251953, -567.8626098632812)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-5057.1083984375, -3850.66552734375, -1616.32275390625)
+sleep 2
+p1 walkto XYZ(-5302.025390625, -4282.0048828125, -1615.8829345703125)
+p1 waitforzonechange completion
+sleep 1
+
+#Old judd fight
+p1 tp XYZ(-20.162403106689453, -14.04931640625, 2.00689697265625)
+sleep 1
+p1 waitforcombat completion
+sleep 3
+p1 waitforfree
+
+#Youre now a pet. Complete this section of the quest and once you leave the tower, the bot will take over
+p1 waitforzonechange completion
+sleep 2
+
+#p1 tp XYZ(4.0, 878.400146484375, 2.00689697265625)
+#sleep 1
+#p1 walkto XYZ(15.836637496948242, 1415.8280029296875, 2.00689697265625)
+#sleep 2
+#p1 tp XYZ(-301.8867492675781, 6736.43701171875, 2.0)
+#sleep 3
+#p1 sendkey X, 0.5
+#sleep 3
+#p1 tp XYZ(-1921.369140625, 6013.60302734375, 2.0)
+#sleep 2
+#p1 tp XYZ(-1331.7755126953125, 6034.521484375, 2.0)
+#sleep 1
+#p1 walkto XYZ(-1981.4576416015625, 6021.57763671875, 2.0)
+#sleep 2
+#p1 sendkey X, 0.5
+#sleep 3
+#p1 walkto XYZ(-1881.724609375, 6018.154296875, 2.0)
+#sleep 1
+#p1 tp XYZ(-323.49237060546875, 6736.99072265625, 2.0)
+#sleep 2
+#p1 sendkey X, 0.5
+#sleep 3
+#p1 tp XYZ(-7.793123722076416, 4119.54296875, 2.0)
+#sleep 1
+#p1 walkto XYZ(-24.77602195739746, 3348.679443359375, 2.0)
+#sleep 2
+#p1 walkto XYZ(3.7119839191436768, -1423.8004150390625, 2.006927490234375)
+#p1 waitforzonechange completion
+
+
+sleep 1
+p1 tp XYZ(-3223.209228515625, -164.16537475585938, -567.8536376953125)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+p1 sendkey ESC, 0.5
+sleep 1
+p1 sendkey ESC, 0.5
+sleep 1
+p1 tp XYZ(-2485.69580078125, -67.67031860351562, -597.8001708984375)
+sleep 1
+p1 walkto XYZ(-3203.18603515625, -160.06759643554688, -567.8701171875)
+sleep 2
+p1 sendkey X, 0.5
+sleep 3
+
+#First start all available quests then run WizardCityMainQuestTreePt2 file while standing in olde town
+
+
+kill

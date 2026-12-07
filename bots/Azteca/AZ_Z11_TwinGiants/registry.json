@@ -9,9 +9,9 @@
       "world": "Azteca",
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
-      "clients": "> 2",
+      "clients": ">= 1",
       "description": "",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions (2).txt"
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions - xibalba no hitter.txt"
     },
     {
       "name": "XIBALBA - 2 Versions",
@@ -19,19 +19,9 @@
       "world": "Azteca",
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 2",
       "description": "",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions.txt"
-    },
-    {
-      "name": "Xibalba Bot (only the first 3 bosses)",
-      "zone": "Azteca/AZ_Z11_TwinGiants",
-      "world": "Azteca",
-      "author": "Discord: vinse.e",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses) (2).txt"
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions - xibalba.txt"
     },
     {
       "name": "Xibalba Bot (only the first 3 bosses)",
@@ -41,7 +31,17 @@
       "format": "expertmode",
       "clients": "== 4",
       "description": "",
-      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses).txt"
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses) - STORMRIDER HARE MOUNT - DuringHoliday-Levels90 P1 TO P4 QUICKSELLS ALL.txt"
+    },
+    {
+      "name": "Xibalba Bot (only the first 3 bosses)",
+      "zone": "Azteca/AZ_Z11_TwinGiants",
+      "world": "Azteca",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses) - Xibalba.txt"
     }
   ]
 }

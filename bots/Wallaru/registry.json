@@ -1,7 +1,7 @@
 {
   "zone": "Wallaru",
   "world": "Wallaru",
-  "count": 13,
+  "count": 12,
   "bots": [
     {
       "name": "Cantrip Wallaru",
@@ -11,7 +11,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Wallaru/Cantrip Wallaru (2).txt"
+      "path": "bots/Wallaru/Cantrip Wallaru - CantripWallaru.txt"
     },
     {
       "name": "Cantrip Wallaru",
@@ -21,7 +21,17 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Wallaru/Cantrip Wallaru (3).txt"
+      "path": "bots/Wallaru/Cantrip Wallaru - Fixed.txt"
+    },
+    {
+      "name": "Cantrip Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Wallaru/Cantrip Wallaru - cantrip.txt"
     },
     {
       "name": "Cantrip Wallaru",
@@ -31,27 +41,17 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Wallaru/Cantrip Wallaru (4).txt"
+      "path": "bots/Wallaru/Cantrip Wallaru - message.txt"
     },
     {
-      "name": "Cantrip Wallaru",
+      "name": "Golden Coffee Table Farming Bot (Housing Item)",
       "zone": "Wallaru",
       "world": "Wallaru",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
+      "author": "Discord: Pěrçy",
+      "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Wallaru/Cantrip Wallaru.txt"
-    },
-    {
-      "name": "Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)",
-      "zone": "Wallaru",
-      "world": "Wallaru",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 3",
-      "description": "",
-      "path": "bots/Wallaru/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
+      "path": "bots/Wallaru/Golden Coffee Table Farming Bot (Housing Item).txt"
     },
     {
       "name": "Solo Crash the Bandit Coot Farm",
@@ -81,7 +81,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Wallaru/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/Wallaru/UPDATED Feb, 2nd All my useful scripts - Template cantrip.txt"
     },
     {
       "name": "Wallaru ZekeEloise Bot",
@@ -112,16 +112,6 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
-    },
-    {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
-      "world": "WizardCity",
-      "author": "Discord: kiki the wart",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
     },
     {
       "name": "All ZekeEloise quests with toggles",

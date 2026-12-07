@@ -1,7 +1,7 @@
 {
   "zone": "Grizzleheim/GH_Wolf",
   "world": "Grizzleheim",
-  "count": 4,
+  "count": 2,
   "bots": [
     {
       "name": "(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot",
@@ -11,7 +11,7 @@
       "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot (2).txt"
+      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot - grendel grotto frost flower cat tail reagent farm.txt"
     },
     {
       "name": "(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot",
@@ -21,27 +21,7 @@
       "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot (3).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot",
-      "zone": "Grizzleheim/GH_Wolf",
-      "world": "Grizzleheim",
-      "author": "Discord: Grumbles",
-      "format": "expertmode",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot (4).txt"
-    },
-    {
-      "name": "(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot",
-      "zone": "Grizzleheim/GH_Wolf",
-      "world": "Grizzleheim",
-      "author": "Discord: Grumbles",
-      "format": "expertmode",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot.txt"
+      "path": "bots/Grizzleheim/GH_Wolf/(EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot - grendel grotto reagents.txt"
     }
   ]
 }

@@ -9,19 +9,9 @@
       "world": "DragonSpire",
       "author": "Discord: hail{legend}",
       "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (2).txt"
-    },
-    {
-      "name": "labyrinth reagents bot",
-      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
-      "world": "DragonSpire",
-      "author": "Discord: hail{legend}",
-      "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (3).txt"
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - DS Reagents.txt"
     },
     {
       "name": "labyrinth reagents bot",
@@ -31,7 +21,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot (4).txt"
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - LavalilyOreMushroom.txt"
     },
     {
       "name": "labyrinth reagents bot",
@@ -41,7 +31,17 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot.txt"
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - faster laybrinth.txt"
+    },
+    {
+      "name": "labyrinth reagents bot",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "world": "DragonSpire",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot - labrinth reagents.txt"
     }
   ]
 }

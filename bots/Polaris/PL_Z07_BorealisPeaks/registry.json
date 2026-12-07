@@ -1,7 +1,7 @@
 {
   "zone": "Polaris/PL_Z07_BorealisPeaks",
   "world": "Polaris",
-  "count": 4,
+  "count": 3,
   "bots": [
     {
       "name": "Jeweled Slopes shortcut bot",
@@ -10,16 +10,6 @@
       "author": "Discord: Small pasta dude",
       "format": "bot",
       "clients": "> 2",
-      "description": "",
-      "path": "bots/Polaris/PL_Z07_BorealisPeaks/Jeweled Slopes shortcut bot (2).txt"
-    },
-    {
-      "name": "Jeweled Slopes shortcut bot",
-      "zone": "Polaris/PL_Z07_BorealisPeaks",
-      "world": "Polaris",
-      "author": "Discord: Small pasta dude",
-      "format": "bot",
-      "clients": "> 1",
       "description": "",
       "path": "bots/Polaris/PL_Z07_BorealisPeaks/Jeweled Slopes shortcut bot.txt"
     },

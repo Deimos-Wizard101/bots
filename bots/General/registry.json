@@ -1,7 +1,7 @@
 {
   "zone": "General",
   "world": "General",
-  "count": 98,
+  "count": 85,
   "bots": [
     {
       "name": "4 player jade oni respawn",
@@ -41,7 +41,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (2).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - JadeOni.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -51,7 +51,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (3).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Krokopatra.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -61,7 +61,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (4).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Malistare.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -71,7 +71,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) (5).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Meowiarty.txt"
     },
     {
       "name": "ARC 1 Boss Cantrip Farm (Seperate)",
@@ -81,7 +81,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate).txt"
+      "path": "bots/General/ARC 1 Boss Cantrip Farm (Seperate) - Nightshade.txt"
     },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -91,7 +91,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/General/Arc 2 Spellements (Cantrip Chests).txt"
+      "path": "bots/General/Arc 2 Spellements (Cantrip Chests) - saltmeadow cantrip.txt"
     },
     {
       "name": "Astraeus Farming (No Level Scaling) - Silver Trumpet Vines, Sunstone, Sandstone, Sea Dragon Pet)",
@@ -121,7 +121,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/Azoth Commons with Walking (2).txt"
+      "path": "bots/General/Azoth Commons with Walking - Azoth Commons Walking.txt"
     },
     {
       "name": "Azoth Commons with Walking",
@@ -131,7 +131,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/Azoth Commons with Walking.txt"
+      "path": "bots/General/Azoth Commons with Walking - Azoth Commons v2.1.txt"
     },
     {
       "name": "Azoth Scout Bots",
@@ -221,37 +221,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (2).txt"
-    },
-    {
-      "name": "Dream Stone Reagent Auto Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GROOVE",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (3).txt"
-    },
-    {
-      "name": "Dream Stone Reagent Auto Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GROOVE",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (4).txt"
-    },
-    {
-      "name": "Dream Stone Reagent Auto Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: GROOVE",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (5).txt"
+      "path": "bots/General/Dream Stone Reagent Auto Bot - dreamstone.txt"
     },
     {
       "name": "Dream Stone Reagent Auto Bot",
@@ -261,7 +231,7 @@
       "format": "bot",
       "clients": "> 4",
       "description": "",
-      "path": "bots/General/Dream Stone Reagent Auto Bot (6).txt"
+      "path": "bots/General/Dream Stone Reagent Auto Bot - fixed dreamstone mass.txt"
     },
     {
       "name": "Dream Stone Reagent Auto Bot",
@@ -269,9 +239,9 @@
       "world": "General",
       "author": "Discord: GROOVE",
       "format": "bot",
-      "clients": "== 1",
+      "clients": ">= 1",
       "description": "",
-      "path": "bots/General/Dream Stone Reagent Auto Bot.txt"
+      "path": "bots/General/Dream Stone Reagent Auto Bot - message.txt"
     },
     {
       "name": "Elemental Spellement Farm (Boris Blackrock)",
@@ -302,16 +272,6 @@
       "clients": "==1",
       "description": "Special Event: Fantastic Fight Fest for Team Up Badges.",
       "path": "bots/General/Fantastic Fight Fest - Team Up Badges.txt"
-    },
-    {
-      "name": "Farm Any Mob",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/General/Farm Any Mob (2).txt"
     },
     {
       "name": "Farm Any Mob",
@@ -371,7 +331,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/Grizz + Wintertusk Zeke Bot (2).txt"
+      "path": "bots/General/Grizz + Wintertusk Zeke Bot - Wintertusk.txt"
     },
     {
       "name": "Grizz + Wintertusk Zeke Bot",
@@ -381,7 +341,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/Grizz + Wintertusk Zeke Bot.txt"
+      "path": "bots/General/Grizz + Wintertusk Zeke Bot - grizz zeke.txt"
     },
     {
       "name": "Headless Horse Pumpkin Search ONLY",
@@ -409,9 +369,9 @@
       "world": "General",
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
-      "clients": "> 2",
+      "clients": "> 1",
       "description": "",
-      "path": "bots/General/Improved Lorcan Bots (2).txt"
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1.txt"
     },
     {
       "name": "Improved Lorcan Bots",
@@ -419,9 +379,9 @@
       "world": "General",
       "author": "Discord: matt (unhappy to help)",
       "format": "bot",
-      "clients": "> 1",
+      "clients": "> 2",
       "description": "",
-      "path": "bots/General/Improved Lorcan Bots (3).txt"
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1p2.txt"
     },
     {
       "name": "Improved Lorcan Bots",
@@ -431,7 +391,7 @@
       "format": "bot",
       "clients": "> 3",
       "description": "",
-      "path": "bots/General/Improved Lorcan Bots.txt"
+      "path": "bots/General/Improved Lorcan Bots - lorcanpleasestopfuckingwithmytp p1p2p3.txt"
     },
     {
       "name": "Jade Oni Scaled Simplifed",
@@ -521,36 +481,6 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/NEW Universal Sigil Farmer (2).txt"
-    },
-    {
-      "name": "NEW Universal Sigil Farmer",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/General/NEW Universal Sigil Farmer (3).txt"
-    },
-    {
-      "name": "NEW Universal Sigil Farmer",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/General/NEW Universal Sigil Farmer (4).txt"
-    },
-    {
-      "name": "NEW Universal Sigil Farmer",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
       "path": "bots/General/NEW Universal Sigil Farmer.txt"
     },
     {
@@ -579,19 +509,9 @@
       "world": "General",
       "author": "Discord: Thedoctor147",
       "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (2).txt"
-    },
-    {
-      "name": "One Client Zarathaz Scaling Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Thedoctor147",
-      "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (3).txt"
+      "path": "bots/General/One Client Zarathaz Scaling Bot - Zarathax repeat no pot.txt"
     },
     {
       "name": "One Client Zarathaz Scaling Bot",
@@ -601,27 +521,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (4).txt"
-    },
-    {
-      "name": "One Client Zarathaz Scaling Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Thedoctor147",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/General/One Client Zarathaz Scaling Bot (5).txt"
-    },
-    {
-      "name": "One Client Zarathaz Scaling Bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Thedoctor147",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/General/One Client Zarathaz Scaling Bot.txt"
+      "path": "bots/General/One Client Zarathaz Scaling Bot - Zarathax.txt"
     },
     {
       "name": "parchment afk bot",
@@ -641,7 +541,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/General/PERILOUS CLOCK EVENT BOT (2).txt"
+      "path": "bots/General/PERILOUS CLOCK EVENT BOT - PERILOUSCLOACKe.eVent2clients.txt"
     },
     {
       "name": "PERILOUS CLOCK EVENT BOT",
@@ -651,7 +551,7 @@
       "format": "bot",
       "clients": "> 4",
       "description": "",
-      "path": "bots/General/PERILOUS CLOCK EVENT BOT.txt"
+      "path": "bots/General/PERILOUS CLOCK EVENT BOT - PerilousCLOCKe.eVent.txt"
     },
     {
       "name": "PERILOUS CLOCK EVENT BOT (for 4 clients)",
@@ -669,16 +569,6 @@
       "world": "General",
       "author": "Discord: vinse.e",
       "format": "expertmode",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/General/PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS) (2).txt"
-    },
-    {
-      "name": "PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: vinse.e",
-      "format": "bot",
       "clients": "> 4",
       "description": "",
       "path": "bots/General/PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS).txt"
@@ -721,16 +611,6 @@
       "format": "bot",
       "clients": "> 4",
       "description": "",
-      "path": "bots/General/Portal of Peril (Perilous Cup) (2).txt"
-    },
-    {
-      "name": "Portal of Peril (Perilous Cup)",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: vinse.e",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
       "path": "bots/General/Portal of Peril (Perilous Cup).txt"
     },
     {
@@ -752,16 +632,6 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/General/Reagent collector (Includes Realm Hopper) + Works for Multiple clients at the same time.txt"
-    },
-    {
-      "name": "Rocc mount farmer (3% power pip) [Sinbad gauntlet]",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Nenad",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/General/Rocc mount farmer (3% power pip) [Sinbad gauntlet] (2).txt"
     },
     {
       "name": "Rocc mount farmer (3% power pip) [Sinbad gauntlet]",
@@ -831,7 +701,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/General/Universal Reagent Collector (2).txt"
+      "path": "bots/General/Universal Reagent Collector - Universal Reagent Index Realmhopper.txt"
     },
     {
       "name": "Universal Reagent Collector",
@@ -841,7 +711,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/General/Universal Reagent Collector.txt"
+      "path": "bots/General/Universal Reagent Collector - Universal Reagent.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -851,7 +721,17 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (2).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - HatchPepper SingleWizard.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - Realmhopper.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -861,7 +741,7 @@
       "format": "expertmode",
       "clients": "> 1",
       "description": "",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (3).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - WhirlyBurly.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -871,7 +751,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (4).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - breadcrumbs.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -881,17 +761,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (5).txt"
-    },
-    {
-      "name": "UPDATED Feb, 2nd All my useful scripts",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Lvsy",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts (6).txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - universal mob farmer.txt"
     },
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -901,7 +771,7 @@
       "format": "expertmode",
       "clients": "== 1",
       "description": "",
-      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts.txt"
+      "path": "bots/General/UPDATED Feb, 2nd All my useful scripts - universal reagent.txt"
     },
     {
       "name": "uwe bot",
@@ -931,7 +801,7 @@
       "format": "expertmode",
       "clients": "== 3",
       "description": "",
-      "path": "bots/General/whirlyburly bot (2).txt"
+      "path": "bots/General/whirlyburly bot - whirlyburly.txt"
     },
     {
       "name": "whirlyburly bot",
@@ -941,7 +811,7 @@
       "format": "expertmode",
       "clients": "== 3",
       "description": "",
-      "path": "bots/General/whirlyburly bot.txt"
+      "path": "bots/General/whirlyburly bot - whirlyburlyrevised.txt"
     },
     {
       "name": "WhirlyBurly Win Farm",

@@ -1,8 +1,38 @@
 {
   "zone": "Zafaria/ZF_Z00_Hub",
   "world": "Zafaria",
-  "count": 19,
+  "count": 18,
   "bots": [
+    {
+      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - ML Savannah Loop.txt"
+    },
+    {
+      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - Mirror Lake Entire - Mirage Version.txt"
+    },
+    {
+      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - Mirror Lake Entire.txt"
+    },
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
       "zone": "Zafaria/ZF_Z00_Hub",
@@ -11,37 +41,7 @@
       "format": "expertmode",
       "clients": "== 4",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (2).txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (3).txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (4).txt"
-    },
-    {
-      "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: lxghtend",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (5).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - Mirror Lake.txt"
     },
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
@@ -51,7 +51,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (6).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - MirrorLakeMulti.txt"
     },
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
@@ -61,7 +61,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - (7).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - MirrorLakeSolo.txt"
     },
     {
       "name": "Mirror Lake (Mega Snacks, Stitch + Energy Gear) -",
@@ -71,7 +71,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) -.txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Mega Snacks, Stitch + Energy Gear) - - optimizedmirage.txt"
     },
     {
       "name": "Mirror Lake (Modified)",
@@ -81,7 +81,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) - Mirror Lake Teleport.txt"
     },
     {
       "name": "Mirror Lake (Modified)",
@@ -91,27 +91,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) (3).txt"
-    },
-    {
-      "name": "Mirror Lake (Modified)",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified).txt"
-    },
-    {
-      "name": "Mirror Lake Bot (Free Mega Snack)",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: Joe Cowdome",
-      "format": "bot",
-      "clients": "> 3",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake (Modified) - Mirror Lake.txt"
     },
     {
       "name": "Mirror Lake Bot (Free Mega Snack)",
@@ -121,7 +101,17 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) (3).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) - mirror lake 2 player.txt"
+    },
+    {
+      "name": "Mirror Lake Bot (Free Mega Snack)",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: Joe Cowdome",
+      "format": "bot",
+      "clients": "> 3",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) - mirror lake 3 player.txt"
     },
     {
       "name": "Mirror Lake Bot (Free Mega Snack)",
@@ -131,7 +121,7 @@
       "format": "bot",
       "clients": "> 4",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Free Mega Snack) - mirror lake 4 player.txt"
     },
     {
       "name": "Mirror Lake Bot (Team Up)",
@@ -141,7 +131,17 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) - Mirror Lakes Test.txt"
+    },
+    {
+      "name": "Mirror Lake Bot (Team Up)",
+      "zone": "Zafaria/ZF_Z00_Hub",
+      "world": "Zafaria",
+      "author": "Discord: S〽ojo",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) - mirror Lakes.txt"
     },
     {
       "name": "Mirror Lake Bot (Team Up)",
@@ -151,17 +151,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) (3).txt"
-    },
-    {
-      "name": "Mirror Lake Bot (Team Up)",
-      "zone": "Zafaria/ZF_Z00_Hub",
-      "world": "Zafaria",
-      "author": "Discord: S〽ojo",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Bot (Team Up) - mirror lake teamup.txt"
     },
     {
       "name": "Mirror Lake Farming Bot",
@@ -181,7 +171,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version (2).txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version - FINALMIRRORLAKE.txt"
     },
     {
       "name": "Mirror Lake Team Up Walking version",
@@ -191,7 +181,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version.txt"
+      "path": "bots/Zafaria/ZF_Z00_Hub/Mirror Lake Team Up Walking version - mirrorlake.txt"
     }
   ]
 }

@@ -6,9 +6,9 @@
 # @clients: >= 1
 
 loadplaystyle `
-    ### p1
+	### p1
 
-    ### p2
+	### p2
 
     ### p3
 
@@ -24,33 +24,23 @@ setvar AmountOfFights = 1
 setvar SigilXYZ = XYZ(0, 0, 0) # Sigil XYZ
 setvar ExitXYZ = XYZ(0, 0, 0) # Exit XYZ
 
-# DO NOT TOUCH
-setvar FightIndex = 1
-
 block WaitToLoad {
     mass waitforzonechange completion
+
     if any loading {
         sleep 0.25
     }
-    mass waitforfree
-}
 
-block HandleWisps {
-    while mass inrange "Health" or mass inrange "Mana" or any healthbelow 100% or any manabelow 100% {
-        if any inrange "Health" and any healthbelow 100% {
-            mass entitytp Health
-        }
-        elif any inrange "Mana" and any manabelow 100% {
-            mass entitytp Mana
-        }
-        else {
-            break
-        }
-    }
+    mass waitforfree
 }
 
 block StartCombatAt {
     until mass incombat {
+        if any windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+            print "Making sure no dungeon warning exists"
+            mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] 
+        }
+
         if UseClosestMob == True {
             mass teleport closestmob
         }
@@ -67,16 +57,24 @@ block StartCombatAt {
 }
 
 block RunFights {
-    if FightIndex == 1 and AmountOfFights == 1 or AmountOfFights == 2 or AmountOfFights == 3 {
-        setvar TargetXYZ = XYZ(0, 0, 0) # 1st mob XYZ
+    if FightIndex == 1 {
+        setvar TargetXYZ = XYZ(0, 0, 0)
         setvar FightIndex = 2
     }
-    elif FightIndex == 2 and AmountOfFights == 2 or AmountOfFights == 3 {
-        setvar TargetXYZ = XYZ(0, 0, 0) # 2nd mob XYZ
+    elif FightIndex == 2 {
+        if AmountOfFights == 1 {
+            return
+        }
+
+        setvar TargetXYZ = XYZ(0, 0, 0)
         setvar FightIndex = 3
     }
-    elif FightIndex == 3 and AmountOfFights == 3 {
-        setvar TargetXYZ = XYZ(0, 0, 0) # 3rd mob XYZ
+    elif FightIndex == 3 {
+        if AmountOfFights == 2 {
+            return
+        }
+
+        setvar TargetXYZ = XYZ(0, 0, 0)
         setvar FightIndex = 4
     }
     else {
@@ -94,53 +92,81 @@ loop {
     }
 
     if WispsSpawnOutside == True {
-        print "Getting Health if low"
-        if any healthbelow 100% {
-            while mass inrange "Health" {
+        while any healthbelow 100% {
+            print "Getting Health"
+            mass entitytp Health
+        }
+    }
+
+    while mass inrange "Teleport Semi Circle 4 Player Generic" {
+        print "Going to sigil"
+
+        until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            if UseMarks == True {
+                mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until mass hasxyz SigilXYZ {
+                    mass teleport SigilXYZ
+                }
+            }
+        }
+
+        print "Entering instance"
+        until not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] and not mass inrange "Teleport Semi Circle 4 Player Generic" {
+            mass presskey X
+        }
+    }
+
+    print "Starting Fights"
+    setvar FightIndex = 1
+    call RunFights
+
+    if WispsSpawnAfterFight == True {
+        while mass inrange "Health" or mass inrange "Mana" or any healthbelow 100% or any manabelow 100% {
+            if any inrange "Health" and any healthbelow 100% {
                 mass entitytp Health
+            }
+            elif any inrange "Mana" and any manabelow 100% {
+                mass entitytp Mana
+            }
+            else {
+                break
             }
         }
     }
 
-    print "Going to sigil"
-    until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+	if any manabelow 15 {
+        print "Getting mana"
+		until mass inrange "Mana" {
+			mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+			call WaitToLoad
+		}
 
-        if UseMarks == True {
-            mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
-        }
-        else {
-            mass teleport SigilXYZ # Sigil XYZ
-        }
-    }
+		while mass manabelow 100% {
+			mass entitytp Mana
+		}
 
-    print "Waiting to be in cave"
-    until not mass inrange "Teleport Semi Circle 4 Player Generic" {
-        mass presskey X
-    }
+		mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+		call WaitToLoad
+	}
+    else {
+        print "Waiting to be outside"
+        until mass inrange "Teleport Semi Circle 4 Player Generic" {
+            if UseMarks == True {
+                mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                mass teleport ExitXYZ # Exit XYZ
 
-    print "Starting Fights"
-    call RunFights
-    setvar FightIndex = 1
+                while mass windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton'] {
+                    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                }
+            }
 
-    if WispsSpawnAfterFight == True {
-        call HandleWisps
-    }
-
-    print "Waiting to be outside"
-    until mass inrange "Teleport Semi Circle 4 Player Generic" {
-        if UseMarks == True {
-            mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
-        }
-        else {
-            mass teleport ExitXYZ # Exit XYZ
-        }
-
-        while mass windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton'] {
-            mass presskey ENTER, 0.1
-        }
-
-        if any loading {
-            sleep 0.25
+            if any loading {
+                sleep 0.25
+            }
         }
     }
 }

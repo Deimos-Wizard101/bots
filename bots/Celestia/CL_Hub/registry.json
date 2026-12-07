@@ -1,7 +1,7 @@
 {
   "zone": "Celestia/CL_Hub",
   "world": "Celestia",
-  "count": 9,
+  "count": 6,
   "bots": [
     {
       "name": "[P1 Only + Scale] Big Salgio (BOSS) - All Schools Ranks 3-7 Spellements - Celestia - The Chancel (Sigil)",
@@ -21,26 +21,6 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Celestia/CL_Hub/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus) (2).txt"
-    },
-    {
-      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
-      "zone": "Celestia/CL_Hub",
-      "world": "Celestia",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Celestia/CL_Hub/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus) (3).txt"
-    },
-    {
-      "name": "CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus)",
-      "zone": "Celestia/CL_Hub",
-      "world": "Celestia",
-      "author": "Discord: V",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
       "path": "bots/Celestia/CL_Hub/CelestiaThe Chancel TCEmpower Farm (CreatureOptio Neelus).txt"
     },
     {
@@ -51,7 +31,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED (2).txt"
+      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED - message.txt"
     },
     {
       "name": "Tempus stormfist SCALED",
@@ -61,7 +41,7 @@
       "format": "bot",
       "clients": "> 3",
       "description": "",
-      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED.txt"
+      "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED - stormfist 3scale TESTED.txt"
     },
     {
       "name": "Trial of the Spheres Bot (Level Scaled)",
@@ -71,7 +51,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) (2).txt"
+      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) - Trial of Spheres Bot.txt"
     },
     {
       "name": "Trial of the Spheres Bot (Level Scaled)",
@@ -81,17 +61,7 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) (3).txt"
-    },
-    {
-      "name": "Trial of the Spheres Bot (Level Scaled)",
-      "zone": "Celestia/CL_Hub",
-      "world": "Celestia",
-      "author": "Discord: ChubbleBlubber",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled).txt"
+      "path": "bots/Celestia/CL_Hub/Trial of the Spheres Bot (Level Scaled) - TrialSpheres.txt"
     }
   ]
 }

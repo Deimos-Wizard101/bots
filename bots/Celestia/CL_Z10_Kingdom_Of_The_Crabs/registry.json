@@ -1,7 +1,7 @@
 {
   "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
   "world": "Celestia",
-  "count": 6,
+  "count": 5,
   "bots": [
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -11,7 +11,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Arc 2 Spellements (Cantrip Chests).txt"
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Arc 2 Spellements (Cantrip Chests) - crustacean empire cantrip.txt"
     },
     {
       "name": "Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions",
@@ -30,16 +30,6 @@
       "author": "Discord: manny",
       "format": "bot",
       "clients": "> 1",
-      "description": "",
-      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm (2).txt"
-    },
-    {
-      "name": "Silver Trumpet Vine Farm",
-      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
-      "world": "Celestia",
-      "author": "Discord: manny",
-      "format": "bot",
-      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm.txt"
     },

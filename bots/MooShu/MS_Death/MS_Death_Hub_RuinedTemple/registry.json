@@ -1,7 +1,7 @@
 {
   "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
   "world": "MooShu",
-  "count": 10,
+  "count": 9,
   "bots": [
     {
       "name": "death oni afk farm (solo)",
@@ -11,7 +11,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (2).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - Death Oni.txt"
     },
     {
       "name": "death oni afk farm (solo)",
@@ -21,7 +21,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (3).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - death oni solo farm.txt"
     },
     {
       "name": "death oni afk farm (solo)",
@@ -31,7 +31,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (4).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - deathoni patched.txt"
     },
     {
       "name": "death oni afk farm (solo)",
@@ -41,17 +41,7 @@
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (5).txt"
-    },
-    {
-      "name": "death oni afk farm (solo)",
-      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
-      "world": "MooShu",
-      "author": "Discord: geelee",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) - message.txt"
     },
     {
       "name": "Tree of life mega reagent farmer",
@@ -79,9 +69,19 @@
       "world": "MooShu",
       "author": "Discord: Wade",
       "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot - Youkai.txt"
+    },
+    {
+      "name": "Youkai Bot",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: Wade",
+      "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot (2).txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot - youkai solo.txt"
     },
     {
       "name": "Youkai Bot",
@@ -91,17 +91,7 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot (3).txt"
-    },
-    {
-      "name": "Youkai Bot",
-      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
-      "world": "MooShu",
-      "author": "Discord: Wade",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot.txt"
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot - youkai team.txt"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "zone": "Housing",
   "world": "Housing",
-  "count": 6,
+  "count": 5,
   "bots": [
     {
       "name": "69 plot HELPER bot",
@@ -44,16 +44,6 @@
       "path": "bots/Housing/[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt"
     },
     {
-      "name": "Golden Coffee Table Farming Bot (Housing Item)",
-      "zone": "Housing",
-      "world": "Housing",
-      "author": "Discord: Pěrçy",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Housing/Golden Coffee Table Farming Bot (Housing Item).txt"
-    },
-    {
       "name": "Winterbane Mega Snack Farm",
       "zone": "Housing",
       "world": "Housing",
@@ -61,7 +51,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/Housing/Winterbane Mega Snack Farm.txt"
+      "path": "bots/Housing/Winterbane Mega Snack Farm - bot script winterbane.txt"
     }
   ]
 }

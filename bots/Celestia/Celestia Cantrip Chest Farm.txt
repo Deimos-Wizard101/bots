@@ -845,8 +845,8 @@ block Travel_To_Cantrip_Locations {
 				until inzone Celestia/CL_Hub {
 					sendkey END, .1
 				}
-				print "Farmed 15 locations. Please restart bot to farm again."
-				kill
+				print "Farmed 15 locations. Restarting bot to farm again."
+				call Travel_To_Cantrip_Locations
 			}
 		}
 	}

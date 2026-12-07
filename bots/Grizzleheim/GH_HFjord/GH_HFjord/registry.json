@@ -1,7 +1,7 @@
 {
   "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
   "world": "Grizzleheim",
-  "count": 7,
+  "count": 4,
   "bots": [
     {
       "name": "Nastrond (reagent farmer)",
@@ -11,7 +11,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) (2).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - farm nastrong.txt"
     },
     {
       "name": "Nastrond (reagent farmer)",
@@ -21,7 +21,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) (3).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - nastrond frostflower.ore.mandrake.stone farmer.txt"
     },
     {
       "name": "Nastrond (reagent farmer)",
@@ -31,7 +31,7 @@
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer).txt"
+      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond (reagent farmer) - nastrond no logout.txt"
     },
     {
       "name": "Nastrond Bot 2+ Wizards",
@@ -41,37 +41,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond Bot 2+ Wizards (2).txt"
-    },
-    {
-      "name": "Nastrond Bot 2+ Wizards",
-      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
-      "world": "Grizzleheim",
-      "author": "Discord: GᛟdOfTheAccᛟrd",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
       "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/Nastrond Bot 2+ Wizards.txt"
-    },
-    {
-      "name": "nastrond bot for azoth",
-      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
-      "world": "Grizzleheim",
-      "author": "Discord: deicomos support hotline",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/nastrond bot for azoth (2).txt"
-    },
-    {
-      "name": "nastrond bot for azoth",
-      "zone": "Grizzleheim/GH_HFjord/GH_HFjord",
-      "world": "Grizzleheim",
-      "author": "Discord: deicomos support hotline",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Grizzleheim/GH_HFjord/GH_HFjord/nastrond bot for azoth.txt"
     }
   ]
 }

@@ -1,48 +1,8 @@
 {
   "zone": "Zafaria",
   "world": "Zafaria",
-  "count": 10,
+  "count": 6,
   "bots": [
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (2).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (3).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots (4).txt"
-    },
-    {
-      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
-      "zone": "Celestia, Zafaria, Avalon, Azteca, Khrysalis",
-      "world": "Celestia",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/Celestia/(EXPERTMODE) ARC 2 Main Quest Tree Bots.txt"
-    },
     {
       "name": "(EXPERTMODE) Quality of Life",
       "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
@@ -71,17 +31,17 @@
       "format": "expertmode",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
     },
     {
-      "name": "All ZekeEloise quests with toggles",
-      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
-      "world": "WizardCity",
-      "author": "Discord: kiki the wart",
+      "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
+      "zone": "Zafaria",
+      "world": "Zafaria",
+      "author": "Discord: KamarJ",
       "format": "expertmode",
-      "clients": ">= 1",
+      "clients": "== 2",
       "description": "",
-      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+      "path": "bots/Zafaria/(EXPERTMODE) ARC 2 Main Quest Tree Bots - ZafariaMainQuestTreeP2-Client.txt"
     },
     {
       "name": "Iklaw Warrior Bot",

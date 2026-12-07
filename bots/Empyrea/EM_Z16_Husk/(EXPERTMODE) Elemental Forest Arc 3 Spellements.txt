@@ -3,7 +3,7 @@
 # @zone: Empyrea/EM_Z16_Husk
 # @author: Discord: syrup
 # @format: expertmode
-# @clients: > 4
+# @clients: > 2
 
 # Elemental Trees for King Art -> Scion Spellements
 # 3/15/2025 
@@ -23,26 +23,7 @@ block p2_load {
             break
         }
     }
-    print p2 loaded
-}
-block p3_load {
-    loop {
-        if not p3 loading {
-            sleep 1
-            break
-        }
-    }
-    print p3 loaded
-}
-block p4_load {
-    loop {
-        if not p4 loading {
-            sleep 1
-            break
-        }
-    }
-    print p4 loaded
-}
+ 
 block load_stall {
     block p1_stall {
         times 5 {
@@ -53,6 +34,7 @@ block load_stall {
             sleep 1
         }
     }
+
     block p2_stall {
         times 5 {
             if p2 loading {
@@ -62,20 +44,6 @@ block load_stall {
             sleep 1
         }
     }
-    block p3_stall {
-        times 5 {
-            if p3 loading {
-                print p3 loading
-                break
-            }
-            sleep 1
-        }
-    }
-    block p4_stall {
-        times 5 {
-            if p4 loading {
-                print p4 loading
-                break
             }
             sleep 1
         }
@@ -84,24 +52,12 @@ block load_stall {
     if playercountabove 1 {
         call p2_stall
     }
-    if playercountabove 2 {
-        call p3_stall
-    }
-    if playercountabove 3 {
-        call p4_stall
-    }
 }
 block load {
     call load_stall
     call p1_load 
     if playercountabove 1 {
         call p2_load
-    }
-    if playercountabove 2 {
-        call p3_load
-    }
-    if playercountabove 3 {
-        call p4_load
     }
 }
 
@@ -164,8 +120,6 @@ block dungeon {
 		sleep 1
 		p1 usepotion 15 10
 		p2 usepotion 15 10
-		p3 usepotion 15 10
-		p4 usepotion 15 10
 		until mass hasxyz XYZ(0,100000,0) { 
 		mass tp XYZ(0,100000,0)
 }

@@ -11,17 +11,7 @@
       "format": "bot",
       "clients": "> 2",
       "description": "",
-      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) (2).txt"
-    },
-    {
-      "name": "1-25 Power Leveling Bot (WIP)",
-      "zone": "Marleybone/MB_Station/MB_Airport_Instance01",
-      "world": "Marleybone",
-      "author": "Discord: adams",
-      "format": "bot",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) (3).txt"
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) - kensingintonwolf.txt"
     },
     {
       "name": "1-25 Power Leveling Bot (WIP)",
@@ -31,7 +21,17 @@
       "format": "bot",
       "clients": "> 1",
       "description": "",
-      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP).txt"
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) - message.txt"
+    },
+    {
+      "name": "1-25 Power Leveling Bot (WIP)",
+      "zone": "Marleybone/MB_Station/MB_Airport_Instance01",
+      "world": "Marleybone",
+      "author": "Discord: adams",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Marleybone/MB_Station/MB_Airport_Instance01/1-25 Power Leveling Bot (WIP) - ununsed kensington.txt"
     }
   ]
 }
