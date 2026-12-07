@@ -1,0 +1,17 @@
+{
+  "zone": "Karamelle",
+  "world": "Karamelle",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Ratings Board (Sigil)",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "The dungeon is locked behind a sequence of side quests.\nDIALOGUE + COMBAT + NO DROPS (ON).\nALLOW ENDORSEMENTS (NO).\nDORM EQUIPPED.\nSTART ANYWHERE.\nSUPPORTS P1 ONLY.\nFOR MULTIPLE CLIENTS, USE MULTIPLE INSTANCES OF DEIMOS [Unbind \"Kill Tool\" Hotkey].",
+      "path": "bots/Karamelle/[P1 Only][Full Automation] Gold Farm - Buy Bazaar Snacks - Transfer to Shared-Bank (Stacking Sliders Bug) - Karamelle City - Ratings Board(Sigil).txt"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "zone": "G14_DM/DM_Z06_Bridge",
+  "world": "G14_DM",
+  "count": 1,
+  "bots": [
+    {
+      "name": "[Multi-Client] Yevgeny NightCreeper - Castle Darkmoor - Graveyard (Sigil)",
+      "zone": "G14_DM/DM_Z06_Bridge",
+      "world": "G14_DM",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "<=4",
+      "description": "Read bot instructions below:",
+      "path": "bots/G14_DM/DM_Z06_Bridge/[Multi-Client] Yevgeny NightCreeper - Castle Darkmoor - Graveyard (Sigil).txt"
+    }
+  ]
+}

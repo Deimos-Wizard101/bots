@@ -1,0 +1,17 @@
+{
+  "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
+  "world": "Krokotopia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "4P AFK Selanopolis Cantrip Chests Farmer",
+      "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium",
+      "world": "Krokotopia",
+      "author": "Github: malvpatel",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "Round-robin cantrip chest farm over nine locations. p1-p3 rotate as the three Magic Touch casters while p4 opens every chest.",
+      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium/4P_-_Auto_Round_Robin_Cantrip.txt"
+    }
+  ]
+}

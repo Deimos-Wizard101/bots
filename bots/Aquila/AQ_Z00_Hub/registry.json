@@ -1,0 +1,17 @@
+{
+  "zone": "Aquila/AQ_Z00_Hub",
+  "world": "Aquila",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Mount Olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Ratul",
+      "format": "expertmode",
+      "clients": "<=4",
+      "description": "Mount Olympus: Puzzle & CM/Standard toggles.\nSPEEDHACK Optional\nCOMBAT Optional\nDialogue ON\nSettings for Challenge Mode and Puzzle Fight Only (default to False, can be set to True)\nChat Menu setting set to \"EASY CHAT\" or \"BOTH\" in-game\nStart in the hub area of Aquila (Garden of Hesperides)",
+      "path": "bots/Aquila/AQ_Z00_Hub/MountOlympus.txt"
+    }
+  ]
+}
