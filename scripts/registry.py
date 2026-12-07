@@ -22,7 +22,9 @@ its entry is copied into their registry.json, while the file itself exists once.
 
 A zone may also name an umbrella rather than one instance: any ancestor path of
 a real zone is accepted, so ``WizardCity/WC_Streets`` covers a bot that works
-throughout the streets, and ``Housing`` one that works in a house.
+throughout the streets. ``Housing`` is reserved on top of that, and means every
+house: houses live under both ``Housing/...`` and the ``Housing_<House>``
+worlds, so no ancestor spans them.
 
 Generated artifacts:
     bots/<zone>/registry.json  full per-zone registry (what a client fetches)
@@ -54,6 +56,11 @@ OPTIONAL_FIELDS = ("clients", "description")
 VALID_FORMATS = ("bot", "expertmode")
 # Reserved namespace for world-agnostic bots (no real world is named this).
 GENERAL_WORLD = "General"
+# Houses are split across many world segments -- "Housing/..." plus 400-odd
+# "Housing_<House>" worlds -- so no ancestor covers them all. This umbrella
+# does: it is the zone for a bot that runs in any house, such as a gauntlet
+# farmer, since gauntlet sigils can be placed in any of them.
+HOUSING_UMBRELLA = "Housing"
 
 # Matches header lines like:  # @zone: WizardCity/WC_Ravenwood
 HEADER_RE = re.compile(r"^\s*#\s*@(\w+)\s*:\s*(.*?)\s*$")
@@ -78,7 +85,7 @@ def load_valid_zones() -> set[str]:
         for parts in (z.split("/"),)
         for i in range(1, len(parts))
     }
-    return zones | ancestors
+    return zones | ancestors | {HOUSING_UMBRELLA}
 
 
 @dataclass
