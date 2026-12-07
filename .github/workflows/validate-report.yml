@@ -54,6 +54,16 @@ jobs:
             echo "PR #$pr validated clean; nothing to report."
             exit 0
           fi
+          # Auto-closing is for drive-by submissions. A maintainer's own branch
+          # gets the comment and keeps the PR open -- the red check is signal
+          # enough, and a PR that changes the validator itself is expected to
+          # fail against the base validator it is about to replace.
+          assoc="$(tr -cd 'A-Z_' < verdict/author-association 2>/dev/null || true)"
+          close=yes
+          case "$assoc" in
+            OWNER | MEMBER | COLLABORATOR) close=no ;;
+            "") close=no ;;  # stale artifact: never close on a guess
+          esac
           {
             echo "## ❌ Bot submission rejected"
             echo
@@ -74,4 +84,8 @@ jobs:
             echo "</details>"
           } > comment.md
           gh pr comment "$pr" --body-file comment.md
-          gh pr close "$pr"
+          if [ "$close" = yes ]; then
+            gh pr close "$pr"
+          else
+            echo "Left PR #$pr open (author_association='$assoc')."
+          fi

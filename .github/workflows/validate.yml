@@ -74,10 +74,14 @@ jobs:
         env:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           OUTCOME: ${{ steps.validate.outcome }}
+          ASSOCIATION: ${{ github.event.pull_request.author_association }}
         run: |
           mkdir -p verdict
           printf '%s\n' "$PR_NUMBER" > verdict/pr-number
           printf '%s\n' "$OUTCOME" > verdict/outcome
+          # Decides whether a rejection also closes the PR; see the companion
+          # workflow. OWNER/MEMBER/COLLABORATOR are maintainers.
+          printf '%s\n' "$ASSOCIATION" > verdict/author-association
           cp validate.out verdict/validate.out
 
       - uses: actions/upload-artifact@v4
