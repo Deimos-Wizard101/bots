@@ -1,0 +1,53 @@
+###deimos_expertmode
+# @name: uwe bot
+# @zone: General
+# @author: Discord: zoumaldo
+# @format: expertmode
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass tp XYZ(-1735.979248046875, -873.1925659179688, 2.5)
+mass walkto XYZ(-1655.546875, -252.71617126464844, 17.5)
+sleep 1
+
+# pres X to enter sigil
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# wait for zone change to dungeon
+mass waitforzonechange completion
+sleep 1
+
+#clients to  the mob 
+p2 entitytp KM_Hamster_Mayor_A
+sleep 1
+p1 tp p2
+
+# wait for combat to finish
+mass waitforcombat completion
+sleep 1
+
+#heal
+mass entitytp health
+sleep .5
+mass entitytp mana
+sleep 0.5
+mass entitytp health
+sleep .5
+mass entitytp mana
+sleep 0.5
+
+# walk all clients to the door
+mass walkto XYZ(-142.2332000732422, 7767.5927734375, 2.199798583984375)
+sleep 1
+mass tp XYZ(546.2946166992188, 6399.646484375, 2.199859619140625)
+
+# wait for you to leave
+mass waitforzonechange completion
+sleep 1.5
+
+#heal in case
+p2 entitytp health
+sleep .5
+p2 entitytp health
+sleep 0.5

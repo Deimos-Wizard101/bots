@@ -1,0 +1,332 @@
+###deimos_expertmode
+# @name: Zafaria Cantrip Chests
+# @zone: Zafaria/ZF_Z05_Zamunda_Outskirts
+# @author: Discord: 🪇🪇🪇
+# @format: expertmode
+# @clients: <= 3
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+# Only works for 3 characters.
+# All 3 characters must start in Zamunda Outskirts.
+# Have all 3 characters standing anywhere near the entrance.
+# Make sure Magic Touch is favorited and no other cantrips are.
+# All clients must be set to 800x600 resolution, with fullscreen off.
+
+block P1_Cast_Magic_Touch_At_Cantrip {
+	until p1 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p1 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep .5
+		} else {
+			sleep 2
+			break
+		}
+	}
+	times 5 {
+		p1 click 398 391
+	}
+	sleep 5.5
+	print "p1 teleported away from chest."
+	p1 tp XYZ(1000, 1000, 1000)
+}
+
+block P2_Cast_Magic_Touch_At_Cantrip {
+	until p2 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p2 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep .5
+		} else {
+			sleep 2
+			break
+		}
+	}
+	times 5 {
+		p2 click 398 391
+	}
+	sleep 5.5
+	print "p2 teleported away from chest."
+	p2 tp XYZ(1000, 1000, 1000)
+}
+
+block P3_Cast_Magic_Touch_At_Cantrip {
+	until p3 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p3 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep .5
+		} else {
+			sleep 2
+			break
+		}
+	}
+	times 5 {
+		p3 click 398 391
+	}
+	sleep 5.5
+	print "p3 teleported away from chest."
+	p3 tp XYZ(1000, 1000, 1000)
+}
+
+block P1_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "p1 checking if cantrip chest is active..."
+		if p1 inrange "ZF-Chest-Ritual-001" {
+			print "p1 Casting Magic Touch"
+			p1 entitytp nav ZF-Chest-Ritual-001
+			call P1_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block P2_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "p2 checking if cantrip chest is active..."
+		if p2 inrange "ZF-Chest-Ritual-001" {
+			print "p2 Casting Magic Touch"
+			p2 entitytp nav ZF-Chest-Ritual-001
+			call P2_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block P3_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "p3 checking if cantrip chest is active..."
+		if p3 inrange "ZF-Chest-Ritual-001" {
+			print "p3 Casting Magic Touch"
+			p3 entitytp nav ZF-Chest-Ritual-001
+			call P3_Cast_Magic_Touch_At_Cantrip
+			sleep 10
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block Travel_To_Cantrip_Locations {
+block Check_Energy {
+		block No_Energy_Message {
+			print "Not all characters have enough energy. Killing bot"
+			kill
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+	}
+	if NOT playercount 3 {
+		print "ONLY 3 clients with cantrips must be connected."
+		kill
+	} else {
+		print "Moving to the Zamunda Outskirts"
+
+		# Location 1
+		print "Teleporting to location 1"
+		until p1 hasxyz XYZ(-5862.056, 1548.125, 38.122) {
+			p1 tp XYZ(-5862.056, 1548.125, 38.122)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(-5862.056, 1548.125, 38.122) {
+			p2 tp XYZ(-5862.056, 1548.125, 38.122)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(-5862.056, 1548.125, 38.122) {
+			p3 tp XYZ(-5862.056, 1548.125, 38.122)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+
+		# Location 2
+		print "Teleporting to location 2"
+		until p1 hasxyz XYZ(-4861.189, -7540.559, 48.904) {
+			p1 tp XYZ(-4861.189, -7540.559, 48.904)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(-4861.189, -7540.559, 48.904) {
+			p2 tp XYZ(-4861.189, -7540.559, 48.904)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(-4861.189, -7540.559, 48.904) {
+			p3 tp XYZ(-4861.189, -7540.559, 48.904)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+
+		# Location 3
+		print "Teleporting to location 3"
+		until p1 hasxyz XYZ(-729.373, 3235.990, 38.122) {
+			p1 tp XYZ(-729.373, 3235.990, 38.122)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(-729.373, 3235.990, 38.122) {
+			p2 tp XYZ(-729.373, 3235.990, 38.122)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(-729.373, 3235.990, 38.122) {
+			p3 tp XYZ(-729.373, 3235.990, 38.122)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+
+		# Location 4
+		print "Teleporting to location 4"
+		until p1 hasxyz XYZ(952.668, -3708.778, 38.122) {
+			p1 tp XYZ(952.668, -3708.778, 38.122)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(952.668, -3708.778, 38.122) {
+			p2 tp XYZ(952.668, -3708.778, 38.122)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(952.668, -3708.778, 38.122) {
+			p3 tp XYZ(952.668, -3708.778, 38.122)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+
+		# Location 5
+		print "Teleporting to location 5"
+		until p1 hasxyz XYZ(3422.614, 2789.374, 38.122) {
+			p1 tp XYZ(3422.614, 2789.374, 38.122)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(3422.614, 2789.374, 38.122) {
+			p2 tp XYZ(3422.614, 2789.374, 38.122)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(3422.614, 2789.374, 38.122) {
+			p3 tp XYZ(3422.614, 2789.374, 38.122)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+
+                                    # Location 6
+		print "Teleporting to location 6"
+		until p1 hasxyz XYZ(4690.437, 8222.389, 24.924) {
+			p1 tp XYZ(4690.437, 8222.389, 24.924)
+		}
+		call Check_Energy
+		call P1_Check_If_Cantrip_Chest_Is_Active
+		until p2 hasxyz XYZ(4690.437, 8222.389, 24.924) {
+			p2 tp XYZ(4690.437, 8222.389, 24.924)
+		}
+		call Check_Energy
+		call P2_Check_If_Cantrip_Chest_Is_Active
+		until p3 hasxyz XYZ(4690.437, 8222.389, 24.924) {
+			p3 tp XYZ(4690.437, 8222.389, 24.924)
+		}
+		call Check_Energy
+		call P3_Check_If_Cantrip_Chest_Is_Active
+
+		print "All Locations checked, restarting."
+	}
+}
+
+if NOT playercount 3 {
+	print "3 clients with cantrips required."
+	kill
+} else {
+	sleep 1
+	if NOT inzone Zafaria/ZF_Z05_Zamunda_Outskirts {
+		print "Moving all clients to Zamunda Outskirts before starting"
+		until inzone Zafaria/ZF_Z05_Zamunda_Outskirts {
+			sleep 1
+		}
+	}
+	call Travel_To_Cantrip_Locations
+}

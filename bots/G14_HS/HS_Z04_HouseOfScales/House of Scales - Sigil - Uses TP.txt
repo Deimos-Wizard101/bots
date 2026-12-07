@@ -1,0 +1,102 @@
+# @name: House of Scales - Sigil - Uses TP
+# @zone: G14_HS/HS_Z04_HouseOfScales
+# @author: Discord: A$CE
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.
+
+# Teleport to Sigil House Of Scales
+mass usepotion 50, 15
+sleep 0.5
+mass buypotions ifneeded
+sleep 1
+mass tp XYZ(9752, -3534, 220)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+# First area 
+
+mass waitforzonechange zone G14_HS/HS_Z04_HouseOfScales
+sleep 1.0
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(726, -3182, 81)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2.0
+mass tp XYZ(73, 2512, 82)
+mass waitforcombat completion
+sleep 2.0
+mass tp XYZ(-16, 6727, 618)
+
+
+# to manders
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(-67, 43, 6.5)
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(393, 3486, 242)
+sleep 1.0
+mass waitforcombat completion
+mass sendkey X, 0.1
+sleep 2.0
+mass tp XYZ(4689, 12047, 104)
+
+# to Izft
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(4595, 12093, 111)
+mass sendkey X, 0.1
+sleep 1.0
+mass tp XYZ(5158, 13585, 85)
+mass sendkey X, 0.1
+sleep 1.0
+mass waitforcombat completion
+mass sendkey X, 0.1
+sleep 2.0
+mass tp XYZ(6453, 14490, 147)
+
+
+# to pit vipers
+mass waitforzonechange zone G14_HS/HS_Z06_ChamberOfReeds
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(-3494, -17, 142)
+mass sendkey X, 0.1
+sleep 2.0
+mass tp XYZ(-401, -581, -49)
+mass sendkey X, 0.1
+mass waitforcombat completion
+sleep 2.0
+mass tp XYZ(3309, 51, 324)
+mass sendkey X, 0.1
+
+# to apep
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(6047, 473, -49)
+mass sendkey X, 0.1
+sleep 1.0
+mass waitforcombat completion
+mass sendkey X, 0.1
+sleep 2.0
+mass tp XYZ(6652, -2300, 350)
+
+# to ammit
+mass waitforzonechange zone G14_HS/HS_Z07_HallOfJustice
+mass sendkey W, 1.0
+sleep 3.0
+mass tp XYZ(-4742, -5691, -2777)
+mass sendkey X, 0.1
+sleep 2.0
+mass tp XYZ(-7565, -5614, -3316)
+mass sendkey X, 0.1
+mass waitforcombat completion
+sleep 2.0
+mass sendkey END, 0.1
+sleep 2.0

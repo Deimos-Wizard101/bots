@@ -1,0 +1,118 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Dream Stone Farmer
+# @zone: Wallaru/WL_Z01_Hub
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+#Start in the hub. This assumes you have completed wallaru.
+
+block Speed_Delay {
+	sleep .01
+}
+
+block DreamStone {
+	times 1 {
+		if p1 inrange "DreamStone" {
+			print "DreamStone detected."
+			p1 entitytp DreamStone
+			times 30 {
+				if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					until NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						p1 sendkey X, .1
+					}
+					print "DreamStone collected."
+					break
+				} else {
+					sleep .1
+				}
+			}
+		} else {
+			print "DreamStone not detected."
+		}
+	}
+}
+
+block LocationsAndFarm {
+	p1 tp XYZ(-209.21365356445312, 2059.93115234375, 67.36053466796875)
+	call Speed_Delay
+	call DreamStone
+	p1 tp XYZ(-6587.81982421875, 15209.41796875, 1.999969482421875)
+	call Speed_Delay
+	call DreamStone
+	p1 tp XYZ(-7713.7734375, 18502.07421875, 2.0)
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		sleep .1
+	}
+	while p1 inzone Wallaru/WL_Z01_Hub {
+		p1 sendkey X, .5
+	}
+	sleep 5
+	p1 tp XYZ(-871.2081298828125, -744.91943359375, 2.489898681640625)
+	call Speed_Delay
+	call DreamStone
+	p1 tp XYZ(1176.2891845703125, 14233.9228515625, 1294.2135009765625)
+	call Speed_Delay
+	call DreamStone
+	call Speed_Delay
+	p1 tp XYZ(2727.068359375, 17274.404296875, 1304.0400390625)
+	p1 waitforzonechange completion
+	sleep 2
+	p1 tp XYZ(-25675.46875, -17890.765625, -225.44485473632812)
+	call Speed_Delay
+	call DreamStone
+	p1 tp XYZ(16395.986328125, -43046.71484375, 220.48687744140625)
+	call Speed_Delay
+	call DreamStone
+	until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+		sleep .1
+	}
+	until p1 inzone Wallaru/WL_Z01_Hub {
+		p1 sendkey END, .1
+	}
+	sleep 3
+	p1 tp XYZ(2856.19287109375, 15668.244140625, 2.0)
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		sleep .1
+	}
+	sleep 1
+	p1 sendkey X, .5
+	call Speed_Delay
+	p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+	call Speed_Delay
+	p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+	call Speed_Delay
+	p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+	p1 waitforzonechange completion
+	sleep 1
+	p1 tp XYZ(5961.81689453125, -10163.6328125, 1168.565185546875)
+	p1 waitforzonechange completion
+	sleep 1 
+	p1 tp XYZ(-958.5093994140625, 3743.6923828125, 219.00180053710938)
+	call Speed_Delay
+	call DreamStone
+	p1 tp XYZ(165.93069458007812, -7282.72119140625, 181.5357666015625)
+	call Speed_Delay
+	call DreamStone 
+	p1 tp XYZ(-14349.658203125, 8915.6328125, 186.68490600585938)
+	p1 waitforzonechange completion
+	sleep 1
+	p1 tp XYZ(11.689079284667969, 380.64776611328125, 1.999786376953125)
+	call Speed_Delay
+	call DreamStone
+	p1 tp XYZ(-3204.81103515625, 25559.435546875, 1.999786376953125)
+	call Speed_Delay
+	call DreamStone
+	until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+		sleep .1
+	}
+	until p1 inzone Wallaru/WL_Z01_Hub {
+		p1 sendkey END, .1
+	}
+	sleep 3
+} 
+
+call LocationsAndFarm
+	
+ 

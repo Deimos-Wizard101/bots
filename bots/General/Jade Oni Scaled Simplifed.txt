@@ -1,0 +1,28 @@
+# @name: Jade Oni Scaled Simplifed
+# @zone: General
+# @author: Discord: Nicotine
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass buypotions ifneeded 
+mass usepotion 5 3
+mass tp XYZ(-433.5716247558594, 1312.743896484375, 0.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.25
+mass sendkey X, 0.1
+mass waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+mass tp XYZ(-1803.9063720703125, 136.12066650390625, 100.0)
+sleep 1
+mass tp XYZ(-1810.4110107421875, 177.562255859375, 100.0)
+sleep 2
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.25
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-5379.5830078125, 153.6602783203125, 767.7666015625)
+mass waitforcombat completion
+

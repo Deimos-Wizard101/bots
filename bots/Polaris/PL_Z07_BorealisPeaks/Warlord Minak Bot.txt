@@ -1,0 +1,52 @@
+# @name: Warlord Minak Bot
+# @zone: Polaris/PL_Z07_BorealisPeaks
+# @author: Discord: Funnybunny
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'borealis peaks' in post body.
+
+# Use pots if needed
+p1 waitforfree 
+p1 buypotions ifneeded 
+p1 usepotion 25 20
+log "Potion Check"
+
+log "Enter Sigil"
+p1 tp XYZ(629, 1121, 338)
+sleep 2 
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1 
+
+log "to Zone 2"
+p1 tp XYZ(2314, -517, 301)
+p1 waitforzonechange completion 
+sleep 1
+
+log "to zone 3"
+p1 tp XYZ(2175, 4172, -1)
+p1 waitforzonechange completion 
+sleep 1 
+
+mass tp XYZ(-143.19100952148438, -496.9931945800781, -10.402923583984375)
+p1 waitforcombat completion
+sleep 1
+
+#Return to Dungeon
+log "To Commons"
+p1 sendkey END, 0.1
+p1 waitforzonechange completion
+mass entitytp Mana
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass entitytp Mana
+sleep 2
+
+log "To Borealis Peaks"
+p1 tp XYZ(-940, 1992, -129)
+sleep 2
+p1 sendkey X, 0.3
+p1 waitforzonechange completion

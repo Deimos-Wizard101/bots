@@ -1,0 +1,400 @@
+###deimos_expertmode
+# @name: Hidden Temple Gauntlet
+# @zone: Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01
+# @author: Discord: vinse.e
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.
+
+# REQUIREMENTS:
+#
+# Deimos:
+# - Auto Dialogue - ON
+# - Auto Combat - ON
+# - Replace AFK_WIZARD_NAME with character name
+#
+# Wizard101:
+# - UNHOOKED client on sigil
+# - Double-Click go to Friend - OFF
+# - Chat Menu - Easy Chat or Both
+
+
+block FriendTeleport {
+    # Teleport to the AFK wizard
+    friendtp AFK_WIZARD_NAME
+}
+
+
+block Load {
+    # Wait for loading screen to appear
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    # Wait for loading to finish
+    while any loading {
+        sleep 0.1
+    }
+
+    # Wait until game is ready
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        # Dismiss shop popup
+        while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+            sameany sendkey ESC
+            sleep 1
+        }
+
+        # Dismiss spellbook
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            sameany sendkey ESC
+            sleep 1
+        }
+
+        # Trigger tooltip check
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+        sleep 0.1
+    }
+
+    # Confirm UI is ready
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+    sleep 1
+}
+
+
+block SetDormHouse {
+    # Close spellbook if open
+    while any windowvisible ['WorldView', 'DeckConfiguration'] {
+        sameany clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+        sleep 1
+    }
+
+    # Open furniture page
+    until windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage'] {
+        sendkey U
+        sleep 1
+    }
+
+    # Select castle tab
+    clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Tab_Islands']
+    sleep 0.5
+
+    # Unequip house if one is equipped
+    if any windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist'] {
+        # Select house
+        sameany clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1']
+        sleep 0.5
+
+        # Unequip
+        sameany clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item']
+        sleep 1
+    }
+
+    # Close spellbook
+    while any windowvisible ['WorldView', 'DeckConfiguration'] {
+        sameany clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+        sleep 1
+    }
+}
+
+
+block BuyPotionsIfNeeded {
+    if any potioncount 0 {
+        # Wait for home button cooldown
+        while sameany windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton', 'txtGotoDormTimer'] {
+            sleep 1
+        }
+
+        # TP to dorm
+        until sameany loading {
+            sameany clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+        }
+        call Load
+
+        # Reset any selector
+        if any potioncount 0 {
+            print anyplayerlist
+        }
+
+        # TP to Ravenwood
+        until sameany loading {
+            sameany tp XYZ(-100.0, 0, 0)
+        }
+        call Load
+
+        # Reset any selector
+        if any potioncount 0 {
+            print anyplayerlist
+        }
+
+        # TP to Commons
+        until sameany loading {
+            sameany tp XYZ(0.000, -1999.999, -67.430)
+        }
+        call Load
+
+        # Reset any selector
+        if any potioncount 0 {
+            print anyplayerlist
+        }
+
+        # Approach Hilda
+        until sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            sameany tp XYZ(-4200.0, 1200.0, 229.0)
+            sleep 2
+            sameany minustp XYZ(0, 0, 500.0)
+            sleep 2
+        }
+
+        # Open shop
+        until sameany windowvisible ['WorldView', 'main'] {
+            sameany sendkey X
+        }
+
+        # Fill all potions
+        sameany clickwindow ['WorldView', 'main', 'fillallpotions']
+        sleep 1
+
+        # Confirm purchase
+        sameany clickwindow ['WorldView', 'main', 'buyAction']
+        sleep 1
+
+        # Use potions
+        sameany clickwindow ['WorldView', 'main', 'btnShopPotions']
+        sleep 1
+
+        # Confirm
+        sameany clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        sleep 1
+
+        # Fill one more
+        sameany clickwindow ['WorldView', 'main', 'fillonepotion']
+        sleep 1
+
+        # Confirm purchase
+        sameany clickwindow ['WorldView', 'main', 'buyAction']
+        sleep 1
+
+        # Exit shop
+        sameany clickwindow ['WorldView', 'main', 'exit']
+        sleep 1
+
+        # Return to gauntlet house
+        call FriendTeleport
+        call Load
+        sleep 2
+    }
+}
+
+
+block Sigil {
+    # Wait for sigil prompt
+    times 5 {
+        if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            break
+        } else {
+            sleep 1
+        }
+    }
+
+    # Abort if sigil not found
+    if not windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        print "Sigil not detected - stopping script"
+        kill
+    }
+
+    # Queue for dungeon
+    while any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sameany sendkey X
+    }
+
+    # Wait for dungeon to load
+    sleep 10
+    call Load
+    sleep 2
+}
+
+
+block Dungeon {
+    # Reset if not sameplace
+    if not sameplace {
+        return
+    }
+
+    # TP to quest NPC
+    tp XYZ(-600, -11200, -327.804)
+    sleep 2
+
+    # Wait for NPC prompt
+    times 5 {
+        if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            break
+        } else {
+            sleep 1
+        }
+    }
+
+    # Interact with NPC
+    while windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sendkey X
+    }
+
+    # Wait until free
+    sleep 2
+    waitforfree
+    sleep 1
+
+    # Stagger each client's TP
+    p1 tp XYZ(-650, 8700, 100)
+    sleep 1
+
+    if playercount > 1 {
+        p2 tp XYZ(-650, 8700, 100)
+        sleep 1
+    }
+
+    if playercount > 2 {
+        p3 tp XYZ(-650, 8700, 100)
+        sleep 1
+    }
+
+    if playercount > 3 {
+        p4 tp XYZ(-650, 8700, 100)
+        sleep 1
+    }
+
+    call Load
+
+    # Fallback if still in room 1
+    while any inzone Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int01 {
+        sameany tp XYZ(-650, 8700, 100)
+        call Load
+    }
+
+    # Reset if not sameplace
+    if not sameplace {
+        return
+    }
+
+    # Stagger each client's TP
+    p1 tp XYZ(2950, 9300, 196)
+    sleep 1
+
+    if playercount > 1 {
+        p2 tp XYZ(2950, 9300, 196)
+        sleep 1
+    }
+
+    if playercount > 2 {
+        p3 tp XYZ(2950, 9300, 196)
+        sleep 1
+    }
+
+    if playercount > 3 {
+        p4 tp XYZ(2950, 9300, 196)
+        sleep 1
+    }
+
+    call Load
+
+    # Fallback if still in room 2
+    while any inzone Housing_Gauntlet_SIT/HG_Gauntlet_SIT_Int02 {
+        sameany tp XYZ(2950, 9300, 196)
+        call Load
+    }
+
+    # Reset if not sameplace
+    if not sameplace {
+        return
+    }
+
+    # Move clients to boss until in combat
+    if playercount > 1 {
+        until except p1 incombat {
+            except p1 tp XYZ(0, 9000, -753.093)
+            sleep 2
+        }
+    }
+
+    # Move p1 to boss until in combat
+    until p1 incombat {
+        p1 tp XYZ(0, 9000, -753.093)
+        sleep 2
+    }
+
+    # Wait for combat to finish
+    waitforcombat completion
+    sleep 2
+
+    # Wait for cinematic
+    waitforfree
+    sleep 2
+}
+
+
+# --- Script Entry Point ---
+
+# Unequip house for dorm TP
+call SetDormHouse
+
+# TP to gauntlet house
+call FriendTeleport
+
+# Wait for loading screen to appear
+times 5 {
+    if any loading {
+        break
+    } else {
+        sleep 1
+    }
+}
+
+# Wait for loading to finish
+while any loading {
+    sleep 0.1
+}
+
+# Wait until game is ready
+while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+    # Dismiss shop popup
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC
+        sleep 1
+    }
+
+    # Dismiss spellbook
+    while any windowvisible ['WorldView', 'DeckConfiguration'] {
+        any sendkey ESC
+        sleep 1
+    }
+
+    # Trigger tooltip check
+    cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+    sleep 0.1
+}
+
+# Confirm UI is ready
+cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+sleep 1
+
+# --- Main Farming Loop ---
+loop {
+    # Refill potions if needed
+    call BuyPotionsIfNeeded
+
+    # Use potion below 30% HP or 5% mana
+    usepotion 30 5
+
+    # Enter sigil
+    call Sigil
+
+    # Run the dungeon
+    call Dungeon
+
+    # Return to hub
+    call FriendTeleport
+    call Load
+}

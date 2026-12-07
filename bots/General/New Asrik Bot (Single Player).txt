@@ -1,0 +1,20 @@
+# @name: New Asrik Bot (Single Player)
+# @zone: General
+# @author: Discord: Xicor
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+# Enter Dungeon
+p1 tp XYZ(-4475, -13925, -348)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+p1 sendkey X, 1
+p1 waitforzonechange completion
+
+# Walk into the fight
+p1 sendkey W, 2
+p1 waitforcombat completion
+
+# Exit Dungeon
+p1 tp XYZ(-336.05743408203125, -1720.473876953125, 1.942657470703125)
+p1 waitforzonechange completion

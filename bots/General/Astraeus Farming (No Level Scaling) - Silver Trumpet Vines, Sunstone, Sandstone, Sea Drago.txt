@@ -1,0 +1,73 @@
+# @name: Astraeus Farming (No Level Scaling) - Silver Trumpet Vines, Sunstone, Sandstone, Sea Dragon Pet)
+# @zone: General
+# @author: Discord: Xal'ath
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+## Enter Dungeon
+p1 tp XYZ(28.011322021484375, 15222.0419921875, -1049.6998291015625)
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 2
+
+## Solve Puzzle
+# Lights
+p1 tp XYZ(1099.9718017578125, -3420.1494140625, -0.000152587890625)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(2585.910400390625, -4853.51123046875, 0.0)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(3734.168212890625, -4238.90673828125, -3.0517578125-05)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(2864.7392578125, -2196.827392578125, -0.000579833984375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+# Stars
+p1 tp XYZ(-2360.221923828125, -4585.52734375, 0.0)
+sleep 2
+p1 sendkey X, 0.1
+p1 tp XYZ(-3434.71142578125, -4703.74169921875, 3.0517578125e-05)
+sleep 2
+p1 sendkey X, 0.1
+p1 tp XYZ(-3593.46142578125, -3573.230712890625, 0.0)
+sleep 2
+p1 sendkey X, 0.1
+
+# Heads
+p1 tp XYZ(-3713.610107421875, 1810.0802001953125, 18.099273681640625)
+sleep 2
+p1 sendkey X, 0.1
+p1 tp XYZ(-4855.884765625, 2239.67919921875, 18.099273681640625)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 sendkey X, 0.1
+p1 tp XYZ(-5260.6962890625, 1069.1375732421875, 18.09930419921875)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 sendkey X, 0.1
+
+sleep 5
+p1 tp XYZ(-8.282127380371094, 3886.048583984375, -0.000152587890625)
+p1 waitforzonechange completion
+sleep 2
+
+## Fight Astraeus
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 2
+p1 sendkey END
+p1 waitforzonechange completion

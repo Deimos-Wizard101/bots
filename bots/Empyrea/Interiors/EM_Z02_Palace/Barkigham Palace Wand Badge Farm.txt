@@ -1,0 +1,177 @@
+###deimos_expertmode
+# @name: Barkigham Palace Wand Badge Farm
+# @zone: Empyrea/Interiors/EM_Z02_Palace
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+block playstyle {
+    loadplaystyle `
+### p1
+any<aoe>[epic]
+    `
+}
+# =========================
+# WAIT FOR FREE
+# =========================
+block waitforfree {
+    times 3000 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+    sleep 0.5
+}
+# ===========================
+# RECALL / RESPAWN / RECOVER
+# ===========================
+block recall {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call waitforfree
+}
+# =========================
+# SIGIL
+# =========================
+block sigil {
+    if inzone Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard {
+        while any manabelow 50% {
+            sameany entitytp mana
+            sleep 0.5
+        }
+        usepotion 10 10
+        minustp XYZ(0, 0, 800)
+        sleep 1 
+        tp XYZ(-2823.824, -6209.065, -4823.624)
+        times 50 {
+            if any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+                break 
+            } else {
+                sleep 1 
+            }
+        }
+        times 20 {
+            sendkey X, .1
+        }
+        call waitforfree
+    }
+}
+# =========================
+# SAME PLACE CHECK
+# =========================
+block check {
+    times 50 {
+        if inzone Marleybone/G14_Gauntlet/MB_Z06_Rooftop {
+            print YOU GAY
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    if not inzone Marleybone/G14_Gauntlet/MB_Z06_Rooftop {
+        print go back
+        call recall
+    }
+}
+# =========================
+# FIGHT
+# =========================
+block fight { 
+    if inzone Marleybone/G14_Gauntlet/MB_Z06_Rooftop {##first fight
+        tp XYZ(5.551, -46.043, 0.622)
+        times 100 {
+            if incombat {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        if incombat {
+            call playstyle
+            waitforcombat completion
+            waitforfree
+        } 
+        sleep 0.5
+        tp XYZ(141.167, 2473.715, -170.359)
+        call waitforfree
+    }
+    if inzone Marleybone/G14_Gauntlet/MB_Z13_Dirigible_Cargo_02 {##second fight
+        tp XYZ(218.176, -437.561, 0.200)
+        times 100 {
+            if incombat {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        if incombat {
+            call playstyle
+            waitforcombat completion
+            waitforfree
+        } 
+        sleep 0.5
+        tp XYZ(-93.945, 2061.940, 0.200)
+        call waitforfree
+    }
+    if inzone Marleybone/G14_Gauntlet/MB_Z07_Dirigible_Cargo {##puzzle
+        p1 tp XYZ(382.706, -1038.493, 0.200) 
+        until p1 windowvisible ['WorldView', 'NPCRangeWin'] {
+            sleep 0.1
+        }
+        while any windowvisible ['WorldView', 'NPCRangeWin'] {
+            sendkey X .1
+        }
+        sleep 1
+        ü1 tp XYZ(-669.782, 324.638, 0.200)
+        until p1 windowvisible ['WorldView', 'NPCRangeWin'] {
+            sleep 0.1
+        }
+        while any windowvisible ['WorldView', 'NPCRangeWin'] {
+            sendkey X .1
+        }
+        sleep 1
+        tp XYZ(-50.818, 2934.048, 0.200)
+        call waitforfree
+    }
+    if inzone Marleybone/G14_Gauntlet/MB_Z08_Dirigible_Main {##third fight
+        tp XYZ(52.792, -88.171, 5.204)
+        times 100 {
+            if incombat {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        if incombat {
+            call playstyle
+            waitforcombat completion
+            waitforfree
+        }
+        if not incombat {
+            if inzone Marleybone/G14_Gauntlet/MB_Z08_Dirigible_Main {
+                call recall
+            } else {
+                call recall
+            }
+        }
+    }
+}
+# ===============================================================================#
+#                                   BOT SETUP                                    #
+# ===============================================================================#
+call sigil
+call check
+call fight

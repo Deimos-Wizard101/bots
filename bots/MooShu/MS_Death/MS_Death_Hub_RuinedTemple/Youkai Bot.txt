@@ -1,0 +1,27 @@
+# @name: Youkai Bot
+# @zone: MooShu/MS_Death/MS_Death_Hub_RuinedTemple
+# @author: Discord: Wade
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+sleep 1
+mass tp XYZ(22248.751, 16794.324, -337.083)
+sleep 1.5
+mass sendkey X 0.3
+mass sendkey X 0.3
+mass sendkey X 0.4
+mass waitforzonechange zone MooShu/MS_Death/MS_Death_Hub_RuinedTemple
+sleep 1
+mass tp XYZ(15297.7294921875, 48983.87109375, 153.52191162109375)
+mass waitforzonechange zone MooShu/MS_Death/MS_Death3_T5
+sleep 1
+mass tp XYZ(9.365, 243.802, -100.000)
+mass waitforcombat completion
+mass tp XYZ(-1.9739567041397095, -1836.7474365234375, -0.00103759765625)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(251.68203735351562, -2013.5419921875, 32.914886474609375)
+sleep 2
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']p1 waitforzonechange completion
+mass waitforzonechange zone MooShu/MS_Death/MS_Death_Hub_RuinedTemple

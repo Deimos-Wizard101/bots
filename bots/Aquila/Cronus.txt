@@ -1,0 +1,48 @@
+# @name: Cronus
+# @zone: Aquila
+# @author: Discord: deicomos support hotline
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Aquila.
+
+# teleport to dungeon sigil
+mass teleport XYZ(7632.0, 12836.0, -1659.60595703125)
+sleep 2
+
+#potions
+mass waitforfree 
+mass buypotions ifneeded
+mass usepotion 60 20
+
+# press X to enter sigil
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# wait for zone change to Tartarus
+mass waitforzonechange to Aquila/AQ_Z03_Tartarus
+sleep 1
+mass tp XYZ(2204.932373046875, 6301.53564453125, 1763.6387939453125)
+mass walkto XYZ(2606.2646484375, 6274.4580078125, 1763.6387939453125)
+mass waitforzonechange to Aquila/Interiors/AQ_Z03_CavOfNyx
+sleep 2
+
+# start combat (p1 is set to go last)
+except p1 tp XYZ(161.24835205078125, -627.1904296875, 365.45880126953125)
+sleep 2
+p1 tp XYZ(161.24835205078125, -627.1904296875, 365.45880126953125)
+
+mass waitforcombat completion
+sleep 2
+
+# wait for you to leave Tartarus
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

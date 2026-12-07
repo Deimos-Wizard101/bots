@@ -1,0 +1,85 @@
+# @name: Titanium Bot (Boot Vendor in the Shopping District)
+# @zone: WizardCity/WC_Shop_Area
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+p1 sendkey X, 0.1
+p1 waitforwindow [WorldView, shopGUI, buyWindow, shoplist1]
+p1 clickwindow [WorldView, shopGUI, buyWindow, shoplist1, RentalIcon]
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, buyAction]
+sleep 0.5
+p1 clickwindow [WorldView, shopGUI, buyWindow, exit]
+p1 sendkey B, 0.1
+p1 waitforwindow [WorldView, DeckConfiguration, InventorySpellbookPage]
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, crowns0]
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 clickwindow [WorldView, DeckConfiguration, InventorySpellbookPage, windowForBtns, Layout, btnFeedPet]
+p1 waitforwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 clickwindow [WorldView, DeckConfiguration, MessageBoxModalWindow, messageBoxBG, messageBoxLayout, AdjustmentWindow, Layout, centerButton]
+p1 sendkey B, 0.1
+p1 sendkey B, 0.1
+p1 sendkey ESC, 0.1

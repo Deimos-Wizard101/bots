@@ -1,0 +1,47 @@
+###deimos_expertmode
+# @name: Zafaria Cantrip Chests
+# @zone: Zafaria
+# @author: Discord: 🪇🪇🪇
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+# Start in Zamunda Outskirts
+
+
+block Check {
+    times 4 {
+                if p1 inrange "ZF-Chest-Ritual-001" {
+            print "Cantrip Chest Near. Cast Now"
+             entitytp nav ZF-Chest-Ritual-001
+             clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+             waitforpath ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'TabBackground8']
+             clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'TabBackground8']
+             waitforpath ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+             clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+                kill
+            } else {
+            sleep 0.5
+        }
+    }
+}
+
+
+turncam 2.322
+tp XYZ(-5862.056, 1548.125, 38.122)
+call Check
+turncam 1.131
+tp XYZ(-4861.189, -7540.559, 48.904)
+call Check
+turncam 3.270
+tp XYZ(-1290.315, 2247.293, 38.122)
+call Check
+turncam 3.918
+tp XYZ(952.668, -3708.778, 38.122)
+call Check
+turncam 5.051
+tp XYZ(3422.614, 2789.374, 38.122)
+call Check
+turncam 2.804
+tp XYZ(4621.098, 8486.083, 24.925)
+call Check

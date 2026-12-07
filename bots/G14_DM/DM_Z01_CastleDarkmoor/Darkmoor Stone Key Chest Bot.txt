@@ -1,0 +1,148 @@
+###deimos_expertmode
+# @name: Darkmoor Stone Key Chest Bot
+# @zone: G14_DM/DM_Z01_CastleDarkmoor
+# @author: Discord: matt (unhappy to help)
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+##### BLOCKS #####
+
+block Delay {
+    sleep 2
+}
+
+block CollectWisps {
+    while any healthbelow 95% and sameany inrange "Health" {
+        sameany entitytp Health
+    }
+
+    while any manabelow 95% and sameany inrange "Mana" {
+        sameany entitytp Mana
+    }
+}
+
+##### BOT #####
+
+if not any inzone G14_DM/DM_Z01_CastleDarkmoor {
+    # Go To Darkmoor Castle Hub
+    
+    until sameany loading {
+        sameany sendkey END
+    }
+    
+    sameany waitforzonechange completion
+    call Delay
+}
+
+# Sigil
+until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    tp XYZ(0.0, 200.0, -1.185)
+    call Delay
+    plustp XYZ(0, 0, 1000.0)
+    call Delay
+}
+
+# Interaction & Loading
+while windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sendkey X
+}
+waitforzonechange completion
+call Delay
+
+# Before First Fight
+p1 tp quest
+call Delay
+waitforfree
+call Delay
+
+# Howling Chaney Fight & Dialogue
+until incombat {
+    entitytp G14-DM-Werewolf_Boss
+    call Delay
+}
+waitforcombat completion
+call Delay
+waitforfree
+
+# Health & Mana
+call CollectWisps
+call Delay
+
+# P1 Going to Second Room
+tp XYZ(0.0, 3400.0, 506.143)
+call Delay
+p1 tp XYZ(0.0, 4000.0, 506.143)
+p1 waitforzonechange completion
+call Delay
+
+# Dialogue
+waitforfree
+
+# Except P1 Going to Second Room
+p2 tp XYZ(0.0, 4000.0, 506.143)
+p2 waitforzonechange completion
+p3 tp XYZ(0.0, 4000.0, 506.143)
+p3 waitforzonechange completion
+p4 tp XYZ(0.0, 4000.0, 506.143)
+p4 waitforzonechange completion
+call Delay
+
+# Sir Blackwater Fight & Dialogue
+until incombat {
+    entitytp G14-DM-DeathKnight_Boss
+    call Delay
+}
+waitforcombat completion
+call Delay
+waitforfree
+
+# Going to Staircase
+tp XYZ(0.0, 2750.0, 1.894)
+call Delay
+p1 tp XYZ(0.0, 3200.0, 1.894)
+p1 waitforzonechange completion
+p2 tp XYZ(0.0, 3200.0, 1.894)
+p2 waitforzonechange completion
+p3 tp XYZ(0.0, 3200.0, 1.894)
+p3 waitforzonechange completion
+p4 tp XYZ(0.0, 3200.0, 1.894)
+p4 waitforzonechange completion
+call Delay
+
+# Stone Skeleton Key Lock
+tp XYZ(-550.0, -200.0, 400.199)
+call Delay
+
+# Interaction
+while any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+    sameany sendkey X
+}
+call Delay
+
+# Handle Door Range
+plustp XYZ(0, 0, 5000.0)
+call Delay
+tp XYZ(-690.0, -250.0, 400.199)
+waitforzonechange completion
+call Delay
+
+p1 tp XYZ(0.0, -400.0, 0.200)
+p1 waitforwindow ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+call Delay
+
+p2 tp XYZ(0.0, -400.0, 0.200)
+p2 waitforwindow ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X
+call Delay
+
+p3 tp XYZ(0.0, -400.0, 0.200)
+p3 waitforwindow ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 sendkey X
+call Delay
+
+p4 tp XYZ(0.0, -400.0, 0.200)
+p4 waitforwindow ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 sendkey X
+call Delay

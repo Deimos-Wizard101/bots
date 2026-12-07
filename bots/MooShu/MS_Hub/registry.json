@@ -1,0 +1,57 @@
+{
+  "zone": "MooShu/MS_Hub",
+  "world": "MooShu",
+  "count": 5,
+  "bots": [
+    {
+      "name": "Do Daga Feb 2025",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: MoothsMan",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.",
+      "path": "bots/MooShu/MS_Hub/Do Daga Feb 2025.txt"
+    },
+    {
+      "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: The Mystic",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.",
+      "path": "bots/MooShu/MS_Hub/Do-Daga Feb 2025 EXPERTMODE - 1P.txt"
+    },
+    {
+      "name": "Feb 2025 Do Daga Farming bot",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: MoothsMan",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.",
+      "path": "bots/MooShu/MS_Hub/Feb 2025 Do Daga Farming bot.txt"
+    },
+    {
+      "name": "Jade Oni (Solo & 2P Farm)",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: Owwl",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'jade palace' in start text.",
+      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm) (2).txt"
+    },
+    {
+      "name": "Jade Oni (Solo & 2P Farm)",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: Owwl",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'jade palace' in start text.",
+      "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm).txt"
+    }
+  ]
+}

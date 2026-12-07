@@ -1,0 +1,91 @@
+# @name: PERILOUS CLOCK EVENT BOT
+# @zone: General
+# @author: Discord: vinse.e
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#PERILOUSCLOACKe.eVent
+
+mass buypotions ifneeded
+sleep 2
+mass usepotion 50, 30
+sleep 2
+mass tp XYZ(-5768.46044921875, -304.4999694824219, 229.00082397460938)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass waitforzonechange completion
+sleep 2
+mass waitforfree
+sleep 2
+mass tp XYZ(-638.955, -2292.717, 221.697)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 3
+p1 tp XYZ(-4.048, -6912.205, 221.697)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(-4.048, -6912.205, 221.697)
+mass waitforfree
+sleep 4
+mass tp XYZ(-96.917, -171.635, 0.000)
+sleep 2
+mass waitforcombat completion
+sleep 3
+p1 tp XYZ(1813.146, -241.728, -0.000)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(1813.146, -241.728, -0.000)
+mass waitforfree
+sleep 4
+mass tp XYZ(246.956, -25.258, 1.903)
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(19.645, -1111.792, 2.358)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-1031.713, 45.938, 2.182)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-42.941, 749.658, 2.052)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 3
+p1 tp XYZ(124.251, 2023.157, 3.010)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(124.251, 2023.157, 3.010)
+mass waitforfree
+sleep 4
+mass tp XYZ(-412.629, 24.347, 0.000)
+sleep 2
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(1694.286, -80.773, 0.000)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(1694.286, -80.773, 0.000)
+mass waitforfree
+sleep 4
+mass tp XYZ(66.320, -963.017, 2.000)
+sleep 2
+mass tp XYZ(21.443, -400.805, 2.000)
+sleep 2
+mass waitforcombat completion
+sleep 4
+mass tp XYZ(-29.361, -1268.766, 2.000)
+sleep 4
+mass waitforfree
+sleep 2
+
+

@@ -1,0 +1,142 @@
+###deimos_expertmode
+# @name: Universal Reagent Collector
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+block OpenRealms {
+    p1 sendkey ESC, 0.1
+    p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+    
+    until p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0', 'txtRealm0Name'] {
+		sleep 0.3
+        p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+	}
+
+    until p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0', 'txtRealm0Name'] contains "Stormzilla" {
+        p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight'] # This is page 2 copy paste this in the next line for +1 page (page 3)
+    }
+}
+
+block Reagent {
+	if p1 inrange "AetherOre" or "Agave" or "Antiquity" or "Artifacts" or "AvalonRose" or "Black Lotus" or "CatTail" or "CometTail" or "Common" or "DreamStone" or "Frost Flower" or "FrostedFlax" or "Fulgurite" or "Ichor" or "Kelp" or "Lava Lilly" or "Mandrake" or "Mushroom" or "Ore" or "Parchment" or "Pearl" or "Polygons" or "PretzelSticks" or "Sandstone" or "Scraplron" or "Shell" or "Stone" or "Wood" {
+
+		p1 entitytp AetherOre
+        p1 entitytp Agave
+        p1 entitytp Antiquity
+        p1 entitytp Artifacts
+        p1 entitytp AvalonRose
+        p1 entitytp "Black Lotus"
+        p1 entitytp CatTail
+        p1 entitytp CometTail
+        p1 entitytp Common
+        p1 entitytp DreamStone
+        p1 entitytp "Frost Flower"
+        p1 entitytp FrostedFlax
+        p1 entitytp Fulgurite
+        p1 entitytp Slime # Not tested
+        p1 entitytp Kelp
+        p1 entitytp "Lava Lilly"
+        p1 entitytp Mandrake
+        p1 entitytp Mushroom
+        p1 entitytp Ore
+        p1 entitytp Parchment
+        p1 entitytp Pearl
+        p1 entitytp Polygons
+        p1 entitytp PretzelSticks
+        p1 entitytp Sandstone
+        p1 entitytp Scraplron
+        p1 entitytp Shell
+        p1 entitytp Stone
+        p1 entitytp Wood
+
+		if p1 windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "<center>press <image;gui/art/art_keyboard_x.dds> or <image;gui/art/art_mouse_left_click.dds>" {
+			p1 sendkey X, 0.2
+			sleep 0.1
+		}
+	}
+}
+
+block GoToRealm {
+    sleep 0.3
+
+    call Reagent
+    sleep 0.5
+    call OpenRealms
+
+    until p1 windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm', 'txtTransferTimerRealm'] contains "" {
+        p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+        p1 waitforzonechange completion
+    }
+    sleep 2
+}
+
+Setvar realmIndex1 = 1
+Setvar realmIndex2 = 0
+Setvar realmIndex3 = 0
+Setvar realmIndex4 = 0
+Setvar realmIndex5 = 0
+Setvar realmIndex6 = 0
+
+block RealmSelect {
+    # Persistent loop that runs continuously
+    while true {
+        # Realm 1 (Sunbird)
+        if realmIndex1 == 1 {
+            p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+            Setvar realmIndex1 = 0
+            Setvar realmIndex2 = 1  # Move to next realm (Realm 2)
+            call GoToRealm  # Transition to the next realm
+            call RealmSelect  # Recall RealmSelect to continue the loop
+        }
+
+        # Realm 2 (Torrence)
+        if realmIndex2 == 1 {
+            p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+            Setvar realmIndex2 = 0
+            Setvar realmIndex3 = 1  # Move to next realm (Realm 3)
+            call GoToRealm
+            call RealmSelect
+        }
+
+        # Realm 3 (Troll)
+        if realmIndex3 == 1 {
+            p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+            Setvar realmIndex3 = 0
+            Setvar realmIndex4 = 1  # Move to next realm (Realm 4)
+            call GoToRealm
+            call RealmSelect
+        }
+
+        # Realm 4 (Unicorn)
+        if realmIndex4 == 1 {
+            p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+            Setvar realmIndex4 = 0
+            Setvar realmIndex5 = 1  # Move to next realm (Realm 5)
+            call GoToRealm
+            call RealmSelect
+        }
+
+        # Realm 5 (Vampire)
+        if realmIndex5 == 1 {
+            p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+            Setvar realmIndex5 = 0
+            Setvar realmIndex6 = 1  # Move to next realm (Realm 6)
+            call GoToRealm
+            call RealmSelect
+        }
+
+        # Realm 6 (Stormzilla)
+        if realmIndex6 == 1 {
+            p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+            Setvar realmIndex6 = 0
+            Setvar realmIndex1 = 1 # Reset the index (Realm 1)
+            call GoToRealm
+            call RealmSelect
+        }
+    }
+}
+
+call RealmSelect

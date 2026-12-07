@@ -1,0 +1,210 @@
+# @name: ReagentFarmer
+# @zone: Grizzleheim/GH_HFjord/GH_Austrilund
+# @author: Discord: Bocek
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.
+
+p1 tozone Grizzleheim/GH_HFjord/GH_Austrilund
+p1 tp XYZ(457.9154357910156, -9188.0419921875, 446.06829833984375)
+sleep 3
+p1 tp XYZ(4982.81884765625, -7809.931640625, 446.0683898925781)
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(12232.0390625, -8008.193359375, 196.2655029296875)
+sleep 3
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(6340.3447265625, -6898.18359375, 1117.2943115234375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(8349.7421875, -6817.72900390625, 1128.045166015625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(15250.6416015625, -5976.06298828125, 163.79141235351562)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(6357.94970703125, -6863.3896484375, 1117.294189453125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(503.81170654296875, -9296.14453125, 446.06829833984375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(2478.073974609375, -10126.5576171875, 446.0679626464844)
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(11264.53515625, -4098.478515625, 609.989013671875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(15104.3896484375, 768.4166259765625, 1073.8316650390625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tozone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library
+p1 tp XYZ(-1069.4552001953125, 3313.3203125, -78.73779296875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(5468.77099609375, 3348.365234375, 400.1380310058594)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(3590.8359375, 2139.98583984375, 400.1380615234375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(2617.5849609375, 2678.309326171875, 400.1294250488281)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(5592.595703125, 4776.18115234375, 400.1380920410156)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-661.4466552734375, 2520.0283203125, -38.23419189453125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(6304.83935546875, 9342.2470703125, 399.99957275390625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(4194.390625, 1836.7777099609375, 400.13800048828125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(5011.32568359375, 1543.9195556640625, 400.13812255859375)
+sleep 1
+p1 sendkey X, 0.5
+p1 tozone Marleybone/MB_Hub
+p1 tp XYZ(-929.2775268554688, 1547.38525390625, -3.0517578125e-05)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-94.47144317626953, 586.1514892578125, 0.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-15.22036361694336, 2424.4873046875, 3.0517578125e-05)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(408.7502136230469, 947.5177001953125, -3.0517578125e-05)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tozone Marleybone/MB_BigBen/MB_Museum
+p1 tp XYZ(528.1901245117188, 4744.66015625, -350.0277099609375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-538.6600341796875, 4745.8857421875, -350.0276794433594)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(999.4994506835938, 4749.10107421875, -350.0277099609375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-992.277099609375, 5985.33056640625, 250.11734008789062)
+sleep 2 
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+p1 tp XYZ(678.385009765625, -4672.048828125, 0.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tozone Marleybone/MB_BigBen/MB_Museum
+p1 tp XYZ(1104.7713623046875, -2952.531005859375, 0.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-648.9358520507812, -4677.17578125, 0.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2748.510498046875, 3830.733642578125, 249.97140502929688)
+sleep 1
+p1 sendkey X, 0.5
+sleep 1
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+p1 tp XYZ(3952.95947265625, 931.6282958984375, -999.7999877929688)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-3773.250732421875, 199.7347412109375, -999.8001098632812)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(223.27035522460938, -895.1427001953125, -999.8001708984375)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-4812.453125, -5163.482421875, -999.8001098632812)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-4435.1240234375, -5301.94140625, -999.8001098632812)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(1571.291015625, -4679.54736328125, -999.7999267578125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tozone Marleybone/MB_Station/MB_ChelseaCourt
+p1 tp XYZ(2655.13720703125, 15990.3251953125, -479.87335205078125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(2666.3017578125, 14853.4677734375, -479.8733215332031)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(1712.9248046875, 17418.970703125, -479.9288024902344)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(38495.0625, 12903.06640625, -240.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1107.6448974609375, 17182.5, -479.9288024902344)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1379.0538330078125, 15378.9482421875, -479.9288330078125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-355.2306823730469, 12000.4619140625, -479.9258117675781)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(2782.82666015625, 15944.4462890625, -479.8733215332031)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(32777.87109375, 12679.7451171875, 0.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(38956.13671875, 16069.2001953125, -240.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(40297.12890625, 15987.990234375, -240.0)
+sleep 1
+p1 sendkey X, 0.5
+sleep 125 # waiting for reagents
+
+
+
+

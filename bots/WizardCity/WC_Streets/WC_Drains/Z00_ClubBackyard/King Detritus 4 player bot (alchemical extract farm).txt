@@ -1,0 +1,75 @@
+# @name: King Detritus 4 player bot (alchemical extract farm)
+# @zone: WizardCity/WC_Streets/WC_Drains/Z00_ClubBackyard
+# @author: Discord: Seras32
+# @format: bot
+# @clients: <= 3
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'King Detritus'.
+
+# king detritus farm
+# 4 players
+# p2 hitter, form adventure party to guarantee sigil locations in fight
+
+# setting marker and going into dungeon
+mass tp XYZ(12984, -15576.5, 182)
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+# tp first fight
+mass tp XYZ(1.7, -3406, 539.5)
+mass waitforcombat completion
+sleep 2
+
+# tp second fight
+mass tp XYZ(-24.68, -1240.9, 0.4)
+sleep 7
+p1 tp XYZ(47, -290, 0.4)
+p1 waitforcombat
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+
+# head to boss
+mass tp XYZ(-1007, 787.4, 0.4)
+sleep 0.5
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+mass tp XYZ(37.85, 1131.5, 0.4)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4.93, 2328.7, 1.8)
+
+# IMPORTANT!!! there is a bug currently where randomly 1 member of the party
+# goes to a separate realm of the same instance, causing the group to separate
+# friendtp is just to get everyone synced back into the same lobby
+except p3 friendtp Luna
+sleep 5
+
+# fight boss
+mass tp XYZ(-314, 1485.8, 1.8)
+mass waitforcombat completion
+mass sleep 3
+mass sendkey END, 0.2
+sleep 0.1
+mass sendkey END, 0.1
+sleep 0.1
+mass sendkey END, 0.1
+sleep 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 2
+
+# return to sigil
+p2 entitytp Mana
+sleep 1
+p3 entitytp Mana
+sleep 1
+mass tp XYZ(-6316.5, 2677.8, 229)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-3529.5, 1965.5, 48.598)
+sleep 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2

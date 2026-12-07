@@ -1,0 +1,92 @@
+# @name: XIBALBA - 2 Versions
+# @zone: Azteca/AZ_Z12_Xibalba
+# @author: Discord: GᛟdOfTheAccᛟrd
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#### # # #  ### # # ### #   #  R
+#    # # #  #   # # #   ##  #  A
+#    ### #  #   ##  ##  # # #  G
+#    # # #  #   # # #   #  ##  E
+#### # # #  ### # # ### #   #  !
+###########XIBALBA##############
+
+
+
+mass waitforfree
+mass usepotion 50 30
+mass tp XYZ(11749.2431640625, -12600.7890625, 3145.4541015625)
+sleep 2
+mass sendkey X, 0.3
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(1599.957763671875, 702.5496215820312, 6.040557861328125)
+sleep 2
+p2 entitytp AZ-Standin-YacateFarwalker
+sleep 2 
+p1 tp p2
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-339.3431701660156, -862.595947265625, 6.044677734375)
+sleep 2
+mass sendkey X, 0.3
+sleep 2
+mass tp XYZ(-719.7455444335938, -1417.5009765625, 6.02392578125)
+sleep 2
+mass tp XYZ(-2110.91748046875, 1649.8074951171875, 5.991943359375)
+sleep 2
+mass sendkey X, 0.3
+sleep 2
+mass tp XYZ(-3440.810546875, 1673.084228515625, 5.693603515625)
+sleep 2
+p2 entitytp AZ-Standin-SkurkisScreamingMoon
+sleep 2
+p1 tp p2
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-5446.8203125, 389.21075439453125, 5.693572998046875)
+sleep 2
+mass sendkey X, 0.3
+sleep 2
+mass tp XYZ(-5981.90087890625, -139.22488403320312, 5.83074951171875)
+sleep 2
+mass tp XYZ(-5841.62646484375, 4081.978271484375, 31.496856689453125)
+sleep 2
+mass sendkey X, 0.3
+sleep 3
+mass tp XYZ(-4714.77978515625, 5882.638671875, 238.37698364257812)
+sleep 2
+p2 entitytp AZ-Standin-HuacCriesBlood
+sleep 2
+p1 tp p2
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-4356.8525390625, 8327.7939453125, 238.37698364257812)
+sleep 2
+mass sendkey X, 0.3
+sleep 2
+mass tp XYZ(-4410.33740234375, 8969.6328125, 237.2916259765625)
+sleep 2
+mass tp XYZ(-1745.841064453125, 8167.62646484375, 299.0037841796875)
+sleep 2
+mass sendkey X, 0.3
+sleep 2
+mass tp XYZ(80.81122589111328, 6827.99267578125, 741.8021240234375)
+sleep 4
+p2 entitytp AZ-Human-LichMalistaire-A
+sleep 2
+p1 tp p2
+mass waitforcombat completion
+sleep 12
+p1 tp XYZ(-347.14312744140625, 6212.20458984375, 813.138671875)
+sleep 2
+p1 sendkey X, 0.3
+p1 waitforzonechange completion
+sleep 2
+p2 tp XYZ(-347.14312744140625, 6212.20458984375, 813.138671875)
+sleep 2
+p2 sendkey X, 0.3
+sleep 2
+p2 waitforzonechange completion
+sleep 2

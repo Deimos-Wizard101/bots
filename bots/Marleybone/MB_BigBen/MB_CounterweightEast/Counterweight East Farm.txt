@@ -1,0 +1,54 @@
+# @name: Counterweight East Farm
+# @zone: Marleybone/MB_BigBen/MB_CounterweightEast
+# @author: Discord: manny
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+mass walkto XYZ(855.230712890625, 5732.52685546875, 250.07937622070312)
+sleep 1
+mass sendkey X, 0.2
+sleep 0.5
+mass sendkey X, 0.2
+sleep 2
+mass waitforzonechange completion
+sleep 1
+p1 walkto XYZ(790.106689453125, -2766.885009765625, 0.0)
+sleep 3
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+mass tp XYZ(24.927940368652344, -2287.889404296875, 0.0)
+sleep 1.6
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+p1 tp XYZ(-1979.43115234375, -281.235107421875, 1100.0)
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+sleep 0.8
+mass tp XYZ(-17.895132064819336, 1727.0728759765625, 2200.0)
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+sleep 0.8
+mass tp XYZ(1830.22802734375, -307.27178955078125, 3300.0)
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+sleep 0.8
+mass tp XYZ(1695.2835693359375, -1645.8326416015625, 3850.0)
+sleep 1
+mass walkto XYZ(500.45074462890625, -1676.156982421875, 4249.83935546875)
+p1 tp XYZ(-949.1364135742188, -287.7702941894531, 4200.72314453125)
+mass tp XYZ(268.2371826171875, -536.786376953125, 4201.01123046875)
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-26.553882598876953, -4723.0966796875, 0.0)
+sleep 1
+p1 walkto XYZ(-34.39438247680664, -5210.107421875, 10.01123046875)
+sleep 4
+p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+sleep 1
+p1 sendkey ENTER 0.1
+sleep 1
+p1 walkto XYZ(1749.9627685546875, 5943.59228515625, 249.97140502929688)
+sleep 2
+mass tp XYZ(1109.1209716796875, 5934.06005859375, 250.08404541015625)
+sleep 0.5

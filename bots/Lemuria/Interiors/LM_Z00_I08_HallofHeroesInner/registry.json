@@ -1,0 +1,17 @@
+{
+  "zone": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
+  "world": "Lemuria",
+  "count": 1,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Azoth Hatching Pepper Hall of Heroes",
+      "zone": "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner",
+      "world": "Lemuria",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner/(EXPERTMODE) Azoth Hatching Pepper Hall of Heroes.txt"
+    }
+  ]
+}

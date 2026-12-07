@@ -1,0 +1,29 @@
+# @name: Bone Dragon Azteca (SOLO)
+# @zone: Azteca
+# @author: Discord: Mighty
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass usepotion 25 20
+sleep 2
+mass sendkey X, 0.3
+mass waitforzonechange completion
+mass tp XYZ(16.423, -3668.577, 5.776)
+mass waitforzonechange completion
+sleep 0.5
+mass tp XYZ(-2.178, -1634.049, 5.776)
+mass waitforcombat completion
+sleep 0.5
+mass tp quest
+mass waitforzonechange completion
+mass tp XYZ(7.326, -20.021, 5.776)
+sleep 1
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+mass walkto XYZ(-1452.192, 299.313, 600.298)
+sleep 3
+mass sendkey X, 0.7
+mass waitforzonechange completion
+sleep 0.5
+mass walkto XYZ(37.355, -3025.718, 5.776)

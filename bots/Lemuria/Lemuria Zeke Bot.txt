@@ -1,0 +1,82 @@
+# @name: Lemuria Zeke Bot
+# @zone: Lemuria
+# @author: Discord: AWM
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass tp XYZ(5604.05029296875, -633.3159790039062, 255.48629760742188)
+sleep 2
+
+mass tp XYZ(-6454.6611328125, -6378.8681640625, -428.2126159667969)
+mass waitforzonechange from Lemuria/LM_Z00_Hub
+
+mass tp XYZ(-10861.8330078125, 12406.5439453125, 362.8939514160156)
+sleep 2
+
+mass tp XYZ(-8237.6103515625, 3224.23974609375, 202.84695434570312)
+mass waitforzonechange to Lemuria/LM_Z02_UrsaiVillage
+
+mass tp XYZ(-4432.50048828125, -1161.874755859375, 423.43072509765625)
+sleep 2
+
+mass tp XYZ(-264.4239807128906, 3011.448974609375, 105.0003662109375)
+mass waitforzonechange from Lemuria/LM_Z02_UrsaiVillage
+
+mass tp XYZ(-5868.3154296875, 17705.9609375, 207.49697875976562)
+mass waitforzonechange to Lemuria/LM_Z03_NightForest
+
+mass tp XYZ(11951.5947265625, 1531.7921142578125, -339.770263671875)
+sleep 2
+
+mass tp XYZ(8207.0830078125, -3652.367919921875, -744.678955078125)
+mass waitforzonechange from Lemuria/LM_Z03_NightForest
+
+mass tp XYZ(6687.62744140625, -8533.54296875, -287.4939270019531)
+sleep 2
+
+mass tp XYZ(13345.1064453125, -15260.7412109375, 13.58251953125)
+mass waitforzonechange to Lemuria/LM_Z05_Mandoria
+
+mass tp XYZ(-7762.16845703125, 6456.361328125, -1483.40771484375)
+sleep 2
+
+mass tp XYZ(-520.934326171875, -8320.0146484375, -903.2579345703125)
+mass waitforzonechange from Lemuria/LM_Z05_Mandoria
+
+mass tp XYZ(7396.876953125, 1491.4097900390625, 7.378387451171875)
+mass waitforzonechange to Lemuria/LM_Z03_NightForest
+
+mass tp XYZ(-5083.5947265625, -5341.1416015625, -339.85595703125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnGrizzleheim']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange from Lemuria/LM_Z03_NightForest
+
+mass tp XYZ(-5741.53662109375, -986.1572875976562, 824.5877075195312)
+sleep 2
+
+mass tp XYZ(2735.023681640625, 671.0277099609375, -73.59259033203125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange to Lemuria/LM_Z07_Heap
+
+mass tp XYZ(15333.2275390625, -1086.779541015625, -2052.1123046875)
+sleep 2
+
+mass sendkey END, 0.3
+mass waitforzonechange from Lemuria/LM_Z07_Heap
+
+mass tp XYZ(-632.9962768554688, -9684.703125, -695.369384765625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+kill

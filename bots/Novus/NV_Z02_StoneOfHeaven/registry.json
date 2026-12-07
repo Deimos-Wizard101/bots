@@ -1,0 +1,17 @@
+{
+  "zone": "Novus/NV_Z02_StoneOfHeaven",
+  "world": "Novus",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Polygon Bot",
+      "zone": "Novus/NV_Z02_StoneOfHeaven",
+      "world": "Novus",
+      "author": "Discord: slackaduts (pls don't ping me)",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'stone of heaven' in start text.",
+      "path": "bots/Novus/NV_Z02_StoneOfHeaven/Polygon Bot.txt"
+    }
+  ]
+}

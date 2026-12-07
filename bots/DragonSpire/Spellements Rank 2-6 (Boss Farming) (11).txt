@@ -1,0 +1,338 @@
+###deimos_expertmode
+# @name: Spellements Rank 2-6 (Boss Farming)
+# @zone: DragonSpire
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones, all in DragonSpire.
+
+#DIALOGUE & COMBAT (ENABLED).
+#START ANYWHERE IN DRAGONSPYRE.
+#USE SIGIL GROUP.
+#DORMS EQUIPPED.
+
+
+
+loadplaystyle `
+Mass | Meteor | Tempest | Feint @ boss
+`
+
+
+
+
+
+#P1 to P4
+block load {
+             p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+          times 10 {
+                     p1:p2:p3:p4 sendkey X, .1
+}
+
+sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, .1
+
+}
+
+
+
+
+
+block elixir { 
+               p1:p2:p3:p4 sendkey B, .1
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+               p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+               p1:p2:p3:p4 sendkey B, .1
+}
+
+
+
+
+
+block scale {
+#GO TO BASILICA
+if not p1:p2:p3:p4 inzone DragonSpire/DS_Hub_Cathedral {
+                                                         until p1:p2:p3:p4 inzone DragonSpire/DS_Hub_Cathedral {
+                                                                                                                 p1:p2:p3:p4 sendkey END, .1
+ }
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+
+
+#BASILICA TO DRAGONSPYRE ACADEMY
+while not p1:p2:p3:p4 hasxyz XYZ(1218.593, -1201.449, -0.074) {
+ times 2 {
+                                                                p1:p2:p3:p4 tp XYZ(1218.593, -1201.449, -0.074)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, .1
+p1:p2:p3:p4 sendkey X, .1
+call load
+
+
+
+#DRAGONSPYRE ACADEMY TO YOUNG BATTLEDRAKE
+while not p1:p2:p3:p4 hasxyz XYZ(-5416.082, 10067.001, 1998.800) {
+ times 2 {
+                                                                   p1:p2:p3:p4 tp XYZ(-5416.082, 10067.001, 1998.800)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, 0.1
+p1:p2:p3:p4 sendkey X, 0.1
+call load
+
+
+
+#YOUNG BATTLEDRAKE TO DRAGON'S ROAST
+while p1:p2:p3:p4 inzone DragonSpire/DS_A3_Kings/DS_A3_FlightPath {
+                                                                    p1:p2:p3:p4 sendkey X, 0.1
+                                                                    sleep .5
+}
+
+
+
+#DRAGON'S ROAST TO SIGILS
+while not p1:p2:p3:p4 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+                                                                                      sleep .5
+}
+
+while p1:p2:p3:p4 loading {
+                            sleep .5
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+}
+
+
+
+#TO THE GREAT SPYRE
+while not p1:p2:p3:p4 hasxyz XYZ(-35.025, 6065.250, 100.000) {
+ times 2 {
+                                                               p1:p2:p3:p4 tp XYZ(-35.025, 6065.250, 100.000)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X, .1
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call x
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call load
+
+
+
+#SCALE OF KNOWLEDGE
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                   call elixir
+
+                  sleep .5
+                  p1 tp XYZ(66.900, 503.128, -274.890)
+                  p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                  p1 sendkey X
+                  p1 sendkey X, 0.1
+                  p1 sendkey X, 0.1
+                  p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+                  p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+                  p2 tp XYZ(66.900, 503.128, -274.890)
+                  p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                  p2 sendkey X
+                  p2 sendkey X, 0.1
+                  p2 sendkey X, 0.1
+                  p2 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+                  p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+                  p3 tp XYZ(66.900, 503.128, -274.890)
+                  p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                  p3 sendkey X
+                  p3 sendkey X, 0.1
+                  p3 sendkey X, 0.1
+                  p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+                  p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+                  p4 tp XYZ(66.900, 503.128, -274.890)
+                  p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                  p4 sendkey X
+                  p4 sendkey X, 0.1
+                  p4 sendkey X, 0.1
+                  p4 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+                  p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+                  sleep 1
+
+}
+
+}
+
+
+
+
+block dungeon {
+#POTIONS
+p1:p2:p3:p4 buypotions ifneeded
+
+if p1 healthbelow 40% {
+     p1 usepotion
+}
+if p2 healthbelow 40% {
+     p2 usepotion
+}
+if p3 healthbelow 40% {
+     p3 usepotion
+}
+if p4 healthbelow 40% {
+     p4 usepotion
+}
+
+if p1 manabelow 15% {
+     p1 usepotion
+}
+if p2 manabelow 15% {
+     p2 usepotion
+}
+if p3 manabelow 15% {
+     p3 usepotion
+}
+if p4 manabelow 15% {
+     p4 usepotion
+}
+
+
+
+#THE TOWER ARCHIVES
+if not p1:p2:p3:p4 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower {
+                                                                            until p1:p2:p3:p4 inzone DragonSpire/DS_Hub_Cathedral {
+                                                                                                                                    p1:p2:p3:p4 sendkey END, .1
+ }
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+if p1:p2:p3:p4 inzone DragonSpire/DS_Hub_Cathedral {
+ while not p1:p2:p3:p4 hasxyz XYZ(-1134.405, 1162.105, -0.059) {
+  times 2 {
+                                                                 p1:p2:p3:p4 tp XYZ(-1134.405, 1162.105, -0.059)
+ }
+}
+                                                     #BASILICA TO THE ATHENEUM
+                                                     p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                     p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                     p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                     p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                     p1:p2:p3:p4 sendkey X
+                                                     p1:p2:p3:p4 sendkey X, 0.1
+                                                     p1:p2:p3:p4 sendkey X, 0.1
+                                                     call load
+
+                                                     #THE ATHENEUM TO THE TOWER ARCHIVES
+ while not p1:p2:p3:p4 hasxyz XYZ(6409.942, 7064.718, 383.044) {
+                                                                 p1:p2:p3:p4 tp XYZ(6409.942, 7064.718, 383.044)
+}
+
+                                                     call load
+}
+
+
+
+#ZARATHAX'S TOWER
+while not p1:p2:p3:p4 hasxyz XYZ(16468.421, -14549.118, 933.843) {
+                                                                   p1:p2:p3:p4 tp XYZ(16468.421, -14549.118, 933.843)
+}
+
+ p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p1:p2:p3:p4 sendkey X, .1
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+ call x
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+ call load
+
+
+
+#FIGHT
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1:p2:p3:p4 tp XYZ(50.304, 127.800, 0.123)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+if any manabelow 50% {  
+   times 2 {
+                      p1:p2:p3:p4 entitytp health
+                      p1:p2:p3:p4 entitytp mana
+ }
+} elif any healthbelow 70% {
+    times 2 {
+                            p1:p2:p3:p4 entitytp health
+                            p1:p2:p3:p4 entitytp mana
+ }
+}
+
+
+
+#EXIT
+while not p1:p2:p3:p4 hasxyz XYZ(-23.757, 1388.150, 0.123) {
+ times 2 {
+                                                             p1:p2:p3:p4 tp XYZ(-23.757, 1388.150, 0.123)
+ }
+}
+
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower {
+                                                                               sleep 1
+}
+
+}
+
+
+
+
+
+#####STARTS HERE#####
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                   call scale
+} else { 
+         call dungeon
+}

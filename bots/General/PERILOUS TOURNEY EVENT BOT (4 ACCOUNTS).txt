@@ -1,0 +1,105 @@
+# @name: PERILOUS TOURNEY EVENT BOT (4 ACCOUNTS)
+# @zone: General
+# @author: Discord: vinse.e
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#PerilousTourneye.event 
+
+mass buypotions ifneeded
+sleep 2
+mass usepotion 50, 30
+sleep 2
+mass tp XYZ(-5768.46044921875, -304.4999694824219, 229.00082397460938)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass waitforzonechange completion
+sleep 2
+mass waitforfree
+sleep 2
+mass tp XYZ(197.934, -347.420, -6.313)
+sleep 2
+mass tp XYZ(-1095.616, -1615.188, 9.328)
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-1337.637, -3388.233, -13.075)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-2820.483, 293.387, 2.200)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-2814.473, -857.370, 2.200)
+p1 waitforzonechange completion
+sleep 2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-2103.295, -2947.090, -13.615)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(22.083, 353.117, 20.750)
+sleep 1 
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(22.363, -766.809, 2.200)
+p1 waitforzonechange completion
+sleep 2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(-408.499, -3404.821, -3.601)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5554.915, 319.427, 58.825)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-5602.851, -771.078, 2.200)
+p1 waitforzonechange completion
+sleep 2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+sleep 1
+p1 tp XYZ(570.734, -1383.605, -8.743)
+p2:p3:p4 tp XYZ(-173.324, -1525.206, 9.328)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-8385.982, 109.695, 22.020)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-8388.833, -858.205, 2.200)
+p1 waitforzonechange completion
+sleep 2
+mass tp XYZ(-936.933, -1785.373, 9.328)
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-984.841, 443.825, 2.135)
+sleep 4
+mass waitforfree
+sleep 2
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Drains King Detritus Farm (Dragoon Gear) [TEAM UP, NO COMBAT, 1 PLAYER, SUPPORT & HITTER]",
+      "zone": "WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair",
+      "world": "WizardCity",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "<= 3",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'the drains' in start text (2 zones share this name).",
+      "path": "bots/WizardCity/WC_Streets/WC_Drains/WC_Drains_DeadsLair/Drains King Detritus Farm (Dragoon Gear) [TEAM UP, NO COMBAT, 1 PLAYER, SUPPORT & HITTER].txt"
+    }
+  ]
+}

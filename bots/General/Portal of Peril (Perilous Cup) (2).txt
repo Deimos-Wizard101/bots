@@ -1,0 +1,144 @@
+# @name: Portal of Peril (Perilous Cup)
+# @zone: General
+# @author: Discord: vinse.e
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#PerilousCupe.event
+
+mass tp XYZ(-5768.46044921875, -304.4999694824219, 229.00082397460938)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass waitforzonechange completion
+sleep 2
+mass waitforfree
+mass walkto XYZ(121.99591827392578, 228.04945373535156, 80.8935546875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-1494.25927734375, 23.157785415649414, 20.964080810546875)
+sleep 1
+p1 waitforzonechange
+sleep 1
+p2:p3:p4 tp XYZ(-1494.25927734375, 23.157785415649414, 20.964080810546875)
+sleep 1
+mass waitforfree
+sleep 1
+mass walkto XYZ(83.30718231201172, 64.32843017578125, 0.185455322265625)
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(587.9854125976562, 1297.6004638671875, 0.199981689453125)
+sleep 3
+mass waitforfree
+sleep 1
+mass walkto XYZ(121.99591827392578, 228.04945373535156, 80.8935546875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-1025.587158203125, -1066.8697509765625, 82.51641845703125)
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+p2:p3:p4 tp XYZ(-1025.587158203125, -1066.8697509765625, 82.51641845703125)
+sleep 1
+mass waitforfree
+sleep 1
+mass walkto XYZ(21.45044708251953, 113.30392456054688, 0.18646240234375)
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(609.5964965820312, 1301.094970703125, 0.20001220703125)
+sleep 3
+mass waitforfree
+sleep 1
+mass walkto XYZ(121.99591827392578, 228.04945373535156, 80.8935546875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+p1 tp XYZ(1027.4747314453125, -1065.7294921875, 82.51473999023438)
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+p2:p3:p4 tp XYZ(1027.4747314453125, -1065.7294921875, 82.51473999023438)
+sleep 1
+mass waitforfree
+sleep 1
+mass walkto XYZ(277.8943176269531, 16.173967361450195, 0.199981689453125)
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(654.6591186523438, 1374.86669921875, 0.200042724609375) 
+sleep 3
+mass waitforfree
+sleep 1
+mass tp XYZ(121.99591827392578, 228.04945373535156, 80.8935546875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 3
+p1 tp XYZ(1489.17578125, 4.3764328956604, 20.962921142578125)
+sleep 1
+p1 waitforzonechange completion
+sleep 1
+p2:p3:p4 tp XYZ(1489.17578125, 4.3764328956604, 20.962921142578125)
+sleep 1
+mass waitforfree
+sleep 1
+mass tp XYZ(-99.30503845214844, 483.15032958984375, 0.199981689453125)
+sleep 1
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(481.77392578125, 1310.017578125, 0.199981689453125)
+sleep 3
+mass waitforfree
+sleep 1
+mass tp XYZ(21.56365966796875, -1372.0230712890625, 179.61651611328125)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 3
+mass waitforfree
+sleep 1
+mass tp XYZ(83.88135528564453, -810.969970703125, 0.20001220703125)
+sleep 1
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-7.591840744018555, -602.634765625, 0.199981689453125)
+sleep 2
+p1 tp XYZ(-18.103103637695312, 1953.34326171875, 300.1943054199219)
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(249.87564086914062, -2860.36181640625, 146.99951171875)
+sleep 2
+mass waitforfree
+sleep 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

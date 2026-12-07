@@ -1,0 +1,38 @@
+# @name: cronus solo
+# @zone: Heroic_Dungeons_01/AQ_HEROIC_Zeus_100
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Cronus'.
+
+#prep
+mass buypotions ifneeded
+sleep 2
+mass usepotion 50 20
+sleep 2
+
+#enter sigil
+p1 tp XYZ(7884.744140625, 12932.208984375, -1659.60595703125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+#tp to fight
+p1 tp XYZ(2704.972900390625, 6164.06787109375, 1763.6387939453125)
+mass waitforzonechange completion
+sleep 2
+p1 tp closestmob
+mass waitforcombat completion
+
+#relog
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

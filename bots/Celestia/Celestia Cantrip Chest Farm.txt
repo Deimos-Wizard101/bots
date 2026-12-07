@@ -1,0 +1,951 @@
+###deimos_expertmode
+# @name: Celestia Cantrip Chest Farm
+# @zone: Celestia
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: <= 3
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+#Last Update: 12/2/2024
+
+block Error_Message {
+	print "Error. Moving clients back to Celestia hub"
+	until inzone Celestia/CL_Hub {
+		sendkey END, .1
+	}
+}
+
+block P1_Cast_Magic_Touch_At_Cantrip {
+	until p1 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p1 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep 1
+		} else {
+			sleep 1
+			break
+		}
+	}
+	times 2 {
+		#p1 clickwindow [ 'WorldView', 'WizardChatBox', 'chatContainer', 'chatLogContainer', 'chatLogInnerContainer' ]
+		p1 click 639 429
+	}
+	sleep 6
+}
+block P2_Cast_Magic_Touch_At_Cantrip {
+	until p2 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p2 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p2 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep 1
+		} else {
+			sleep 1
+			break
+		}
+	}
+	times 2 {
+		#p2 clickwindow [ 'WorldView', 'WizardChatBox', 'chatContainer', 'chatLogContainer', 'chatLogInnerContainer' ]
+		p2 click 639 429
+	}
+	sleep 6
+}
+block P3_Cast_Magic_Touch_At_Cantrip {
+	until p3 windowvisible [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ] {
+		p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton' ]
+	}
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites' ]
+	sleep .5
+	p3 clickwindow [ 'WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1' ]
+	times 10 {
+		if NOT p3 windowvisible [ 'WorldView', 'CantripTargetWindow', 'CloseCantripTargetButton' ] {
+			sleep 1
+		} else {
+			sleep 1
+			break
+		}
+	}
+	times 2 {
+		#p3 clickwindow [ 'WorldView', 'WizardChatBox', 'chatContainer', 'chatLogContainer', 'chatLogInnerContainer' ]
+		p3 click 639 429
+	}
+	sleep 6
+}
+
+block P1_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "Checking if cantrip chest is active..."
+		if p1 inrange "CL-Chest-Ritual-001" {
+			print "Cantrip chest detected. Casting Magic Touch"
+			p1 entitytp CL-Chest-Ritual-001
+			call P1_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+block P2_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "Checking if cantrip chest is active..."
+		if p2 inrange "CL-Chest-Ritual-001" {
+			print "Cantrip chest detected. Casting Magic Touch"
+			p2 entitytp CL-Chest-Ritual-001
+			call P2_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+block P3_Check_If_Cantrip_Chest_Is_Active {
+	times 3 {
+		print "Checking if cantrip chest is active..."
+		if p3 inrange "CL-Chest-Ritual-001" {
+			print "Cantrip chest detected. Casting Magic Touch"
+			p3 entitytp CL-Chest-Ritual-001
+			call P3_Cast_Magic_Touch_At_Cantrip
+			break
+		} else {
+			sleep 1
+		}
+	}
+}
+
+block Travel_To_Cantrip_Locations {
+	block Check_Energy {
+		block No_Energy_Message {
+			print "Not all characters have enough energy. Killing bot"
+			kill
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>4</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>3</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>2</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>1</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+		if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'spriteEnergyBkg', 'EnergyGlobeRect', 'textEnergy' ] "<center>0</center>" {
+					sleep .1
+				} else {
+					call No_Energy_Message
+				}
+			} else {
+				call No_Energy_Message
+			}
+		} else {
+			call No_Energy_Message
+		}
+	}	
+	if NOT inzone Celestia/CL_Hub {
+		print "Moving all clients back to celestia hub."
+		until inzone Celestia/CL_Hub {
+			sendkey END, .1
+		}
+	} else {
+		print "Moving to Survey Camp"
+		times 3 {
+			tp XYZ(-4402.51171875, 12460.58984375, -971.776611328125)
+		}
+		times 60 {
+			if NOT inzone Celestia/CL_Z01_Survey_Camp {
+				sleep 1
+			} else {
+				break
+			}
+		}
+		if NOT inzone Celestia/CL_Z01_Survey_Camp {
+			call Error_Message
+			return
+		} else {
+			if NOT playercount 3 {
+				print "ONLY 3 clients with cantrips must be connected."
+				kill
+			} else {
+				#<-----> Location 1 <----->#
+				until p1 hasxyz XYZ(7649.08154296875, 875.0664672851562, -800.0) {
+					p1 tp XYZ(7649.08154296875, 875.0664672851562, -800.0)
+				}
+				times 2 {
+					p1 turncam 6.03
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(8130.4755859375, 582.7486572265625, -800.0) { 
+					p1 tp XYZ(8130.4755859375, 582.7486572265625, -800.0)
+				}
+				until p2 hasxyz XYZ(7649.08154296875, 875.0664672851562, -800.0) {
+					p2 tp XYZ(7649.08154296875, 875.0664672851562, -800.0)
+				}
+				times 2 {
+					p2 turncam 6.03
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(8130.4755859375, 582.7486572265625, -800.0) { 
+					p2 tp XYZ(8130.4755859375, 582.7486572265625, -800.0)
+				}
+				until p3 hasxyz XYZ(7649.08154296875, 875.0664672851562, -800.0) {
+					p3 tp XYZ(7649.08154296875, 875.0664672851562, -800.0)
+				}
+				times 2 {
+					p3 turncam 6.03
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(8130.4755859375, 582.7486572265625, -800.0) { 
+					p3 tp XYZ(8130.4755859375, 582.7486572265625, -800.0)
+				}
+				#<-----> Location 2 <----->#
+				until p1 hasxyz XYZ(8186.43310546875, -5259.17724609375, 0.321746826171875) {
+					p1 tp XYZ(8186.43310546875, -5259.17724609375, 0.321746826171875)
+				}
+				times 2 {
+					p1 turncam 0.39
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(7651.3837890625, -4765.234375, 0.06817626953125) { 
+					p1 tp XYZ(7651.3837890625, -4765.234375, 0.06817626953125)
+				}
+				until p2 hasxyz XYZ(8186.43310546875, -5259.17724609375, 0.321746826171875) {
+					p2 tp XYZ(8186.43310546875, -5259.17724609375, 0.321746826171875)
+				}
+				times 2 {
+					p2 turncam 0.39
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(7651.3837890625, -4765.234375, 0.06817626953125) { 
+					p2 tp XYZ(7651.3837890625, -4765.234375, 0.06817626953125)
+				}
+				until p3 hasxyz XYZ(8186.43310546875, -5259.17724609375, 0.321746826171875) {
+					p3 tp XYZ(8186.43310546875, -5259.17724609375, 0.321746826171875)
+				}
+				times 2 {
+					p3 turncam 0.39
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(7651.3837890625, -4765.234375, 0.06817626953125) { 
+					p3 tp XYZ(7651.3837890625, -4765.234375, 0.06817626953125)
+				}
+				#<-----> Location 3 <----->#
+				until p1 hasxyz XYZ(22845.765625, -3848.823974609375, -893.3262329101562) {
+					p1 tp XYZ(22845.765625, -3848.823974609375, -893.3262329101562)
+				}
+				times 2 {
+					p1 turncam 1.03
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(22612.171875, -3519.497314453125, -1000.0009765625) { 
+					p1 tp XYZ(22612.171875, -3519.497314453125, -1000.0009765625)
+				}
+				until p2 hasxyz XYZ(22845.765625, -3848.823974609375, -893.3262329101562) {
+					p2 tp XYZ(22845.765625, -3848.823974609375, -893.3262329101562)
+				}
+				times 2 {
+					p2 turncam 1.03
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(22612.171875, -3519.497314453125, -1000.0009765625) { 
+					p2 tp XYZ(22612.171875, -3519.497314453125, -1000.0009765625)
+				}
+				until p3 hasxyz XYZ(22845.765625, -3848.823974609375, -893.3262329101562) {
+					p3 tp XYZ(22845.765625, -3848.823974609375, -893.3262329101562)
+				}
+				times 2 {
+					p3 turncam 1.03
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(22612.171875, -3519.497314453125, -1000.0009765625) { 
+					p3 tp XYZ(22612.171875, -3519.497314453125, -1000.0009765625)
+				}
+				#<-----> Location 4 <----->#
+				until p1 hasxyz XYZ(19453.681640625, -3936.967529296875, -810.4593505859375) {
+					p1 tp XYZ(19453.681640625, -3936.967529296875, -810.4593505859375)
+				}
+				times 2 {
+					p1 turncam 4.67
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(19459.166015625, -4460.48095703125, -845.0999145507812) { 
+					p1 tp XYZ(19459.166015625, -4460.48095703125, -845.0999145507812)
+				}
+				until p2 hasxyz XYZ(19453.681640625, -3936.967529296875, -810.4593505859375) {
+					p2 tp XYZ(19453.681640625, -3936.967529296875, -810.4593505859375)
+				}
+				times 2 {
+					p2 turncam 4.67
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(19459.166015625, -4460.48095703125, -845.0999145507812) { 
+					p2 tp XYZ(19459.166015625, -4460.48095703125, -845.0999145507812)
+				}
+				until p3 hasxyz XYZ(19453.681640625, -3936.967529296875, -810.4593505859375) {
+					p3 tp XYZ(19453.681640625, -3936.967529296875, -810.4593505859375)
+				}
+				times 2 {
+					p3 turncam 4.67
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(19459.166015625, -4460.48095703125, -845.0999145507812) { 
+					p3 tp XYZ(19459.166015625, -4460.48095703125, -845.0999145507812)
+				}
+				#<-----> Location 5 <----->#
+				until p1 hasxyz XYZ(22806.26953125, -13123.8798828125, -931.0512084960938) {
+					p1 tp XYZ(22806.26953125, -13123.8798828125, -931.0512084960938)
+				}
+				times 2 {
+					p1 turncam 2.46
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(22261.4609375, -13775.1396484375, -951.9219970703125) { 
+					p1 tp XYZ(22261.4609375, -13775.1396484375, -951.9219970703125)
+				}
+				until p2 hasxyz XYZ(22806.26953125, -13123.8798828125, -931.0512084960938) {
+					p2 tp XYZ(22806.26953125, -13123.8798828125, -931.0512084960938)
+				}
+				times 2 {
+					p2 turncam 2.46
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(22261.4609375, -13775.1396484375, -951.9219970703125) { 
+					p2 tp XYZ(22261.4609375, -13775.1396484375, -951.9219970703125)
+				}
+				until p3 hasxyz XYZ(22806.26953125, -13123.8798828125, -931.0512084960938) {
+					p3 tp XYZ(22806.26953125, -13123.8798828125, -931.0512084960938)
+				}
+				times 2 {
+					p3 turncam 2.46
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(22261.4609375, -13775.1396484375, -951.9219970703125) { 
+					p3 tp XYZ(22261.4609375, -13775.1396484375, -951.9219970703125)
+				}
+				#<-----> Switch zones to the Grotto <----->#
+				times 5 {
+					tp XYZ(30952.271484375, -8803.9931640625, -1165.071044921875)
+				}
+				times 60 {
+					if NOT inzone Celestia/CL_Z02_Crab_Realm {
+						sleep 1
+					} else {
+						break
+					}
+				}
+				if NOT inzone Celestia/CL_Z02_Crab_Realm {
+					call Error_Message
+					return
+				}
+				#<-----> Location 6 <----->#
+				until p1 hasxyz XYZ(-6981.2255859375, -47.14474868774414, 734.0099487304688) {
+					p1 tp XYZ(-6981.2255859375, -47.14474868774414, 734.0099487304688)
+				}
+				print "Clearing potential reagent..."
+				times 10 {
+					p1 sendkey X, .1
+				}
+				print "Reagent cleared"
+				times 2 {
+					p1 turncam 3.17
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-6205.2919921875, 813.0422973632812, 631.5215454101562) { 
+					p1 tp XYZ(-6205.2919921875, 813.0422973632812, 631.5215454101562)
+				}
+				until p2 hasxyz XYZ(-6981.2255859375, -47.14474868774414, 734.0099487304688) {
+					p2 tp XYZ(-6981.2255859375, -47.14474868774414, 734.0099487304688)
+				}
+				print "Clearing potential reagent..."
+				times 10 {
+					p2 sendkey X, .1
+				}
+				print "Reagent cleared"
+				times 2 {
+					p2 turncam 3.17
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-6205.2919921875, 813.0422973632812, 631.5215454101562) { 
+					p2 tp XYZ(-6205.2919921875, 813.0422973632812, 631.5215454101562)
+				}
+				until p3 hasxyz XYZ(-6981.2255859375, -47.14474868774414, 734.0099487304688) {
+					p3 tp XYZ(-6981.2255859375, -47.14474868774414, 734.0099487304688)
+				}
+				print "Clearing potential reagent..."
+				times 10 {
+					p3 sendkey X, .1
+				}
+				print "Reagent cleared"
+				times 2 {
+					p3 turncam 3.17
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-6205.2919921875, 813.0422973632812, 631.5215454101562) { 
+					p3 tp XYZ(-6205.2919921875, 813.0422973632812, 631.5215454101562)
+				}
+				#<-----> Location 7 <----->#
+				until p1 hasxyz XYZ(-19333.798828125, 9464.568359375, 911.2674560546875) {
+					p1 tp XYZ(-19333.798828125, 9464.568359375, 911.2674560546875)
+				}
+				times 2 {
+					p1 turncam 3.12
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-18837.283203125, 9502.9296875, 913.8223876953125) { 
+					p1 tp XYZ(-18837.283203125, 9502.9296875, 913.8223876953125)
+				}
+				until p2 hasxyz XYZ(-19333.798828125, 9464.568359375, 911.2674560546875) {
+					p2 tp XYZ(-19333.798828125, 9464.568359375, 911.2674560546875)
+				}
+				times 2 {
+					p2 turncam 3.12
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-18837.283203125, 9502.9296875, 913.8223876953125) { 
+					p2 tp XYZ(-18837.283203125, 9502.9296875, 913.8223876953125)
+				}
+				until p3 hasxyz XYZ(-19333.798828125, 9464.568359375, 911.2674560546875) {
+					p3 tp XYZ(-19333.798828125, 9464.568359375, 911.2674560546875)
+				}
+				times 2 {
+					p3 turncam 3.12
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-18837.283203125, 9502.9296875, 913.8223876953125) { 
+					p3 tp XYZ(-18837.283203125, 9502.9296875, 913.8223876953125)
+				}
+				#<-----> Location 8 <----->#
+				until p1 hasxyz XYZ(-5153.91455078125, 16153.484375, 615.2803955078125) {
+					p1 tp XYZ(-5153.91455078125, 16153.484375, 615.2803955078125)
+				}
+				times 2 {
+					p1 turncam 1.52
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-4705.54296875, 15567.845703125, 615.2803955078125) { 
+					p1 tp XYZ(-4705.54296875, 15567.845703125, 615.2803955078125)
+				}
+				until p2 hasxyz XYZ(-5153.91455078125, 16153.484375, 615.2803955078125) {
+					p2 tp XYZ(-5153.91455078125, 16153.484375, 615.2803955078125)
+				}
+				times 2 {
+					p2 turncam 1.52
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-4705.54296875, 15567.845703125, 615.2803955078125) { 
+					p2 tp XYZ(-4705.54296875, 15567.845703125, 615.2803955078125)
+				}
+				until p3 hasxyz XYZ(-5153.91455078125, 16153.484375, 615.2803955078125) {
+					p3 tp XYZ(-5153.91455078125, 16153.484375, 615.2803955078125)
+				}
+				times 2 {
+					p3 turncam 1.52
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-4705.54296875, 15567.845703125, 615.2803955078125) { 
+					p3 tp XYZ(-4705.54296875, 15567.845703125, 615.2803955078125)
+				}
+				#<-----> Location 9 <----->#
+				until p1 hasxyz XYZ(-17723.27734375, 15840.0517578125, 1401.617919921875) {
+					p1 tp XYZ(-17723.27734375, 15840.0517578125, 1401.617919921875)
+				}
+				times 2 {
+					p1 turncam 3.43
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-18270.3828125, 16204.4794921875, 1420.182373046875) { 
+					p1 tp XYZ(-18270.3828125, 16204.4794921875, 1420.182373046875)
+				}
+				until p2 hasxyz XYZ(-17723.27734375, 15840.0517578125, 1401.617919921875) {
+					p2 tp XYZ(-17723.27734375, 15840.0517578125, 1401.617919921875)
+				}
+				times 2 {
+					p2 turncam 3.43
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-18270.3828125, 16204.4794921875, 1420.182373046875) { 
+					p2 tp XYZ(-18270.3828125, 16204.4794921875, 1420.182373046875)
+				}
+				until p3 hasxyz XYZ(-17723.27734375, 15840.0517578125, 1401.617919921875) {
+					p3 tp XYZ(-17723.27734375, 15840.0517578125, 1401.617919921875)
+				}
+				times 2 {
+					p3 turncam 3.43
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-18270.3828125, 16204.4794921875, 1420.182373046875) { 
+					p3 tp XYZ(-18270.3828125, 16204.4794921875, 1420.182373046875)
+				}
+				# Going back to hub then to Floating Land 
+				until inzone Celestia/CL_Hub {
+					sendkey END, .1
+				}
+				sleep 4
+				times 5 {
+					tp XYZ(-6683.32861328125, 8188.32763671875, -807.3843383789062)
+				}
+				times 60 {
+					if NOT inzone Celestia/CL_Z05_The_Floating_Land {
+						sleep 1
+					} else {
+						break
+					}
+				}
+				if NOT inzone Celestia/CL_Z05_The_Floating_Land {
+					call Error_Message
+					return
+				}
+				#<-----> Location 10 <----->#
+				until p1 hasxyz XYZ(-975.9678955078125, -4933.82568359375, -499.20001220703125) {
+					p1 tp XYZ(-975.9678955078125, -4933.82568359375, -499.20001220703125)
+				}
+				times 2 {
+					p1 turncam 3.16
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-114.1957778930664, -5137.73291015625, -499.20001220703125) { 
+					p1 tp XYZ(-114.1957778930664, -5137.73291015625, -499.20001220703125)
+				}
+				until p2 hasxyz XYZ(-975.9678955078125, -4933.82568359375, -499.20001220703125) {
+					p2 tp XYZ(-975.9678955078125, -4933.82568359375, -499.20001220703125)
+				}
+				times 2 {
+					p2 turncam 3.16
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-114.1957778930664, -5137.73291015625, -499.20001220703125) { 
+					p2 tp XYZ(-114.1957778930664, -5137.73291015625, -499.20001220703125)
+				}
+				until p3 hasxyz XYZ(-975.9678955078125, -4933.82568359375, -499.20001220703125) {
+					p3 tp XYZ(-975.9678955078125, -4933.82568359375, -499.20001220703125)
+				}
+				times 2 {
+					p3 turncam 3.16
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-114.1957778930664, -5137.73291015625, -499.20001220703125) { 
+					p3 tp XYZ(-114.1957778930664, -5137.73291015625, -499.20001220703125)
+				}
+				#<-----> Location 11 <----->#
+				until p1 hasxyz XYZ(-5553.4052734375, -3134.462890625, 0.79998779296875) {
+					p1 tp XYZ(-5553.4052734375, -3134.462890625, 0.79998779296875)
+				}
+				times 2 {
+					p1 turncam 6.23
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-6217.23779296875, -3337.762939453125, 0.799957275390625) { 
+					p1 tp XYZ(-6217.23779296875, -3337.762939453125, 0.799957275390625)
+				}
+				until p2 hasxyz XYZ(-5553.4052734375, -3134.462890625, 0.79998779296875) {
+					p2 tp XYZ(-5553.4052734375, -3134.462890625, 0.79998779296875)
+				}
+				times 2 {
+					p2 turncam 6.23
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-6217.23779296875, -3337.762939453125, 0.799957275390625) { 
+					p2 tp XYZ(-6217.23779296875, -3337.762939453125, 0.799957275390625)
+				}
+				until p3 hasxyz XYZ(-5553.4052734375, -3134.462890625, 0.79998779296875) {
+					p3 tp XYZ(-5553.4052734375, -3134.462890625, 0.79998779296875)
+				}
+				times 2 {
+					p3 turncam 6.23
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-6217.23779296875, -3337.762939453125, 0.799957275390625) { 
+					p3 tp XYZ(-6217.23779296875, -3337.762939453125, 0.799957275390625)
+				}
+				#<-----> Location 12 <----->#
+				until p1 hasxyz XYZ(7699.37255859375, 2829.939453125, -12.292755126953125) {
+					p1 tp XYZ(7699.37255859375, 2829.939453125, -12.292755126953125)
+				}
+				times 2 {
+					p1 turncam 4.75
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(6660.05029296875, 4040.524658203125, -24.200042724609375) { 
+					p1 tp XYZ(6660.05029296875, 4040.524658203125, -24.200042724609375)
+				}
+				until p2 hasxyz XYZ(7699.37255859375, 2829.939453125, -12.292755126953125) {
+					p2 tp XYZ(7699.37255859375, 2829.939453125, -12.292755126953125)
+				}
+				times 2 {
+					p2 turncam 4.75
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(6660.05029296875, 4040.524658203125, -24.200042724609375) { 
+					p2 tp XYZ(6660.05029296875, 4040.524658203125, -24.200042724609375)
+				}
+				until p3 hasxyz XYZ(7699.37255859375, 2829.939453125, -12.292755126953125) {
+					p3 tp XYZ(7699.37255859375, 2829.939453125, -12.292755126953125)
+				}
+				times 2 {
+					p3 turncam 4.75
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(6660.05029296875, 4040.524658203125, -24.200042724609375) { 
+					p3 tp XYZ(6660.05029296875, 4040.524658203125, -24.200042724609375)
+				}
+				#<-----> Location 13 <----->#
+				until p1 hasxyz XYZ(-4493.81201171875, 15647.1826171875, 30.660186767578125) {
+					p1 tp XYZ(-4493.81201171875, 15647.1826171875, 30.660186767578125)
+				}
+				times 2 {
+					p1 turncam 0.41
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-5298.181640625, 15922.1708984375, 128.48968505859375) { 
+					p1 tp XYZ(-5298.181640625, 15922.1708984375, 128.48968505859375)
+				}
+				until p2 hasxyz XYZ(-4493.81201171875, 15647.1826171875, 30.660186767578125) {
+					p2 tp XYZ(-4493.81201171875, 15647.1826171875, 30.660186767578125)
+				}
+				times 2 {
+					p2 turncam 0.41
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-5298.181640625, 15922.1708984375, 128.48968505859375) { 
+					p2 tp XYZ(-5298.181640625, 15922.1708984375, 128.48968505859375)
+				}
+				until p3 hasxyz XYZ(-4493.81201171875, 15647.1826171875, 30.660186767578125) {
+					p3 tp XYZ(-4493.81201171875, 15647.1826171875, 30.660186767578125)
+				}
+				times 2 {
+					p3 turncam 0.41
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-5298.181640625, 15922.1708984375, 128.48968505859375) { 
+					p3 tp XYZ(-5298.181640625, 15922.1708984375, 128.48968505859375)
+				}
+				#Going to back to hub
+				until inzone Celestia/CL_Hub {
+					sendkey END, .1
+				}
+				sleep 4
+				times 5 {
+					tp XYZ(6252.48095703125, 7685.29833984375, -702.5843505859375)
+				}
+				times 60 {
+					if NOT inzone Celestia/CL_Z06_StormHaven {
+						sleep 1
+					} else {
+						break
+					}
+				}
+				if NOT inzone Celestia/CL_Z06_StormHaven {
+					call Error_Message
+					return
+				}
+				#<-----> Location 14 <----->#
+				until p1 hasxyz XYZ(-689.2892456054688, 2811.656005859375, -1502.2952880859375) {
+					p1 tp XYZ(-689.2892456054688, 2811.656005859375, -1502.2952880859375)
+				}
+				times 2 {
+					p1 turncam 4.72
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(-2205.441162109375, 2527.462890625, -1542.171630859375) { 
+					p1 tp XYZ(-2205.441162109375, 2527.462890625, -1542.171630859375)
+				}
+				until p2 hasxyz XYZ(-689.2892456054688, 2811.656005859375, -1502.2952880859375) {
+					p2 tp XYZ(-689.2892456054688, 2811.656005859375, -1502.2952880859375)
+				}
+				times 2 {
+					p2 turncam 4.72
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(-2205.441162109375, 2527.462890625, -1542.171630859375) { 
+					p2 tp XYZ(-2205.441162109375, 2527.462890625, -1542.171630859375)
+				}
+				until p3 hasxyz XYZ(-689.2892456054688, 2811.656005859375, -1502.2952880859375) {
+					p3 tp XYZ(-689.2892456054688, 2811.656005859375, -1502.2952880859375)
+				}
+				times 2 {
+					p3 turncam 4.72
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(-2205.441162109375, 2527.462890625, -1542.171630859375) { 
+					p3 tp XYZ(-2205.441162109375, 2527.462890625, -1542.171630859375)
+				}
+				#<-----> Location 15 <----->#
+				until p1 hasxyz XYZ(-681.0950927734375, 211.59494018554688, -1443.89306640625) {
+					p1 tp XYZ(-681.0950927734375, 211.59494018554688, -1443.89306640625)
+				}
+				times 2 {
+					p1 turncam 3.20
+				}
+				sleep 1
+				call Check_Energy
+				call P1_Check_If_Cantrip_Chest_Is_Active
+				until p1 hasxyz XYZ(244.6062469482422, 351.2778015136719, -1444.602294921875) { 
+					p1 tp XYZ(244.6062469482422, 351.2778015136719, -1444.602294921875)
+				}
+				until p2 hasxyz XYZ(-681.0950927734375, 211.59494018554688, -1443.89306640625) {
+					p2 tp XYZ(-681.0950927734375, 211.59494018554688, -1443.89306640625)
+				}
+				times 2 {
+					p2 turncam 3.20
+				}
+				sleep 1
+				call Check_Energy
+				call P2_Check_If_Cantrip_Chest_Is_Active
+				until p2 hasxyz XYZ(244.6062469482422, 351.2778015136719, -1444.602294921875) { 
+					p2 tp XYZ(244.6062469482422, 351.2778015136719, -1444.602294921875)
+				}
+				until p3 hasxyz XYZ(-681.0950927734375, 211.59494018554688, -1443.89306640625) {
+					p3 tp XYZ(-681.0950927734375, 211.59494018554688, -1443.89306640625)
+				}
+				times 2 {
+					p3 turncam 3.20
+				}
+				sleep 1
+				call Check_Energy
+				call P3_Check_If_Cantrip_Chest_Is_Active
+				until p3 hasxyz XYZ(244.6062469482422, 351.2778015136719, -1444.602294921875) { 
+					p3 tp XYZ(244.6062469482422, 351.2778015136719, -1444.602294921875)
+				}
+				#Going back to hub
+				until inzone Celestia/CL_Hub {
+					sendkey END, .1
+				}
+				print "Farmed 15 locations. Please restart bot to farm again."
+				kill
+			}
+		}
+	}
+}
+
+block Check_Screen_Resolution {
+	### Check P1 settings
+	until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p1 sendkey ESC, .1
+	}
+	sleep 1
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ]
+	sleep .5
+	if NOT p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+		loop {
+			p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft' ]
+			if p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+				break
+			}
+		}
+	}
+	if NOT p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {  
+		loop {
+			p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft' ]
+			if p1 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {
+				break
+			}
+		}
+	}
+	sleep 1
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+	### Check P2 settings
+	until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p2 sendkey ESC, .1
+	}
+	sleep 1
+	p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ]
+	sleep .5
+	if NOT p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+		loop {
+			p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft' ]
+			if p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+				break
+			}
+		}
+	}
+	if NOT p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {  
+		loop {
+			p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft' ]
+			if p2 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {
+				break
+			}
+		}
+	}
+	sleep 1
+	p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+	### Check P3 settings
+	until p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+		p3 sendkey ESC, .1
+	}
+	sleep 1
+	p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ]
+	sleep .5
+	if NOT p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+		loop {
+			p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionButtonLeft' ]
+			if p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionResolution', 'OptionControl', 'OptionValue' ] "<center>1280x720" {
+				break
+			}
+		}
+	}
+	if NOT p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {  
+		loop {
+			p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionButtonLeft' ]
+			if p3 windowtext [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions', 'OptionFullscreen', 'OptionControl', 'OptionValue' ] "<center>off" {
+				break
+			}
+		}
+	}
+	sleep 1
+	p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+}
+
+if NOT playercount 3 {
+	print "3 clients with cantrips required."
+	kill
+} else {
+	call Check_Screen_Resolution
+	sleep 1
+	if NOT inzone Celestia/CL_Hub {
+		print "Moving all clients to hub before starting"
+		until inzone Celestia/CL_Hub {
+			sendkey END, .1
+		}
+	}
+	call Travel_To_Cantrip_Locations
+}
+				
+	
+	
+

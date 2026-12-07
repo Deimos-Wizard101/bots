@@ -1,0 +1,96 @@
+# @name: Antique Bot
+# @zone: General
+# @author: Discord: Thedoctor147
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+# Start in Thieves Den
+mass tp XYZ(-2520.99609375, 80.90137481689453, 127.85653686523438)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-2479.111083984375, 3787.4384765625, 128.29678344726562)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(1389.4188232421875, 840.3883056640625, 34.998931884765625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-129.0235137939453, 3437.926513671875, 34.941131591796875)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(1134.679931640625, 2160.22607421875, 34.842559814453125)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(4924.27783203125, -147.44873046875, -58.244171142578125)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-1413.17041015625, 2209.220458984375, 34.918701171875)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(4179.18994140625, 4615.21484375, -58.23553466796875)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(2075.972412109375, 4504.71630859375, -58.25909423828125)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(2453.285888671875, 909.1390380859375, -58.31658935546875)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(2492.85693359375, 2371.981689453125, -58.39215087890625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-2405.670654296875, 1166.951416015625, 127.85467529296875)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(4965.5595703125, 3741.0048828125, -58.32566833496094)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(104.51372528076172, 244.98452758789062, 34.963134765625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(876.4237060546875, 1109.449951171875, 34.997711181640625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-1268.6986083984375, 918.9832153320312, 31.519195556640625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-1268.6986083984375, 918.9832153320312, 31.519195556640625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(-2523.348388671875, 3737.404296875, 128.29635620117188)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(1167.8809814453125, 3947.737548828125, 34.99859619140625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(3789.60302734375, 5238.0712890625, 35.140411376953125)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(4138.14404296875, 4695.8671875, -58.22686767578125)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass tp XYZ(4988.0263671875, 3651.17236328125, -58.335357666015625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5

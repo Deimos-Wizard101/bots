@@ -1,0 +1,78 @@
+# @name: Simple Scrap Iron Regent's Square
+# @zone: Marleybone/MB_Hub
+# @author: Discord: Robyn
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#Start in MarleyBone Square
+#Resource 1
+mass tp XYZ(7435.319, -1554.553, 19.999)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 2
+mass tp XYZ(6929.744, 10508.807, 0.000)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 3
+mass tp XYZ(420.583, 9912.407, 0.000)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 4
+mass tp XYZ(7384.245, -8524.075, 20.000)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 5
+mass tp XYZ(2292.139, -4520.735, 19.999)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 6
+mass tp XYZ(7433.422, -8549.705, 20.000)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 7
+mass tp XYZ(7448.632, -1482.390, 19.999)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 8
+mass tp XYZ(6884.046, 10593.330, 0.000)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 9
+mass tp XYZ(-906.849, 1632.446, 0.000)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+#Resource 10
+mass tp XYZ(-55.244, 579.352, 0.000)
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1

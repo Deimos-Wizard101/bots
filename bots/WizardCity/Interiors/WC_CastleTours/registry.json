@@ -1,0 +1,47 @@
+{
+  "zone": "WizardCity/Interiors/WC_CastleTours",
+  "world": "WizardCity",
+  "count": 4,
+  "bots": [
+    {
+      "name": "Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Tranzmuter (Luke)",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm (2).txt"
+    },
+    {
+      "name": "Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Tranzmuter (Luke)",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/Spiral Scene - (5x) Castle Rate New Dorms and (5x) Visit Top Dorm.txt"
+    },
+    {
+      "name": "The ULTIMATE Training Point Bot Zeke Eloise",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'wizard city' in start text.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise (2).txt"
+    },
+    {
+      "name": "The ULTIMATE Training Point Bot Zeke Eloise",
+      "zone": "WizardCity/Interiors/WC_CastleTours",
+      "world": "WizardCity",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'wizard city' in start text.",
+      "path": "bots/WizardCity/Interiors/WC_CastleTours/The ULTIMATE Training Point Bot Zeke Eloise.txt"
+    }
+  ]
+}

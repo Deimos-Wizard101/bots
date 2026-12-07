@@ -1,0 +1,246 @@
+###deimos_expertmode
+# @name: Reagent collector (Includes Realm Hopper) + Works for Multiple clients at the same time
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+block WaitToLoad {
+	mass waitforzonechange completion
+
+	if any loading {
+		sleep 0.25
+	}
+
+	mass waitforfree
+}
+
+block Reagent {
+    if any inrange "AetherOre" {
+        entitytp "AetherOre"
+    }
+    elif any inrange "Agave" {
+        entitytp "Agave"
+    }
+    elif any inrange "Antiquity" {
+        entitytp "Antiquity"
+    }
+    elif any inrange "Artifacts" {
+        entitytp "Artifacts"
+    }
+    elif any inrange "AvalonRose" {
+        entitytp "AvalonRose"
+    }
+    elif any inrange "Black Lotus" {
+        entitytp "Black Lotus"
+    }
+    elif any inrange "CatTail" {
+        entitytp "CatTail"
+    }
+    elif any inrange "CometTail" {
+        entitytp "CometTail"
+    }
+    elif any inrange "Common" {
+        entitytp "Common"
+    }
+    elif any inrange "DreamStone" {
+        entitytp "DreamStone"
+    }
+    elif any inrange "Frost Flower" {
+        entitytp "Frost Flower"
+    }
+    elif any inrange "FrostedFlax" {
+        entitytp "FrostedFlax"
+    }
+    elif any inrange "Fulgurite" {
+        entitytp "Fulgurite"
+    }
+    elif any inrange "Slime" {
+        entitytp "Slime"
+    }
+    elif any inrange "Kelp" {
+        entitytp "Kelp"
+    }
+    elif any inrange "Lava Lilly" {
+        entitytp "Lava Lilly"
+    }
+    elif any inrange "Mandrake" {
+        entitytp "Mandrake"
+    }
+    elif any inrange "Mushroom" {
+        entitytp "Mushroom"
+    }
+    elif any inrange "Ore" {
+        entitytp "Ore"
+    }
+    elif any inrange "Parchment" {
+        entitytp "Parchment"
+    }
+    elif any inrange "Pearl" {
+        entitytp "Pearl"
+    }
+    elif any inrange "Polygons" {
+        entitytp "Polygons"
+    }
+    elif any inrange "PretzelSticks" {
+        entitytp "PretzelSticks"
+    }
+    elif any inrange "Sandstone" {
+        entitytp "Sandstone"
+    }
+    elif any inrange "Scraplron" {
+        entitytp "Scraplron"
+    }
+    elif any inrange "Shell" {
+        entitytp "Shell"
+    }
+    elif any inrange "Stone" {
+        entitytp "Stone"
+    }
+    elif any inrange "Wood" {
+        entitytp "Wood"
+    }
+}
+
+
+block GoToRealm {
+    until mass windowtext ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm', 'txtTransferTimerRealm'] contains "" {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+        call WaitToLoad
+    }
+}
+
+setvar realmIndex = 0
+
+block RealmSelect {
+    mass presskey ESC, 0.1
+    mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+    
+    until mass windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0', 'txtRealm0Name'] {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+	}
+
+    if mass windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0', 'txtRealm0Name'] {
+        # CHANGE PAGE NUMBER AND NUMBER OF CLIENTS BELOW AS NEEDED
+        # times 4 = page 5
+        if playercount == 1 {
+            times 1 {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+        }
+        elif playercount == 2 {
+            times 1 {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+            times 2 {
+                p2 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+        }
+        elif playercount == 3 {
+            times 1 {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+            times 2 {
+                p2 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+            times 3 {
+                p3 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+        }
+        elif playercount == 4 {
+            times 1 {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+            times 2 {
+                p2 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+            times 3 {
+                p3 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+            times 4 {
+                p4 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+            }
+        }
+    }
+
+    # Realm 1 (Sunbird)
+    if realmIndex == 0 {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+        setvar realmIndex = 1
+        call GoToRealm  # Transition to the next realm
+        call RealmSelect  # Recall RealmSelect to continue the loop
+    }
+
+    # Realm 2 (Torrence)
+    if realmIndex == 1 {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+        setvar realmIndex = 2
+        call GoToRealm
+        call RealmSelect
+    }
+
+    # Realm 3 (Troll)
+    if realmIndex == 2 {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+        setvar realmIndex = 3
+        call GoToRealm
+        call RealmSelect
+    }
+
+    # Realm 4 (Unicorn)
+    if realmIndex == 3 {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+        setvar realmIndex = 4
+        call GoToRealm
+        call RealmSelect
+    }
+
+    # Realm 5 (Vampire)
+    if realmIndex == 4 {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+        setvar realmIndex = 5
+        call GoToRealm
+        call RealmSelect
+    }
+
+    # Realm 6 (Stormzilla)
+    if realmIndex == 5 {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+        setvar realmIndex = 0
+        call GoToRealm
+        call RealmSelect
+    }
+}
+
+setvar RanAllAreas = False
+
+block AreaLocations {
+    if mass inzone {
+        while any inrange "AetherOre" or "Agave" or "Antiquity" or "Artifacts" or "AvalonRose" or "Black Lotus" or "CatTail" or "CometTail" or "Common" or "DreamStone" or "Frost Flower" or "FrostedFlax" or "Fulgurite" or "Ichor" or "Kelp" or "Lava Lilly" or "Mandrake" or "Mushroom" or "Ore" or "Parchment" or "Pearl" or "Polygons" or "PretzelSticks" or "Sandstone" or "Scraplron" or "Shell" or "Stone" or "Wood" {
+            mass teleport XYZ
+            call Reagent
+        }
+        mass teleport XYZ # ZONE SWITCH LOCATION
+    }
+    elif mass inzone {
+        while any inrange "AetherOre" or "Agave" or "Antiquity" or "Artifacts" or "AvalonRose" or "Black Lotus" or "CatTail" or "CometTail" or "Common" or "DreamStone" or "Frost Flower" or "FrostedFlax" or "Fulgurite" or "Ichor" or "Kelp" or "Lava Lilly" or "Mandrake" or "Mushroom" or "Ore" or "Parchment" or "Pearl" or "Polygons" or "PretzelSticks" or "Sandstone" or "Scraplron" or "Shell" or "Stone" or "Wood" {
+            mass teleport XYZ
+            call Reagent
+        }
+        setvar RanAllAreas = True # PUT THIS ONLY AT THE LAST ZONE TO REALM SWITCH
+    }
+
+    if RanAllAreas == True {
+        setvar RanAllAreas = False
+        call RealmSelect
+    }
+    else {
+        call WaitToLoad
+        call AreaLocations
+    }
+}
+
+loop {
+    call AreaLocations
+}

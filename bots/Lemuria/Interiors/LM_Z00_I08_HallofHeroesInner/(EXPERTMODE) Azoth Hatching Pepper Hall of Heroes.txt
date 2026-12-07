@@ -1,0 +1,214 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Azoth Hatching Pepper Hall of Heroes
+# @zone: Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner
+# @author: Discord: syrup
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+# HALL OF HEROES AZOTH/HATCHING PEPPER BOT 7 CHARACTERS
+# LAST UPDATED 5/19/2025
+# VERSION 1.5
+# YOU MUST CHANGE until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" TO ALL YOUR WIZARD NAMES AT THE BOTTOM
+# COMMENT OUT THE LINES AT THE BOTTOM IF YOU ARE NOT USING 7/7 WIZARDs.
+# REFEEDS ONCE ITS BELOW 10 HAPPINESS
+# REQUIRES KAMARS LATEST REPO
+
+
+block load {
+    times 2 {
+    sleep .5
+    if any loading {
+        break
+    }
+    }
+    while any loading {
+    sleep 1
+    }
+}
+
+
+block nocrownshop {
+	if p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+    p1 sendkey ESC, .1
+}
+}
+
+block loader {
+	until p1 windowvisible [ 'WorldView', 'mainWindow', 'btnOptions' ] {
+	sleep .1
+		}
+	sleep .5
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+	}
+
+
+	block feedcopy {
+	p1 waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard4'] 
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard4']
+	p1 waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+	}
+
+
+	block feeder {
+			times 5 {
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+	}
+	p1 waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+	until windowvisible ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton'] {
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+	}
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+	if windownum ['WorldView', 'PetFeedForHappinessWindow', 'HappinessText'] [ < 11, > 900] {
+				times 50 {
+		call feedcopy
+	}
+	}
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+	}
+
+
+ 
+
+ block dungeon {
+	call load
+	until inzone Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner {
+	p1 waitforfree
+	sleep 1
+	if NOT p1 hasxyz XYZ(10000, 1000, 1000) {
+		p1 tp XYZ(10000, 1000, 1000)
+	}
+	sleep 1
+	until p1 hasxyz XYZ(12.415, -2878.297, 543.195) { 
+	p1 tp XYZ(12.415, -2878.297, 543.195)
+		}
+	p1 walkto XYZ(13.231, -3518.390, 543.195)
+	p1 sendkey ESC, .1
+	sleep .5
+	call nocrownshop
+	sleep 1
+    if p1  windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+		times 5 {
+        sendkey X, 0.1
+		}
+    }
+	sendkey X, 0.1 # failsafe
+	sleep 13
+	call load
+	
+	}
+
+	while inzone Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner { 
+		call load
+	until p1 hasxyz XYZ(106.494, -1665.133, 113.304) { 
+	p1 tp XYZ(106.494, -1665.133, 113.304)
+	sleep 4
+	}
+	times 5 {
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+	}
+	call feeder 
+	until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+    p1 sendkey ESC, .1
+    # sleep 0.1 
+    }
+	p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton' ]
+	call loader
+	}
+ }
+
+
+ # Character Swap
+
+block FirstWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { sendkey TAB 
+    }
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	call dungeon
+}
+
+block SecondWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { sendkey TAB 
+    }
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	call dungeon
+}
+
+block ThirdWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { sendkey TAB 
+    }
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	call dungeon
+}
+
+block FourthWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { sendkey TAB
+     }
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	call dungeon
+}
+
+block FifthWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { sendkey TAB 
+    }
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	call dungeon
+}
+
+block SixthWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { sendkey TAB 
+    }
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	call dungeon
+}
+
+ block SeventhWizard {
+ 	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+ 		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { sendkey TAB 
+ }
+ 		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+ 		p1 sendkey TAB
+	}
+ 	p1 sendkey ENTER
+ 	call dungeon
+ }
+
+call FirstWizard
+call SecondWizard
+call ThirdWizard
+call FourthWizard
+call FifthWizard
+call SixthWizard
+call SeventhWizard

@@ -1,0 +1,527 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: Arcanum, WizardCity
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones across 2 worlds.
+
+block CustomPlaystyles {
+    if FightIndex == 1 {
+        loadplaystyle `
+            ### p1
+
+            ### p2
+
+            ### p3
+
+            ### p4
+        `
+    }
+    elif FightIndex == 2 and MultiCombatPlaystyles == True {
+        loadplaystyle `
+            ### p1
+
+            ### p2
+
+            ### p3
+
+            ### p4
+        `
+    }
+    elif FightIndex == 3 and MultiCombatPlaystyles == True {
+        loadplaystyle `
+            ### p1
+
+            ### p2
+
+            ### p3
+
+            ### p4
+        `
+    }
+}
+
+setvar UseCustomPlaystyle = False
+setvar MultiCombatPlaystyles = False
+
+setvar CustomMobEntity = None
+setvar UseClosestMob = False
+setvar UseStandIn = False
+
+setvar AmountOfFights = 1
+setvar FightXYZ_1 = None # XYZ(0, 0, 0)
+setvar FightXYZ_2 = None # XYZ(0, 0, 0)
+setvar FightXYZ_3 = None # XYZ(0, 0, 0)
+setvar ZoneName_Hub = None
+setvar ZoneName_Outside = None
+
+setvar UsePotions = False
+setvar RebuyPotions = False
+setvar GetManaWhenBuyingPotions = False
+setvar IsArcanumUnlocked = False
+setvar DoorXYZ = None # XYZ(0, 0, 0)
+
+setvar GetManaWhenLow = True
+setvar WispsSpawnAfterFight = True
+setvar WispsSpawnOutside = False
+
+setvar UseMark = False
+setvar SigilXYZ = None # XYZ(0, 0, 0)
+setvar ExitXYZ = None # XYZ(0, 0, 0)
+
+# Everything below yet to be added
+setvar DoInteractionsInside = False
+
+setvar LoadAreasForInteractions = False
+setvar LoadInteractions_1 = None # XYZ(0, 0, 0)
+setvar LoadInteractions_2 = None # XYZ(0, 0, 0)
+setvar LoadInteractions_3 = None # XYZ(0, 0, 0)
+
+setvar HardCodeInteractions = False
+setvar DungeonInteraction_1 = None # XYZ(0, 0, 0)
+setvar DungeonInteraction_2 = None # XYZ(0, 0, 0)
+setvar DungeonInteraction_3 = None # XYZ(0, 0, 0)
+
+setvar MultiZoneInstance = False
+setvar ZoneXYZ_1 = None # XYZ(0, 0, 0)
+setvar ZoneXYZ_2 = None # XYZ(0, 0, 0)
+setvar ZoneXYZ_3 = None # XYZ(0, 0, 0)
+
+setvar TryToRelogAfterDisconnect = False
+
+# --------------------------------
+# --- Method control variables ---
+# --------------------------------
+
+setvar UseFastestMethods = False # Skimps on non super important failsafes
+setvar UseMostReliableMethods = False # Adds even more failsafes
+
+# 0 = Default | 1 = Method 1 | 2 = Method 2 | 3 = Fastest
+setvar GoingToSigil_Method = 0      # Available: 0, 1, 2, 3
+setvar EnteringSigil_Method = 0     # Available: 0, 1, 2, 3
+setvar GetManaAtHub_Method = 0      # Available: 0, 1, 2, 3
+setvar ExitingSigil_Method = 0      # Available: 0, 1, 2, 3
+
+# GetHealthOutside_Method   0 = "until mass health 100%"
+
+# EnteringSigil_Method      0 = "until not windowvisible AND not inrange"
+#                           1 = "while windowvisible AND inrange"
+#                           2 = "while windowvisible AND inzone"
+
+# GoingToSigil_Method       0 = "while inrange -> until windowvisible"
+#                           1 = "until NOT inrange AND windowvisible"
+#                           2 = "while inzone -> until windowvisible"
+
+# GetManaAtHub_Method       0 = "until inrange"
+#                           1 = "while NOT inrange"
+#                           2 = "until inzone"
+
+# ExitingSigil_Method       0 = "until inrange + while windowvisible"
+#                           1 = "while NOT inrange + until not windowvisible"
+#                           2 = "until inzone + while windowvisible"
+
+# ------------------------------------------------------------
+# --------------- DO NOT TOUCH BELOW THIS LINE ---------------
+# ------------------------------------------------------------
+
+block Loading_Method1 {
+    mass waitforzonechange completion
+
+    if any loading {
+        sleep 0.25
+    }
+
+    mass waitforfree
+}
+block Loading_Method2 {
+    # Hi mon :3
+    until not mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+}
+
+block HandlePotionBuying {
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    call Loading_Method2
+
+    until mass windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "world gate" or mass inzone Arcanum/AR_Z01_Hub or mass inzone WizardCity/WC_Ravenwood or mass inzone WizardCity/WC_Hub or mass inzone WizardCity/WC_Ravenwood_Teleporter {
+        until mass hasxyz DoorXYZ {
+            mass teleport DoorXYZ
+        }
+    }
+
+    if not mass inzone Arcanum/AR_Z01_Hub or not mass inzone WizardCity/WC_Ravenwood {
+        while mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass presskey X
+        }
+
+        if IsArcanumUnlocked == True {
+            until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+            }
+
+            while mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        else {
+            until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+            }
+
+            while mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+    }
+
+    if mass potioncountabove 0 {
+        mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+
+    if mass inzone Arcanum/AR_Z01_Hub {
+        until mass hasxyz XYZ(-1172.883, -7040.768, -105.600) and mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass teleport XYZ(-1172.883, -7040.768, -105.600)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Ravenwood_Teleporter {
+        until mass hasxyz XYZ(4.700, -3249.994, 244.027) {
+            mass teleport XYZ(4.700, -3249.994, 244.027)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Ravenwood {
+        until mass hasxyz XYZ(-25.073, -2202.244, -156.501) {
+            mass teleport XYZ(-25.073, -2202.244, -156.501)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Hub {
+        until mass hasxyz XYZ(-4278.863, 1041.604, 229.000) and mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass teleport XYZ(-4278.863, 1041.604, 229.000)
+        }
+    }
+
+    if mass hasxyz XYZ(-4278.863, 1041.604, 229.000) or mass hasxyz XYZ(-1172.883, -7040.768, -105.600) {
+        until mass windowvisible ['WorldView', 'main'] and not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass presskey X
+        }
+
+        while any potioncount 0 {
+            mass clickwindow ['WorldView', 'main', 'fillallpotions']
+            mass clickwindow ['WorldView', 'main', 'buyAction']
+        }
+
+        mass clickwindow ['WorldView', 'main', 'exit']
+
+        if GetManaWhenBuyingPotions == True {
+            until mass mana 100% {
+                mass entitytp Mana
+            }
+        }
+    }
+}
+
+block HandleCombat {
+    if UseCustomPlaystyle == True {
+        call CustomPlaystyles
+    }
+
+    until mass incombat {
+        if any windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','rightButton'] {
+            print "Clearing dungeon warning"
+            mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','rightButton']
+        }
+
+        if UseClosestMob == True {
+            mass teleport closestmob
+        }
+        elif UseStandIn == True {
+            mass entitytp StandIn
+        }
+        elif not CustomMobEntity == None {
+            mass entitytp CustomMobEntity
+        }
+        else {
+            if FightIndex == 1 {
+                mass teleport FightXYZ_1
+            }
+            elif FightIndex == 2 {
+                mass teleport FightXYZ_2
+            }
+            elif FightIndex == 3 {
+                mass teleport FightXYZ_3
+            }
+            else {
+                return
+            }
+        }
+    }
+
+    # mass waitforcombat completion
+    # mass waitforfree
+
+    if FightIndex == 1 {
+        if AmountOfFights == 1 {
+            return
+        }
+
+        setvar FightIndex = 2
+    }
+    elif FightIndex == 2 {
+        if AmountOfFights == 2 {
+            return
+        }
+
+        setvar FightIndex = 3
+    }
+    elif FightIndex == 3 {
+        if AmountOfFights == 3 {
+            return
+        }
+
+        setvar FightIndex = 4
+    }
+
+    call HandleCombat
+}
+
+block ProcessGoToSigil {
+    until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+        if UseMark == True {
+            mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+        }
+        elif SigilXYZ == None {
+            mass entitytp "Teleport Semi Circle 4 Player Generic"
+        }
+        else {
+            mass teleport SigilXYZ
+        }
+    }
+}
+
+block GoToSigilAndEnter {
+    print "Going to sigil"
+
+    if GoingToSigil_Method == 1 {
+        while mass inzone ZoneName_Outside {
+            call ProcessGoToSigil
+            break
+        }
+    }
+    elif GoingToSigil_Method == 3 or UseFastestMethods == True {
+        times 3 {
+            call ProcessGoToSigil
+        }
+    }
+    else {
+        while mass inrange "Teleport Semi Circle 4 Player Generic" {
+            call ProcessGoToSigil
+            break
+        }
+    }
+
+    print "Entering Instance"
+
+    until not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] and not mass inrange "Teleport Semi Circle 4 Player Generic" {
+        mass presskey X
+    }
+}
+
+block ProcessGetMana_Phase1 {
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+}
+
+block ProcessGetMana_Phase2 {
+    while any manabelow 100% and any inrange "Mana" {
+        mass entitytp Mana
+    }
+
+    until not any windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+
+    until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+}
+
+block ProcessExitInstance {
+    if UseMark == True {
+        mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+        call Loading_Method2
+    }
+    else {
+        until mass hasxyz ExitXYZ {
+            mass teleport ExitXYZ
+        }
+
+        until mass inrange "Teleport Semi Circle 4 Player Generic" {
+            mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton']
+        }
+    }
+}
+
+block AntiGrief {
+    print "Checking if every client is in the same place"
+
+    while not mass samezone {
+        if not p1 inrange "Teleport Semi Circle 4 Player Generic" {
+            if UseMark == True {
+                p1 clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until p1 hasxyz ExitXYZ {
+                    p1 teleport ExitXYZ
+                }
+            }
+        }
+
+        if not p2 inrange "Teleport Semi Circle 4 Player Generic" {
+            if UseMark == True {
+                p2 clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until p2 hasxyz ExitXYZ {
+                    p2 teleport ExitXYZ
+                }
+            }
+        }
+
+        if not p3 inrange "Teleport Semi Circle 4 Player Generic" {
+            if UseMark == True {
+                p3 clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until p3 hasxyz ExitXYZ {
+                    p3 teleport ExitXYZ
+                }
+            }
+        }
+
+        if not p4 inrange "Teleport Semi Circle 4 Player Generic" {
+            if UseMark == True {
+                p4 clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+            }
+            else {
+                until p4 hasxyz ExitXYZ {
+                    p4 teleport ExitXYZ
+                }
+            }
+        }
+
+        until mass inrange "Teleport Semi Circle 4 Player Generic" {
+            mass clickwindow ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton']
+        }
+
+        call GoToSigilAndEnter
+    }
+}
+
+block AntiRealmHop {
+    print "Yet to be added bleh :p"
+}
+
+if UseMark == True or GetManaWhenLow == True {
+    print "Setting recall mark"
+    mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','MarkButton']
+}
+
+loop {
+    starttimer RunTime
+
+    if WispsSpawnOutside == True {
+        print "Getting Health"
+        
+        if UseMostReliableMethods == True or GetHealthOutside_Method == 4 {
+            while mass inrange "Health" and any healthbelow 100% {
+                mass entitytp Health
+            }
+        }
+        else {
+            until mass health 100% {
+                mass entitytp Health
+            }
+        }
+    }
+
+    if UsePotions == True {
+        mass usepotion 85, 5
+    }
+
+    call GoToSigilAndEnter
+    call AntiGrief
+
+    print "Starting Fights"
+    setvar FightIndex = 1
+    call HandleCombat
+
+    if WispsSpawnAfterFight == True {
+        print "Getting Wisps after fight"
+        
+        while any inrange "Health" and any healthbelow 100% {
+            mass entitytp Health
+        }
+        while any inrange "Mana" and any manabelow 100% {
+            mass entitytp Mana
+        }
+    }
+
+	if any manabelow 15 and GetManaWhenLow == True {
+        print "Getting mana"
+
+        if GetManaAtHub_Method == 1 {
+            while not mass inrange "Mana" {
+                call ProcessGetMana_Phase1
+            }
+        }
+        elif GetManaAtHub_Method == 2 {
+            until mass inzone ZoneName_Hub {
+                call ProcessGetMana_Phase1
+            }
+        }
+        elif GetManaAtHub_Method == 3 or UseFastestMethods == True {
+            call ProcessGetMana_Phase1
+            call Loading_Method1
+        }
+        else {
+            until mass inrange "Mana" {
+                call ProcessGetMana_Phase1
+            }
+        }
+
+        call ProcessGetMana_Phase2
+	}
+    elif any potioncount 0 and RebuyPotions == True {
+        call HandlePotionBuying
+    }
+    else {
+        print "Exiting Instance"
+
+        if ExitingSigil_Method == 1 {
+            while not mass inrange "Teleport Semi Circle 4 Player Generic" {
+                call ProcessExitInstance
+            }
+        }
+        elif ExitingSigil_Method == 2 {
+            until mass inzone ZoneName_Outside {
+                call ProcessExitInstance
+            }
+        }
+        else {
+            until mass inrange "Teleport Semi Circle 4 Player Generic" {
+                call ProcessExitInstance
+            }
+        }
+    }
+
+    endtimer RunTime
+}

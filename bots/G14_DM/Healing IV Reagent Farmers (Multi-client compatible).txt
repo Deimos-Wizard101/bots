@@ -1,0 +1,151 @@
+###deimos_expertmode
+# @name: Healing IV Reagent Farmers (Multi-client compatible)
+# @zone: G14_DM
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in G14_DM.
+
+# By default, everything is "False" please set to "True" (without the " " / Caps matter)
+setvar chests = False # wooden chests
+setvar lotus = False # black lotus 
+setvar agave = False # agave 
+setvar wood = False # mistwood 
+# example: setvar agave = True 
+# Set to True for whatever reagent you want collected. It is case sensitive.
+# Wooden chests take up the most time due to bad code and the entity remaining for a second or so even after collection. 
+
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X 
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+block reagents {
+    times 3 {
+        if agave = True {
+            while any inrange "agave" {
+                any entitytp nav agave 
+                call x 
+            }
+        }
+        if wood = True {
+            while any inrange "wood" {
+                any entitytp nav wood 
+                call x 
+            }
+        }
+        if chests = True {
+            while any inrange "chest" {
+                any entitytp nav chest 
+                call x 
+            }
+        }
+        if lotus = True {
+            while any inrange "lotus" {
+                any entitytp nav lotus 
+                call x 
+            }
+        }
+    }
+}
+block load {
+    times 3 {
+        if any loading {
+            sleep 0.1
+            break
+        } else {
+            sleep 1
+        }
+    }
+    while any loading {
+        sleep 0.1 
+    }
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" { # loop reading tooltip where the loading screen ends
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] # put our cursor over the menu chat 
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'CrownShopButtonsWindow']
+}
+block sigil {
+    while any inzone G14_DM/DM_Z06_Bridge {
+        if any windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "graveyard" {
+            call x 
+            any sendkey X 
+            sleep 10 
+            call load 
+            return
+        }
+        any minustp XYZ (0, 0, 500) 
+        times 10 {
+            if not windowvisible ['WorldView', 'NPCRangeWin'] {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        any tp XYZ(-4.932, 2537.934, 0.699)
+        call x
+        any sendkey X 
+        sleep 10 
+        call load 
+    }
+}
+block dialogue {
+    if any inzone G14_DM/DM_Z07_Graveyard {
+        while not sameany hasxyz XYZ(0.126, -2567.935, 0.519) {
+            sameany tp XYZ(0.126, -2567.935, 0.519)
+        }
+        times 30 {
+            if sameany hasdialogue {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        while any hasdialogue {
+            any sendkey SPACEBAR
+        }
+    }
+}
+block exit {
+    while any inzone G14_DM/DM_Z07_Graveyard {
+        any minustp XYZ(0, 0, 500)
+        sleep 0.1 
+        any tp XYZ(-26.653, -3439.574, 0.519) 
+        times 20 {
+            if any windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                any clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                break
+            } else {
+                sleep 0.1 
+            }
+        }
+        if any windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+            any clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        }
+        call load 
+    }
+}
+block locations {
+    if any inzone G14_DM/DM_Z07_Graveyard and any hasxyz XYZ(0.126, -2567.935, 0.519) {
+        call reagents 
+        tp XYZ(2025.641, -65.642, 0.519) 
+        call reagents 
+        tp XYZ(-2350.948, 3970.451, 0.519)
+        call reagents 
+        tp XYZ(2057.778, 6161.831, 0.519)
+        call reagents
+        call exit 
+    }
+}
+# Bot 
+call reagents 
+call sigil 
+call dialogue 
+call locations 

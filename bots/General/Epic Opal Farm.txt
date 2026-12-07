@@ -1,0 +1,24 @@
+# @name: Epic Opal Farm
+# @zone: General
+# @author: Discord: manny
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+### northeast aeroplains - fangle fight
+mass tp XYZ(-8496.654, -989.164, 60.323)
+sleep 1
+mass walkto XYZ(-7790.376, -3992.352, -121.803)
+sleep 1
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(-9622.617, -1175.166, 60.335)
+sleep 0.5
+mass entitytp Health
+sleep 0.5
+mass entitytp Health
+sleep 0.5
+mass entitytp Mana
+sleep 1
+mass tp XYZ(-7790.376, -3992.352, -121.803)
+sleep 2

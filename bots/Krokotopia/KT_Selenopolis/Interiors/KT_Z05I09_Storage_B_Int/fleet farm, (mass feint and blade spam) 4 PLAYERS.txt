@@ -1,0 +1,77 @@
+# @name: fleet farm, (mass feint and blade spam) 4 PLAYERS
+# @zone: Krokotopia/KT_Selenopolis/Interiors/KT_Z05I09_Storage_B_Int
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Street Player'.
+
+mass tp XYZ(1439.2696533203125, 533.0586547851562, 5.378692626953125)
+sleep 0.5
+mass walkto XYZ(1886.814453125, 905.0176391601562, 5.378692626953125)
+sleep 0.5
+mass sendkey X,0.1
+sleep 0.5
+mass sendkey X,0.1
+sleep 0.5
+mass sendkey X,0.1
+mass waitforzonechange completion
+sleep 2
+p1 tp XYZ(56.35004425048828, -1709.84375, 197.34255981445312)
+sleep 0.5
+mass tp XYZ(56.35004425048828, -1709.84375, 197.34255981445312)
+mass waitforcombat completion
+mass tp XYZ(-502.4384460449219, -839.3313598632812, 2.0)
+sleep 0.5
+p1 tp XYZ(56.35004425048828, -1709.84375, 197.34255981445312)
+sleep 0.5
+mass tp XYZ(56.35004425048828, -1709.84375, 197.34255981445312)
+mass waitforcombat completion
+sleep 1 
+mass tp XYZ(-26.754560470581055, -388.2588806152344, 2.000030517578125)
+sleep 0.5
+mass walkto XYZ(-6.353585720062256, 163.38047790527344, 1.999969482421875)
+mass waitforzonechange completion
+
+
+
+
+
+
+### p1
+{1} mass
+{2} any<blade> @ ally(2)
+{3} any<blade> @ ally(2)
+{4} any<blade> @ ally(2)
+{5} any<blade> @ ally(2)
+{6} any<blade> @ ally(2)
+{7} any<blade> @ ally(2)
+{8} any<blade> @ ally(2)
+
+### p2
+{1} any<blade> @ ally(2)
+{2} mass
+{3} any<blade> @ ally(2)
+{4} any<blade> @ ally(2)
+{5} any<blade> @ ally(2)
+{6} any<blade> @ ally(2)
+{7} any<blade> @ ally(2)
+{8} any<blade> @ ally(2)
+
+### p3
+{1} any<blade> @ ally(2)
+{2} any<blade> @ ally(2)
+{3} any<blade> @ ally(2)
+{4} mass
+{5} any<blade> @ ally(2)
+{6} any<blade> @ ally(2)
+{7} any<blade> @ ally(2)
+{8} any<blade> @ ally(2)
+### p4
+{1} any<blade> @ ally(2)
+{2} any<blade> @ ally(2)
+{3} any<blade> @ ally(2)
+{4} any<blade> @ ally(2)
+{5} mass
+{6} any<blade> @ ally(2)
+{7} any<blade> @ ally(2)
+{8} any<blade> @ ally(2)

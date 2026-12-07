@@ -1,0 +1,307 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Bazaar Auto Seller
+# @zone: WizardCity/WC_Streets/Interiors/WC_OldeTown_AuctionHouse
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'bazaar' in title.
+
+#Last Update: 09/26/2024
+
+#Bazaar Auto Sell. Start with the bazaar shop open.
+
+block BazaarAutoSeller {
+
+	block sleeptimer {
+		sleep 1 	#Adjust to how fast you want the bot to sell your items
+	}
+	
+	p1 print "Running bazaar auto seller. Current gold/inventory count"
+	p1 print gold
+	p1 print bagcount
+	
+	while not p1 windowvisible ["WorldView", "shopGUI", "sellTab"] {
+		sleep 0.1
+	}	
+	p1 clickwindow ["WorldView", "shopGUI", "sellTab"]
+	sleep 2
+
+	block BZNextPageRIGHT {
+		if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			p1 print "Going to next page"
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "rightscroll"]
+			sleep 0.5
+		} else {
+			p1 print "End of pages."
+		} 
+	}	
+
+	block SellItemRow {
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist0"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist0"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist0"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist0"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist1"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist1"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist1"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist1"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist2"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist2"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist2"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist2"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist3"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist3"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist3"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist3"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist4"] { 
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist4"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist4"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist4"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist5"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist5"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist5"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist5"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist6"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist6"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist6"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist6"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist7"] { 
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist7"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist7"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist7"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+	}
+	
+	#If we can't scroll to the right anymore, go to the next item tab
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Hat"] {
+		p1 print "Selling all hats"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Hat"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+		 
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Robe"] {
+		p1 print "Selling all robes"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Robe"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Shoes"] {
+		p1 print "Selling all shoes"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Shoes"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Weapon"] {
+		p1 print "Selling all wands"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Weapon"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Athame"] {
+		p1 print "Selling all athames"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Athame"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Amulet"] {
+		p1 print "Selling all amulets"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Amulet"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Ring"] {
+		p1 print "Selling all rings"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Ring"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "NextCategory_HousingStuff"] {
+		sleep 0.5 
+		p1 clickwindow ["WorldView", "shopGUI", "NextCategory_HousingStuff"]
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Seed"] {
+		p1 print "Selling all seeds"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Seed"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	
+	p1 print "All item(s) are sold. Gold amount and item count"
+	p1 print gold
+	p1 print bagcount
+	p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "exit"]
+}
+
+call BazaarAutoSeller
+
+kill
+	
+	

@@ -1,0 +1,37 @@
+# @name: Rocc mount farmer (3% power pip) [Sinbad gauntlet]
+# @zone: General
+# @author: Discord: Nenad
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass usepotion 30,10
+sleep 2
+mass friendtp INPUTFRIENDNAMEHERE
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+
+mass tp XYZ(2486.215087890625, -5825.57177734375, -2052.52880859375)
+sleep 2
+mass tp XYZ(3575.194580078125, -6099.16748046875, -2052.424072265625)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 40
+mass tp XYZ(3842.368896484375, -2244.83056640625, -1904.0272216796875)
+mass waitforzonechange completion
+sleep 4
+
+mass tp XYZ(1589.5904541015625, 4045.27001953125, -3542.573486328125)
+sleep 2
+mass sendkey W, 0.8
+sleep 1
+mass tp closestmob
+mass sendkey S, 0.8
+mass sendkey W, 0.8
+mass waitforcombat completion
+sleep 6

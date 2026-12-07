@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int02",
+  "world": "Housing_Gauntlet_Sinbad",
+  "count": 1,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Sinbad Gauntlet Metallossus",
+      "zone": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int02",
+      "world": "Housing_Gauntlet_Sinbad",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int02/(EXPERTMODE) Sinbad Gauntlet Metallossus.txt"
+    }
+  ]
+}

@@ -1,0 +1,1287 @@
+# @name: One Client Zarathaz Scaling Bot
+# @zone: General
+# @author: Discord: Thedoctor147
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+p1 tp XYZ(14.118678092956543, 5802.4267578125, 100.00003051757812)
+sleep 1.5
+mass clickwindow  ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+p1 tp XYZ(31.63689422607422, 6150.58203125, 100.0)
+sleep 2
+p1 sendkey X, 1
+sleep 1
+p1 sendkey X, 1
+p1 waitforzonechange completion
+p1 waitforfree 
+sleep 1
+p1 tp XYZ(21.6092586517334, 288.15765380859375, -274.8916931152344)
+sleep 2
+p1 tp XYZ(21.6092586517334, 288.15765380859375, -274.8916931152344)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+mass clickwindow  ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+sleep 5
+mass tp XYZ(757.3525390625, -945.4390869140625, 99.99996948242188)
+sleep 2
+mass tp XYZ(2143.344970703125, -940.949951171875, -100.0)
+sleep 3
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(3113.174072265625, 9073.7158203125, 1998.843994140625)
+sleep 2
+mass tp XYZ(3766.005126953125, 10102.474609375, 1998.843994140625)
+sleep 2
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+mass tp XYZ(-1119.993896484375, 1168.4241943359375, -0.058013916015625)
+sleep 2
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 3
+mass tp XYZ(6408.943359375, 7055.98828125, 382.9638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 3
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(16131.09765625, -14309.6142578125, 933.8438720703125)
+sleep 2
+mass tp XYZ(16543.28125, -14571.2294921875, 933.843505859375)
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 2
+mass tp XYZ(-141.45887756347656, 443.8463134765625, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-389.99212646484375, 386.7133483886719, 0.123504638671875)
+sleep 1
+mass tp XYZ(-27.81825065612793, 1383.134521484375, 0.123504638671875)
+mass waitforzonechange completion
+mass waitforfree
+sleep 5
+mass tp XYZ(-32141.072265625, -14019.943359375, 30.005889892578125)
+mass waitforzonechange completion
+mass waitforfree
+sleep 3
+mass tp XYZ(16.796579360961914, -353.7469787597656, -20.620147705078125)
+sleep 1
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+sleep 4
+mass tp XYZ(1213.224609375, -1234.6165771484375, -0.078094482421875)
+sleep 2
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 4
+mass tp XYZ(-5417.74560546875, 10140.7001953125, 1998.800048828125)
+sleep 1
+p1 sendkey X, 1
+p1 sendkey X, 1
+sleep 5
+mass tp XYZ(-32141.072265625, -14019.943359375, 30.005889892578125)
+mass waitforzonechange completion
+mass waitforfree
+sleep 3
+mass tp XYZ(16.796579360961914, -353.7469787597656, -20.620147705078125)
+sleep 1
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+sleep 4
+mass tp XYZ(1213.224609375, -1234.6165771484375, -0.078094482421875)
+sleep 2
+p1 sendkey X, 1
+p1 sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 4
+mass tp XYZ(-5417.74560546875, 10140.7001953125, 1998.800048828125)
+sleep 1
+p1 sendkey X, 1
+p1 sendkey X, 1
+sleep 5

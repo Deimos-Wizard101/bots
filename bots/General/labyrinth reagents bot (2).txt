@@ -1,0 +1,104 @@
+# @name: labyrinth reagents bot
+# @zone: General
+# @author: Discord: hail{legend}
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+p1 tp XYZ(208.05117797851562, -5206.1640625, -2.25274658203125)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(182.80105590820312, -4001.024169921875, -67.53607177734375)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-14085.0263671875, 5630.095703125, -299.9815368652344)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-16777.96875, 4850.9404296875, -267.19354248046875)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-8978.2001953125, -9080.6298828125, -60.001617431640625)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-9178.966796875, -27858.107421875, 179.99945068359375)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(2848.69677734375, -22626.900390625, -360.0113220214844)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(193.63198852539062, -22439.296875, -360.0115051269531)
+p1 sendkey D, 3
+p1 sendkey X, 0.1
+p1 tp XYZ(-2214.699462890625, -23133.640625, 29.987823486328125)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(212.84498596191406, -17221.609375, -360.011474609375)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-9999.328125, -10933.974609375, -269.9999084472656)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-1663.760498046875, -13378.86328125, -299.97857666015625)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-788.0996704101562, -11288.6474609375, 40.00006103515625)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(2575.712890625, -2128.77099609375, 30.004913330078125)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(2575.712890625, -2128.77099609375, 30.004913330078125)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-17306.19140625, 2631.619384765625, -300.00262451171875)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-17070.322265625, -3864.88623046875, 180.00473022460938)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-5212.0048828125, 2182.0205078125, 30.007080078125)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-5139.99560546875, 9548.2919921875, 30.000579833984375)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-6644.62548828125, -6215.99462890625, -269.99957275390625)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-10593.6708984375, -18220.05859375, 30.00494384765625)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-4570.41162109375, -23495.4375, 30.0048828125)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(2759.000732421875, -17470.91796875, -360.0113220214844)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(445.34521484375, -13607.744140625, -269.9998779296875)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(1539.526123046875, -12096.8544921875, -269.9999084472656)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-10572.455078125, -21839.419921875, 30.0050048828125)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-7071.8056640625, -3254.589111328125, 40.00006103515625)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-6000.63916015625, -1271.983154296875, 152.35482788085938)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-15978.87109375, 4165.98291015625, -300.0057067871094)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-15276.7568359375, 3150.557373046875, 39.994598388671875)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+p1 tp XYZ(-3236.909423828125, -2011.4803466796875, 30.00360107421875)
+p1 sendkey D, 1
+p1 sendkey X, 0.1
+sleep 2
+p1 relog

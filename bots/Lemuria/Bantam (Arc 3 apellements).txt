@@ -1,0 +1,309 @@
+###deimos_expertmode
+# @name: Bantam (Arc 3 apellements)
+# @zone: Lemuria
+# @author: Discord: NolimitJay🛅
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones, all in Lemuria.
+
+# True / False toggle is case sensitive 
+### IMPORTANT ### 
+setvar scaleall = True # set to True to scale all clients 
+setvar exceptscale = False # set to True to scale all except p1 
+### IMPORTANT ### 
+# Set marker on ALL clients, outside of LORCANS sigil. 
+# Make sure NO ELIXIRS are active 
+# Scaleall = True; p4 is the hitter 
+# Exceptscale = False; p1 is the hitter 
+# Adventure party if desired otherwise. 
+
+block waitforfree {
+    times 200 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 1
+        while any hasdialogue {
+            any sendkey SPACEBAR
+        }
+    }
+    while any hasdialogue {
+        any sendkey SPACEBAR
+    }
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" { # loop reading tooltip where the loading screen ends
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] # put our cursor over the menu chat 
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'CrownShopButtonsWindow']
+}
+
+block return {
+    while any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+        sleep 1 
+    }
+    times 4 {
+        if not any inzone Lemuria/LM_Z01_WildLands {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+            call waitforfree 
+            sleep 1
+        }
+    }
+}
+
+
+block scaleall {
+    if inrange "scaling" {
+        minustp XYZ(0, 0, 400)
+        sleep 1 
+        entitytp scaling 
+    }
+    times 50 {
+        if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            break
+        } else {
+            sleep 0.1 
+        }
+    }
+    if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        while not p1 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            p1 sendkey X 
+            times 20 {
+                if p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                    break
+                } else {
+                    sleep 0.1
+                }
+            }
+            p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+            sleep 1
+        } 
+        while not p2 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            p2 sendkey X 
+            times 20 {
+                if p2 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                    break
+                } else {
+                    sleep 0.1
+                }
+            }
+            p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+            sleep 1
+        }
+        while not p3 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            p3 sendkey X 
+            times 20 {
+                if p3 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                    break
+                } else {
+                    sleep 0.1
+                }
+            }
+            p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+            sleep 1
+        }
+        while not p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            p4 sendkey X 
+            times 20 {
+                if p4 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                    break
+                } else {
+                    sleep 0.1
+                }
+            }
+            p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+            sleep 1
+        } 
+        call return 
+    }
+}
+block exceptscale {
+    if inrange "scaling" {
+        minustp XYZ(0, 0, 400)
+        sleep 1 
+        entitytp scaling 
+    }
+    times 50 {
+        if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            break
+        } else {
+            sleep 0.1 
+        }
+    }
+    if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+        while not p2 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            p2 sendkey X 
+            times 20 {
+                if p2 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                    break
+                } else {
+                    sleep 0.1
+                }
+            }
+            p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+            sleep 1
+        }
+       while not p3 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            p3 sendkey X 
+            times 20 {
+                if p3 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                    break
+                } else {
+                    sleep 0.1
+                }
+            }
+            p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+            sleep 1
+        }
+        while not p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+            p4 sendkey X 
+            times 20 {
+                if p4 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                    break
+                } else {
+                    sleep 0.1
+                }
+            }
+            p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+            sleep 1
+        }
+        call return 
+    }
+}
+block farm_bantam {
+    if any inzone Lemuria/LM_Z01_WildLands {
+        print clients entering sigil 
+        print anyplayerlist 
+        any minustp XYZ(0, 0, 500)
+        sleep 1 
+        any tp XYZ(5231.681, 14282.563, 500.694)
+        times 50 {
+            if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+                break 
+            } else {
+                sleep 0.1 
+            }
+        }
+        times 3 {
+            any sendkey X
+        }
+        call waitforfree
+        times 100 {
+            if sameplace {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+    }
+    if not sameplace {
+        while any inzone Lemuria/Interiors/LM_Z01_TempleofAnswers {
+            call return
+            call waitforfree
+            sleep 1
+        }
+        sleep 0.1 
+    } else {
+        if inzone Lemuria/Interiors/LM_Z01_TempleofAnswers {
+            usepotion 10 10 
+            if any hasxyz XYZ(7.673, 1675.493, 2.008) and not incombat {
+                entitytp LM-Standin-Bantam
+                
+            }
+            while incombat {
+                waitforcombat completion
+                sleep 1
+	    	}
+            waitforfree 
+            sleep 0.1 
+            
+            if not any hasxyz XYZ(7.673, 1675.493, 2.008) and not any incombat {
+                while any inzone Lemuria/Interiors/LM_Z01_TempleofAnswers {
+                    any minustp XYZ(0, 0, 500)
+                    sleep 1 
+                    any tp XYZ(-6.866, 1862.483, 1.998)
+                    call waitforfree
+                    times 100 {
+                        if sameplace {
+                            break
+                        } else {
+                            sleep 0.1
+                        }
+                    }
+                }
+                sleep 0.1
+            }
+        }
+    }
+}
+block to_hoh {
+    while any inzone Lemuria/LM_Z01_WildLands {
+        any minustp XYZ(0, 0, 500)
+        sleep 1 
+        any tp XYZ(6377.971, -7830.826, 239.738)
+        call waitforfree
+        sleep 1 
+    }
+    sleep 0.1 
+    while any inzone Lemuria/LM_Z00_Hub {
+        any minustp XYZ(0, 0, 500)
+        sleep 1 
+        any tp XYZ(-42.064, -12257.796, -288.043)
+        call waitforfree
+        sleep 1 
+    }
+    sleep 0.1 
+}
+block enter_hoh {
+    while any inzone Lemuria/Interiors/LM_Z00_I07_HallofHeroesOuter {
+        print clients entering sigil 
+        print anyplayerlist 
+        any minustp XYZ(0, 0, 500)
+        sleep 1 
+        any tp XYZ(47.972, -3497.064, 543.195)
+        times 50 {
+            if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+                break 
+            } else {
+                sleep 0.1 
+            }
+        }
+        times 3 {
+            any sendkey X
+        }
+        call waitforfree
+        sleep 1
+    }
+    sleep 0.1 
+    while any hasdialogue {
+        any sendkey SPACEBAR
+    }
+}
+if scaleall = False {
+    if exceptscale = False {
+        print you need to set one of the following booleans to "True"
+        kill
+    }
+}
+if exceptscale = False {
+    if scaleall = False {
+        print you need to set one of the following booleans to "True"
+        kill
+    }
+}
+
+# Elixir Check
+if any windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] and inzone Lemuria/LM_Z01_WildLands {
+    call farm_bantam
+} else {
+    call to_hoh
+    call enter_hoh  
+    # Grab Elixir 
+    if scaleall = True {
+        call scaleall
+    } elif exceptscale = True {
+        call exceptscale
+    }
+}

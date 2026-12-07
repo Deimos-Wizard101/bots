@@ -1,0 +1,79 @@
+# @name: Barkingham Rooftops
+# @zone: Marleybone/G14_Gauntlet/MB_Z06_Rooftop
+# @author: Discord: TruckstopJuggla
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+mass tp XYZ(-2407.817626953125, -5951.96044921875, -4823.625)
+sleep 1
+mass walkto XYZ(-2828.6416015625, -6119.63818359375, -4823.625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass waitforfree
+sleep 1
+mass tp XYZ(162.92100524902344, -373.5140686035156, 0.622711181640625)
+mass waitforcombat completion
+sleep 1
+
+p1 tp XYZ(39.363956451416016, 2483.673583984375, -170.35916137695312)
+sleep 1 
+p1 waitforzonechange
+sleep 1 
+except p1 tp XYZ(39.363956451416016, 2483.673583984375, -170.35916137695312)
+sleep 1 
+except p1 waitfprzonechange
+sleep 1
+mass tp XYZ(87.09283447265625, -327.0960693359375, 0.20001220703125)
+mass waitforcombat completion
+mass waitforfree
+sleep 1
+
+p1 tp XYZ(149.34115600585938, 1986.28564453125, 0.200103759765625)
+sleep 1
+p1 waitforzonechange
+sleep 1 
+except p1 tp XYZ(149.34115600585938, 1986.28564453125, 0.200103759765625)
+sleep 1 
+except p1 waitfprzonechange
+sleep 1
+mass tp XYZ(420.76922607421875, -959.8904418945312, 0.20001220703125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 2
+mass tp XYZ(-800.4223022460938, 206.44439697265625, 0.200103759765625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+sleep 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+mass waitforfree
+sleep 2
+p1 tp XYZ(-49.70668029785156, 2978.058837890625, 0.200103759765625)
+sleep 1 
+p1 waitforzonechange
+sleep 1 
+except p1 tp XYZ(-49.70668029785156, 2978.058837890625, 0.200103759765625)
+sleep 1 
+except p1 waitfprzonechange
+sleep 3
+mass tp XYZ(-23.527652740478516, -289.6299743652344, 5.20404052734375)
+mass waitforcombat completion
+mass waitforfree
+sleep 1
+
+mass waitforpath ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+mass waitforzonechange completion
+sleep 2
+
+mass tp XYZ(7321.8134765625, 1189.6844482421875, 11.0682373046875)
+sleep 2
+mass waitforzonechange completion 
+

@@ -1,0 +1,26 @@
+# @name: ARC 1 Boss Cantrip Farm (Seperate)
+# @zone: General
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+sleep 2
+mass buypotions ifneeded
+mass usepotion 35 25
+mass tp XYZ(-217, 6459, -507)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+#tp to boss
+mass entitytp KT-StandIn-Krokopatra
+mass waitforcombat completion
+
+sleep 2
+mass tp XYZ(19129, 20820, -1000)
+sleep 2
+mass sendkey X, 0.1
+mass waitforzonechange completion

@@ -1,0 +1,266 @@
+# @name: Mt. Olympus 4 wizards
+# @zone: General
+# @author: Discord: funkyarmadillo
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+###   Mt. Olympus 4 wizard Bot   ###
+# Based on CHicken Rage! Mt. Olympus Gear Bot
+
+## !! Readme !! ##
+# - Full credit to Chicken Rage!, mainly thier work, I just tweaked it
+# - Supports up to 4 wizards
+# - Be in the zone before starting, not the dungeon
+# - You may need to adjust timers, never remove them
+# - Collects mana/health orbs when possible
+
+log 'Prep'
+mass usepotion 30 20
+mass buypotions ifneeded
+
+log 'Entering Dungeon'
+mass teleport XYZ(-422.5325927734375, 4259.80615234375, -89.76165771484375)
+wait 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 2
+
+log 'Talking to Athena'
+mass goto XYZ(190.96983337402344, 549.09814453125, -68.28717041015625)
+wait 1
+mass sendkey X, 0.1
+wait 2
+
+# Each boss behind a door you teleport in, out, and back in. This solves for the bug where one party
+# member will random be alone
+log 'Moving to Sun Chamber'
+mass teleport XYZ(6511.7265625, 8357.533203125, -10.139556884765625)
+mass waitforzonechange completion
+mass teleport XYZ(-243.06033325195312, -2534.0166015625, 109.26507568359375)
+mass waitforzonechange completion
+mass teleport XYZ(6511.7265625, 8357.533203125, -10.139556884765625)
+mass waitforzonechange completion
+wait 2
+mass entityteleport AQ-Immortal-Apollo
+mass waitforcombat completion
+wait 2
+
+log 'Collecting legion token'
+p1 teleport XYZ(-236.73390197753906, 1359.0513916015625, -10.659423828125)
+wait 2
+p1 sendkey X, 0.1
+wait 1
+
+log 'Returning to Athena'
+mass teleport XYZ(-243.06033325195312, -2534.0166015625, 109.26507568359375)
+mass waitforzonechange completion
+wait 2
+mass teleport XYZ(190.96983337402344, 549.09814453125, -68.28717041015625)
+wait 1
+p1 sendkey X, 0.1
+wait 1
+
+log 'Collecting health and mana'
+mass entityteleport WispHealth
+wait 1
+mass entityteleport WispHealth
+wait 1
+mass entityteleport WispMana
+wait 1
+
+# Each boss behind a door you teleport in, out, and back in. This solves for the bug where one party
+# member will random be alone
+log 'Moving to Moon Chamber'
+mass teleport XYZ(-6646.37890625, 8277.8876953125, -10.139495849609375)
+mass waitforzonechange completion
+mass teleport XYZ(-252.06277465820312, -2488.81494140625, 109.26507568359375)
+mass waitforzonechange completion
+mass teleport XYZ(-6646.37890625, 8277.8876953125, -10.139495849609375)
+mass waitforzonechange completion
+wait 2
+mass entityteleport AQ-Centaur-Artemis
+mass waitforcombat completion
+wait 2
+
+log 'Collecting legion token'
+p1 teleport XYZ(-150.5677032470703, 1446.8055419921875, 4.130645751953125)
+wait 2
+p1 sendkey X, 0.1
+wait 1
+
+log 'Returning to Athena'
+mass teleport XYZ(-252.06277465820312, -2488.81494140625, 109.26507568359375)
+mass waitforzonechange completion
+wait 2
+mass teleport XYZ(190.96983337402344, 549.09814453125, -68.28717041015625)
+wait 1
+p1 sendkey X, 0.1
+wait 1
+
+log 'Collecting health and mana'
+mass entityteleport WispHealth
+wait 1
+mass entityteleport WispHealth
+wait 1
+mass entityteleport WispMana
+wait 1
+
+log 'Moving to Sky Balcony'
+mass teleport XYZ(-792.5966186523438, 12322.9921875, 318.2743835449219)
+wait 2
+mass entityteleport AQ-Eagle-Praetorian
+mass waitforcombat completion
+wait 2
+
+log 'Collecting legion token'
+p1 teleport XYZ(778.802978515625, 15182.63671875, 317.7624816894531)
+wait 2
+p1 sendkey X, 0.1
+wait 2
+
+log 'Returning to Athena'
+mass teleport XYZ(190.96983337402344, 549.09814453125, -68.28717041015625)
+wait 1
+p1 sendkey X, 0.1
+wait 2
+
+log 'Moving to Eris'
+p1 teleport XYZ(116.2680435180664, 11561.6298828125, -1446.0008544921875)
+wait 2
+p1 sendkey X, 0.1
+wait 2
+
+log 'Solving puzzle'
+p1 teleport XYZ(-28.149219512939453, 9552.73828125, -1671.3878173828125)
+wait 2
+p1 goto XYZ(390.6710205078125, 8983.775390625, -1671.38525390625)
+wait 1
+p1 sendkey X, 0.1
+wait 5
+p1 goto XYZ(-28.149219512939453, 9552.73828125, -1671.3878173828125)
+wait 2
+p1 goto XYZ(-379.7141418457031, 8997.3447265625, -1671.38525390625)
+wait 1
+p1 sendkey X, 0.1
+wait 5
+p1 goto XYZ(-28.149219512939453, 9552.73828125, -1671.3878173828125)
+wait 2
+p1 goto XYZ(-9.861234664916992, 9193.1201171875, -1671.38623046875)
+wait 1
+p1 sendkey X, 0.1
+wait 5
+
+log 'Returning to Athena'
+mass teleport XYZ(190.96983337402344, 549.09814453125, -68.28717041015625)
+wait 2
+p1 sendkey X, 0.1
+wait 1
+
+# Each boss behind a door you teleport in, out, and back in. This solves for the bug where one party
+# member will random be alone
+log 'Moving to The Hall of the Watchful Eye'
+mass teleport XYZ(19.975465774536133, 13659.49609375, -1290.5880126953125)
+mass waitforzonechange completion
+mass teleport XYZ(-27.830856323242188, -5041.40380859375, 200.00027465820312)
+mass waitforzonechange completion
+mass teleport XYZ(19.975465774536133, 13659.49609375, -1290.5880126953125)
+mass waitforzonechange completion
+wait 2
+mass teleport XYZ(-220.0, -224.0, 0.0)
+mass waitforcombat completion
+wait 2
+
+log 'P1 going to the Coppersmith'
+p1 teleport XYZ(1.5193493366241455, 5018.99658203125, 200.00021362304688)
+p1 waitforzonechange completion
+p1 teleport XYZ(34.60546112060547, 859.5684204101562, 100.00003051757812)
+wait 2
+p1 sendkey X, 0.1
+wait 1
+p1 teleport XYZ(8.32977294921875, -511.67108154296875, 0.0)
+wait 1
+
+log 'Leaving The Hall of the Watchful Eye'
+p2:p3:p4 teleport XYZ(-27.830856323242188, -5041.40380859375, 200.00027465820312)
+p2:p3:p4 waitforzonechange completion
+
+log 'Sending p2 after Eagles'
+p2 teleport XYZ(-2515.068359375, 12410.453125, -979.534423828125)
+wait 2
+p2 sendkey X, 0.1
+wait 1
+p2 teleport XYZ(-5023.228515625, 6296.3271484375, -10.138214111328125)
+wait 2
+p2 sendkey X, 0.1
+wait 1
+p2 teleport XYZ(-1323.944091796875, -986.0266723632812, -68.2862548828125)
+wait 2
+p2 sendkey X, 0.1
+wait 1
+p2 teleport XYZ(6511.7265625, 8357.533203125, -10.139556884765625)
+p2 waitforzonechange completion
+p2 teleport XYZ(329.11676025390625, -2145.8046875, 109.26507568359375)
+wait 1
+p2 sendkey X, 0.1
+wait 1
+p2 teleport XYZ(-243.06033325195312, -2534.0166015625, 109.26507568359375)
+p2 waitforzonechange completion
+wait 3
+
+log 'Talking to Coppersmith'
+p1 teleport XYZ(2.8420066833496094, 858.0770874023438, 100.00006103515625)
+wait 2
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+wait 1
+p1 teleport XYZ(-78.85790252685547, -1470.5628662109375, 0.0) #exit coppersmith room
+p1 waitforzonechange completion
+p1 teleport XYZ(-27.830856323242188, -5041.40380859375, 200.00027465820312)
+p1 waitforzonechange completion
+
+log 'Collecting health and mana'
+mass teleport XYZ(-425.436279296875, 1650.3800048828125, -68.28793334960938)
+wait 2
+mass entityteleport WispHealth
+wait 1
+mass entityteleport WispHealth
+wait 1
+mass entityteleport WispMana
+wait 1
+
+# Each boss behind a door you teleport in, out, and back in. This solves for the bug where one party
+# member will random be alone
+log 'Moving to the Hall of Battle'
+mass teleport XYZ(14.072585105895996, 15791.1357421875, 317.7620544433594)
+mass waitforzonechange completion
+mass teleport XYZ(-37.1632080078125, -4995.609375, 200.000244140625)
+mass waitforzonechange completion
+mass teleport XYZ(14.072585105895996, 15791.1357421875, 317.7620544433594)
+mass waitforzonechange completion
+wait 2
+# jump toward Ares Savage Spear before engaging
+mass teleport XYZ(-14.587276458740234, -1818.0660400390625, 6.103515625e-05)
+wait 1 
+mass entityteleport AQ-Immortal-Ares
+mass waitforcombat completion
+wait 2
+
+# Each boss behind a door you teleport in, out, and back in. This solves for the bug where one party
+# member will random be alone
+log 'Time To Fight Zeus'
+mass teleport XYZ(26.920822143554688, 5016.5791015625, 200.00018310546875)
+mass waitforzonechange completion
+mass teleport XYZ(16.869199752807617, -3572.095703125, 0.1700439453125)
+mass waitforzonechange completion
+mass teleport XYZ(26.920822143554688, 5016.5791015625, 200.00018310546875)
+mass waitforzonechange completion
+mass entityteleport AQ-Immortal-Zeus-A
+mass waitforcombat completion
+wait 1
+mass teleport XYZ(-1237.591552734375, 764.8157348632812, 0.173583984375)
+wait 2
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 2

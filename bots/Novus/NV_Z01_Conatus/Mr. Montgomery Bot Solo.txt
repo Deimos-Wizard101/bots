@@ -1,0 +1,120 @@
+# @name: Mr. Montgomery Bot Solo
+# @zone: Novus/NV_Z01_Conatus
+# @author: Discord: Kaii
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'conatus' in post body.
+
+p1 tp XYZ(-1594.6148681640625, 1229.6912841796875, -1.930419921875)
+log "TP TO SIGIL"
+p1 tp XYZ(-1615.167724609375, 1178.2431640625, -1.929107666015625)
+
+sleep 4
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+p1 waitforfree
+
+log "TP TO BOSS"
+p1 tp XYZ(-370.3595886230469, -14095.9521484375, -0.19207763671875)
+
+sleep 0.2
+mass waitforcombat completion
+sleep 1
+
+log "LEAVING AREA"
+p1 tp XYZ(45.07819747924805, 721.3102416992188, -5.665985107421875)
+sleep 1
+p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+p1 waitforzonechange completion
+sleep 2
+
+log "GOING TO HEAL"
+p1 tp XYZ(-387.1788330078125, -1374.97705078125, 1.6383056640625)
+sleep 4
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+
+log "Heading to Mirage"
+p1 tp XYZ(-10051.6337890625, 2483.88720703125, 2571.86376953125)
+sleep 4
+p1 sendkey X, 0.1
+sleep 1
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+p1 waitforzonechange completion
+
+log "At Mirage"
+sleep 2
+log "Grabbing Health"
+p1 tp XYZ(-3004.0986328125, -549.6063232421875, 0.05194091796875)
+sleep 1
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Health
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+p1 entitytp Mana
+sleep 0.5
+log "Done Grabbing Health"
+sleep 1
+
+log "Heading back to Conatus"
+p1 tp XYZ(863.4730834960938, 4169.95556640625, 2210.9501953125)
+sleep 4
+p1 sendkey X, 0.1
+sleep 1
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus']
+sleep 0.5
+p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+p1 waitforzonechange completion
+log "At Conatus"
+
+sleep 2
+
+log "GOING BACK TO BOSS"
+p1 tp XYZ(-10611.4072265625, -8254.802734375, 2603.39404296875)
+sleep 4
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1

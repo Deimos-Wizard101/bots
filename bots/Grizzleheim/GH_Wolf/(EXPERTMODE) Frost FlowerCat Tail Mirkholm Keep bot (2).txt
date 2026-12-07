@@ -1,0 +1,396 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Frost FlowerCat Tail Mirkholm Keep bot
+# @zone: Grizzleheim/GH_Wolf
+# @author: Discord: Grumbles
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#Collects Frost Flower and Cat Tail reagents in Mirkholm Keep, start in Realm Diego
+#Cycles through realms on Page 2-6, skipping Page 1
+#Uses expert mode for block and loop access, does not actually require setting up expert mode and will work in base deimos
+
+block Collect {
+  sleep 1.5
+  mass sendkey X, 0.5
+  mass sendkey X, 0.1
+  mass sendkey X, 0.1
+  sleep 0.5
+}
+
+#If you want to use this bot as a template, replace the tps in here with the tps for reagents you want to collect
+block Reagents {
+  #Frost Flower 1
+  p1 tp XYZ(27909.2109375, 33367.71875, -1194.8468017578125)
+  call Collect
+
+  #Frost Flower 2
+  p1 tp XYZ(25589.259765625, 34722.5703125, -1194.807861328125)
+  call Collect
+
+  #Frost Flower 3
+  p1 tp XYZ(26874.80859375, 33076.68359375, -1194.79150390625)
+  call Collect
+
+  #Frost Flower 4
+  p1 tp XYZ(26534.0234375, 34033.3984375, -1194.81591796875)
+  call Collect
+
+  #Frost Flower 5
+  p1 tp XYZ(25014.75390625, 35739.16796875, -1194.8203125)
+  call Collect
+
+  #Frost Flower 6
+  p1 tp XYZ(29008.615234375, 32911.5546875, -1194.8468017578125)
+  call Collect
+
+  #Cat Tail 1
+  p1 tp XYZ(26014.4453125, 35724.171875, -1194.8343505859375)
+  call Collect
+
+  #Cat Tail 2
+  p1 tp XYZ(24504.248046875, 35069.515625, -1194.7813720703125)
+  call Collect
+
+  #Cat Tail 3
+  p1 tp XYZ(26958.869140625, 34833.17578125, -1194.8424072265625)
+  call Collect
+
+  #Cat Tail 4
+  p1 tp XYZ(28715.359375, 34272.86328125, -1194.8466796875)
+  call Collect
+
+  #Cat Tail 5
+  p1 tp XYZ(28219.283203125, 31909.662109375, -1194.846923828125)
+  call Collect
+
+  #Cat Tail 6
+  p1 tp XYZ(26016.572265625, 35749.34375, -1194.83544921875)
+  call Collect
+
+  #Cat Tail 7
+  p1 tp XYZ(25597.2734375, 33651.1484375, -1194.8292236328125)
+  call Collect
+}
+
+block Open_Realms {
+  #Open Settings
+  mass sendkey ESC, 0.1
+  #Click Realms Tab
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+}
+
+block Click_Right_Realms {
+  #Click Realms Right Arrow
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+  sleep 0.5
+}
+
+block Go_To_Realm_0 {
+  #Select Realm
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+  sleep 0.5
+  #Go To Realm 
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+  sleep 1.5
+  mass waitforfree
+}
+
+block Go_To_Realm_1 {
+  #Select Realm
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+  sleep 0.5
+  #Go To Realm 
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+  sleep 1.5
+  mass waitforfree
+}
+
+block Go_To_Realm_2 {
+  #Select Realm
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+  sleep 0.5
+  #Go To Realm 
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+  sleep 1.5
+  mass waitforfree
+}
+
+block Go_To_Realm_3 {
+  #Select Realm
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+  sleep 0.5
+  #Go To Realm 
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+  sleep 1.5
+  mass waitforfree
+}
+
+block Go_To_Realm_4 {
+  #Select Realm
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+  sleep 0.5
+  #Go To Realm 
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+  sleep 1.5
+  mass waitforfree
+}
+
+block Go_To_Realm_5 {
+  #Select Realm
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+  sleep 0.5
+  #Go To Realm 
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+  sleep 1.5
+  mass waitforfree
+}
+
+block Go_To_Realm_6 {
+  #Select Realm
+  mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+  sleep 0.5
+  #Go To Realm 
+  mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+  sleep 1.5
+  mass waitforfree
+}
+
+block Cycle_And_Collect {
+  call Reagents
+  call Open_Realms
+  call Click_Right_Realms
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_1 
+  call Reagents
+  call Open_Realms
+  call Click_Right_Realms
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_2 
+  call Reagents
+  call Open_Realms
+  call Click_Right_Realms
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_3
+  call Reagents
+  call Open_Realms
+  call Click_Right_Realms
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_4 
+  call Reagents
+  call Open_Realms
+  call Click_Right_Realms
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_5
+  call Reagents
+  call Open_Realms
+  call Click_Right_Realms
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_6
+  call Reagents
+  call Open_Realms
+  times 2 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_0
+  call Reagents
+  call Open_Realms
+  times 2 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_1 
+  call Reagents
+  call Open_Realms
+  times 2 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_2 
+  call Reagents
+  call Open_Realms
+  times 2 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_3
+  call Reagents
+  call Open_Realms
+  times 2 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_4 
+  call Reagents
+  call Open_Realms
+  times 2 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_5
+  call Reagents
+  call Open_Realms
+  times 2 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_6
+  call Reagents
+  call Open_Realms
+  times 3 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_0
+  call Reagents
+  call Open_Realms
+  times 3 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_1 
+  call Reagents
+  call Open_Realms
+  times 3 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_2 
+  call Reagents
+  call Open_Realms
+  times 3 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_3
+  call Reagents
+  call Open_Realms
+  times 3 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_4 
+  call Reagents
+  call Open_Realms
+  times 3 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_5
+  call Reagents
+  call Open_Realms
+  times 3 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_6
+  call Reagents
+  call Open_Realms
+  times 4 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_0
+  call Reagents
+  call Open_Realms
+  times 4 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_1 
+  call Reagents
+  call Open_Realms
+  times 4 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_2 
+  call Reagents
+  call Open_Realms
+  times 4 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_3
+  call Reagents
+  call Open_Realms
+  times 4 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_4 
+  call Reagents
+  call Open_Realms
+  times 4 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_5
+  call Reagents
+  call Open_Realms
+  times 4 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown
+  sleep 14
+  call Go_To_Realm_6
+  call Reagents
+  call Open_Realms
+  times 5 {
+    call Click_Right_Realms
+  }
+  #Wait for Realm Switch cooldown then go to Wu
+  sleep 14
+  call Go_To_Realm_0
+  call Reagents
+  call Open_Realms
+  call Click_Right_Realms
+  #Wait for Realm Switch cooldown then go to Diego
+  sleep 14
+  call Go_To_Realm_0
+}
+
+#Start in Diego
+block Main_Loop {
+  loop {
+    call Cycle_And_Collect
+  }
+}
+
+call Main_Loop

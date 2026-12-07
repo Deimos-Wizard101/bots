@@ -1,0 +1,23 @@
+# @name: Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions
+# @zone: Celestia/CL_Z10_Kingdom_Of_The_Crabs
+# @author: Discord: mushplomplom
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in start text.
+
+mass tp XYZ(-8461.6611328125, 29506.435546875, 114.23175048828125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-63.46073913574219, 2691.525634765625, 275.04547119140625)
+mass waitforcombat completion
+mass entitytp health
+sleep 1
+mass entitytp mana
+sleep 1
+mass entitytp health
+sleep 1
+mass tp XYZ(-28.06309700012207, 836.07958984375, 142.866943359375)
+mass waitforzonechange completion
+sleep 2

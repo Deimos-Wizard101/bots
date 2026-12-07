@@ -1,0 +1,44 @@
+# @name: Rattlebones Farming (Unicorn Way)
+# @zone: WizardCity/WC_Streets/WC_Unicorn
+# @author: Discord: Twizzlers
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.
+
+p1 entitytp health
+sleep 1
+p2 entitytp mana
+sleep 1
+p2 entitytp health
+sleep 1
+p1 entitytp mana
+sleep 1
+p1 tp XYZ(-16491.02734375, 18689.935546875, 30.017364501953125)
+p2 tp XYZ(-16491.02734375, 18689.935546875, 30.017364501953125)
+sleep 1
+p1 walkto XYZ(-16491.578125, 19093.4375, 33.4976806640625)
+sleep 1
+p1 waitforzonechange from WizardCity/WC_Streets/WC_Unicorn
+sleep 1
+p2 walkto XYZ(-16491.578125, 19093.4375, 33.4976806640625)
+sleep 1
+p2 waitforzonechange from WizardCity/WC_Streets/WC_Unicorn
+sleep 2
+p1 tp closestmob
+p2 tp closestmob
+sleep 1
+mass waitforcombat completion
+sleep 2
+p1 walkto XYZ(-26, -1234, 1)
+p2 walkto XYZ(-26, -1234, 1)
+sleep 1
+mass waitforzonechange from WizardCity/WC_Streets/Interiors/WC_Unicorn_T2
+sleep 2
+p1 entitytp health
+sleep 1
+p2 entitytp mana
+sleep 1
+p1 entitytp mana
+sleep 1
+p2 entitytp health
+sleep 1

@@ -1,0 +1,353 @@
+###deimos_expertmode
+# @name: Sand Squid
+# @zone: Aquila
+# @author: Discord: Clearly
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Aquila.
+
+setvar multi_client = True
+
+block playstyle {
+    loadplaystyle `
+    ### p1
+    {1} Feint Mass
+
+    ### p2
+    {1} any<blade>[sharp] @ ally(1)
+
+    ### p3
+    {1} Scald[epic]
+
+    ### p4
+    {1} Detonate
+
+    `
+}
+
+block load {
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    while any loading {
+        sleep 0.1
+    }
+
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+            any sendkey ESC
+            sleep 1
+        }
+
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC
+            sleep 1
+        }
+
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+        sleep 0.1
+    }
+
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block regroup {
+    while not p1 windowvisible ['WorldView', 'SocialSystemsWindow', 'TabLayout', 'Tab_AdventureParty'] {
+        p1 clickwindow ['WorldView', 'windowHUD', 'SocialSystemsContainer', 'SocialButton']
+        sleep 1
+    }
+
+    p1 clickwindow ['WorldView', 'SocialSystemsWindow', 'TabLayout', 'Tab_AdventureParty']
+    sleep 1
+
+    while not p1 windowvisible ['WorldView', 'SocialSystemsWindow', 'LeftButtonLayout', 'CreateGroupButton'] {
+        p1 clickwindow ['WorldView', 'SocialSystemsWindow', 'PartyDetailsLayout', 'PageButtonWindow', 'DetailPageNumber']
+        sleep 1
+    }
+
+    while not p1 windowvisible ['WorldView', 'InviteFriendToGroupWindow', 'InviteFriendsButton'] {
+        p1 clickwindow ['WorldView', 'SocialSystemsWindow', 'LeftButtonLayout', 'CreateGroupButton']
+        sleep 1
+    }
+
+    while not except p1 windowvisible ['PartyInviteWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+        p1 clickwindow ['WorldView', 'InviteFriendToGroupWindow', 'InviteFriendsButton']
+        sleep 2
+    }
+
+    while any windowvisible ['PartyInviteWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+        any clickwindow ['PartyInviteWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        sleep 1
+    }
+
+    while any windowvisible ['WorldView', 'SocialSystemsWindow', 'CloseSocialSystemsButton'] {
+        any clickwindow ['WorldView', 'SocialSystemsWindow', 'CloseSocialSystemsButton']
+        sleep 1
+    }
+}
+
+block remove_marker {
+    sleep 0.1
+    cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    sleep 1
+
+    while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 1
+
+        any cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+
+        if not windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+            break
+        }
+
+        sleep 2
+    }
+
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block recall_marker {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+}
+
+block buypotions_ifneeded {
+    if any potioncount 0 {
+        call remove_marker
+
+        if any potioncountabove 0 {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+            sleep 0.1
+        }
+
+        buypotions ifneeded
+
+        while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+            sleep 0.1
+        }
+
+        cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+    }
+}
+
+block sigil {
+    while p1 inrange "Teleport Semi Circle 4 Player Generic" {
+        usepotion 40 5
+        sleep 0.1
+
+        call buypotions_ifneeded
+
+        minustp XYZ(0, 0, 800)
+        sleep 1
+
+        plustp XYZ(0, 0, 800)
+        sendkey A, 0.1
+
+        times 5 {
+            if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                break
+            } else {
+                sleep 1
+            }
+        }
+
+        times 5 {
+            sendkey X
+            sleep 1
+        }
+
+        call load
+    }
+}
+
+block fallback {
+    while not sameplace {
+        sleep 2
+        call recall_marker
+        call load
+    }
+}
+
+block exit {
+    while not inrange "Teleport Semi Circle 4 Player Generic" {
+        sleep 2
+        call recall_marker
+        call load
+    }
+}
+
+block combat {
+    if sameplace {
+        if not inrange "Teleport Semi Circle 4 Player Generic" {
+            usepotion 40 5
+            sleep 0.1
+
+            while p1 inzone Aquila/AQ_Z02_Atlantea {
+                p1 minustp XYZ(0, 0, 800)
+                sleep 1
+
+                p1 tp XYZ(3124.329, 1064.702, 221.700)
+                call load
+            }
+
+            while any inzone Aquila/AQ_Z02_Atlantea {
+                any minustp XYZ(0, 0, 800)
+                sleep 1
+
+                any tp XYZ(3124.329, 1064.702, 221.700)
+                call load
+            }
+
+            if inzone Aquila/Interiors/AQ_Z02_PirateShip {
+                while not hasxyz XYZ(1162.661, -1148.570, 2.670) {
+                    tp XYZ(1162.661, -1148.570, 2.670)
+                    sleep 0.5
+                }
+
+                sleep 0.1
+
+                while any hasdialogue {
+                    any sendkey SPACEBAR
+                }
+            }
+
+            times 10 {
+                if incombat {
+                    break
+                } else {
+                    if multi_client = True {
+                        except p1 tp closestmob
+                        sleep 1.5
+                    }
+
+                    p1 tp closestmob
+
+                    times 5 {
+                        if incombat {
+                            break
+                        } else {
+                            sleep 1
+                        }
+                    }
+                }
+            }
+
+            if incombat {
+                waitforcombat completion
+                sleep 1
+            }
+
+            if any inrange "bonus" {
+                times 3 {
+                    entitytp mana
+                    sleep 0.6
+
+                    entitytp health
+                    sleep 0.6
+                }
+            }
+
+            call exit
+        }
+    }
+}
+
+block mana_check {
+    if any manabelow 25% {
+        any tp XYZ(1115.450, 1671.392, -124.999)
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any tp XYZ(4384.662, 718.650, -497.245)
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any tp XYZ(7791.115, 3931.186, -1197.671)
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        any entitytp mana
+        sleep 1
+
+        while not hasxyz XYZ(11383.259, 8948.515, -1479.713) {
+            tp XYZ(11383.259, 8948.515, -1479.713)
+            sleep 2
+        }
+    }
+}
+
+block main_loop {
+    block bot_work {
+        loop {
+            call sigil
+            call fallback
+            call combat
+            call mana_check
+        }
+    }
+
+    call bot_work
+}
+
+if multi_client = True {
+    if samezone {
+        except p1 tp p1
+        sleep 1
+    }
+
+    if not sameplace {
+        print please put all clients in the same realm and zone, make sure p1 is atop the sigil.
+        kill
+    }
+
+    call regroup
+    sleep 1
+}
+
+call remove_marker
+sleep 1
+
+while any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+    any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    sleep 2
+}
+
+call playstyle
+call mana_check
+
+loop {
+    call main_loop
+}

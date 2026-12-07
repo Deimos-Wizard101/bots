@@ -1,0 +1,46 @@
+# @name: Wysteria Zeke Bot
+# @zone: Wysteria
+# @author: Discord: AWM
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass tp XYZ(-7267.47607421875, 10818.8994140625, -1749.708251953125)
+sleep 2
+
+mass tp XYZ(3249.490234375, 13010.0595703125, 750.1689453125)
+mass waitforzonechange from Wysteria/PA_Hub
+
+mass tp XYZ(-2068.9736328125, 18526.873046875, 1001.7387084960938)
+sleep 2
+
+mass tp XYZ(38.69209671020508, -1133.042236328125, -1.87548828125)
+mass waitforzonechange to Wysteria/PA_Hub
+
+mass tp XYZ(-10187.556640625, 7570.55615234375, -1714.3607177734375)
+mass waitforzonechange from Wysteria/PA_Hub
+
+mass tp XYZ(-1090.1859130859375, 6693.197265625, -13.6094970703125)
+sleep 2
+
+mass tp XYZ(10.092791557312012, -419.9738464355469, -13.609527587890625)
+mass waitforzonechange to Wysteria/PA_Hub
+
+mass tp XYZ(-863.7537841796875, 6967.74267578125, 60.214202880859375)
+mass waitforzonechange from Wysteria/PA_Hub
+
+mass tp XYZ(1436.5247802734375, 1746.218017578125, 0.20001220703125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass waitforzonechange to Wysteria/Interiors/PA_Library_Archive
+
+mass tp XYZ(723.33056640625, 5566.4765625, -754.5423583984375)
+sleep 2
+
+mass sendkey END, 0.3
+mass waitforzonechange from Wysteria/Interiors/PA_Library_Archive
+
+mass tp XYZ(-7197.92919921875, 3848.267578125, -1749.7855224609375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+kill

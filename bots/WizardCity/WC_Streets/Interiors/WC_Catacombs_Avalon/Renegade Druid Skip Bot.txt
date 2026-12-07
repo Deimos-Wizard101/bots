@@ -1,0 +1,41 @@
+# @name: Renegade Druid Skip Bot
+# @zone: WizardCity/WC_Streets/Interiors/WC_Catacombs_Avalon
+# @author: Discord: JCS
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+#Renegade Druid Skip Bot
+#Start this bot anywhere in the catacombs (*Not the Drains*)
+
+mass buypotions ifneeded
+
+mass teleport XYZ(4069.239990234375, -18405.869140625, -1621.1165771484375)
+sleep 1
+mass sendkey X, 0.1
+
+# wait for zone change
+mass waitforzonechange to WizardCity/WC_Streets/Interiors/WC_Catacombs_Avalon
+sleep 1
+
+# start combat
+mass tp XYZ(5981.03662109375, 14790.0595703125, 416.9116516113281)
+p1 tp closestmob
+sleep 1
+except p1:p4 tp p1
+sleep 1
+p4 tp p1
+mass waitforcombat completion
+sleep 1.0
+
+#relog and re run
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

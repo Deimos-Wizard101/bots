@@ -1,0 +1,35 @@
+# @name: Queen Calpyso Badge Farm
+# @zone: Celestia/CL_Z10_Kingdom_Of_The_Crabs
+# @author: Discord: manny
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in post body.
+
+mass tp XYZ(470.171, 28628.929, -290.101)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(3280.015, -9944.045, -1014.040)
+sleep 1
+mass sendkey X, 1
+sleep 0.5
+mass sendkey X, 1
+sleep 0.5
+mass sendkey X, 1
+sleep 0.5
+mass tp XYZ(3956.572, -10238.775, -1013.918)
+sleep 1
+mass waitforcombat completion
+sleep 1
+mass entitytp health
+sleep 1
+mass entitytp mana
+sleep 1
+mass entitytp health
+sleep 1
+mass tp XYZ(-155.340, 590.518, 108.604)
+sleep 2
+mass tp XYZ(470.171, 28628.929, -290.101)
+mass sendkey X, 1
+sleep 2

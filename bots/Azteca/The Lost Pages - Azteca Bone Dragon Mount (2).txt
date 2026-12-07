@@ -1,0 +1,95 @@
+###deimos_expertmode
+# @name: The Lost Pages - Azteca Bone Dragon Mount
+# @zone: Azteca
+# @author: Discord: Cheeto
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+# Requirements: 
+# 1. Must have Mirror unlocked in Twin Giants.
+# 2. All accounts must be located in Twin Giants.
+# 3. Auto Dialogue On, Auto Combat On (Use playstyles for most effectiveness)
+# 4. Set markers on all accounts nearby the mirror.
+
+### Blocks section ###
+
+block load {
+    while any loading {
+        sleep 0.1
+    }
+}
+
+block recall_marker {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+}
+
+### Main Loop Runtime ###
+
+while True {
+    # Mirror Entrance
+    print "Moving to Mirror Entrance..."
+    mass tp XYZ(-1417.167, 311.886, 600.235)
+    sleep 1.3
+    
+    if mass windowvisible ['WorldView', 'NPCRangeWin'] {
+        mass sendkey X, 1
+        sleep 0.1
+        mass waitforzonechange completion
+        call load
+        sleep 1.5
+    }
+    
+    call load
+    sleep 1.0
+    
+    # Sigil Entrance
+    print "Moving to Sigil Entrance..."
+    mass tp XYZ(47.479, -3222.543, 5.776)
+    sleep 1.3
+    
+    while not mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+        sleep 0.5
+    }
+    sleep 1.0
+    mass sendkey X, 1
+    sleep 0.1
+    mass waitforzonechange completion
+    call load
+    sleep 1.5
+    
+    # Advance Room
+    print "Advancing room..."
+    mass tp XYZ(48.889, -3680.587, 45.962)
+    sleep 1
+    call load
+    sleep 2.0
+    
+    # Second Mob Fight
+    print "Engaging Second Mob Fight..."
+    mass tp XYZ(-1.299, -1670.984, 5.776)
+    sleep 1.5
+    mass waitforcombat completion
+    sleep 1.0
+
+    # Go Home
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+    mass waitforzonechange completion
+    call load 
+    sleep 1.5
+    
+    # Recall waypoint to restart
+    print "Fights done. Executing recall reset..."
+    call recall_marker
+    mass waitforzonechange completion
+    call load
+    
+    print "Run completed successfully! Restarting loop..."
+}
+
+kill

@@ -1,0 +1,110 @@
+###deimos_expertmode
+# @name: Player Detection + pseudo random realm hop
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+block WaitToLoad {
+	p1 waitforzonechange completion
+
+	if p1 loading {
+		sleep 0.25
+	}
+
+	p1 waitforfree
+}
+
+setvar currentRealm = 0
+
+block PseudoRandomRealm {
+    p1 presskey ESC, 0.1
+    p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','TabWindow','RealmsButton']
+
+    until p1 windowvisible ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight'] {
+            sleep 0.3
+    }   
+
+    if currentRealm == 0 {
+        times 3 {
+            p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight'] # Page 4
+        }
+
+        p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm5'] # Realm 6
+
+        setvar currentRealm = 1
+    }
+
+    # === Realm 1 ===
+    elif currentRealm == 1 {
+        times 4 {
+            p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight'] # Page 5
+        }
+
+        p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm3'] # Realm 4
+
+        setvar currentRealm = 2
+    }
+
+    # === Realm 2 ===
+    elif currentRealm == 2 {
+        times 3 {
+            p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight'] # Page 4
+        }
+
+        p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm2'] # Realm 3
+
+        setvar currentRealm = 3
+    }
+
+    # === Realm 3 ===
+    elif currentRealm == 3 {
+        times 2 {
+            p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight'] # Page 3
+        }
+
+        p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm2'] # Realm 3
+
+        setvar currentRealm = 4
+    }
+
+    # === Realm 4 ===
+    elif currentRealm == 4 {
+        times 3 {
+            p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight'] # Page 4
+        }
+
+        p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm0'] # Realm 1
+
+        setvar currentRealm = 5
+    }
+
+    # === Realm 5 ===
+    elif currentRealm == 5 {
+        times 4 {
+            p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight'] # Page 5
+        }
+
+        p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm1'] # Realm 2
+
+        setvar currentRealm = 0
+    }
+
+    until not p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm', 'txtTransferTimerRealm'] {
+        sleep 0.3
+    }
+
+    p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+}
+
+loop {
+    if p1 inrange "Player Object" {
+        print "Player nearby! Switching realms..."
+        call PseudoRandomRealm
+    }
+    else {
+        print "No Player detected"
+    }
+    sleep 2
+}

@@ -1,0 +1,78 @@
+# @name: fast Parchment no realm hop
+# @zone: Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis
+# @author: Discord: Zacharoni
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'selenopolis' in start text.
+
+#Start in main Selenopolis 
+#Parchment 1
+p1 tp XYZ(7652.8134765625, 7666.244140625, 192.11907958984375)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(11883.7919921875, 3570.343994140625, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(7989.18017578125, 2375.13525390625, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(5290.65234375, 5312.0234375, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(6085.1982421875, 2852.42919921875, 192.11907958984375)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(10650.0625, 7267.1171875, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(13398.67578125, 6810.84326171875, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(6678.18212890625, 6293.53369140625, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(10853.9921875, 2804.082763671875, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1
+#Parchment 
+p1 tp XYZ(13661.5458984375, 3362.052001953125, 192.11911010742188)
+sleep 1
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+sleep 1

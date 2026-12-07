@@ -1,0 +1,34 @@
+# @name: Paradox deck skip
+# @zone: Empyrea
+# @author: Discord: Small pasta dude
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.
+
+mass buypotions ifneeded
+
+# teleport to dungeon sigil
+mass teleport XYZ(-10033.759765625, 16498.3359375, 1093.6451416015625)
+sleep 1
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+
+# wait for zone change to elemental grove
+mass waitforzonechange to Empyrea/Interiors/EM_Z16_I02_ElementalGrove
+sleep 1
+
+# start combat
+p1 tp XYZ(6652.77978515625, 9639.7841796875, -74.2779541015625)
+sleep 2.0
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+
+# leaving elemental grove
+mass tp XYZ(-74.94361114501953, -2486.90625, 64.64907836914062)
+sleep 2
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange to Empyrea/EM_Z16_Husk
+sleep 1

@@ -1,0 +1,21 @@
+# @name: halfang bot
+# @zone: Grizzleheim
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Grizzleheim' in post body.
+
+mass waitforfree 
+# Enter half fangs cave
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass entitytp GH2-Boar-6-BOSS-R9
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-295.823486328125, -1817.7734375, 1.939788818359375)
+mass waitforzonechange completion
+sleep 2
+

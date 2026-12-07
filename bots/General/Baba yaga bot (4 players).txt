@@ -1,0 +1,53 @@
+# @name: Baba yaga bot (4 players)
+# @zone: General
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass usepotion 30,10
+sleep 0.5
+mass walkto XYZ(4227.35693359375, -23362.859375, 897.6666870117188)
+sleep 0.5
+mass walkto XYZ(4773.16357421875, -23821.83203125, 970.296630859375)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+sleep 0.5
+mass tp XYZ(-148.8547821044922, 3150.387451171875, -88.86508178710938)
+sleep 0.5
+p1 walkto XYZ(-292.07110595703125, 4042.567138671875, -91.19827270507812)
+sleep 5
+p2 walkto XYZ(-292.07110595703125, 4042.567138671875, -91.19827270507812)
+sleep 0.5
+p3 walkto XYZ(-292.07110595703125, 4042.567138671875, -91.19827270507812)
+sleep 0.5
+p4 walkto XYZ(-292.07110595703125, 4042.567138671875, -91.19827270507812)
+sleep 6
+mass tp XYZ(-6.572506427764893, 2336.974365234375, -73.90570068359375)
+sleep 0.5
+p1 walkto XYZ(-56.26034164428711, 1776.3258056640625, -73.90567016601562)
+sleep 0.5 
+p2 walkto XYZ(-56.26034164428711, 1776.3258056640625, -73.90567016601562)
+sleep 0.5 
+p3 walkto XYZ(-56.26034164428711, 1776.3258056640625, -73.90567016601562)
+sleep 0.5 
+p4 walkto XYZ(-56.26034164428711, 1776.3258056640625, -73.90567016601562)
+sleep 0.5
+mass waitforcombat completion
+sleep 0.5
+mass walkto XYZ(-206.76699829101562, 4101.68798828125, -73.58819580078125)
+sleep 0.5
+mass waitforzonechange completion
+sleep 0.5
+
+
+
+any<aoe>[epic] | any<trap & inc_damage>[potent] @ enemy | cleanse @ ally(1) |any<trap & inc_damage & aoe>[potent] | any<blade & out_damage>[sharp] @ self | any<blade & out_damage & aoe>[sharp] | any<global> | any<aura & out_damage> | any<shadow> | any<damage & aoe>[epic] | any<damage>[epic] @ enemy

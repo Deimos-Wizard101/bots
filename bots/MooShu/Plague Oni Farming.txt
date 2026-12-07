@@ -1,0 +1,100 @@
+# @name: Plague Oni Farming
+# @zone: MooShu
+# @author: Discord: Leaper
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones, all in MooShu.
+
+# Plague Oni farming bot; skips all quests in dungeon
+# Goes straight to final boss fights (2 of them)
+#
+# To get to Shirataki Temple Sigils quickly use this code from Mooshu world gate:
+## TP to Worldgate Door
+#mass tp XYZ(-0.98193359375, -5182.82470703125, 0.008270263671875)
+#mass waitforzonechange to MooShu/MS_Hub
+#
+## TP to Shoshun Village Pagoda
+#mass tp XYZ(11752.4287109375, 14094.3095703125, 261.1421203613281)
+#mass waitforzonechange to MooShu/Interiors/MS_WaterDojot1_Common
+#
+## TP to Shoshun Village Pagoda back door
+#mass tp XYZ(-1786.3179931640625, -1699.3704833984375, 6.103515625e-05)
+#mass waitforzonechange to MooShu/MS_Plague/MS_Plague_Hub_FarmVillage
+#kill
+####################
+# Need to know:
+# 1) Auto Dialog and Combat required
+# 2) Bot was testing while soloing; didn't try with a team
+####################
+# Start of bot code
+####################
+print 'Buy potions if required...'
+mass buypotions ifneeded
+mass usepotion 35 20
+sleep 2
+
+print 'TP to Shirataki Temple sigils...'
+mass tp XYZ(-195.17677307128906, 15846.8779296875, 702.072509765625)
+
+print 'Start of script, waiting for sigil prompt'
+#Hop on sigils
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+p1 waitforzonechange to MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace
+
+print 'TP past the locked gate...'
+mass tp XYZ(3056.7431640625, 4454.26806640625, 10.0001220703125)
+sleep 1
+
+print 'TP to shield brazier...'
+mass tp XYZ(15450.40625, 7056.72021484375, 0.00048828125)
+sleep 1
+
+print 'Activate brazier...'
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground' ] 
+mass sendkey X, 0.3
+
+print 'TP to teleporter stone...'
+mass tp XYZ(19629.978515625, 7037.109375, -146.57220458984375)
+sleep 1
+
+print 'Activate the teleporter...'
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground' ] 
+mass sendkey X, 0.3
+sleep 2
+
+print 'TP to Oni temple entrance...'
+mass tp XYZ(49492.09765625, 2122.892333984375, 1059.601318359375)
+
+################################################################
+sleep 35 # <--- WHY DOES THE ENTRANCE TO THE TEMPLE LAG SO MUCH?
+################################################################
+
+print 'TP into Ideyoshi battle'
+mass tp closestmob
+sleep 1
+
+print 'Waiting for battle completion...'
+mass waitforcombat completion
+sleep 2
+
+print 'Fight Plague Oni'
+mass sendkey W, 0.6
+
+print 'Waiting for battle completion...'
+mass waitforcombat completion
+sleep 2
+
+print '#############################################'
+print 'Attempting to relog...'
+print '#############################################'
+print ' '
+mass sendkey ESC, 0.1
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow', 'btnPlay']
+sleep 0.5
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 3

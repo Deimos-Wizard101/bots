@@ -1,0 +1,164 @@
+# @name: Night Mire Gauntlet (Based on BIGMEATYCLOUT's)
+# @zone: Housing_Gauntlet_Swamp
+# @author: Discord: V
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 3 zones, all in Housing_Gauntlet_Swamp.
+
+#Start Bot with all hooked wizards in Commons
+
+
+
+#TP Potion Vendor.
+mass tp XYZ(-4280.87060546875, 1110.05908203125, 229.00079345703125)
+
+#Interact with Potions Vendor
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+mass sendkey X, 0.1
+
+#Buy Potions
+mass waitforpath ['WorldView', 'main', 'fillallpotions']
+sleep 0.5
+mass clickwindow ['WorldView', 'main', 'fillallpotions']
+sleep 1
+
+#Exit Potion Vendor UI.
+mass clickwindow ['WorldView', 'main', 'buyAction']
+sleep 0.5
+mass clickwindow ['WorldView', 'main', 'exit']
+sleep 1.5
+
+#Interact with Potions Vendor
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+mass sendkey X, 0.1
+
+#Buy Potions
+mass waitforpath ['WorldView', 'main', 'fillallpotions']
+sleep 0.5
+mass clickwindow ['WorldView', 'main', 'fillallpotions']
+sleep 1
+
+#Exit Potion Vendor UI.
+mass clickwindow ['WorldView', 'main', 'buyAction']
+sleep 0.5
+mass clickwindow ['WorldView', 'main', 'exit']
+sleep 1
+
+#TP to Unhooked Wizard at Gauntlet.
+mass friendtp William Winterbringer   
+mass waitforzonechange completion
+
+
+#Enter Gauntlet.
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#TP to Pick up Quest
+mass tp XYZ(-689.3012084960938, 2254.243408203125, 991.84326171875)
+sleep 3
+
+#Second TP to Talk to Delphine
+mass tp XYZ(200.87831115722656, 279.0671081542969, 1392.4176025390625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 3
+
+#TP to Boat
+mass tp XYZ(695.2225952148438, 1421.4595947265625, 833.744384765625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+
+#Zone Change Into Next Part
+mass waitforzonechange to Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int02
+sleep 3
+
+#TP Quest
+mass tp XYZ(2911.966796875, 17257.16796875, 1110.499755859375)
+sleep 3
+
+#TP Quest Again
+mass tp XYZ(486.81280517578125, 17404.98046875, 1388.0765380859375)
+sleep 4
+
+
+
+#First Mob Fight
+mass tp closestmob
+mass waitforcombat completion
+sleep 3
+
+mass sendkey D, 0.3
+sleep 2
+
+#Second Mob Fight
+mass tp XYZ(-6858.736328125, 16708.33984375, 1463.119384765625)
+sleep 3
+
+#Second Mob Fight
+mass tp closestmob
+mass waitforcombat completion
+sleep 3
+
+mass sendkey D, 0.3
+sleep 2
+
+#TP to Continue Quest
+mass tp XYZ(-13951.2958984375, 19037.958984375, 1075.850830078125)
+sleep 2
+mass sendkey D, 0.3
+sleep 6
+
+#Boss Fight
+mass usepotion
+mass tp closestmob
+mass waitforcombat completion
+sleep 4
+
+
+#TP to Continue Quest
+mass tp XYZ(-11695.2666015625, 24074.0078125, 1300.925048828125)
+sleep 5
+
+
+#Fourth Mob Fight
+mass tp closestmob
+mass waitforcombat completion
+sleep 3
+
+#tp to zone final boss
+mass tp XYZ(-8919.30078125, 25636.03125, 1241.754150390625)
+mass waitforzonechange Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int03
+sleep 3
+
+#TP to Continue Quest
+mass tp XYZ(-6974.9306640625, 26231.58984375, 1265.609619140625)
+sleep 3
+
+#Final Boss Fight
+mass usepotion 90, 80
+mass tp closestmob
+mass waitforcombat completion
+sleep 4
+
+#TP to Boat Zone Change
+mass tp XYZ(-3830.61865234375, 27242.060546875, 1102.132568359375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange to Housing_Gauntlet_Swamp/HG_Gauntlet_Swamp_Int01
+sleep 2
+
+#TP to Talk to Delphine
+mass tp XYZ(203.7227325439453, 273.6031799316406, 1392.4266357421875)
+sleep 2
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 6
+
+mass sendkey END, 0.3
+sleep 15
+mass usepotion 90, 80
+sleep 2

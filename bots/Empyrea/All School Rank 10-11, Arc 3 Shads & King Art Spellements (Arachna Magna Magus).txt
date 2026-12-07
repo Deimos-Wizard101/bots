@@ -1,0 +1,349 @@
+###deimos_expertmode
+# @name: All School Rank 10-11, Arc 3 Shads & King Art Spellements (Arachna Magna Magus)
+# @zone: Empyrea
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.
+
+#COMBAT (ENABLED).
+#START ANYWHERE IN EMPYREA.
+#LOCK ALL ELIXIR IN BAGPACKS.
+#DORMS EQUIPPED.
+#USE SIGIL GROUP.
+
+
+
+loadplaystyle `
+"Backdraft - Amulet" @ boss | "Feint Mass - Amulet" | Meteor[Epic] | Tempest[Epic] | Sunbird[Epic] @ boss
+`
+
+
+
+
+#P1 TO P4
+block load {
+             p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+          times 10 {
+                   p1:p2:p3:p4 sendkey X, 0.1
+}
+  sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, 0.1
+}
+
+
+
+
+
+block elixir { 
+               p1:p2:p3:p4 sendkey B, .1
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+               p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+               p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+               p1:p2:p3:p4 sendkey B, .1
+}
+
+
+
+
+
+block scale {
+#AREA
+if not p1:p2:p3:p4 inzone Empyrea/EM_Z16_Husk {
+                                                until p1:p2:p3:p4 inzone Empyrea/EM_Z00_Aeriel_HUB {
+                                                                                                     p1:p2:p3:p4 sendkey END, .1
+ }
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+if p1:p2:p3:p4 inzone Empyrea/EM_Z00_Aeriel_HUB {
+ while not p1:p2:p3:p4 hasxyz XYZ(4621.644, -4070.618, -29.499) {
+                                                                 p1:p2:p3:p4 tp XYZ(4621.644, -4070.618, -29.499)
+ }
+                                                  #STREAMPORTAL TO HUSK
+                                                  p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p1:p2:p3:p4 sendkey X
+                                                  p1:p2:p3:p4 sendkey X, .1
+                                                  p1:p2:p3:p4 sendkey X, .1
+                                                  p1:p2:p3:p4 waitforpath  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p1 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p2 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p3 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p4 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p1:p2:p3:p4 waitforpath  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p1 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p2 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p3 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p4 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p1:p2:p3:p4 waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p3 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p4 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  call load
+}
+
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(10653.045, 17022.134, 3065.185) {
+ times 2 {
+                                                                   p1:p2:p3:p4 tp XYZ(10653.045, 17022.134, 3065.185)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X, .1
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call x
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call load
+
+
+
+#SCALE OF KNOWLEDGE
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                   call elixir
+
+         sleep .5
+         p1 tp XYZ(-304.162, -1360.196, 15.882)
+         p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p1 sendkey X
+         p1 sendkey X, 0.1
+         p1 sendkey X, 0.1
+         p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p2 tp XYZ(-304.162, -1360.196, 15.882)
+         p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p2 sendkey X
+         p2 sendkey X, 0.1
+         p2 sendkey X, 0.1
+         p2 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p3 tp XYZ(-304.162, -1360.196, 15.882)
+         p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p3 sendkey X
+         p3 sendkey X, 0.1
+         p3 sendkey X, 0.1
+         p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+         p4 tp XYZ(-304.162, -1360.196, 15.882)
+         p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+         p4 sendkey X
+         p4 sendkey X, 0.1
+         p4 sendkey X, 0.1
+         p4 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+         sleep 1
+}
+
+
+
+#EXIT
+while not p1:p2:p3:p4 hasxyz XYZ(5.574, -2383.991, 13.561) {
+ times 2 {
+                                                             p1:p2:p3:p4 tp XYZ(5.574, -2383.991, 13.561)
+ }
+}
+
+p1 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p2 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p2 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p3 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p3 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p4 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+until p1:p2:p3:p4 inzone Empyrea/EM_Z16_Husk {
+                                               sleep 1
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+
+
+block dungeon {
+#POTIONS
+p1:p2:p3:p4 buypotions ifneeded
+
+if p1 healthbelow 40% {
+     p1 usepotion
+}
+if p2 healthbelow 40% {
+     p2 usepotion
+}
+if p3 healthbelow 40% {
+     p3 usepotion
+}
+if p4 healthbelow 40% {
+     p4 usepotion
+}
+
+if p1 manabelow 9% {
+     p1 usepotion
+}
+if p2 manabelow 9% {
+     p2 usepotion
+}
+if p3 manabelow 9% {
+     p3 usepotion
+}
+if p4 manabelow 9% {
+     p4 usepotion
+}
+
+
+
+#HUSK
+if not p1:p2:p3:p4 inzone Empyrea/EM_Z16_Husk {
+                                                    until p1:p2:p3:p4 inzone Empyrea/EM_Z00_Aeriel_HUB {
+                                                                                                         p1:p2:p3:p4 sendkey END, 0.1
+ }
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+              p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+if p1:p2:p3:p4 inzone Empyrea/EM_Z00_Aeriel_HUB {
+ while not p1:p2:p3:p4 hasxyz XYZ(4621.644, -4070.618, -29.499) {
+                                                                 p1:p2:p3:p4 tp XYZ(4621.644, -4070.618, -29.499)
+ }
+                                                  #STREAMPORTAL TO HUSK
+                                                  p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                  p1:p2:p3:p4 sendkey X
+                                                  p1:p2:p3:p4 sendkey X, .1
+                                                  p1:p2:p3:p4 sendkey X, .1
+                                                  p1:p2:p3:p4 waitforpath  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p1 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p2 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p3 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p4 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+                                                  p1:p2:p3:p4 waitforpath  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p1 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p2 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p3 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p4 clickwindow  ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                                                  p1:p2:p3:p4 waitforpath ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p3 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  p4 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+                                                  call load
+}
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(-10125.313, 16382.659, 1093.645) {
+ times 2 {
+                                                                    p1:p2:p3:p4 tp XYZ(-10125.313, 16382.659, 1093.645)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3:p4 sendkey X, .1
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call x
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+call load
+
+
+
+#ARACHNA MAGNA MAGUS
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 #TURN PROTOCOL DONOTCHANGE
+                                 p1 tp XYZ(6547.368, 9520.941, -74.277)
+                                 p2 tp XYZ(6547.368, 9520.941, -74.277)
+                                 p3 tp XYZ(6547.368, 9520.941, -74.277)
+                                 p4 tp XYZ(6547.368, 9520.941, -74.277)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+
+
+#EXIT
+if not p1:p2:p3:p4 incombat {
+                              while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+                                         p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+}
+
+while not p1:p2:p3:p4 hasxyz XYZ(-107.579, -2751.010, 112.126) {
+ times 2 {
+                                                                 p1:p2:p3:p4 tp XYZ(-107.579, -2751.010, 112.126)
+ }
+}
+
+p1 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p2 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p2 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p3 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p3 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p4 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+until p1:p2:p3:p4 inzone Empyrea/EM_Z16_Husk {
+                                               sleep 1
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+
+
+###START HERE###
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                   call scale
+} else { 
+         call dungeon
+}

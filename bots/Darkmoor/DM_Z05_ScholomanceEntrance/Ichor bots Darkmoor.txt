@@ -1,0 +1,179 @@
+###deimos_expertmode
+# @name: Ichor bots Darkmoor
+# @zone: Darkmoor/DM_Z05_ScholomanceEntrance
+# @author: Discord: Haaris
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+block P1_Handle_Ichor {
+	print "p1 found ichor. Gathering..."
+	p1 entitytp Slime
+	sleep 0.5
+	times 10 {
+		if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			exitloop
+		}
+		sleep 0.5
+	}
+	if NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		print "p1: ERROR: Window missing. Skipping."
+		exitblock
+	}
+	p1 sendkey X, 0.1
+	print "p1 gather complete. Allowing ichor to respawn..."
+	sleep 4
+}
+
+block P2_Handle_Ichor {
+	print "p2 found ichor. Gathering..."
+	p2 entitytp Slime
+	sleep 0.5
+	times 10 {
+		if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			exitloop
+		}
+		sleep 0.5
+	}
+	if NOT p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		print "p2: ERROR: Window missing. Skipping."
+		exitblock
+	}
+	p2 sendkey X, 0.1
+	print "p2 gather complete. Allowing ichor to respawn..."
+	sleep 4
+}
+
+block P3_Handle_Ichor {
+	print "p3 found ichor. Gathering..."
+	p3 entitytp Slime
+	sleep 0.5
+	times 10 {
+		if p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			exitloop
+		}
+		sleep 0.5
+	}
+	if NOT p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		print "p3: ERROR: Window missing. Skipping."
+		exitblock
+	}
+	p3 sendkey X, 0.1
+	print "p3 gather complete. Allowing ichor to respawn..."
+	sleep 4
+}
+
+block P4_Handle_Ichor {
+	print "p4 found ichor. Gathering..."
+	p4 entitytp Slime
+	sleep 0.5
+	times 10 {
+		if p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			exitloop
+		}
+		sleep 0.5
+	}
+	if NOT p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		print "p4: ERROR: Window missing. Skipping."
+		exitblock
+	}
+	p4 sendkey X, 0.1
+	print "p4 gather complete. Allowing ichor to respawn..."
+	sleep 4
+}
+
+# Reusable block for processing a location
+block Process_Location {
+	until p1 hasxyz target_loc {
+		p1 tp target_loc
+	}
+	if p1 inrange "Slime" {
+		call P1_Handle_Ichor
+	}
+	
+	if playercount > 1 {
+		until p2 hasxyz target_loc {
+			p2 tp target_loc
+		}
+		if p2 inrange "Slime" {
+			call P2_Handle_Ichor
+		}
+	}
+	
+	if playercount > 2 {
+		until p3 hasxyz target_loc {
+			p3 tp target_loc
+		}
+		if p3 inrange "Slime" {
+			call P3_Handle_Ichor
+		}
+	}
+	
+	if playercount > 3 {
+		until p4 hasxyz target_loc {
+			p4 tp target_loc
+		}
+		if p4 inrange "Slime" {
+			call P4_Handle_Ichor
+		}
+	}
+}
+
+# --- STARTUP SANITY CHECK ---
+print "Verifying zone..."
+setvar resync = 0
+
+if NOT p1 inzone Darkmoor/DM_Z05_ScholomanceEntrance {
+	setvar resync = 1
+}
+
+if playercount > 1 {
+	if NOT p2 inzone Darkmoor/DM_Z05_ScholomanceEntrance {
+		setvar resync = 1
+	}
+}
+
+if playercount > 2 {
+	if NOT p3 inzone Darkmoor/DM_Z05_ScholomanceEntrance {
+		setvar resync = 1
+	}
+}
+
+if playercount > 3 {
+	if NOT p4 inzone Darkmoor/DM_Z05_ScholomanceEntrance {
+		setvar resync = 1
+	}
+}
+
+if resync == 1 {
+    print "FATAL: Clients not in Darkmoor/DM_Z05_ScholomanceEntrance."
+    kill
+}
+
+print "Zone verified. Starting loop."
+
+# --- MAIN GATHERING LOOP ---
+loop {
+	# Location 1
+	setvar target_loc = XYZ(1078.883, -86.421, 0.999)
+	call Process_Location
+
+	# Location 2
+	setvar target_loc = XYZ(-222.099, 6016.453, 0.894)
+	call Process_Location
+
+	# Location 3
+	setvar target_loc = XYZ(6537.844, 4219.112, 375.722)
+	call Process_Location
+
+	# Location 4
+	setvar target_loc = XYZ(-4223.474, 9408.277, 500.045)
+	call Process_Location
+
+	# Location 5
+	setvar target_loc = XYZ(4128.030, 9599.341, 485.015)
+	call Process_Location
+
+	print "Cycle complete. Restarting."
+	sleep 0.5
+}

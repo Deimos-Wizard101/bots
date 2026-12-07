@@ -1,0 +1,21 @@
+# @name: Pink Dandelion Drop Farm
+# @zone: Krokotopia/KT_Pyramid/KT_PalaceOfFire
+# @author: Discord: Verethragna
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'palace of fire' in post body.
+
+##Akori Nirini Palace of Fire Krokotopia Pink Dandelion##
+
+mass tp XYZ(11930.966796875, -23122.02734375, 0.0)
+sleep 3
+mass sendkey X,0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-58.15391540527344, 160.1186981201172, -222.0225067138672)
+mass waitforcombat completion
+mass tp XYZ(-58.15391540527344, 160.1186981201172, -222.0225067138672)
+sleep 2 
+mass tp XYZ(-26.369409561157227, 3051.506103515625, 89.034912109375)
+mass waitforzonechange completion
+sleep 2

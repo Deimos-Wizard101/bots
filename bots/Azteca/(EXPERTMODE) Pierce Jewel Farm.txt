@@ -1,0 +1,80 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Pierce Jewel Farm
+# @zone: Azteca
+# @author: Discord: def3c
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Azteca.
+
+block farming {
+	times 200 {
+		if p1 inzone Azteca/AZ_Z07_TierraDeBrea {
+			p1 tp XYZ(4968.99169921875, 4495.6279296875, 2837.913330078125)
+			log "Test" 
+			while not p1 incombat {
+				log "EntityTp"
+				p1 tp XYZ(3980.01513671875, 5609.8720703125, 2821.822265625)
+				sleep 3
+			}
+			sleep 1
+			if p1 incombat {
+				p1 waitforcombat completion
+				sleep 1
+			}
+			if not p1 incombat {
+				p1 sendkey D, 1
+				p1 sendkey A, 1
+			}
+			if p1 healthbelow 31% {
+				times 3 {
+					p1 entitytp health
+				}
+			}
+			if p1 manabelow 31% {
+				p1 tp XYZ(5607.08056640625, 4735.01953125, 2837.9130859375) 
+				p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+				until p1 inzone Azteca/AZ_Z00_Zocalo {
+					p1 sendkey END, 0.1
+				}
+				until not p1 loading {
+					sleep 2
+				}
+				if p1 inzone Azteca/AZ_Z00_Zocalo {
+					p1 tp XYZ(127.5952377319336, 4353.0322265625, 0.636627197265625)
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 tp XYZ(-3851.4462890625, 5296.4052734375, 4.58135986328125)
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 tp XYZ(304.52978515625, 8363.7216796875, 276.00555419921875)
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					until p1 inzone Azteca/AZ_Z07_TierraDeBrea {
+						p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+					}
+					until not p1 loading {
+						sleep 2
+					}
+				}
+			}
+			sleep 3
+		}
+	}
+}
+
+# Bot 
+call farming
+p1 tp XYZ(5607.08056640625, 4735.01953125, 2837.9130859375)
+kill

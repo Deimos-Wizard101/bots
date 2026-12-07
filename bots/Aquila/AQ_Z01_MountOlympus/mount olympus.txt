@@ -1,0 +1,201 @@
+# @name: mount olympus
+# @zone: Aquila/AQ_Z01_MountOlympus
+# @author: Discord: trevor
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+sleep 4
+mass usepotion 25 20
+mass tp XYZ(31.02548599243164, 3865.11669921875, -112.27725219726562) #TP To Entrance
+sleep 1
+mass walkto XYZ(-716.160400390625, 4365.54443359375, -89.76168823242188) #Walk To Entrance
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(321.2823791503906, 563.1083984375, -68.2872314453125) #First Dialouge Athena
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(6020.9541015625, 8296.0888671875, -10.139617919921875) #TP to Sun Chamber Entrance
+sleep 1
+mass walkto XYZ(6638.83251953125, 8298.6162109375, -10.13958740234375) #Walk into Sun Chamber
+mass waitforzonechange completion
+sleep 3
+mass walkto XYZ(292.36859130859375, -156.22694396972656, -32.83367919921875) #Walk to Apollo Brightone
+mass waitforcombat completion #Wait for first battle to end
+sleep 3
+mass tp XYZ(-210.4806365966797, 1366.5594482421875, -9.16357421875) #Collect First Legion Token
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-167.6451416015625, -1767.685546875, 109.26507568359375) #Back to Sun Chamber Entrance
+sleep 1
+mass walkto XYZ(-173.7251434326172, -2463.28759765625, 109.26504516601562) #Walk back to Main Chamber
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(321.2823791503906, 563.1083984375, -68.2872314453125) #Second Dialouge Athena
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-5944.08251953125, 8313.3408203125, -10.1395263671875) #TP to Moon Chamber Entrance
+sleep 1
+mass walkto XYZ(-6646.81298828125, 8316.1650390625, -10.139556884765625) #Walk into Moon Chamber
+mass waitforzonechange completion
+sleep 3
+mass walkto XYZ(-6.926186561584473, -427.3178405761719, -34.197479248046875) #Walk to Crescent Moon Centaur
+mass waitforcombat completion #Wait for second battle to end
+sleep 3
+mass tp XYZ(-177.12864685058594, 1538.093505859375, 4.130340576171875) #Collect second Legion Token
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-188.50946044921875, -1791.1590576171875, 109.26507568359375) #Back to Moon Chamber Entrance
+sleep 1
+mass walkto XYZ(-152.8975067138672, -2439.98193359375, 109.26504516601562) #Walk back to Main Chamber
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(321.2823791503906, 563.1083984375, -68.2872314453125) #Third Dialouge Athena
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(1468.41748046875, 11957.8974609375, 317.9504699707031) #Locate Sky Balcony
+sleep 3
+mass walkto XYZ(495.8193054199219, 13191.923828125, 317.76385498046875) #Walk to Praetorian Guard
+mass waitforcombat completion #Wait for third battle to end
+sleep 3
+mass tp XYZ(817.8468017578125, 15263.9736328125, 317.7624206542969) #Collect third Legion Token
+sleep 3
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(321.2823791503906, 563.1083984375, -68.2872314453125) #Fourth Dialouge Athena
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(44.790626525878906, 11452.162109375, -1446.0009765625) #First Dialouge Eris Golden Apple
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-16.1962947845459, 10016.048828125, -1671.3897705078125) #TP to Puzzle
+sleep 1
+mass walkto XYZ(445.8643493652344, 8809.625, -1671.3843994140625) #Carthaginian Elephant
+sleep 3
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-16.1962947845459, 10016.048828125, -1671.3897705078125) #TP to Puzzle
+sleep 5
+mass walkto XYZ(-521.7903442382812, 8823.796875, -1671.384521484375) #Minotaur Warrior
+sleep 3
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-16.1962947845459, 10016.048828125, -1671.3897705078125) #TP to Puzzle
+sleep 5
+mass walkto XYZ(-14.451842308044434, 8962.6787109375, -1671.385009765625) #Ophidian Archer
+sleep 3
+mass sendkey X, 0.1
+sleep 8
+mass tp XYZ(321.2823791503906, 563.1083984375, -68.2872314453125) #Fifth Dialouge Athena
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-7.750188827514648, 13085.9462890625, -1290.588134765625) #TP to Hall of Watchful Eye
+sleep 1
+mass walkto XYZ(-42.83603286743164, 13664.3427734375, -1290.588134765625) #Walk into Hall of Watchful Eye
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(27.02947998046875, -2044.34033203125, -6.103515625e-05) #TP to Elite Cyclops
+sleep 1
+mass walkto XYZ(205.49172973632812, -472.24359130859375, 0.0) #Walk to Elite Cyclops
+mass waitforcombat completion #Wait for fourth battle to end
+sleep 3
+mass tp XYZ(-7.469956398010254, 4493.48779296875, 200.00015258789062) #TP to Hephaetus Chamber Entrance
+sleep 1
+mass walkto XYZ(12.203959465026855, 5024.92333984375, 200.00021362304688) #Walk into Hephaetus Chamber
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4.722148895263672, 912.385009765625, 100.00003051757812) #First Dailouge Hephaetus
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-6.822444438934326, -1128.474609375, 0.0) #TP Hephaetus Exit
+sleep 1
+mass walkto XYZ(-18.25644302368164, -1394.8074951171875, -3.0517578125e-05) #Walk to Hephaetus Exit
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-20.71957778930664, -4596.21240234375, 200.0001220703125) #TP Hall of Watchful Eye Exit
+sleep 1
+mass walkto XYZ(-16.91995620727539, -4974.19482421875, 200.00018310546875) #Walk to Hall of Watchful Eye Exit
+mass waitforzonechange completion
+sleep 1
+mass tp  XYZ(-1401.0206298828125, -1094.625732421875, -68.2862548828125) #Bronze Eagle near Entrance
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass tp  XYZ(-4917.24072265625, 6168.06201171875, -10.138031005859375)#Bronze Eagle near Moon Chamber
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass tp  XYZ(-2558.802001953125, 12323.890625, -979.5344848632812) #Bronze Eagle near Hall of the Watchful Eye
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass tp  XYZ(6638.83251953125, 8298.6162109375, -10.13958740234375)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(416.3132019042969, -2190.727783203125, 109.26507568359375) #Bronze Eagle inside Sun chamber
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-186.76141357421875, -2544.649658203125, 109.26504516601562)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-7.750188827514648, 13085.9462890625, -1290.588134765625) #TP to Hall of Watchful Eye
+sleep 1
+mass walkto XYZ(-42.83603286743164, 13664.3427734375, -1290.588134765625) #Walk into Hall of Watchful Eye
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-7.469956398010254, 4493.48779296875, 200.00015258789062) #TP to Hephaetus Chamber Entrance
+sleep 1
+mass walkto XYZ(12.203959465026855, 5024.92333984375, 200.00021362304688) #Walk into Hephaetus Chamber
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4.722148895263672, 912.385009765625, 100.00003051757812) #First Dailouge Hephaetus
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-6.822444438934326, -1128.474609375, 0.0) #TP Hephaetus Exit
+sleep 1
+mass walkto XYZ(-18.25644302368164, -1394.8074951171875, -3.0517578125e-05) #Walk to Hephaetus Exit
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-20.71957778930664, -4596.21240234375, 200.0001220703125) #TP Hall of Watchful Eye Exit
+sleep 1
+mass walkto XYZ(-16.91995620727539, -4974.19482421875, 200.00018310546875) #Walk to Hall of Watchful Eye Exit
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-83.91883087158203, 15179.802734375, 317.7624816894531) #TP to Hall of Battle Entrance
+sleep 1
+mass walkto XYZ(37.06023406982422, 15693.7138671875, 317.76214599609375) #Walk into Hall of Battle
+mass waitforzonechange completion
+sleep 5
+mass tp XYZ(-61.80352020263672, -1564.262451171875, 6.103515625e-05) #TP to Ares Savage Spear
+sleep 1
+mass walkto XYZ(200.911376953125, -642.9917602539062, 0.0) #Walk to Ares Savage Spear
+mass waitforcombat completion #Wait for fifth battle to end
+sleep 3
+mass tp XYZ(-17.229887008666992, 4586.052734375, 200.00021362304688) #TP to Throne Room Entrance
+sleep 1
+mass walkto XYZ(21.03279685974121, 5018.92919921875, 200.00018310546875) #Walk to Throne Room
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(16.868942260742188, -1952.8955078125, 0.171295166015625) #TP to Zeus Skyfather
+sleep 1
+mass walkto XYZ(124.8164291381836, -571.0682373046875, 0.1695556640625) #Walk to Zeus Skyfather
+mass waitforcombat completion #Wait for sixth battle to end
+sleep 3
+mass tp XYZ(-1219.591064453125, 730.7122802734375, 0.172882080078125) #TP to Teleporter
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion #Back to Garden of Hesperides
+sleep 1

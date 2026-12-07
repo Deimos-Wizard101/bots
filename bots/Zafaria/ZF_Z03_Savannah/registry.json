@@ -1,0 +1,27 @@
+{
+  "zone": "Zafaria/ZF_Z03_Savannah",
+  "world": "Zafaria",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Iklaw Warrior Bot",
+      "zone": "Zafaria/ZF_Z03_Savannah",
+      "world": "Zafaria",
+      "author": "Discord: S〽ojo",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Iklaw Warrior'.",
+      "path": "bots/Zafaria/ZF_Z03_Savannah/Iklaw Warrior Bot.txt"
+    },
+    {
+      "name": "SAVANNAH GARDEN(BLACK LOTUS,MANDRAKES, MIST WOOD, ETC.))",
+      "zone": "Zafaria/ZF_Z03_Savannah",
+      "world": "Zafaria",
+      "author": "Discord: PEARL FISH",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Zafaria/ZF_Z03_Savannah/SAVANNAH GARDEN(BLACK LOTUS,MANDRAKES, MIST WOOD, ETC.)).txt"
+    }
+  ]
+}

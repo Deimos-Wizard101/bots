@@ -1,0 +1,185 @@
+###deimos_expertmode
+# @name: Seeds lock or unlock in backpack
+# @zone: General
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#Pretty easy bot, lock or unlocks your desired seeds.
+#to choose the seeds, inside notepad or VScode, CTRL+H, replace : "evil" with whatever you want inbetween those "". Ex. "couch" than do replace all
+#Setvar True if you want to unlock seeds, False if you want to block seeds
+
+setvar unlock = ###
+
+### lock
+block lock {
+    sendkey B
+    sendkey U
+    sleep 1
+    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Tab_Seed'] {
+        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Tab_Seed']
+        sleep 1
+        loop {
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock0'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_2'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_2'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock1'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_2']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_3'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_3'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock2'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_3']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_4'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_4'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock3'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_4']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_5'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_5'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock4'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_5']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_6'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_6'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock5'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_6']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_7'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_7'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock6'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_7']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_8'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_8'] contains "evil" {
+                    if not windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock7'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_8']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if not windowdisabled ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'rightscroll'] {
+                clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'rightscroll'] 
+            } else {
+                print done
+                kill
+            }
+        }
+    }
+}
+
+### unlock
+block unlock {
+    sendkey B
+    sendkey U 
+    sleep 1
+    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Tab_Seed'] {
+        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Tab_Seed']
+        sleep 1
+        loop {
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock0'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_2'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_2'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock1'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_2']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_3'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_3'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock2'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_3']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_4'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_4'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock3'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_4']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_5'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_5'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock4'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_5']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_6'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_6'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock5'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_6']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_7'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_7'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock6'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_7']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_8'] {
+                if windowtext ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_8'] contains "evil" {
+                    if windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'lock7'] {
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_8']
+                        clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Lock_Item']
+                    }
+                }
+            }
+            if not windowdisabled ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'rightscroll'] {
+                clickwindow ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'rightscroll'] 
+            } else {
+                print done
+                kill
+            }
+        }
+    }
+}
+### bot setup ###
+if unlock = true {
+    call unlock
+} else {
+    call lock
+}

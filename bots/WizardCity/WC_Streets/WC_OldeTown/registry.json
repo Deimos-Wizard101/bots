@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity/WC_Streets/WC_OldeTown",
   "world": "WizardCity",
-  "count": 3,
+  "count": 4,
   "bots": [
     {
       "name": "Foulgaze",
@@ -32,6 +32,16 @@
       "clients": "==1",
       "description": "# PublishTest1\nThis is a test of the Deimos bot registry system.",
       "path": "bots/WizardCity/WC_Streets/WC_OldeTown/PublishTest1.txt"
+    },
+    {
+      "name": "teamup kiosk bot",
+      "zone": "WizardCity/WC_Streets/WC_OldeTown",
+      "world": "WizardCity",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'olde town' in post body.",
+      "path": "bots/WizardCity/WC_Streets/WC_OldeTown/teamup kiosk bot.txt"
     }
   ]
 }

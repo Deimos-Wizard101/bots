@@ -1,0 +1,135 @@
+# @name: Celestia Zeke Bot
+# @zone: Celestia
+# @author: Discord: V
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass tp XYZ(3733.969970703125, 7683.9228515625, -949.7001342773438)
+sleep 3
+
+#TP Basecamp lizard
+mass tp XYZ(-1572.470947265625, 14746.623046875, -1099.699951171875)
+sleep 2
+
+mass tp XYZ(-4403.17529296875, 12438.333984375, -971.776611328125)
+
+mass waitforzonechange from Celestia/CL_Hub
+sleep 1
+
+#TP Survey Camp Lizard
+mass tp XYZ(11972.326171875, 1983.9949951171875, 0.0)
+sleep 2
+
+mass tp XYZ(30982.439453125, -8849.0546875, -1165.071044921875)
+
+mass waitforzonechange to Celestia/CL_Z02_Crab_Realm
+sleep 1
+
+#TP Grotto Lizard
+mass tp XYZ(173.8291015625, 14365.86328125, -898.289306640625)
+sleep 2
+
+mass sendkey END, 0.3
+
+mass waitforzonechange from Celestia/CL_Z02_Crab_Realm
+sleep 1
+
+mass tp XYZ(-12.437240600585938, 9532.8603515625, -899.699951171875)
+
+mass waitforzonechange to Celestia/CL_Z03_District_Of_The_Stars
+sleep 1
+
+#TP District of the Stars Lizard
+mass tp XYZ(-17487.087890625, 8285.8203125, -810.6478271484375)
+sleep 2
+
+mass tp XYZ(-15.563039779663086, 8715.783203125, 353.8575744628906)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+
+mass waitforzonechange from Celestia/CL_Z03_District_Of_The_Stars
+sleep 1
+
+#TP Stellarium Lizard
+mass tp XYZ(5791.125, 12634.2333984375, 3.0517578125e-05)
+sleep 7
+
+mass sendkey END, 0.3
+
+mass waitforzonechange to Celestia/CL_Hub
+sleep 1
+
+mass tp XYZ(6234.41064453125, 7657.8408203125, -702.584228515625)
+mass waitforzonechange from Celestia/CL_Hub
+sleep 1
+
+#TP Stormriven Lizard
+mass tp XYZ(-1349.3106689453125, -5332.6064453125, -1543.002685546875)
+sleep 2
+
+mass tp XYZ(-10627.626953125, 162.19961547851562, -1603.6328125)
+sleep 2
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+
+mass waitforzonechange to Celestia/CL_Z07_Storm_Lord_Temple
+sleep 1
+
+#TP Stormriven Hall Lizard
+mass tp XYZ(8375.923828125, -850.5218505859375, 0.0)
+sleep 17
+
+mass sendkey END, 0.3
+mass waitforzonechange from Celestia/CL_Z07_Storm_Lord_Temple
+sleep 1
+
+mass tp XYZ(-650.5797119140625, 11095.814453125, -899.699951171875)
+
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+
+mass waitforzonechange to Celestia/CL_Z08_Temple_Of_The_Moon/MoonC1
+sleep 1
+
+#TP Portico Lizard
+mass tp XYZ(4930.05712890625, 10081.51171875, -1187.51708984375)
+sleep 2
+
+mass tp XYZ(-1.071532964706421, -699.8046875, -0.3732300102710724)
+
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+sleep 1
+mass sendkey ENTER, 0.1
+
+mass waitforzonechange from Celestia/CL_Z08_Temple_Of_The_Moon/MoonC1
+sleep 1
+
+mass tp XYZ(4432.75146484375, 12427.931640625, -974.624267578125)
+mass waitforzonechange to Celestia/CL_Z09_Science_Center
+sleep 1
+
+#TP Science Center Lizard
+mass tp XYZ(-11263.697265625, 29784.02734375, -738.7706298828125)
+sleep 2
+
+mass tp XYZ(-1544.028076171875, -7058.56103515625, -159.75106811523438)
+mass waitforzonechange from Celestia/CL_Z09_Science_Center
+sleep 1
+
+mass tp XYZ(2631.3095703125, 16227.5390625, -948.283447265625)
+mass waitforzonechange to Celestia/CL_Z10_Kingdom_Of_The_Crabs
+sleep 1
+
+mass tp XYZ(-1621.114501953125, 37018.28515625, -90.10148620605469)
+sleep 2
+mass tp XYZ(185.9302978515625, -208.2376708984375, 15.895843505859375)
+
+mass waitforzonechange from Celestia/CL_Z10_Kingdom_Of_The_Crabs
+sleep 1
+
+mass tp XYZ(3733.969970703125, 7683.9228515625, -949.7001342773438)
+kill
+
+
+

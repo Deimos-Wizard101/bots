@@ -1,0 +1,200 @@
+# @name: Rate my stitch bot
+# @zone: WizardCity/WC_Shop_Area
+# @author: Discord: Tranzmuter (Luke)
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'shopping district' in start text.
+
+# To maxwell sharp
+p1 tp XYZ(-88.98875427246094, -2948.638427734375, -0.156951904296875)
+
+# Wait for UI
+p1 waitforwindow ['WorldView', 'NPCRangeWin']
+sleep 1
+p1 sendkey X, 0.2
+sleep 2
+
+# click rate my stitch
+p1 waitforwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+# click rate an outfit
+p1 waitforwindow ['WorldView', 'RateMyStitchMainWindow', 'RateOutfitButton']
+sleep 1
+p1 clickwindow ['WorldView', 'RateMyStitchMainWindow', 'RateOutfitButton']
+
+# click event outfit rating
+p1 waitforwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'EventCheckBox']
+sleep 1
+p1 clickwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'EventCheckBox']
+sleep 0.5
+p1 clickwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'ChooseTypeButton']
+
+# THIS IS IMPORTANT
+sleep 5
+
+#event fit 1
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 1"
+sleep 5
+
+#event fit 2
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 2"
+sleep 5
+
+#event fit 3
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 3"
+sleep 5
+
+#event fit 4
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 4"
+sleep 5
+
+#event fit 5
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 5"
+sleep 5
+
+#event fit 6
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 6"
+sleep 5
+
+#event fit 7
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 7"
+sleep 5
+
+#event fit 8
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 8"
+sleep 5
+
+#event fit 9
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "event fit 9"
+sleep 5
+
+#event fit 10
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'CloseDisplayOutfitButton']
+print "event fit 10"
+sleep 5
+
+# Wait for Maxwell UI
+p1 waitforwindow ['WorldView', 'NPCRangeWin']
+sleep 1
+p1 sendkey X, 0.2
+sleep 2
+
+# click rate my stitch
+p1 waitforwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+# click rate an outfit
+p1 waitforwindow ['WorldView', 'RateMyStitchMainWindow', 'RateOutfitButton']
+sleep 1
+p1 clickwindow ['WorldView', 'RateMyStitchMainWindow', 'RateOutfitButton']
+
+# click overall outfit rating
+p1 waitforwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'EventCheckBox']
+sleep 1
+p1 clickwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'OverallCheckBox']
+sleep 0.5
+p1 clickwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'ChooseTypeButton']
+
+# THIS IS IMPORTANT
+sleep 5
+
+#overall fit 1
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "overall fit 1"
+sleep 5
+
+#overall fit 2
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "overall fit 2"
+sleep 5
+
+#overall fit 3
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "overall fit 3"
+sleep 5
+
+#overall fit 4
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+print "overall fit 4"
+sleep 5
+
+#overall fit 5
+p1 waitforwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star5Button']
+sleep 5
+p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'CloseDisplayOutfitButton']
+print "overall fit 5"
+sleep 5
+
+print "completed"
+
+kill

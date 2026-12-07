@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/KR_Z01_SilentMarket",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Khrys Part One and Two Zeke Bot",
+      "zone": "Khrysalis/KR_Z01_SilentMarket",
+      "world": "Khrysalis",
+      "author": "Discord: DooF",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'silent market' in start text.",
+      "path": "bots/Khrysalis/KR_Z01_SilentMarket/Khrys Part One and Two Zeke Bot.txt"
+    }
+  ]
+}

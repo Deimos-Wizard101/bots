@@ -1,0 +1,506 @@
+###deimos_expertmode
+# @name: Portal of Peril Credit, Team-Up & Sigil
+# @zone: WizardCity, MonthlyEvents
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 7 zones across 2 worlds.
+
+#DIALOGUE & COMBAT (ENABLED).
+#SUPPORTS P1 ONLY.
+#UTILIZES TEAM-UP.
+#START ANYWHERE.
+#DORMS EQUIPPED.
+#(Recommended) USE SIGIL GROUP FOR SLOT PREFERENCE.
+
+
+
+
+
+#REMOVE ALL "#" 'IN SAME PARAGRAPH' TO USE PLAYSTYLE
+#loadplaystyle `
+#ADD YOUR OWN
+#`
+
+
+
+
+
+block load {
+             p1 waitforzonechange completion
+
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+
+
+block potion {
+
+#GO TO COMMONS
+if not p1 inzone WizardCity/WC_Hub {
+                                     while not p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+                                                                                                         p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+                                                                                                         sleep .1
+ }
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+}
+
+if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+ times 2 {
+           p1 tp XYZ(-203.839, 4.139, 0.000)
+ }
+                                                             call load
+ times 2 { 
+           p1 tp XYZ(14.533, -2207.150, -156.894)
+ }
+                                                             call load
+}
+
+
+
+#HILDA BREWER
+if p1 healthbelow 50% {
+     p1 usepotion
+}
+
+if p1 manabelow 20% {
+     p1 usepotion
+}
+
+#REFILL
+if p1 potioncount 0 {
+
+while not p1 hasxyz XYZ(-4082.491, 1232.919, 229.000) {
+ times 2 {
+                                                        p1 tp XYZ(-4082.491, 1232.919, 229.000)
+ }
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, .1
+p1 sendkey X, .1
+
+#INTERACT
+p1 waitforpath ['WorldView', 'main', 'fillallpotions']
+p1 clickwindow ['WorldView', 'main', 'fillallpotions']
+
+#BUY
+p1 clickwindow ['WorldView', 'main', 'buyAction']
+
+#CLOSE
+p1 clickwindow ['WorldView', 'main', 'exit']
+
+}
+
+}
+
+
+
+
+
+block credit {
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'MonthlyGauntletClaimCreditsButton'] {
+    p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'MonthlyGauntletClaimCreditsButton']
+
+} elif p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+        p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+} 
+
+until p1 windowvisible ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton'] {
+                                                                                                                   restartbot
+}
+
+if p1 windowvisible ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton'] {
+    p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamSize4CheckBox']
+     p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+}
+
+}
+
+
+
+
+
+block pop {
+
+#GO TO PORTAL OF PERIL
+if not p1 inzone WizardCity/WC_Hub {
+                                     while not p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+                                                                                                         p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+                                                                                                         sleep .1
+ }
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+}
+
+if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+ times 2 {
+           p1 tp XYZ(-203.839, 4.139, 0.000)
+ }
+                                                             call load
+ times 2 { 
+           p1 tp XYZ(14.533, -2207.150, -156.894)
+ }
+                                                             call load
+}
+
+
+
+
+call potion
+
+
+
+#POP SIGILS
+while not p1 hasxyz XYZ(-5601.666, -325.692, 234.260) {
+ times 2 {
+                                                        p1 tp XYZ(-5601.666, -325.692, 234.260)
+ }
+}
+
+call credit
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01 {
+                                                                       sleep .01
+}
+
+
+
+
+
+#DIALOGUE0 POSITION
+while not p1 hasxyz XYZ(-208.070, -495.095, 2.135) {
+ times 2 {
+                                                     p1 tp XYZ(-208.070, -495.095, 2.135)
+ }
+}
+
+sleep .5
+
+
+
+#FIGHT0
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(-792.303, -1353.430, 9.328)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+
+
+
+#DIALOGUE1 SIR LYONEL LAUGHINGSTORM
+#ENTER
+while not p1 hasxyz XYZ(-1338.933, -3392.976, -11.568) {
+ times 2 {
+                                                         p1 tp XYZ(-1338.933, -3392.976, -11.568)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02 {
+                                                                       sleep .01
+}
+
+
+
+#TALK
+while not p1 hasxyz XYZ(-2815.962, 113.899, 2.200) {
+ times 2 {
+                                                     p1 tp XYZ(-2815.962, 113.899, 2.200)
+ }
+}
+
+times 30 {
+           if not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                                   sleep .1
+
+} elif p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                        exitloop
+ } 
+}
+
+p1 sendkey X
+p1 sendkey X, .1
+p1 sendkey X, .1
+sleep 1.5
+
+
+
+#EXIT
+while not p1 hasxyz XYZ(-2812.801, -828.883, 2.200) {
+ times 2 {
+                                                      p1 tp XYZ(-2812.801, -828.883, 2.200)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01 {
+                                                                       sleep .01
+}
+
+
+
+
+#FIGHT1
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(-792.303, -1353.430, 9.328)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+
+
+#DIALOGUE2 LADY TANSELLE DREAMINGSTAR
+#ENTER
+while not p1 hasxyz XYZ(-2204.252, -3011.703, -9.021) {
+ times 2 {
+                                                        p1 tp XYZ(-2204.252, -3011.703, -9.021)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_03 {
+                                                                       sleep .01
+}
+
+
+
+#TALK
+while not p1 hasxyz XYZ(22.094, 23.717, 2.200) {
+ times 2 {
+                                                 p1 tp XYZ(22.094, 23.717, 2.200)
+ }
+}
+
+times 30 {
+           if not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                                   sleep .1
+
+} elif p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                        exitloop
+ } 
+}
+
+p1 sendkey X
+p1 sendkey X, .1
+p1 sendkey X, .1
+sleep 1.5
+
+
+
+#EXIT
+while not p1 hasxyz XYZ(9.877, -766.988, 2.200) {
+ times 2 {
+                                                  p1 tp XYZ(9.877, -766.988, 2.200)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01 {
+                                                                       sleep .01
+}
+
+
+
+
+
+#FIGHT2
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(-792.303, -1353.430, 9.328)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+
+
+#DIALOGUE3 SIR DUNE
+#ENTER
+while not p1 hasxyz XYZ(-478.721, -3412.537, -7.605) {
+ times 2 {
+                                                       p1 tp XYZ(-478.721, -3412.537, -7.605)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_04 {
+                                                                       sleep .01
+}
+
+
+
+#TALK
+while not p1 hasxyz XYZ(-5610.682, 119.557, 2.200) {
+ times 2 {
+                                                     p1 tp XYZ(-5610.682, 119.557, 2.200)
+ }
+}
+
+times 30 {
+           if not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                                   sleep .1
+
+} elif p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                        exitloop
+ } 
+}
+
+p1 sendkey X
+p1 sendkey X, .1
+p1 sendkey X, .1
+sleep 2.25
+
+
+
+#EXIT
+while not p1 hasxyz XYZ(-5597.403, -825.153, 2.200) {
+ times 2 {
+                                                      p1 tp XYZ(-5597.403, -825.153, 2.200)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01 {
+                                                                       sleep .01
+}
+
+
+
+
+
+#FIGHT3
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(-792.303, -1353.430, 9.328)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+
+
+#DIALOGUE3 SIR CLAUDAS D'AGRODOLCE
+#ENTER
+while not p1 hasxyz XYZ(593.544, -1373.974, -8.743) {
+ times 2 {
+                                                      p1 tp XYZ(593.544, -1373.974, -8.743)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_05 {
+                                                                       sleep .01
+}
+
+
+
+#TALK
+while not p1 hasxyz XYZ(-8386.436, -225.104, 2.199) {
+ times 2 {
+                                                      p1 tp XYZ(-8386.436, -225.104, 2.199)
+ }
+}
+
+times 30 {
+           if not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                                   sleep .1
+
+} elif p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                                                                        exitloop
+ } 
+}
+
+p1 sendkey X
+p1 sendkey X, .1
+p1 sendkey X, .1
+sleep 1.5
+
+
+
+#EXIT
+while not p1 hasxyz XYZ(-8387.620, -853.735, 2.200) {
+ times 2 {
+                                                      p1 tp XYZ(-8387.620, -853.735, 2.200)
+ }
+}
+
+while not p1 inzone MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01 {
+                                                                       sleep .01
+}
+
+
+
+
+
+#FIGHT4
+while not p1 incombat {
+ times 3 {
+                        p1 tp XYZ(-792.303, -1353.430, 9.328)
+ }
+}
+
+while p1 incombat {
+                    p1 waitforcombat completion
+}
+
+
+
+
+
+#BACK TO COMMONS
+while not p1 has_dialogue {
+                            sleep .01
+}
+
+while not p1 hasxyz XYZ(-998.799, 456.242, 2.135) {
+ times 2 {
+                                                    p1 tp XYZ(-998.799, 456.242, 2.135)
+ }
+}
+
+loop {
+if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+    p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']   
+} elif p1 inzone WizardCity/WC_Hub {
+                                     exitloop
+ }
+}
+
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+}
+
+
+
+
+
+#####START HERE#####
+call pop

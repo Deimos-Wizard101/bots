@@ -1,0 +1,37 @@
+{
+  "zone": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+  "world": "Karamelle",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Gold Farming ((Ratings Board))",
+      "zone": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+      "world": "Karamelle",
+      "author": "Discord: Lind",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Karamelle/Interiors/KM_Z00_RatingsBoard/Gold Farming ((Ratings Board)).txt"
+    },
+    {
+      "name": "Ratings Board (Health & Mana)",
+      "zone": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+      "world": "Karamelle",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Karamelle/Interiors/KM_Z00_RatingsBoard/Ratings Board (Health & Mana).txt"
+    },
+    {
+      "name": "Ratings Board QUESTLINE",
+      "zone": "Karamelle/Interiors/KM_Z00_RatingsBoard",
+      "world": "Karamelle",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Karamelle/Interiors/KM_Z00_RatingsBoard/Ratings Board QUESTLINE.txt"
+    }
+  ]
+}

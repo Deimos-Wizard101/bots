@@ -1,0 +1,17 @@
+{
+  "zone": "Empyrea/EM_Z14_ChaosJungle",
+  "world": "Empyrea",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Empyrea spellements Cantrip Automatic",
+      "zone": "Empyrea/EM_Z14_ChaosJungle",
+      "world": "Empyrea",
+      "author": "Discord: Haaris",
+      "format": "expertmode",
+      "clients": "<= 3",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Empyrea/EM_Z14_ChaosJungle/Empyrea spellements Cantrip Automatic.txt"
+    }
+  ]
+}

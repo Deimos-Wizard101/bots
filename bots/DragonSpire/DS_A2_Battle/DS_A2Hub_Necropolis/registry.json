@@ -1,0 +1,17 @@
+{
+  "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+  "world": "DragonSpire",
+  "count": 1,
+  "bots": [
+    {
+      "name": "labyrinth reagents bot",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis",
+      "world": "DragonSpire",
+      "author": "Discord: hail{legend}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'the necropolis' in post body.",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis/labyrinth reagents bot.txt"
+    }
+  ]
+}

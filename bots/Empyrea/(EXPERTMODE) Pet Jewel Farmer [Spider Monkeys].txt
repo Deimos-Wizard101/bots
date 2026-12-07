@@ -1,0 +1,231 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Pet Jewel Farmer [Spider Monkeys]
+# @zone: Empyrea
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.
+
+block farming {
+	times 50 {
+		if p1 inzone Empyrea/Interiors/EM_Z01_MonkeySpiderCave {
+			p1 tp XYZ(541.486083984375, -2271.53076171875, -177.6834716796875) 
+			while not p1 incombat {
+				p1 entitytp EM_MonkeySpider_Hunter_A_01
+			}
+			sleep 1
+			if p1 incombat {
+				p1 waitforcombat completion
+				sleep 1
+			}
+			if not p1 incombat {
+				p1 sendkey D, 1
+				p1 sendkey A, 1
+			}
+			if p1 healthbelow 31% {
+				times 3 {
+					p1 entitytp health
+				}
+			}
+			if p1 manabelow 31% {
+				p1 tp XYZ(541.486083984375, -2271.53076171875, -177.6834716796875)
+				p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+				until p1 inzone Empyrea/EM_Z00_Aeriel_HUB {
+					p1 sendkey END, 0.1
+				}
+				until not p1 loading {
+					sleep 2
+				}
+				if p1 inzone Empyrea/EM_Z00_Aeriel_HUB {
+					p1 tp XYZ(2536.0693359375, -1972.558837890625, -40.614349365234375)
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 tp XYZ(123.21837615966797, -3676.157958984375, -29.37860107421875)
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 tp XYZ(-83.31465911865234, -3738.55517578125, -26.40771484375)
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					p1 entitytp Mana
+					sleep 0.5
+					until p1 inzone Empyrea/Interiors/EM_Z01_MonkeySpiderCave {
+						p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+					}
+					until not p1 loading {
+						sleep 2
+					}
+				}
+			}
+			sleep 3
+		}
+	}
+}
+
+block quicksell_setup {
+	loop {
+		if p1 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+			break
+		} else {
+			p1 sendkey Y, 0.1
+		}
+	}
+	loop {
+		if p1 windowvisible ['WorldView', 'shopGUI'] {
+			break
+		} else {
+			p1 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+		}
+	}
+	loop {
+		if p1 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+			break
+		}
+	}
+	loop {
+		if p1 windowvisible ['WorldView', 'shopGUI', 'HousingStuff'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+			break
+		}
+	}
+	loop {
+		if p1 windowvisible ['WorldView', 'shopGUI', 'JewelStuff'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_SquareJewel']
+			break
+		}
+	}
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	loop {
+		if p1 windowvisible ['WorldView', 'shopGUI', 'HousingStuff'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_CircleJewel']
+			break
+		}
+	}
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	loop {
+		if p1 windowvisible ['WorldView', 'shopGUI', 'HousingStuff'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_TearJewel']
+			break
+		}
+	}
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	loop {
+		if p1 windowvisible ['WorldView', 'shopGUI', 'JewelStuff'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_PetJewel']
+			break
+		}
+	}
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']	
+}
+
+block column_check {
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8']
+		}
+	}
+
+	if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] {
+		if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] contains "KEEPJEWEL" {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9']
+		}
+	}
+}
+
+block quicksell_finish {
+	if p1 windowvisible ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_PetJewel'] {
+		p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+	}
+		if p1 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+		}
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout'] {
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+		}
+		sleep 2	 
+		if p1 windowvisible ['WorldView', 'DeckConfiguration'] {
+			p1 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+		}
+}
+
+block sell_loop {
+	loop {
+		call column_check
+		if p1 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll'] {
+			break
+		} else {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll']
+		}
+	}
+	call quicksell_finish
+	if p1 windowvisible ['WorldView', 'shopGUI'] {
+		p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+	}
+	if p1 windowvisible ['WorldView', 'DeckConfiguration'] {
+			p1 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+		}
+}
+
+# Bot 
+call farming
+p1 tp XYZ(541.486083984375, -2271.53076171875, -177.6834716796875)
+call quicksell_setup
+call sell_loop

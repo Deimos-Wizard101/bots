@@ -1,0 +1,27 @@
+{
+  "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
+  "world": "Marleybone",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Barkingham Rooftops",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
+      "world": "Marleybone",
+      "author": "Discord: TruckstopJuggla",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops (2).txt"
+    },
+    {
+      "name": "Barkingham Rooftops",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z06_Rooftop",
+      "world": "Marleybone",
+      "author": "Discord: TruckstopJuggla",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z06_Rooftop/Barkingham Rooftops.txt"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# @name: 1933 Vault Spellmental Farming Bot
+# @zone: Empyrea/Interiors/EM_Z03_Vault
+# @author: Discord: Peep
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+# 1. You must be in DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm
+# 2. Make youre you get carried by a max, otherwise you can still use the script but i suggest you to use "p1 usepotion 75 15" instead of "p1 usepotion 30 15"
+# 3. Enable Auto Combat and Dialog
+# 4. Have fun Farming Spellmentals!
+
+# This bot gives you like 75-150 spellmentals for life, death, myth per hour. It still gives spellmentals for the other ones but recommended only for Myth, Death, Life
+
+# Teleport to sigil Vault 1933
+
+p1 walkto XYZ(8096.0, -6876.0, -916.7742919921875)
+p1 usepotion 30 15
+p1 buypotions ifneeded
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforzonechange DragonSpire/DS_A1_Knowledge/Interiors/DS_GrandChasm_T15
+sleep 1
+p1 tp closestmob
+sleep 2
+p1 waitforcombat completion
+sleep 2
+p1 walkto XYZ(-9.635833740234375, 1783.0927734375, 0.0)
+p1 waitforzonechange DragonSpire/DS_A1_Knowledge/DS_A1Z3_GrandChasm
+sleep 5

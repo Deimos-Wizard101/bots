@@ -1,0 +1,98 @@
+# @name: Prospector Zeke Quest Novus [Conatus, Stones of Heaven, Puerto Nuovo, New Vicorgia, La Ville Rose]
+# @zone: Novus
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-7854.66259765625, -1295.2696533203125, 366.2246398925781)
+sleep 6
+ 
+ #CONATUS FROG
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-323.90203857421875, -11469.568359375, 103.31369018554688)
+sleep 0.5
+p1 walkto XYZ(-433.2185974121094, -10988.4990234375, 103.29583740234375)
+sleep 3
+
+  #STONE OF HEAVEN [From Contaus]
+mass waitforfree
+sleep 1
+mass tp XYZ(-15699.369140625, 2234.54296875, 3310.584228515625)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 4
+mass tp XYZ(4063.9453125, -14135.5556640625, -287.0075378417969)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass tp XYZ(8537.3173828125, -12934.7578125, 3999.3779296875)
+sleep 0.5
+mass walkto XYZ(8821.00390625, -13778.53125, 3999.3779296875)
+sleep 3
+mass sendkey END, 0.1
+mass waitforzonechange completion
+
+#Puerto Nuovo 
+mass waitforfree
+sleep 3
+mass tp XYZ(-15746.53515625, -2582.05615234375, 3349.088623046875)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass tp XYZ(-4747.3994140625, 26710.27734375, 820.0347290039062)
+sleep 1
+mass walkto XYZ(-4769.21044921875, 26337.552734375, 820.0347290039062)
+sleep 1
+mass tp XYZ(-19511.4765625, 19465.76171875, -1741.12646484375)
+mass waitforzonechange completion
+mass tp XYZ(-20591.138671875, 4929.8232421875, -1681.9354248046875)
+sleep 1
+mass walkto XYZ(-20635.529296875, 5223.97119140625, -1681.868896484375)
+sleep 20
+mass sendkey END, 0.1
+mass waitforzonechange completion
+
+#NewVicorgia
+mass waitforfree
+sleep 3
+mass tp XYZ(-16882.900390625, -980.5115356445312, 3543.786865234375)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass tp XYZ(13122.0390625, 9655.775390625, -270.8007507324219)
+sleep 1
+mass walkto XYZ(12544.6181640625, 9839.6826171875, -270.8006896972656)
+sleep 25
+mass sendkey END, 0.1
+mass waitforzonechange completion
+
+#LaVilleRose
+mass waitforfree
+sleep 3
+mass tp XYZ(-16895.888671875, 865.160888671875, 3545.492919921875)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-10365.3798828125, 7111.79052734375, 294.80499267578125)
+sleep 0.5
+mass walkto XYZ(-11269.2451171875, 7083.29931640625, 294.80499267578125)
+sleep 20
+mass sendkey END, 0.1
+mass waitforzonechange completion
+
+
+#Eloise
+mass tp XYZ(-7893.54296875, -1168.82080078125, 366.6310729980469)m
+
+kill

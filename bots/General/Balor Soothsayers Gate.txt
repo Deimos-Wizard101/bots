@@ -1,0 +1,41 @@
+# @name: Balor Soothsayers Gate
+# @zone: General
+# @author: Discord: GᛟdOfTheAccᛟrd
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass waitforfree
+mass usepotion 65 20
+mass buypotions ifneeded
+
+mass walkto XYZ(-5037.54833984375, 5175.1044921875, 3.0517578125e-05)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-9.03426742553711, -1569.5386962890625, 0.199676513671875)
+sleep 1
+mass sendkey X, 0.1
+mass waitfordialog completion
+sleep 1
+mass tp XYZ(152.0, -96.0, 0.19989013671875)
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(76.93576049804688, 3080.579833984375, 142.20553588867188)
+sleep 1
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(22.36387062072754, 3755.1767578125, 142.20645141601562)
+sleep 3
+mass waitforfree
+mass tp XYZ(364.7616271972656, 1035.050537109375, 2.633148193359375)
+sleep 2
+mass tp XYZ(36.0, -380.0, 2.633209228515625)
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-21.1173038482666, -1846.71533203125, 59.893096923828125)
+mass waitforzonechange completion
+sleep 2

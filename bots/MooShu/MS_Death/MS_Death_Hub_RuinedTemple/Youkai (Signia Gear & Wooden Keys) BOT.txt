@@ -1,0 +1,29 @@
+# @name: Youkai (Signia Gear & Wooden Keys) BOT
+# @zone: MooShu/MS_Death/MS_Death_Hub_RuinedTemple
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+# uses pots for health if below certain percentage
+mass usepotion 25, 25
+
+# press X to enter sigil and wait for zone change
+mass sendkey X 
+
+# wait for zonechange 
+mass waitforzonechange zone MooShu/MS_Death/MS_Death_Hub_RuinedTemple
+sleep 1
+
+# go to Youkai's dungeon
+mass tp XYZ(15297.7294921875, 48983.87109375, 153.52191162109375)
+sleep 1
+
+# walks to the fight
+mass walkto XYZ(413.6007385253906, -296.9250183105469, -100.0)
+
+# waits for fight to finish
+mass waitforcombat completion
+
+# logs you out and back in
+mass relog

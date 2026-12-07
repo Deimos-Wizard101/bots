@@ -1,0 +1,32 @@
+# @name: Cybermanders (Doomsday Krok Gauntlet Mounts)
+# @zone: Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02
+# @author: Discord: CRDodger
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+#ENTER DUNGEON
+p1 buypotions ifneeded
+p1 usepotion 40, 15
+sleep 2
+#Replace "FRIEND NAME HERE" w/ name of friend spinning outside gauntlet
+mass friendtp FRIEND NAME HERE
+sleep 8
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+#WALKTO ACTIVATE DUNGEON
+mass walkto XYZ(933.97021484375, -4.93210506439209, -243.61572265625)
+sleep 3
+
+#ZONE CHANGE FOR FIGHT 1
+mass tp XYZ(-4.645037651062012, 1744.4117431640625, -298.45855712890625)
+mass waitforzonechange to Housing_Gauntlet_Professor/HG_Gauntlet_Professor_Int02
+sleep 3
+
+#TP TO MANDERS
+mass tp XYZ(-11000.0, 2700.0, -140.0)
+mass waitforcombat completion
+sleep 2
+

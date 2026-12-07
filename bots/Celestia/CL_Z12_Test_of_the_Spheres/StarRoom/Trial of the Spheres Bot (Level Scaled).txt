@@ -1,0 +1,168 @@
+# @name: Trial of the Spheres Bot (Level Scaled)
+# @zone: Celestia/CL_Z12_Test_of_the_Spheres/StarRoom
+# @author: Discord: ChubbleBlubber
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+## Enter Dungeon
+mass tp XYZ(28.011322021484375, 15222.0419921875, -1049.6998291015625)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+## Level Scale
+mass tp quest
+sleep 1
+mass tp XYZ(-385.66522216796875, -3333.2587890625, -9.1552734375e-05)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.25
+mass sendkey X, 0.1
+mass waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 2
+
+## Solve Puzzle
+# Lights
+mass tp XYZ(1099.9718017578125, -3420.1494140625, -0.000152587890625)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(2585.910400390625, -4853.51123046875, 0.0)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(3734.168212890625, -4238.90673828125, -3.0517578125e-05)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(2864.7392578125, -2196.827392578125, -0.000579833984375)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+
+# Stars
+mass tp XYZ(-2360.221923828125, -4585.52734375, 0.0)
+sleep 2
+mass sendkey X, 0.1
+mass tp XYZ(-3434.71142578125, -4703.74169921875, 3.0517578125e-05)
+sleep 2
+mass sendkey X, 0.1
+mass tp XYZ(-3593.46142578125, -3573.230712890625, 0.0)
+sleep 2
+mass sendkey X, 0.1
+
+# Heads
+mass tp XYZ(-3713.610107421875, 1810.0802001953125, 18.099273681640625)
+sleep 2
+mass sendkey X, 0.1
+mass tp XYZ(-4855.884765625, 2239.67919921875, 18.099273681640625)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass sendkey X, 0.1
+mass tp XYZ(-5260.6962890625, 1069.1375732421875, 18.09930419921875)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass sendkey X, 0.1
+
+sleep 5
+mass tp XYZ(-8.282127380371094, 3886.048583984375, -0.000152587890625)
+mass waitforzonechange completion
+sleep 2
+
+## Fight Astraeus
+mass tp quest
+mass waitforcombat completion
+sleep 2
+mass entitytp Health
+sleep 2
+mass entitytp Health
+sleep 2
+mass entitytp Mana
+sleep 1
+mass tp XYZ(-21.2354679107666, 1839.0198974609375, -0.0001220703125)
+mass waitforzonechange completion
+sleep 2
+
+## Fight Ptolemos
+mass tp quest
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-14.912274360656738, 8577.2119140625, 1036.116943359375)
+mass waitforzonechange completion
+sleep 2
+
+## Solve Swords
+# Mirrors
+mass tp XYZ(3747.392578125, -3130.6884765625, 539.9998779296875)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-3055.614013671875, -3755.770263671875, 539.9998779296875)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-3730.75634765625, 3122.239013671875, 539.9998779296875)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(3136.955810546875, 3817.889404296875, 539.9998779296875)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+
+# Chests
+mass tp XYZ(1968.1461181640625, -2195.689208984375, -3.0517578125e-05)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-2200.097412109375, -1958.5911865234375, -3.0517578125e-05)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-1946.099853515625, 2206.194580078125, 0.0)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(2208.2509765625, 1929.350830078125, -3.0517578125e-05)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+
+# Statues
+mass tp XYZ(499.65423583984375, -572.6846313476562, 0.0)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(536.9716186523438, 531.560302734375, 0.0)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-497.5040588378906, 556.2919311523438, 0.0)
+sleep 2
+mass sendkey X, 0.1
+sleep 1
+mass tp XYZ(-563.8081665039062, -487.7223815917969, 0.0)x
+sleep 2
+mass sendkey X, 0.1
+sleep 5
+
+mass tp XYZ(-8.12626838684082, 3.809414863586426, 0.0)
+mass waitforzonechange completion
+sleep 2
+
+# Fight Mithraya
+mass tp quest
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(369.5106201171875, 2418.916748046875, 3.0517578125e-05)
+mass waitforzonechange completion
+sleep 2

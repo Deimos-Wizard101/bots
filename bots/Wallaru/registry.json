@@ -1,0 +1,147 @@
+{
+  "zone": "Wallaru",
+  "world": "Wallaru",
+  "count": 14,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Crash",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Wallaru.",
+      "path": "bots/Wallaru/(EXPERTMODE) Crash.txt"
+    },
+    {
+      "name": "Cantrip Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Wallaru/Cantrip Wallaru (2).txt"
+    },
+    {
+      "name": "Cantrip Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Wallaru/Cantrip Wallaru (3).txt"
+    },
+    {
+      "name": "Cantrip Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Wallaru/Cantrip Wallaru (4).txt"
+    },
+    {
+      "name": "Cantrip Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Wallaru/Cantrip Wallaru.txt"
+    },
+    {
+      "name": "Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "<= 3",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Wallaru/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
+    },
+    {
+      "name": "Solo Crash the Bandit Coot Farm",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: mat²",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 3 zones, all in Wallaru.",
+      "path": "bots/Wallaru/Solo Crash the Bandit Coot Farm.txt"
+    },
+    {
+      "name": "Template for cantrip bots",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones, all in Wallaru.",
+      "path": "bots/Wallaru/Template for cantrip bots.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones, all in Wallaru.",
+      "path": "bots/Wallaru/UPDATED Feb, 2nd All my useful scripts.txt"
+    },
+    {
+      "name": "Wallaru ZekeEloise Bot",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Wallaru/Wallaru ZekeEloise Bot.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Quality of Life",
+      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 33 zones across 13 worlds.",
+      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 81 zones across 19 worlds.",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 32 zones across 20 worlds.",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 32 zones across 20 worlds.",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

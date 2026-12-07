@@ -1,0 +1,17 @@
+{
+  "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior",
+  "world": "DragonSpire",
+  "count": 1,
+  "bots": [
+    {
+      "name": "LoreAzothFarmer",
+      "zone": "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior",
+      "world": "DragonSpire",
+      "author": "Discord: Bocek",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.",
+      "path": "bots/DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior/LoreAzothFarmer.txt"
+    }
+  ]
+}

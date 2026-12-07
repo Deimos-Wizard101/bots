@@ -1,0 +1,57 @@
+{
+  "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+  "world": "Grizzleheim",
+  "count": 5,
+  "bots": [
+    {
+      "name": "Askrik Gold Farming",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: doolittle",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Askrik Gold Farming.txt"
+    },
+    {
+      "name": "Asrik widebelt (optimized mass gold farming)",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: jack",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Asrik Widebelt'.",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Asrik widebelt (optimized mass gold farming).txt"
+    },
+    {
+      "name": "halfang bot",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/halfang bot.txt"
+    },
+    {
+      "name": "Thurnir Farm Bot",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: doolittle",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Thurnir Farm Bot.txt"
+    },
+    {
+      "name": "Updated Askrik Farmer (Vestrilund)",
+      "zone": "Grizzleheim/GH_HFjord/GH_Vestrilund",
+      "world": "Grizzleheim",
+      "author": "Discord: IdealUsername",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Grizzleheim/GH_HFjord/GH_Vestrilund/Updated Askrik Farmer (Vestrilund).txt"
+    }
+  ]
+}

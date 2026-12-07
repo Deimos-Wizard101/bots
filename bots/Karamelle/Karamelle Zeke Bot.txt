@@ -1,0 +1,101 @@
+# @name: Karamelle Zeke Bot
+# @zone: Karamelle
+# @author: Discord: AWM
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass tp XYZ(-3949.02197265625, -8457.0537109375, -342.7274475097656)
+sleep 2
+
+mass tp XYZ(-8866.8466796875, 459.566162109375, 1378.478271484375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange from Karamelle/KM_Z00_HUB
+
+mass tp XYZ(9095.3046875, -2986.768798828125, 191.84017944335938)
+sleep 2
+
+mass tp XYZ(-93.75678253173828, -7911.60009765625, 301.66925048828125)
+mass waitforzonechange to Karamelle/KM_Z02_CandyMountains
+
+mass tp XYZ(1275.4593505859375, 5083.15234375, 104.9522705078125)
+sleep 2
+
+mass tp XYZ(3887.81640625, -392.939697265625, 214.77178955078125)
+mass waitforzonechange from Karamelle/KM_Z02_CandyMountains
+sleep 1
+
+mass tp XYZ(5884.15673828125, -1732.3670654296875, 9.847381591796875)
+mass waitforzonechange to Karamelle/KM_Z03_GumdropForest
+
+mass tp XYZ(5453.529296875, -17313.060546875, -287.7923583984375)
+sleep 2
+
+mass tp XYZ(19754.349609375, -2593.3642578125, -471.64849853515625)
+mass waitforzonechange from Karamelle/KM_Z03_GumdropForest
+
+mass tp XYZ(-5329.61669921875, 2425.239501953125, 87.882080078125)
+sleep 2
+
+mass tp XYZ(443.54541015625, -1878.5816650390625, 17.498138427734375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange to Karamelle/KM_Z05_Nibbleheim
+
+mass tp XYZ(4901.0546875, -1185.8983154296875, 16.503936767578125)
+sleep 2
+
+mass tp XYZ(-6292.025390625, -1483.2344970703125, 1051.5367431640625)
+mass waitforzonechange from Karamelle/KM_Z05_Nibbleheim
+
+mass tp XYZ(-1758.087158203125, -2962.90185546875, 5.382781982421875)
+sleep 2
+
+mass tp XYZ(744.2833251953125, -909.265625, 6.6199951171875)
+mass waitforzonechange to Karamelle/KM_Z05_Nibbleheim
+sleep 1
+mass tp XYZ(3019.206787109375, 1826.0052490234375, 3.23345947265625)
+mass waitforzonechange from Karamelle/KM_Z05_Nibbleheim
+
+mass tp XYZ(-1991.3541259765625, 5970.55615234375, 17.994293212890625)
+sleep 2
+
+mass tp XYZ(-5893.564453125, -662.946533203125, 2.77972412109375)
+mass waitforzonechange to Karamelle/KM_Z08_LicoriceForest
+
+mass tp XYZ(4207.80078125, 17611.837890625, -268.2436828613281)
+sleep 2
+
+mass tp XYZ(-9300.6826171875, 11116.880859375, -891.725830078125) 
+mass waitforzonechange from Karamelle/KM_Z08_LicoriceForest
+
+mass tp XYZ(-2392.671875, 7151.73046875, 23.197845458984375)
+sleep 2
+
+mass tp XYZ(-1611.58154296875, -2764.29150390625, 3.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+
+mass waitforzonechange to Karamelle/KM_Z10_Gobblerton
+
+mass tp XYZ(5796.98388671875, 1076.7767333984375, 228.40768432617188)
+sleep 2
+
+mass sendkey END, 0.3
+mass waitforzonechange from Karamelle/KM_Z10_Gobblerton
+
+mass tp XYZ(-3242.425537109375, 883.2904052734375, 9.846466064453125)
+sleep 2
+
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+kill

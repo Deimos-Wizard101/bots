@@ -1,0 +1,39 @@
+# @name: Uwe Farming bot
+# @zone: Karamelle
+# @author: Discord: adquantum
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Karamelle.
+
+# teleport to dungeon sigil
+mass walkto XYZ(-1655.546875, -252.71617126464844, 17.5)
+sleep 1
+
+# pres X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+# wait for zone change to dungeon
+mass waitforzonechange Karamelle/KM_Z04_Sweetzburg
+sleep 2
+
+#walk all clients to  the mob 
+mass walkto XYZ(-142.2332000732422, 7767.5927734375, 2.199798583984375)
+
+
+sleep 1.0
+
+# wait for combat to finish
+mass waitforcombat completion
+sleep 1.5
+
+# walk all clients to the door
+mass walkto XYZ(-142.2332000732422, 7767.5927734375, 2.199798583984375)
+sleep 0.5
+mass walkto XYZ(572.3164672851562, 6366.529296875, 2.1998291015625)
+
+# wait for you to leave
+mass waitforzonechange Karamelle/Interiors/KM_Z04_UwesWorkshop
+sleep 1.5

@@ -1,0 +1,27 @@
+{
+  "zone": "Azteca/Interiors/AZ_Z06_Clearing01",
+  "world": "Azteca",
+  "count": 2,
+  "bots": [
+    {
+      "name": "EASYMODE universal sigil farmer",
+      "zone": "Azteca/Interiors/AZ_Z06_Clearing01",
+      "world": "Azteca",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'clearing' in post body.",
+      "path": "bots/Azteca/Interiors/AZ_Z06_Clearing01/EASYMODE universal sigil farmer.txt"
+    },
+    {
+      "name": "UPDATED Feb, 2nd All my useful scripts",
+      "zone": "Azteca/Interiors/AZ_Z06_Clearing01",
+      "world": "Azteca",
+      "author": "Discord: Lvsy",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'clearing' in post body.",
+      "path": "bots/Azteca/Interiors/AZ_Z06_Clearing01/UPDATED Feb, 2nd All my useful scripts.txt"
+    }
+  ]
+}

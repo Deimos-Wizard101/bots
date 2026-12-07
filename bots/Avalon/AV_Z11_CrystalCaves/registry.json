@@ -1,0 +1,17 @@
+{
+  "zone": "Avalon/AV_Z11_CrystalCaves",
+  "world": "Avalon",
+  "count": 1,
+  "bots": [
+    {
+      "name": "GUILD MUSEUM CRYSTAL CAVES",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: Lind",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/GUILD MUSEUM CRYSTAL CAVES.txt"
+    }
+  ]
+}

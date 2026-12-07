@@ -1,0 +1,61 @@
+###deimos_expertmode
+# @name: Healing IV Reagent Farmers (Multi-client compatible)
+# @zone: Empyrea
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in post body.
+
+#Start in Aerial Shore, Empyrea
+#Collects: Stone block, Deep Mushroom, Aether Ore
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X, 0.1
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+block reagent {
+	sleep 0.25
+	if any inrange "Stone" {
+		any entitytp Stone
+		call x
+	}
+	if any inrange "Mushroom" {
+		any entitytp Mushroom
+		call x
+	}
+	if any inrange "AetherOre" {
+		any entitytp AetherOre
+		call x
+	}
+}
+
+
+block tps {
+	mass tp XYZ(6279.430, -9799.616, -29.499)
+	call reagent
+
+	mass tp XYZ(4567.075, -4771.926, 32.910)
+	call reagent
+	
+	mass tp XYZ(3856.009, 1320.953, -60.751)
+	call reagent
+
+	mass tp XYZ(-1903.341, 859.581, -60.751)
+	call reagent
+	
+	mass tp XYZ(-2347.025, -5014.863, 2.786)
+	call reagent
+	
+	mass tp XYZ(-8295.598, -6796.516, -40.786)
+	call reagent
+}
+
+call tps

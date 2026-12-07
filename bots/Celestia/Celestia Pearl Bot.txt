@@ -1,0 +1,51 @@
+# @name: Celestia Pearl Bot
+# @zone: Celestia
+# @author: Discord: ᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼᲼
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+p1 waitforfree
+p1 sendkey X, 0.1
+sleep 10
+p1 waitforzonechange completion
+p1 sendkey SPACEBAR, 0.1
+p1 tp XYZ(-1595.418212890625, 2637.260498046875, -414.9939270019531)
+p1 entitytp Pearl
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 1
+p1 tp XYZ(-2638.7939453125, 8453.7587890625, -415.8504333496094)
+p1 entitytp Pearl
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 1
+p1 tp XYZ(3499.4609375, 10625.7744140625, -1200.059814453125)
+p1 entitytp Pearl
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 1
+p1 tp XYZ(4275.56982421875, 1531.7886962890625, -1187.29833984375)
+p1 entitytp Pearl
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 0.3
+p1 press X, 0.1
+sleep 1
+p1 tp XYZ(22.066001892089844, -675.7911987304688, 0)
+sleep 2
+p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+p1 waitforzonechange completion
+p1 tp XYZ(-749.5286254882812, 10931.78515625, -899.699951171875)
+sleep 1
+

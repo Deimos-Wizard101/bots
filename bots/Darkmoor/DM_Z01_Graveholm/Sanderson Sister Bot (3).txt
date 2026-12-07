@@ -1,0 +1,48 @@
+# @name: Sanderson Sister Bot
+# @zone: Darkmoor/DM_Z01_Graveholm
+# @author: Discord: NolimitJay🛅
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Sister Sanderson'.
+
+#start in front of sigil
+
+#potion
+mass usepotion 30,10
+sleep 1
+
+#sigil
+mass walkto XYZ(6409.759, 3973.149, 2.000)
+mass walkto XYZ(6514.280, 3285.563, 32.000)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 3
+mass clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep .5
+mass waitforpath ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep .5
+mass clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep 0.5
+
+#fight
+mass waitforzonechange completion
+sleep 20
+mass tp XYZ(-10.800, 1902.314, 0.999)
+sleep 1
+mass waitforcombat completion
+
+#heal
+mass entitytp Mana
+sleep 0.5
+mass entitytp Mana
+sleep 2
+mass entitytp Health
+sleep 0.5
+mass entitytp Health
+sleep 2
+mass entitytp Health
+sleep 2
+
+#exit
+mass tp XYZ(-36.113, 129.015, 1.000)
+mass waitforzonechange completion
+sleep 2

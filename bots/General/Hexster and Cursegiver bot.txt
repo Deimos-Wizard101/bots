@@ -1,0 +1,26 @@
+# @name: Hexster and Cursegiver bot
+# @zone: General
+# @author: Discord: Thedoctor147
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass tp XYZ(-35752.265625, 3282.31787109375, 281.840576171875)
+sleep 2
+mass tp XYZ(-36300.22265625, 2819.813232421875, 281.840576171875)
+sleep 1
+mass sendkey X, 1
+mass waitforzonechange completion
+mass waitforfree
+sleep 1.5
+mass tp XYZ(132.91725158691406, 1845.767822265625, -99.63497924804688)
+sleep 1
+mass tp XYZ(135.2013702392578, 274.0703125, -345.91510009765625)
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(316.7223205566406, -1004.9259033203125, -345.9150695800781)
+sleep 1
+mass tp XYZ(9.410117149353027, 2554.70849609375, -99.63507080078125)
+mass waitforzonechange completion
+mass waitforfree
+sleep 2

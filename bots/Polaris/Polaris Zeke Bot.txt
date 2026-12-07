@@ -1,0 +1,87 @@
+# @name: Polaris Zeke Bot
+# @zone: Polaris
+# @author: Discord: AWM
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass tp XYZ(30.19767951965332, 5142.044921875, 536.6452026367188)
+mass waitforzonechange from Polaris/PL_Z00_Walruskberg
+mass tp XYZ(-1177.8468017578125, 497.59100341796875, -3.0517578125e-05)
+sleep 2
+
+mass tp XYZ(-37.68429946899414, -4839.13427734375, 0.0)
+
+mass waitforzonechange to Polaris/PL_Z00_Walruskberg
+
+mass tp XYZ(-5046.84326171875, 866.1749267578125, 537.3568115234375)
+mass waitforzonechange from Polaris/PL_Z00_Walruskberg
+
+mass tp XYZ(-417.3638916015625, -3559.825927734375, 14.77874755859375)
+
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass waitforzonechange to Polaris/Interiors/PL_Z01_I03_HeadQuarters_A
+
+mass tp XYZ(-1285.949462890625, -911.22314453125, 5.767913818359375)
+sleep 2
+mass sendkey END, 0.3
+mass waitforzonechange from Polaris/Interiors/PL_Z01_I03_HeadQuarters_A
+
+mass tp XYZ(4683.419921875, -1893.9405517578125, -114.95843505859375)
+mass waitforzonechange to Polaris/PL_Z02_ForlornTaig
+
+mass tp XYZ(4786.9541015625, -23872.939453125, 970.296630859375)
+
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass waitforzonechange from Polaris/PL_Z02_ForlornTaig
+
+mass tp XYZ(-267.0860290527344, 4035.7841796875, -88.51577758789062)
+mass waitforzonechange to Polaris/Interiors/PL_Z02_BabaYagaStatuary02
+mass tp XYZ(1574.2086181640625, 1446.000732421875, -28.903656005859375)
+sleep 2
+
+mass tp XYZ(-237.6095428466797, 3923.154541015625, -63.2220458984375)
+
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+sleep 0.5
+mass sendkey ENTER, 0.1
+mass waitforzonechange from Polaris/Interiors/PL_Z02_BabaYagaStatuary02
+
+mass tp XYZ(-361.3545837402344, -25102.44921875, 1346.6107177734375)
+mass waitforzonechange to Polaris/Interiors/PL_Z02_BabaYagaHut_Int
+
+mass tp XYZ(-1204.244384765625, -876.2330932617188, 6.979644775390625)
+mass waitforzonechange from Polaris/Interiors/PL_Z02_BabaYagaHut_Int
+
+mass tp XYZ(9736.841796875, -15873.603515625, 1197.48095703125)
+sleep 2
+
+mass tp XYZ(138.24632263183594, 1365.7979736328125, -62.83154296875)
+mass waitforzonechange to Polaris/Interiors/PL_Z02_BabaYagaHut_Int
+
+mass tp XYZ(435.0822448730469, -86.97919464111328, 6.9796142578125)
+mass waitforzonechange from Polaris/Interiors/PL_Z02_BabaYagaHut_Int
+
+mass tp XYZ(16595.84765625, -13260.478515625, 30.143096923828125)
+mass waitforzonechange to Polaris/PL_Z04_UrvilleStation
+
+mass tp XYZ(-2233.127685546875, -18746.494140625, -867.0722045898438)
+sleep 2
+
+mass tp XYZ(-225.56666564941406, -20354.896484375, -748.0882568359375)
+mass waitforzonechange from Polaris/PL_Z04_UrvilleStation
+
+mass tp XYZ(6788.259765625, 1955.473388671875, -4594.62060546875)
+sleep 2
+
+mass sendkey END, 0.3
+mass waitforzonechange to Polaris/PL_Z00_Walruskberg
+
+mass tp XYZ(-277.32281494140625, -357.618896484375, 6.770263671875)
+sleep 2
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitfordialogue completion
+kill

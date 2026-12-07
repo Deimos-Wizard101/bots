@@ -1,0 +1,69 @@
+###deimos_expertmode
+# @name: guild key portal
+# @zone: Housing_Guild/GuildStarter_Ext
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+# only works for first raid gate 
+# assumes you have 4 clients hooked 
+# must have resolution set to 800x600 on all clients 
+# must have magic touch as first spell in favorites tab on all clients
+# run with all clients in the guild house 
+
+if inzone Housing_Guild/GuildStarter_Ext {
+    tp XYZ(8574.796, 952.500, -10.935)
+    sleep 0.5 
+    p1 entitytp nav raidgate1
+    p1 turncam 3.7
+    # p1 magic touch work 
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+    p1 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites']
+    p1 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+    p1 click 378 159
+    p2 tp p1 
+    p1 tp p3 
+    p2 turncam 3.7
+    p2 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+    p2 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites']
+    p2 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+    p2 click 378 159
+    p3 tp p2 
+    p2 tp p1 
+    p3 turncam 3.7 
+    p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+    p3 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites']
+    p3 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+    p3 click 378 159 
+    p4 tp p3 
+    p3 tp p1 
+    p4 turncam 3.7 
+    p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+    p4 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'Tab_Favorites']
+    p4 clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+    p4 click 378 159
+    sleep 0.2
+    except p4 tp p4 
+    # handle loading 
+    sleep 2
+    waitforfree
+    sleep 2 
+    waitforfree
+}
+if not inzone Housing_Guild/GuildStarter_Ext {
+    # adjust for combat pulling 
+    until incombat {
+        tp closestmob
+    }
+    waitforfree
+    sleep 1 
+    waitforfree 
+    clickwindow ['WorldView', 'windowHUD', 'SocialSystemsContainer', 'SocialButton']
+    clickwindow ['WorldView', 'SocialSystemsWindow', 'TabLayout', 'Tab_Guild']
+    clickwindow ['WorldView', 'SocialSystemsWindow', 'GuildMainPage', 'VisitHouseButton']
+    sleep 2 
+    waitforfree
+    sleep 2 
+    waitforfree
+}

@@ -1,0 +1,29 @@
+# @name: Forbidden Library Gauntlet
+# @zone: General
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#Enter the dungeon
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+
+#Teleport and begin combat
+mass tp XYZ(102.61392219914062, 14972.4892578125, 284.8409423828125)
+sleep 3
+mass waitforcombat completion
+sleep 5
+
+#Reset
+mass sendkey HOME, 0.1
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 3
+mass friendtp Steven
+mass waitforzonechange completion
+sleep 4

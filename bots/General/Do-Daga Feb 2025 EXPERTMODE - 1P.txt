@@ -1,0 +1,25 @@
+###deimos_expertmode
+# @name: Do-Daga Feb 2025 EXPERTMODE - 1P
+# @zone: General
+# @author: Discord: The Mystic
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+while windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+	print we are here 
+	mass walkto XYZ(-44872.2109375, -48441.7265625, 149.27218627929688)
+	sleep 1		
+	mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+	p1 sendkey X 0.1
+	p1 waitforzonechange completion
+	mass waitforfree
+	mass walkto XYZ(485.4101867675781, -352.671142578125, -99.99976348876953)
+	p1 waitforcombat completion
+	sleep 1
+	mass walkto XYZ(0.4268481135368347, -1728.357421875, -0.000823974609375)
+	mass waitforzonechange completion 
+	mass waitforfree
+	mass buypotions ifneeded
+	mass usepotion 10, 10
+}

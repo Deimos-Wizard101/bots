@@ -1,0 +1,27 @@
+{
+  "zone": "G14_DM",
+  "world": "G14_DM",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Healing IV Reagent Farmers (Multi-client compatible)",
+      "zone": "G14_DM",
+      "world": "G14_DM",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in G14_DM.",
+      "path": "bots/G14_DM/Healing IV Reagent Farmers (Multi-client compatible).txt"
+    },
+    {
+      "name": "Von Shane Amulets lv 100 farm",
+      "zone": "G14_DM",
+      "world": "G14_DM",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 6 zones, all in G14_DM.",
+      "path": "bots/G14_DM/Von Shane Amulets lv 100 farm.txt"
+    }
+  ]
+}

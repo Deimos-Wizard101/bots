@@ -1,0 +1,32 @@
+# @name: Zarathax bot
+# @zone: DragonSpire
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in DragonSpire.
+
+# 1. Must start with all accounts in the same zone as the zarathax sigil
+# 2. Recommended that u have highest hp account as p1
+# 3. hitter must have 2 enchants, 2 aoe hits in deck (ideally ones that can be used first round)
+# 3.1 hitter must be able to kill in 1 or 2 rounds for optimum efficiency, otherwise add more hits
+# 4. NOTE: in order for spellements to drop, the account you want drops on must not have completed dragonspyre, but must have defeated Jade Oni
+# 5 Must have dialogue skipper turned on, auto combat turned on
+mass tp XYZ(16531.64453125, -14534.3642578125, 933.843505859375)
+sleep 5
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower
+sleep 2
+p1 tp closestmob
+sleep 2
+p2:p3:p4 tp closestmob
+sleep 4
+p1 waitforcombat completion
+sleep 3
+mass tp XYZ(18.096261978149414, 1010.4735717773438, 0.123504638671875)
+sleep 1
+mass walkto XYZ(38.6463737487793, 1541.6715087890625, 0.123504638671875)
+mass waitforzonechange DragonSpire/DS_A1_Knowledge/Interiors/DS_ToK_T11
+sleep 2
+

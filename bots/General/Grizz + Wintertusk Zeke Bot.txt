@@ -1,0 +1,70 @@
+# @name: Grizz + Wintertusk Zeke Bot
+# @zone: General
+# @author: Discord: DylanLD
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass tp XYZ(-2632.840576171875, -3679.0390625, -264.3961181640625)
+wait 3
+mass tp XYZ(-3812.593017578125, 5299.69873046875, 800.1993408203125)
+wait 3
+mass tp XYZ(10914.4609375, 3584.325439453125, 503.9225769042969)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-24539.794921875, 17920.0703125, 501.543701171875)
+wait 3
+mass tp XYZ(16645.76171875, 19080.55859375, 1027.998291015625)
+wait 3
+mass tp XYZ(-7214.78125, -4235.17529296875, 490.03863525390625)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-9950.1376953125, 6688.1298828125, 1000.199951171875)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(6711.29638671875, -7232.1845703125, -299.01531982421875)
+wait 3
+mass tp XYZ(4535.8837890625, 22852.16015625, 2598.495849609375)
+wait 3
+mass tp XYZ(41.094970703125, -7721.9267578125, -472.154541015625)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(9006.38671875, 6010.16748046875, 727.2989501953125)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(18247.587890625, 28292.337890625, -652.5234375)
+wait 3
+mass tp XYZ(9025.5634765625, 37930.61328125, -1262.586669921875)
+wait 3
+mass tp XYZ(-548.32568359375, -799.6427001953125, -229.204345703125)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(6499.84375, -5393.64306640625, -1099.801025390625)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-2900.345703125, 8437.193359375, -199.99990844726562)
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-31.136276245117188, -3124.042724609375, -95.61288452148438)
+wait 3
+mass tp XYZ(-908.720703125, 1069.90673828125, 3.0517578125e-05)
+wait 3
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-39.631126403808594, -577.142578125, 25.714202880859375)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-8545.5986328125, 1570.1947021484375, 200.19998168945312)
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-11013.15234375, 26663.4453125, 2554.37939453125)
+wait 3
+mass tp XYZ(-41998.6875, 33590.60546875, 3230.700439453125)
+wait 3
+mass sendkey END, 0.1
+mass waitforzonechange completion
+wait 3
+mass tp XYZ(-2632.840576171875, -3679.0390625, -264.3961181640625)
+kill

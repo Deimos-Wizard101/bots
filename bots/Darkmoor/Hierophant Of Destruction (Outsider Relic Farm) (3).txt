@@ -1,0 +1,116 @@
+###deimos_expertmode
+# @name: Hierophant Of Destruction (Outsider Relic Farm)
+# @zone: Darkmoor
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Darkmoor.
+
+##########	BOT EXAMPLE #########
+
+
+
+
+###deimos_expertmode 
+block playstyle {
+    loadplaystyle `
+### p1
+feint[potent] @ boss | tri blade[sharp] @ ally(2)
+### p2
+feint @ boss | tri blade @ ally(2)
+### p3
+feint mass | any<blade> @ ally(2)
+### p4
+any<aoe> @ boss
+    `
+}
+########### BLOCKS ############
+block waitforfree {
+    times 300 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    sleep 2
+    cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        sleep 0.1
+    }
+    sleep 1
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+############## BEGINNING ##############
+
+if any inzone Darkmoor/DM_Z04_BlackLagoon {
+    print clients entering sigil 
+    any minustp XYZ(0, 0, 800)
+    sleep 1 
+    any tp XYZ(-9087.090, -2061.239, 57.069)
+    times 50 {
+        if any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break 
+        } else {
+            sleep 0.1 
+        }
+    }
+    times 3 {
+        sendkey X
+    }
+    call waitforfree
+}
+times 100 {
+    if sameplace {
+    break
+    } else {
+        sleep 0.1
+    }
+}
+###### BACKUP PLAN IF NOT SAMEPLACE ######
+if not sameplace {
+    while any inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {
+        any minustp XYZ(0, 0, 800)
+        sleep 1 
+        times 3 {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        }
+    }
+    call waitforfree
+    sleep 1
+} elif inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance {  
+    if not any incombat {
+        times 2 {               
+            sameany tp XYZ(-280.388, 1995.532, 371.009)
+            sleep 1
+        } 
+    }
+    
+    times 100 {
+        if incombat {
+            call playstyle
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    sleep 1
+}
+while any inzone Darkmoor/Interiors/DM_Z04I08_BogOfVengeance { 
+    if any inrange "health" {
+        any tp XYZ(-315.916, 1788.084, 371.009)
+        any tp XYZ(200.205, 1799.323, 371.009)
+        any tp XYZ(109.021, 1984.981, 371.009)
+    }
+    sleep 0.5
+    any minustp XYZ(0, 0, 800)
+    sleep 1
+    any tp XYZ(-1251.784, 3176.639, 371.009)
+    sleep 2
+}
+call waitforfree
+usepotion 10 5

@@ -1,0 +1,34 @@
+# @name: lore team up
+# @zone: General
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#prep
+mass buypotions ifneeded
+sleep 2
+mass usepotion 50 20
+sleep 2
+
+#enter sigil
+p1 tp XYZ(-3159.310791015625, 513.0867309570312, 0.00067138671875)
+sleep 3
+p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 2
+p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep 2
+print 'Now In Team Up Queue'
+
+#enter fight
+mass waitforzonechange completion
+p1 tp closestmob
+print 'Now In Combat'
+mass waitforcombat completion
+print 'Battle Complete You Prolly Didnt Get Shit'
+mass walkto XYZ(-4.377213001251221, 1110.6190185546875, 0.0)
+sleep 5
+mass walkto XYZ(181.7234344482422, 1347.4459228515625, 0.0)
+sleep 5
+mass walkto XYZ(162.8966064453125, 1782.540771484375, 0.0)
+mass waitforzonechange completion

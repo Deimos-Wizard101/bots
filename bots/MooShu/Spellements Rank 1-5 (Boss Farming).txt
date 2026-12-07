@@ -1,0 +1,179 @@
+###deimos_expertmode
+# @name: Spellements Rank 1-5 (Boss Farming)
+# @zone: MooShu
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in MooShu.
+
+#DIALOGUE & COMBAT (ENABLED)
+#START ANYWHERE IN MOOSHU.
+
+
+#loadplaystyle `
+#Meteor | Tempest
+#`
+
+
+
+
+#P1 TO P4
+block load {
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+         times 10 {
+                   p1:p2:p3:p4 sendkey X, 0.1
+}
+  sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, 0.1
+}
+
+
+
+
+
+block elixir {
+if any windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] { 
+        p1:p2:p3:p4 sendkey B, 0.1
+        p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+        p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+        p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+        p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        p1:p2:p3:p4 sendkey B, 0.1
+ }
+}
+
+
+
+
+block scale {
+#SIGIL
+if p1:p2:p3:p4 inzone MooShu/Interiors/MS_Emperor_Palace {
+                                                         waitforfree
+} elif not p1:p2:p3:p4 inzone MooShu/Interiors/MS_Emperor_Palace {
+          until p1:p2:p3:p4 inzone MooShu/MS_Hub {
+                                         p1:p2:p3:p4 sendkey END, 0.1
+ }
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+#ETNER
+if p1:p2:p3:p4 inzone MooShu/MS_Hub {
+p1:p2:p3:p4 tp XYZ(18973.082, -19.839, 898.448)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+call x
+call load
+}
+
+#SCALE OF KNOWLEDGE
+call elixir
+
+p1 tp XYZ(-400.573, 1315.338, 0.000)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+p2 tp XYZ(-400.573, 1315.338, 0.000)
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X
+p2 sendkey X, 0.1
+p2 sendkey X, 0.1
+p2 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+p3 tp XYZ(-400.573, 1315.338, 0.000)
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 sendkey X
+p3 sendkey X, 0.1
+p3 sendkey X, 0.1
+p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+p4 tp XYZ(-400.573, 1315.338, 0.000)
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 sendkey X
+p4 sendkey X, 0.1
+p4 sendkey X, 0.1
+p4 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+
+}
+
+
+
+
+
+block battle {
+#SIGIL
+if not p1:p2:p3:p4 inzone MooShu/Interiors/MS_Emperor_Palace {
+                           call scale
+}
+
+
+
+#OBELISK
+while not p1:p2:p3:p4 hasxyz XYZ(-1845.026, 176.077, 99.999) {
+                                                              p1:p2:p3:p4 tp XYZ(-1845.026, 176.077, 99.999)
+}
+
+call x
+
+
+
+#FIGHT
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                p1:p2:p3:p4 entitytp Oni-Jade-MSBoss-L76
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                            p1:p2:p3:p4 waitforcombat completion
+}
+
+if any manabelow 50% {  
+   times 3 {
+                      p1:p2:p3:p4 entitytp health
+                      p1:p2:p3:p4 entitytp mana
+ }
+} elif any healthbelow 70% {
+    times 3 {
+                             p1:p2:p3:p4 entitytp health
+                             p1:p2:p3:p4 entitytp mana
+ }
+}
+
+}
+
+
+
+
+
+###START HERE###
+if not p1:p2:p3:p4 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+                                                                                                  call scale
+} else {
+        call battle
+}

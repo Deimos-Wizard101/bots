@@ -1,0 +1,144 @@
+# @name: Karamelle ZekeEloise Bot
+# @zone: Karamelle
+# @author: Discord: matt (unhappy to help)
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+mass tp XYZ(-3979.394287109375, -8524.71484375, -340.4630126953125)
+sleep 1
+mass tp XYZ(988.685546875, -9753.2587890625, -364.45318603515625)
+sleep 1
+mass tp XYZ(-8252.43359375, 468.77801513671875, 1378.478271484375)
+sleep 0.5
+mass walkto XYZ(-8855.2958984375, 451.616943359375, 1378.478271484375)
+sleep 1
+mass sendkey X, 0.3
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(9128.416015625, -2971.267822265625, 183.22622680664062)
+sleep 1
+mass tp XYZ(-902.66064453125, 1996.2041015625, 881.7332153320312)
+sleep 1
+mass tp XYZ(40.87828826904297, -6564.24560546875, 301.6167297363281)
+sleep 0.5
+mass walkto XYZ(-147.12074279785156, -7699.8017578125, 301.6167297363281)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2698.45751953125, 8811.1630859375, 795.927001953125)
+sleep 1
+mass tp XYZ(1235.694091796875, 5126.0703125, 114.33837890625)
+sleep 1
+mass sendkey END, 0.1
+mass waitforzonechange completion 
+sleep 1
+mass tp XYZ(5222.98046875, -1563.4876708984375, 9.8472900390625)
+sleep 1
+mass walkto XYZ(5850.203125, -1726.2626953125, 9.847381591796875)
+mass waitforzonechange completion 
+sleep 1
+mass tp XYZ(15560.322265625, -14691.73828125, -1142.884765625)
+sleep 1
+mass tp XYZ(5496.82763671875, -17332.326171875, -284.59210205078125)
+sleep 1
+mass tp XYZ(-1439.7373046875, 364.6940612792969, 148.46234130859375)
+sleep 0.5
+mass walkto XYZ(-2191.308837890625, 523.0797119140625, 156.49127197265625)
+mass waitforzonechange completion 
+sleep 1
+mass tp XYZ(24.123104095458984, -10207.6796875, -356.6072998046875)
+sleep 2
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-5355.77685546875, 2429.029296875, 88.58584594726562)
+sleep 1
+mass tp XYZ(5799.7783203125, -6708.5322265625, 63.56121826171875)
+sleep 2
+mass tp XYZ(466.98760986328125, -1898.5345458984375, 17.497894287109375)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4917.208984375, -1092.0565185546875, 16.503936767578125)
+sleep 1
+mass tp XYZ(-1823.341796875, -7242.119140625, 16.503997802734375)
+sleep 1
+mass tp XYZ(-6161.2548828125, -1350.81640625, 1051.5367431640625)
+sleep 0.5
+mass walkto XYZ(-6233.42919921875, -1478.040771484375, 1051.5367431640625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1745.794921875, -2977.3095703125, 5.46087646484375)
+sleep 1
+mass tp XYZ(14035.869140625, -16217.3974609375, -2352.806640625)
+sleep 2
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(52.487831115722656, -10267.6181640625, -356.4884033203125)
+sleep 2
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2005.46044921875, 5890.47705078125, 17.997589111328125)
+sleep 1
+mass tp XYZ(-5657.19921875, -4369.11474609375, 71.22998046875)
+sleep 1
+mass tp XYZ(1309.18212890625, 6508.49609375, 35.150238037109375)
+sleep 2
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(4207.142578125, 17596.03125, -268.2436828613281)
+sleep 1
+mass tp XYZ(-11141.7177734375, 15449.568359375, -891.7283325195312)
+sleep 1
+mass tp XYZ(-8230.390625, 11711.146484375, -891.725830078125)
+sleep 0.5
+mass walkto XYZ(-9207.61328125, 11014.70703125, -891.725830078125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2360.8271484375, 7122.00146484375, 19.408935546875)
+sleep 1
+mass tp XYZ(7456.01171875, 4261.8994140625, 303.93310546875)
+sleep 2
+mass tp XYZ(-1574.5274658203125, -2750.7353515625, 2.999969482421875)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(5838.466796875, 1060.7138671875, 229.107421875)
+sleep 1
+mass tp XYZ(-441.1947937011719, 7419.3544921875, 801.2183837890625)
+sleep 2
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3298.001708984375, 1320.375, 9.84625244140625)
+sleep 1
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(-3422.754150390625, 887.4351806640625, 9.846527099609375)
+sleep 1
+mass sendkey X, 0.1 
+kill

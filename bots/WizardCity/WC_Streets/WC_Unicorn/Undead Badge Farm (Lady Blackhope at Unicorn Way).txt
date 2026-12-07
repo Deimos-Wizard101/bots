@@ -1,0 +1,59 @@
+###deimos_expertmode
+# @name: Undead Badge Farm (Lady Blackhope at Unicorn Way)
+# @zone: WizardCity/WC_Streets/WC_Unicorn
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+loop {
+    teleport XYZ(-10516.802, 1904.054, 33.537)
+    waitforzonechange completion
+    sleep 0.6
+
+    until incombat {
+        tp closestmob
+        sleep 0.6
+    }
+
+    waitforcombat completion
+
+    teleport XYZ(0.462, -1218.996, 1.620)
+    waitforzonechange completion
+    sleep 0.6
+
+    if NOT p1 inrange "Mana" {
+        teleport XYZ(-9501.859, 10159.128, 30.073)
+        sleep 0.6
+        entitytp Mana
+        teleport XYZ(-15516.353, 16005.270, 30.034)
+        sleep 0.6
+        entitytp Mana
+        teleport XYZ(-23870.939, 12070.883, -69.930)
+        sleep 0.6
+        entitytp Mana
+        teleport XYZ(-20728.003, 20628.175, -69.941)
+        sleep 0.6
+        entitytp Mana
+    }
+    entitytp Mana
+
+    while manabelow 3% {
+        teleport XYZ(99.962, -1393.489, 0.615)
+        waitforzonechange completion
+
+        while manabelow 100% {
+            entitytp Mana
+        }
+
+        teleport XYZ(6391.753, 5530.299, -27.907)
+        waitforzonechange completion
+    }
+
+    while healthbelow 10% {
+        while healthbelow 90% {
+           entitytp Health
+           sleep 0.1
+        }
+    }
+}

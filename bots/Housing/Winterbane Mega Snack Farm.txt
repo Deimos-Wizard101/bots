@@ -1,0 +1,57 @@
+# @name: Winterbane Mega Snack Farm
+# @zone: Housing
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Housing' in start text.
+
+				# Winterbane Mega Snack Bot Script | Made by Butcher (ohmgx) for v.3.8.5 (v1.0)
+
+			# You will need: 2X low level alt accounts w/o membership & 1X main account w/ membership minimum.
+			# If you already own the Winterbane Gauntlet, disregard Step 2.
+			# This guide was made for receiving drops on two accounts. If you only have one, remove "p2" from the syntax.
+
+		# (Step 01) Make sure all accounts are on eachother's friends list before proceeding.
+		# (Step 2a) Place your main account w/ membership in a member's only area.
+		# (Step 2b) On one of the non membership alt accounts, go to the Castle Tours location.
+		# (Step 2c) Using the non-member account, teleport to a Top Rated Gauntlet House.
+		# (Step 2d) Using the non-member account, attempt to teleport to the main account.
+		# (Step 2e) You should get a pop-up telling you this is a member's only area. Cancel out of it.
+		# (Step 2f) Your non-member account should now be in a glitched housing instance. Verify it worked properly.
+		# (Step 2g) Teleport all other accounts to the non-member account within the glitched instance.
+		# (Step 2h) Begin the instance as normal.
+
+	# (Step 03) Clear the first two rooms (three fights total) and enter the Food Puzzle Room.
+	# (Step 04) Fail the puzzle on purpose. All characters should be pulled into the initial fight.
+	# (Step 05) Finish the fight as normal and then place both alt accounts in a corner of the room.
+	# (Step 06) Take your main account(s) back into the previous room.
+	# (Step 07) Run the script.
+
+					# ===== Script Start ===== #
+
+		mass usepotion 20 10
+	print "Pre-Combat Check Complete. Starting New Combat Sequence."
+
+sleep 2
+
+		p1:p2 tp XYZ(3249.240966796875, -18.235492706298828, -103.80691528320312)
+		p1:p2 waitforzonechange completion
+
+sleep 2
+
+		p1 tp XYZ(157.82847595214844, 15.295411109924316, 18.863372802734375)
+
+sleep 2
+
+		p2 tp XYZ(157.82847595214844, 15.295411109924316, 18.863372802734375)
+		p1:p2 waitforcombat completion
+	print "Combat Sequence Complete. Teleporting to previous room."
+
+sleep 2
+
+		p1:p2 tp  XYZ(-2748.64111328125, 205.38186645507812, 15.12359619140625)
+		p1:p2 waitforzonechange completion
+
+sleep 2
+
+					# ===== Script End ===== #

@@ -1,0 +1,92 @@
+###deimos_expertmode
+# @name: kestrel blackstorm wizard city lost pages farm
+# @zone: WizardCity/WC_Streets/WC_Triton
+# @author: Discord: s
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: tozone command.
+
+kestrel farmer w101
+
+###deimos_expertmode
+
+block Recover {
+    while manabelow 15% {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+        waitforzonechange completion
+
+        while manabelow 100% {
+            entitytp Mana
+            sleep 0.1
+        }
+
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        waitforzonechange completion
+        sleep 0.5
+    }
+
+    while healthbelow 75% {
+        while healthbelow 100% {
+            p1 teleport XYZ(-477.438, 301.421, -222.022)
+            entitytp Health
+            p1 teleport XYZ(-477.438, 301.421, -222.022)
+            entitytp Mana
+        }
+    }
+}
+
+block Main {
+
+    # Going to and inside Mirror
+    until p1 windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "<center>press <image;gui/art/art_keyboard_x.dds>" { 
+        p1 teleport XYZ(-38375.964, 2113.325, 28.692)
+    }
+
+    p1 sendkey X, 0.2
+    p1 waitforzonechange completion
+
+    # Inside Instance going into Sigil
+    p1 teleport XYZ(33.583255767822266, 903.407470703125, 1.609710693359375)
+
+    until p1 windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "<center>press <image;gui/art/art_keyboard_x.dds>" { 
+        p1 teleport XYZ(33.583255767822266, 903.407470703125, 1.609710693359375)
+    }
+
+    p1 sendkey X, 0.2
+    p1 waitforzonechange completion
+
+    # Teleporting to Second Level
+    p1 teleport XYZ(-51.60978698730469, 1156.1182861328125, 1.62017822265625)
+    p1 waitforzonechange completion
+
+    # Handle fight
+    until incombat {
+        tp closestmob
+    }
+
+    p1 waitforcombat completion
+
+    # Teleport out of dungeon
+    until p1 windowtext ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] contains "<center>press <image;gui/art/art_keyboard_x.dds>" { 
+        p1 teleport XYZ(19.931, 812.076, 1.600)
+    }
+
+    until p1 windowtext ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'TextArea', 'CaptionText'] contains "<center>if you leave a dungeon you will lose all your progress in the dungeon and will have to start over at the beginning.<br>are you sure you want to leave now?</center>" {
+        p1 sendkey X, 0.2
+    }
+
+    p1 sendkey ENTER, 0.1
+    p1 waitforzonechange
+    
+    call Recover
+}
+
+if p1 inzone WizardCity/WC_Streets/WC_Triton {
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    call Main
+}
+else {
+    p1 tozone WizardCity/WC_Streets/WC_Triton
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    call Main
+}

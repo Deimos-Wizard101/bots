@@ -1,0 +1,57 @@
+{
+  "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+  "world": "Celestia",
+  "count": 5,
+  "bots": [
+    {
+      "name": "Achaelos Badge Farm",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in post body.",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Achaelos Badge Farm.txt"
+    },
+    {
+      "name": "Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: mushplomplom",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in start text.",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions.txt"
+    },
+    {
+      "name": "Queen Calpyso Badge Farm",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in post body.",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Queen Calpyso Badge Farm.txt"
+    },
+    {
+      "name": "Silver Trumpet Vine Farm",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in post body.",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm.txt"
+    },
+    {
+      "name": "Vinnie Vicegrip Fire weaving yarn farming (sigil)",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: Senny Sattori",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'vicegrip's hideout' in start text.",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Vinnie Vicegrip Fire weaving yarn farming (sigil).txt"
+    }
+  ]
+}

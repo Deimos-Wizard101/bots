@@ -1,0 +1,854 @@
+# @name: Fulgurite and Sandstone
+# @zone: Mirage/MR_Z00_Hub
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'caravan' in start text.
+
+#Run in Caravan
+
+#Fulgurites
+mass tp XYZ(-279.5631103515625, 8196.796875, -82.0908203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13413.9697265625, 1555.8179931640625, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3145.243896484375, -1879.8690185546875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12776.0, 4772.0, 80.0)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-1751.6070556640625, -3865.029052734375, 685.330078125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-333.447509765625, -8916.7080078125, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(2261.111083984375, 9365.9130859375, -84.39889526367188)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5718.2861328125, -14495.919921875, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1081.623046875, 1542.157958984375, 241.7091064453125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Mistwoods
+mass tp XYZ(-10158.75, 152.13450622558594, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3394.493896484375, -2751.81201171875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(8232.115234375, 2970.825927734375, 102.0391845703125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11292.98046875, 6105.84814453125, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(9206.984375, -1717.9990234375, 149.02105712890625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(5208.23779296875, -5355.27001953125, 100.26318359375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12704.0703125, 287.218505859375, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-2404.452880859375, 1476.524658203125, 0.049591064453125) 
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5792.275390625, -3471.510009765625, 678.3541259765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13914.0126953125, 5074.39453125, 80.69699096679688)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1563.20751953125, 5381.4404296875, -82.09078979492188)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Alkali Barrows
+mass tp XYZ(16189.0009765625, -32.24238586425781, 270.9935607910156)
+mass waitforzonechange completion
+sleep 3
+
+#Fulgurites
+mass tp XYZ(707.7520141601562, -1602.4229736328125, -402.20654296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-10209.2197265625, 3489.5009765625, -1937.002197265625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-22362.720703125, 5968.77001953125, -2483.259033203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-635.279296875, 2466.81201171875, -60.058380126953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14591.4404296875, 2511.012939453125, -2396.437255859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11080.66015625, -3478.654052734375, -2675.89404296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13747.5703125, -4130.2861328125, -2783.531005859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4694.634765625, 5088.2861328125, -866.4526977539062)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-15993.3203125, 10455.0498046875, -1680.266845703125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-120.62210083007812, -3104.906982421875, -243.5778350830078)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4691.39892578125, -5950.38818359375, -889.383056640625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11171.1201171875, -7563.2021484375, -1780.817138671875)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-4028.843017578125, 7596.25244140625, -390.0377197265625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-19445.328125, 6780.74462890625, -1287.06640625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-8691.9677734375, -2366.54150390625, -1498.6036376953125)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14127.642578125, 4537.92578125, -2198.065185546875)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-25150.009765625, -1284.9814453125, -2953.91650390625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-7000.3828125, -6855.7900390625, -1308.119384765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Caravan
+mass tp XYZ(5042.45654296875, 4119.4765625, -303.87109375)
+mass waitforzonechange completion
+sleep 3
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Diego
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+
+#Go To Diego 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5
+print arrived in realm diego
+
+#Fulgurites
+mass tp XYZ(-279.5631103515625, 8196.796875, -82.0908203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13413.9697265625, 1555.8179931640625, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3145.243896484375, -1879.8690185546875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12776.0, 4772.0, 80.0)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-1751.6070556640625, -3865.029052734375, 685.330078125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-333.447509765625, -8916.7080078125, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(2261.111083984375, 9365.9130859375, -84.39889526367188)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5718.2861328125, -14495.919921875, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1081.623046875, 1542.157958984375, 241.7091064453125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Mistwoods
+mass tp XYZ(-10158.75, 152.13450622558594, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3394.493896484375, -2751.81201171875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(8232.115234375, 2970.825927734375, 102.0391845703125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11292.98046875, 6105.84814453125, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(9206.984375, -1717.9990234375, 149.02105712890625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(5208.23779296875, -5355.27001953125, 100.26318359375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12704.0703125, 287.218505859375, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-2404.452880859375, 1476.524658203125, 0.049591064453125) 
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5792.275390625, -3471.510009765625, 678.3541259765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13914.0126953125, 5074.39453125, 80.69699096679688)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1563.20751953125, 5381.4404296875, -82.09078979492188)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Alkali Barrows
+mass tp XYZ(16189.0009765625, -32.24238586425781, 270.9935607910156)
+mass waitforzonechange completion
+sleep 3
+
+#Fulgurites
+mass tp XYZ(707.7520141601562, -1602.4229736328125, -402.20654296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-10209.2197265625, 3489.5009765625, -1937.002197265625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-22362.720703125, 5968.77001953125, -2483.259033203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-635.279296875, 2466.81201171875, -60.058380126953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14591.4404296875, 2511.012939453125, -2396.437255859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11080.66015625, -3478.654052734375, -2675.89404296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13747.5703125, -4130.2861328125, -2783.531005859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4694.634765625, 5088.2861328125, -866.4526977539062)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-15993.3203125, 10455.0498046875, -1680.266845703125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-120.62210083007812, -3104.906982421875, -243.5778350830078)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4691.39892578125, -5950.38818359375, -889.383056640625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11171.1201171875, -7563.2021484375, -1780.817138671875)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-4028.843017578125, 7596.25244140625, -390.0377197265625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-19445.328125, 6780.74462890625, -1287.06640625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-8691.9677734375, -2366.54150390625, -1498.6036376953125)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14127.642578125, 4537.92578125, -2198.065185546875)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-25150.009765625, -1284.9814453125, -2953.91650390625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-7000.3828125, -6855.7900390625, -1308.119384765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Caravan
+mass tp XYZ(5042.45654296875, 4119.4765625, -303.87109375)
+mass waitforzonechange completion
+sleep 3
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Drake
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+
+#Go To Drake 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5
+
+#Fulgurites
+mass tp XYZ(-279.5631103515625, 8196.796875, -82.0908203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13413.9697265625, 1555.8179931640625, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3145.243896484375, -1879.8690185546875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12776.0, 4772.0, 80.0)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-1751.6070556640625, -3865.029052734375, 685.330078125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-333.447509765625, -8916.7080078125, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(2261.111083984375, 9365.9130859375, -84.39889526367188)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5718.2861328125, -14495.919921875, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1081.623046875, 1542.157958984375, 241.7091064453125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Mistwoods
+mass tp XYZ(-10158.75, 152.13450622558594, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3394.493896484375, -2751.81201171875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(8232.115234375, 2970.825927734375, 102.0391845703125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11292.98046875, 6105.84814453125, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(9206.984375, -1717.9990234375, 149.02105712890625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(5208.23779296875, -5355.27001953125, 100.26318359375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12704.0703125, 287.218505859375, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-2404.452880859375, 1476.524658203125, 0.049591064453125) 
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5792.275390625, -3471.510009765625, 678.3541259765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13914.0126953125, 5074.39453125, 80.69699096679688)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1563.20751953125, 5381.4404296875, -82.09078979492188)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Alkali Barrows
+mass tp XYZ(16189.0009765625, -32.24238586425781, 270.9935607910156)
+mass waitforzonechange completion
+sleep 3
+
+#Fulgurites
+mass tp XYZ(707.7520141601562, -1602.4229736328125, -402.20654296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-10209.2197265625, 3489.5009765625, -1937.002197265625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-22362.720703125, 5968.77001953125, -2483.259033203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-635.279296875, 2466.81201171875, -60.058380126953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14591.4404296875, 2511.012939453125, -2396.437255859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11080.66015625, -3478.654052734375, -2675.89404296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13747.5703125, -4130.2861328125, -2783.531005859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4694.634765625, 5088.2861328125, -866.4526977539062)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-15993.3203125, 10455.0498046875, -1680.266845703125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-120.62210083007812, -3104.906982421875, -243.5778350830078)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4691.39892578125, -5950.38818359375, -889.383056640625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11171.1201171875, -7563.2021484375, -1780.817138671875)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-4028.843017578125, 7596.25244140625, -390.0377197265625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-19445.328125, 6780.74462890625, -1287.06640625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-8691.9677734375, -2366.54150390625, -1498.6036376953125)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14127.642578125, 4537.92578125, -2198.065185546875)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-25150.009765625, -1284.9814453125, -2953.91650390625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-7000.3828125, -6855.7900390625, -1308.119384765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Caravan
+mass tp XYZ(5042.45654296875, 4119.4765625, -303.87109375)
+mass waitforzonechange completion
+sleep 3
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Dryad
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+
+#Go To Dryad 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5
+
+#Fulgurites
+mass tp XYZ(-279.5631103515625, 8196.796875, -82.0908203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13413.9697265625, 1555.8179931640625, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3145.243896484375, -1879.8690185546875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12776.0, 4772.0, 80.0)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-1751.6070556640625, -3865.029052734375, 685.330078125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-333.447509765625, -8916.7080078125, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(2261.111083984375, 9365.9130859375, -84.39889526367188)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5718.2861328125, -14495.919921875, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1081.623046875, 1542.157958984375, 241.7091064453125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Mistwoods
+mass tp XYZ(-10158.75, 152.13450622558594, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3394.493896484375, -2751.81201171875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(8232.115234375, 2970.825927734375, 102.0391845703125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11292.98046875, 6105.84814453125, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(9206.984375, -1717.9990234375, 149.02105712890625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(5208.23779296875, -5355.27001953125, 100.26318359375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12704.0703125, 287.218505859375, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-2404.452880859375, 1476.524658203125, 0.049591064453125) 
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5792.275390625, -3471.510009765625, 678.3541259765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13914.0126953125, 5074.39453125, 80.69699096679688)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1563.20751953125, 5381.4404296875, -82.09078979492188)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Alkali Barrows
+mass tp XYZ(16189.0009765625, -32.24238586425781, 270.9935607910156)
+mass waitforzonechange completion
+sleep 3
+
+#Fulgurites
+mass tp XYZ(707.7520141601562, -1602.4229736328125, -402.20654296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-10209.2197265625, 3489.5009765625, -1937.002197265625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-22362.720703125, 5968.77001953125, -2483.259033203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-635.279296875, 2466.81201171875, -60.058380126953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14591.4404296875, 2511.012939453125, -2396.437255859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11080.66015625, -3478.654052734375, -2675.89404296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13747.5703125, -4130.2861328125, -2783.531005859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4694.634765625, 5088.2861328125, -866.4526977539062)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-15993.3203125, 10455.0498046875, -1680.266845703125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-120.62210083007812, -3104.906982421875, -243.5778350830078)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4691.39892578125, -5950.38818359375, -889.383056640625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11171.1201171875, -7563.2021484375, -1780.817138671875)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-4028.843017578125, 7596.25244140625, -390.0377197265625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-19445.328125, 6780.74462890625, -1287.06640625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-8691.9677734375, -2366.54150390625, -1498.6036376953125)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14127.642578125, 4537.92578125, -2198.065185546875)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-25150.009765625, -1284.9814453125, -2953.91650390625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-7000.3828125, -6855.7900390625, -1308.119384765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Caravan
+mass tp XYZ(5042.45654296875, 4119.4765625, -303.87109375)
+mass waitforzonechange completion
+sleep 3
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Dworgyn
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+
+#Go To Dworgyn 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5
+
+#Fulgurites
+mass tp XYZ(-279.5631103515625, 8196.796875, -82.0908203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13413.9697265625, 1555.8179931640625, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3145.243896484375, -1879.8690185546875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12776.0, 4772.0, 80.0)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-1751.6070556640625, -3865.029052734375, 685.330078125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-333.447509765625, -8916.7080078125, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(2261.111083984375, 9365.9130859375, -84.39889526367188)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5718.2861328125, -14495.919921875, 70.43603515625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1081.623046875, 1542.157958984375, 241.7091064453125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Mistwoods
+mass tp XYZ(-10158.75, 152.13450622558594, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-3394.493896484375, -2751.81201171875, 0.052001953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(8232.115234375, 2970.825927734375, 102.0391845703125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11292.98046875, 6105.84814453125, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(9206.984375, -1717.9990234375, 149.02105712890625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(5208.23779296875, -5355.27001953125, 100.26318359375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-12704.0703125, 287.218505859375, 80.697021484375)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-2404.452880859375, 1476.524658203125, 0.049591064453125) 
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-5792.275390625, -3471.510009765625, 678.3541259765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13914.0126953125, 5074.39453125, 80.69699096679688)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(1563.20751953125, 5381.4404296875, -82.09078979492188)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Alkali Barrows
+mass tp XYZ(16189.0009765625, -32.24238586425781, 270.9935607910156)
+mass waitforzonechange completion
+sleep 3
+
+#Fulgurites
+mass tp XYZ(707.7520141601562, -1602.4229736328125, -402.20654296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-10209.2197265625, 3489.5009765625, -1937.002197265625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-22362.720703125, 5968.77001953125, -2483.259033203125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-635.279296875, 2466.81201171875, -60.058380126953125)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14591.4404296875, 2511.012939453125, -2396.437255859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11080.66015625, -3478.654052734375, -2675.89404296875)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-13747.5703125, -4130.2861328125, -2783.531005859375)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4694.634765625, 5088.2861328125, -866.4526977539062)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-15993.3203125, 10455.0498046875, -1680.266845703125)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Sandstones
+mass tp XYZ(-120.62210083007812, -3104.906982421875, -243.5778350830078)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-4691.39892578125, -5950.38818359375, -889.383056640625)
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-11171.1201171875, -7563.2021484375, -1780.817138671875)
+sleep 0.5
+mass sendkey X, 0.1
+
+#Wooden Chests
+mass tp XYZ(-4028.843017578125, 7596.25244140625, -390.0377197265625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-19445.328125, 6780.74462890625, -1287.06640625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-8691.9677734375, -2366.54150390625, -1498.6036376953125)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-14127.642578125, 4537.92578125, -2198.065185546875)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-25150.009765625, -1284.9814453125, -2953.91650390625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+mass tp XYZ(-7000.3828125, -6855.7900390625, -1308.119384765625)
+mass entitytp MR-Chest-Wood
+sleep 0.5
+mass sendkey X, 0.1
+
+#Caravan
+mass tp XYZ(5042.45654296875, 4119.4765625, -303.87109375)
+mass waitforzonechange completion
+sleep 3
+
+#Open Settings
+mass sendkey ESC, 0.1
+
+#Click Realms Tab
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+
+#Click Realms Right Arrow
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+
+#Select Falmea
+mass waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+
+#Go To Falmea 
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 5

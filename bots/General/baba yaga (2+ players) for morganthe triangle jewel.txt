@@ -1,0 +1,25 @@
+# @name: baba yaga (2+ players) for morganthe triangle jewel
+# @zone: General
+# @author: Discord: Pluto
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass tp XYZ(4824.65283203125, -23887.478515625, 970.296630859375)
+sleep 1 
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1 
+mass tp XYZ(-210.05535888671875, 4086.98388671875, -85.5968017578125)
+mass waitforzonechange completion
+sleep 2 
+p1 tp XYZ(-94.11156463623047, 1684.1470947265625, -73.9056396484375)
+sleep 1 
+except p1 tp p1
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-365.5184326171875, 3860.097900390625, -64.93606567382812)
+mass waitforzonechange completion
+sleep 5

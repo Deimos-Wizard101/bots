@@ -1,0 +1,43 @@
+# @name: Wizard City Lost Pages Farmer
+# @zone: WizardCity
+# @author: Discord: Kawhi
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+# teleport to dungeon sigil
+mass teleport XYZ(33.583255767822266, 903.407470703125, 1.609710693359375)
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange
+sleep 1
+
+# teleport to second level
+mass teleport XYZ(-51.60978698730469, 1156.1182861328125, 1.62017822265625)
+mass waitforzonechange
+sleep 1
+
+#Kestrel Fight
+mass tp closestmob
+mass sendkey A, 0.2
+mass waitforcombat completion
+sleep 1
+
+# teleport out of dungeon
+mass teleport XYZ(50.40107345581055, 735.6026611328125, 1.6004638671875)
+sleep 2
+mass sendkey X, 0.2
+sleep 1
+mass sendkey ENTER, 0.1
+mass waitforzonechange
+sleep 1
+
+#Potion if needed
+mass buypotions ifneeded
+mass usepotion 50 20
+
+#Going back into the dungeon
+mass sendkey S, 1
+sleep 1.5
+mass sendkey X, 0.2
+mass waitforzonechange

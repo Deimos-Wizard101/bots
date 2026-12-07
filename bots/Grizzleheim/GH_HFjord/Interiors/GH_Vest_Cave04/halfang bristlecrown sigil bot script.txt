@@ -1,0 +1,21 @@
+# @name: halfang bristlecrown sigil bot script
+# @zone: Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave04
+# @author: Discord: DIRTYxNACHO
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Halfang Bristlecrown'.
+
+mass walkto XYZ(-11687.876953125, -12088.548828125, 615.3773193359375)
+p1 press X 0.1
+sleep 12
+mass waitforzonechange completion
+sleep 1
+p1 walkto XYZ(-144.2108612060547, 470.1311340332031, 1.9500709772109985)
+sleep 1.5
+mass waitforcombat completion
+sleep 3
+mass walkto XYZ(-202.9911346435547, -1532.0028076171875, 1.95001220703125)
+mass waitforzonechange completion
+sleep 1
+print "Waiting for Subwindow"
+

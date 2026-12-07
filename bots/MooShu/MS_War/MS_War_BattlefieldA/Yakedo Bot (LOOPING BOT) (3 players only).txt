@@ -1,0 +1,17 @@
+# @name: Yakedo Bot (LOOPING BOT) (3 players only)
+# @zone: MooShu/MS_War/MS_War_BattlefieldA
+# @author: Discord: Emily
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+mass usepotion 25 15
+
+p1 sendkey HOME, 0.1
+p1 waitforzonechange from MooShu/MS_War/MS_War_BattlefieldA
+p1 friendtp 
+sleep 3
+mass tp XYZ(-6572.3310546875, 11216.623046875, -399.99371337890625)
+sleep 1
+
+p1 waitforcombat completion

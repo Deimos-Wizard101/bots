@@ -1,0 +1,17 @@
+{
+  "zone": "Mirage/MR_Z07_ThievesDen",
+  "world": "Mirage",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Fortee Thieve Bot (1 -4 Players)",
+      "zone": "Mirage/MR_Z07_ThievesDen",
+      "world": "Mirage",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Fortee Thief'.",
+      "path": "bots/Mirage/MR_Z07_ThievesDen/Fortee Thieve Bot (1 -4 Players).txt"
+    }
+  ]
+}

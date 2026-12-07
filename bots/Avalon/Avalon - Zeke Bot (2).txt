@@ -1,0 +1,182 @@
+# @name: Avalon - Zeke Bot
+# @zone: Avalon
+# @author: Discord: GᛟdOfTheAccᛟrd
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+#### # # #  ### # # ### #   #  R
+#    # # #  #   # # #   ##  #  A
+#    ### #  #   ##  ##  # # #  G
+#    # # #  #   # # #   #  ##  E
+#### # # #  ### # # ### #   #  !
+
+####   Avalon Zeke Quest    ####
+####   Auto Combat On       ####
+####   Auto Dialog On       ####
+####   Accept Quest         ####
+####   Run Bot              ####
+
+# Abby Road Crow
+mass waitforfree
+mass tp XYZ(-5305.9384765625, 2058.51220703125, -199.79998779296875)
+sleep 3
+
+# Calibirn Crow
+mass tp XYZ(-7264.1279296875, 6.617313861846924, 241.41070556640625)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-5794.4921875, 3572.61669921875, -393.4034729003906)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-272.0, -52.0, 1.819793701171875)
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(-1518.2117919921875, -150.09967041015625, 1.819793701171875)
+sleep 3
+mass tp XYZ(-287.1274719238281, -1927.72509765625, 21.33306884765625)
+mass waiforzonechange completion
+sleep 3
+
+# High Road Crow
+mass tp XYZ(574.595703125, 6187.54541015625, -488.71337890625)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-97.15214538574219, 13178.3486328125, 4.242645263671875)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-1371.009033203125, -1270.897216796875, 3059.035888671875)
+sleep 3
+mass tp XYZ(-4.429401874542236, -1621.5860595703125, -3.0517578125e-05)
+mass waitforzonechange completion
+sleep 3
+
+# Caer Leon Crow
+mass tp XYZ(-852.6809692382812, 14191.55078125, 167.918212890625)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(2646.04345703125, 3628.847412109375, 522.3006591796875)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-1264.564697265625, -776.2865600585938, 3025.3447265625)
+sleep 3
+mass tp XYZ(-4.064188480377197, -1619.0384521484375, 0.0)
+mass waitforzonechange competion
+sleep 3
+
+# The Wild Crow
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(1084.6986083984375, -349.51324462890625, 0.066802978515625)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(3799.040283203125, -1106.2232666015625, 7.99713134765625)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(4.0, -1136.0, 0.197479248046875)
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(2356.72119140625, 2394.5126953125, 300.20001220703125)
+sleep 3
+mass tp XYZ(-68.39069366455078, -4324.5634765625, 401.7060852050781)
+mass waitforzonechange completion
+sleep 3
+
+# The Wyrd Crow
+mass tp XYZ(-4272.806640625, 9746.2158203125, 230.88717651367188)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-7048.44873046875, 1968.02880859375, -1309.041015625)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-2806.168212890625, 489.2898864746094, -0.00244140625)
+sleep 3
+mass tp XYZ(2238.533447265625, -70.06824493408203, -0.006805419921875)
+mass waitforzonechange completion
+sleep 3
+
+# Dun Dara Crow
+mass to XYZ(9164.4267578125, -1010.4869384765625, -1291.5548095703125)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-1033.1439208984375, 7219.3525390625, -34.52508544921875)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-189.25076293945312, 1391.621337890625, 1.583892822265625)
+sleep 3
+mass tp XYZ(-289.4654235839844, -1770.6951904296875, 2.500701904296875)
+mass waitforzonechange completion
+sleep 3
+
+# Outer Yard Black Crow
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(938.7388305664062, -2190.43408203125, 0.39990234375)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mss tp XYZ(1197.5867919921875, 24185.32421875, 1126.0401611328125)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-4750.173828125, -4304.56787109375, 485.1908264160156)
+sleep 3
+
+# The Lake Shore Crow
+mass tp XYZ(6780.17041015625, 1044.176025390625, 310.1653137207031)
+mass waitforzoechange completion
+sleep 3
+mass tp XYZ(403.798095703125, 1373.9681396484375, -84.86309814453125)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(844.2134399414062, 1906.5709228515625, -1.34149169921875)
+sleep 3
+
+# Go Turn In Quest
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(6372.3857421875, -2794.733642578125, -509.6000061035156)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-603.9485473632812, 4328.31640625, -199.80001831054688)
+sleep 3
+mass endkey X, 0.1
+
+kill

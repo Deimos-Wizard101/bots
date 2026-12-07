@@ -1,0 +1,57 @@
+{
+  "zone": "Darkmoor/DM_Z01_Graveholm",
+  "world": "Darkmoor",
+  "count": 5,
+  "bots": [
+    {
+      "name": "Darkmoor cantrip bots",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: Haaris",
+      "format": "expertmode",
+      "clients": "<= 3",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Darkmoor cantrip bots (2).txt"
+    },
+    {
+      "name": "Darkmoor cantrip bots",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: Haaris",
+      "format": "expertmode",
+      "clients": "<= 3",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Darkmoor cantrip bots.txt"
+    },
+    {
+      "name": "Sanderson Sister Bot",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: NolimitJay🛅",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Sister Sanderson'.",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot (2).txt"
+    },
+    {
+      "name": "Sanderson Sister Bot",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: NolimitJay🛅",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Sister Sanderson'.",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot (3).txt"
+    },
+    {
+      "name": "Sanderson Sister Bot",
+      "zone": "Darkmoor/DM_Z01_Graveholm",
+      "world": "Darkmoor",
+      "author": "Discord: NolimitJay🛅",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Sister Sanderson'.",
+      "path": "bots/Darkmoor/DM_Z01_Graveholm/Sanderson Sister Bot.txt"
+    }
+  ]
+}

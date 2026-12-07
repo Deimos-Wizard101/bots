@@ -1,0 +1,20 @@
+# @name: CLEANSE WARD TC
+# @zone: Avalon/AV_Z03_CaerLyon
+# @author: Discord: Lind
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'caer lyon' in post body.
+
+##BARCA TOWER CAER LYON AVALON##
+
+mass tp XYZ(2567.024658203125, 3689.8134765625, 522.3007202148438)
+sleep 5
+mass sendkey X,0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-42.266353607177734, 143.27870178222656, 0.0)
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(-17.316884994506836, -1620.7874755859375, -3.0517578125e-05)
+mass waitforzonechange completion
+sleep 3

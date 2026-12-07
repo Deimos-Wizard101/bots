@@ -1,0 +1,3412 @@
+# @name: !!! IMPROVED !!! Polygon Farm [Catmandu]
+# @zone: MooShu/MS_Catmandu
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#        Catmandu Polygon Farm
+
+#        1. Your start position needs to be in Mooshu in Catmandu
+#        2. Make sure you do not have a mount OR pet equipped.
+#        3. Turn ports off (if afk farming) incase a friend teleports to you
+#        4. Increase the "sleep 1" to "sleep 2" if you have a slower computer
+#        5. Must not be in banshee realm for auto realm switcher
+
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 20
+# Switch to Banshee Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+# Click Banshee Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Bartleby Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+# Click Bartleby Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+
+# Switch to Bernie Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+# Click Bernie Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Blossom Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+# Click Blossom Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Centaur Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+# Click Centaur Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Diego Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Diego Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Drake Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Drake Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Dryad Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Dryad Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Dworgyn Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Dworgyn Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Falmea Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Falmea Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+sleep 8
+
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Ghoul Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Ghoul Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Greyrose Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Greyrose Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Helephant Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Helephant Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Humongofrog Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Humongofrog Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Imp Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Imp Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Ivan Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Ivan Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Kelvin Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Kelvin Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Kraken Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Kraken Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Leprechaun Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Leprechaun Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Lincoln Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Lincoln Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Orthrus Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Orthrus Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Pheonix Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Pheonix Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Pixie Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Pixie Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Satyr Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Satyr Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Scarecrow Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Scarecrow Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Seraph Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Seraph Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Stormzilla Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Stormzilla Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Sunbird Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Sunbird Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Torrence Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Torrence Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30# Switch to Troll Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Troll Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30# Switch to Unicorn Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Unicorn Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Vampire Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Vampire Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Wraith Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Wraith Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Wu Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 0.4
+
+# Click Wu Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 waitforfree
+
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7934.69921875, 7367.3330078125, -200)  #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7751.22412109375, 4964.84716796875, -820) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) 
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(1319.280029296875, 12251.9404296875, -1150) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7527.39599609375, 11706.0302734375, -150)
+sleep 1
+
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-7771.22607421875, 16177.01953125, 300) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200)
+
+sleep 1
+p1 press X, 0.1
+p1 tp XYZ(-2772.6279296875, 14194.16015625, -200) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900)
+
+sleep 1
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(3004.1630859375, 12853.7099609375, -900) #   TP again to stay under
+sleep 1
+
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) 
+
+sleep 2.5
+p1 press X, 0.1
+p1 press A, 0.1
+p1 tp XYZ(-608.3969116210938, 17241.94921875, 6450) #   TP again to stay under
+sleep 30
+# Switch to Ambrose Realm
+log "[REAGENT FARMER] Switching Realms..."
+p1 sendkey ESC 0.3
+sleep 0.4
+
+# Click Realms Icon
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 0.4
+
+
+# Click Ambrose Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 0.4
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+log "[REAGENT FARMER] Collecting Reagents"
+
+p1 tp XYZ(7964.1455078125, -3452.313720703125, -8.496978759765625)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(493.27630615234375, -1997.51904296875, -9.28582763671875)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(2395.054443359375, -5645.8447265625, -5.2625732421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(2395.054443359375, -5645.8447265625, -5.2625732421875)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(7615.38720703125, -2730.6044921875, -8.496490478515625)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(3137.97314453125, -3435.179443359375, 26.971221923828125)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(4191.64599609375, -5067.8955078125, 36.97967529296875)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(-3590.837646484375, 1075.609619140625, -60.750946044921875)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(-2092.191162109375, 1205.2738037109375, -60.65411376953125)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(4841.03125, -8510.8798828125, -8.496826171875)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(8696.03515625, -3625.32958984375, -8.49700927734375)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp  XYZ(5457.18310546875, -560.897216796875, -29.450225830078125)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(-684.961669921875, 2825.69287109375, -238.01620483398438)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(-9219.07421875, -10164.8740234375, -9.161468505859375)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(-3028.376953125, 252.46058654785156, -8.985931396484375)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp  XYZ(-8445.4931640625, -5583.64501953125, -32.615447998046875)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+p1 tp XYZ(-9582.57421875, -8835.0078125, -9.2977294921875)
+sleep 0.4
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+sleep 25

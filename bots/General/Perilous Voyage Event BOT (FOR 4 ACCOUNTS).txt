@@ -1,0 +1,102 @@
+# @name: Perilous Voyage Event BOT (FOR 4 ACCOUNTS)
+# @zone: General
+# @author: Discord: vinse.e
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#PerilousVoyage.event
+
+mass buypotions ifneeded
+sleep 2
+mass usepotion 50, 30
+sleep 2
+mass tp XYZ(-5768.46044921875, -304.4999694824219, 229.00082397460938)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass waitforzonechange completion
+sleep 2
+mass waitforfree
+sleep 2
+mass tp XYZ(-115.08037567138672, 1371.226806640625, 0.001708984375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+p1 tp XYZ(-35.129798889160156, 2359.40576171875, 313.72381591796875)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(-35.129798889160156, 2359.40576171875, 313.72381591796875)
+mass waitforfree
+sleep 3
+mass  tp XYZ(431.4926452636719, 817.4271240234375, 0.183135986328125)
+sleep 2
+mass tp XYZ(-67.026123046875, 1824.2451171875, 0.18304443359375)
+sleep 2
+mass waitforcombat completion
+sleep 3
+p1 tp XYZ(11.371902465820312, -1076.6749267578125, -149.83828735351562)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(11.371902465820312, -1076.6749267578125, -149.83828735351562)
+mass waitforfree
+sleep 4
+p1 tp XYZ(482.083984375, 130.45782470703125, 0.0)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+p1 tp XYZ(82.88320922851562, -1320.284912109375, 0.002227783203125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+p1 tp XYZ(37.290809631347656, 2356.755859375, 312.1328125)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(37.290809631347656, 2356.755859375, 312.1328125)
+mass waitforfree
+sleep 4
+mass tp XYZ(822.8521118164062, -766.948486328125, -416.0503234863281)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+p1 tp XYZ(31.405658721923828, -818.5231323242188, -491.39996337890625)
+p1 waitforzonechange completion
+p2:p3:p4 tp XYZ(31.405658721923828, -818.5231323242188, -491.39996337890625)
+sleep 3
+mass tp XYZ(-75.76774597167969, -1897.4537353515625, -0.03961181640625)
+sleep 2
+mass tp XYZ(-26.3765926361084, -32.16144561767578, -0.0394287109375)
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-3170.09326171875, 3793.661376953125, 903.8719482421875)
+sleep 2
+mass tp XYZ(-4340.46240234375, 4010.62158203125, 908.9995727539062)
+sleep 2 
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-7568.90771484375, -105.75181579589844, -0.001739501953125)
+sleep 3
+mass tp XYZ(-9785.9296875, 426.3997802734375, 0.000213623046875)
+sleep 2 
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-9913.0810546875, -2379.06982421875, 348.9819030761719)
+sleep 5
+mass tp XYZ(1001.9493408203125, -1070.4075927734375, -446.6783752441406)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+sleep 2
+mass waitforfree
+sleep 2

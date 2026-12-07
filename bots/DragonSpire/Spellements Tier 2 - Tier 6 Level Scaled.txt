@@ -1,0 +1,2875 @@
+# @name: Spellements Tier 2 - Tier 6 Level Scaled
+# @zone: DragonSpire
+# @author: Discord: syrup
+# @format: bot
+# @clients: <= 3
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'DragonSpire' in post body (display name was ambiguous).
+
+p1:p2:p3 tp XYZ(-22.115352630615234, 6147.6103515625, 100.0)
+p1:p2:p3 clickwindow  ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+sleep 1
+p1:p2:p3 tp XYZ(15.461538314819336, 6181.46728515625, 100.00003051757812)
+p1:p2:p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+p1:p2:p3 sendkey X, 0.1
+sleep 8
+p1:p2:p3 sendkey X, 0.1
+p1:p2:p3 sendkey X, 0.1
+p1:p2:p3 waitforzonechange completion
+p1:p2:p3 waitforfree
+sleep 0.25
+
+#GRAB ELIXIR
+print GRABBING ELIXIR
+p1:p2:p3 tp XYZ(46.81935501098633, 434.7252197265625, -274.8912048339844)
+p1:p2:p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p2:p3 sendkey X, 0.1
+sleep 0.1
+p1:p2:p3 sendkey X, 0.1
+p1:p2:p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p1:p2:p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+print ELIXIR ACQUIRED
+sleep 1
+p1:p2:p3 friendtp ENTERYOURWIZARDNAMEHERE
+p1:p2:p3 waitforzonechange completion
+sleep 1
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+print fighting zarathax
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 1
+mass tp XYZ(16675.341796875, -14739.2705078125, 933.843505859375)
+sleep 0.5
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 8
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-19.023189544677734, 211.833984375, 0.123504638671875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-46.079978942871094, -259.4039306640625, 0.123504638671875)
+sleep 1
+mass tp XYZ(33.6738395690918, 1382.6966552734375, 0.12353515625)
+sleep 1
+mass waitforzonechange completion
+print loop 135 times
+
+p1:p2:p3 clickwindow  ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+p1:p2:p3 waitforzonechange completion
+
+
+

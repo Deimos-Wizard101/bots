@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01",
+  "world": "Housing_Gauntlet_Sinbad",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Sinbad Gauntlet - Metallossus Rank 7",
+      "zone": "Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01",
+      "world": "Housing_Gauntlet_Sinbad",
+      "author": "Discord: Khan",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Housing_Gauntlet_Sinbad/SP_SinbadGauntlet_Int01/Sinbad Gauntlet - Metallossus Rank 7.txt"
+    }
+  ]
+}

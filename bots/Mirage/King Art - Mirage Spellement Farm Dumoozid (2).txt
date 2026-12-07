@@ -1,0 +1,118 @@
+###deimos_expertmode
+# @name: King Art - Mirage Spellement Farm Dumoozid
+# @zone: Mirage
+# @author: Discord: mat²
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+## INSTRUCTIONS ##
+## Don't be a friendly wizard, and disable friend ports obviously. ##
+## Disable endorsements. ##
+## Enable remember realm and pick a dead realm. ##
+## Disable friend requests, group invites, and guild invites. ##
+## Deck setup: 2x Path B Stone Colossus (max rank), 2 epic, 2 myth trap, 1 potent (155% damage and 20% pierce required while scaled to kill w/o crit) ##
+## Enable autocombat ##
+## IMPORTANT: Leave a mark at the North Sands of Time sigil so that the prompt appears when teleporting (Grandfather Spider fight) ##
+## Start the bot while anywhere in Mirage ##
+## Farms all spellements from King Art to Mirage ##
+## Also will collect some Evil Magma Peas + Couch Potatoes + Key Limes that should overflow to bank without being deleted ##
+## Make sure jewel pouch is near empty, there is a chance for Epic Opal drop here as added bonus ##
+
+block replenish {
+	log "Checking for health"
+	while mass healthbelow 100% {
+		mass entitytp WC_WispHealth
+		sleep 0.5
+	}
+	log "Checking for mana"
+	while mass manabelow 80% {
+		mass entitytp WC_WispMana
+		sleep 0.5
+	}
+	log "Full resources, continuing..."
+}
+
+block toBase {
+	log "Going to Caravan - toBase function"
+	if not mass inzone Mirage/MR_Z00_Hub {
+		if windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep 1.0
+			call toBase
+		}
+		mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+		until mass inzone Mirage/MR_Z00_Hub {
+			sleep 0.5
+		}
+	}
+}
+
+block getElixir {
+	log "Going to Scales of Knowledge"
+	until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+		# TP to scales
+		mass tp XYZ(2991.221, -10118.049, 0.000)
+		sleep 0.5
+	}
+	log "Collecting elixir"
+	until mass windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+		mass sendkey X, 0.1
+		sleep 1.0
+		mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+	}
+}
+
+block toSandsOfTime {
+	log "Checking if elixir is gone"
+	if not mass windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+		log "Elixir is gone, going to mark @ Sands of Time"
+		until mass inzone Mirage/Interiors/MR_Z10_SandsofTime {
+			mass sendkey PAGE_UP, 0.1
+			sleep 0.5
+		}
+		log "Awaiting sigil"
+		mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage']
+		until mass inzone Mirage/Interiors/MR_Z10_NorthTimeDunes {
+			log "Entering sigil"
+			mass sendkey X, 0.1
+			sleep 1.0
+		}
+		if mass inzone Mirage/Interiors/MR_Z10_NorthTimeDunes {
+			call getElixir
+		}
+		else {
+			log "Something went wrong, retrying this block"
+			call toSandsOfTime
+		}
+	}
+	else {
+		log "Elixir is still active"
+	}
+}
+
+block toDumoozid {
+	until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+		mass tp XYZ(-12952.177, 3833.395, 80.697)
+	}
+	until mass inzone Mirage/Interiors/MR_Z00_DumoozidsTent {
+		log "Entering Dumoozid's tent"
+		mass sendkey X, 0.1
+		mass sendkey SPACEBAR, 0.1
+		sleep 1.0
+	}
+	log "Skipping first fight, starting battle with Dumoozid"
+	until mass windowvisible ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'PlanningTimer'] {
+		mass tp XYZ(-54.110, -4896.407, 6.757)
+		sleep 2.0
+	}
+	waitforcombat completion
+}
+
+block main {
+	call toSandsOfTime
+	call toBase
+	call replenish
+	call toDumoozid
+}
+
+call main

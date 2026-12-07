@@ -1,0 +1,60 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: WizardCity
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 3 zones, all in WizardCity.
+
+loadplaystyle `
+    Bunyip[Essence] | Tempest[Essence]
+`
+
+loop {
+    if p1 inzone WizardCity/WC_Hub {
+        print "Currently in Hub teleporting to Unicorn Way"
+        p1 teleport XYZ(6304.776, 5564.129, -27.907)
+    }
+
+    if p1 inzone WizardCity/WC_Streets/WC_Unicorn {
+        print "Teleporting to Unicorn Tower entrance"
+        p1 teleport XYZ(-10516.802, 1904.054, 33.537)
+        p1 minustp XYZ(0, -400, 0)
+        sleep 0.3
+    }
+
+    if p1 inzone WizardCity/WC_Streets/Interiors/WC_Unicorn_T1 {
+        until p1 incombat {
+            print "Teleporting to nearest mob"
+            p1 teleport XYZ(79.680, -82.255, 1.607)
+            sleep 0.25
+        }
+
+        p1 waitforcombat completion
+        p1 waitforfree
+
+        if p1 manabelow 3% {
+            print "Mana below 3 percent entering recovery mode"
+
+            until p1 inzone WizardCity/WC_Hub {
+                p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+            }
+
+            while p1 manabelow 100% {
+                p1 entitytp Mana
+            }
+        }
+        else {
+            while p1 inzone WizardCity/WC_Streets/Interiors/WC_Unicorn_T1 {
+                p1 teleport XYZ(0.462, -1218.996, 1.620)
+            }
+        }
+    }
+
+    if p1 loading {
+        print "Client loading waiting"
+        sleep 0.25
+    }
+
+    p1 waitforfree
+}

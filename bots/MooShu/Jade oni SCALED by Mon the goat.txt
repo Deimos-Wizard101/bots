@@ -1,0 +1,39 @@
+# @name: Jade oni SCALED by Mon the goat
+# @zone: MooShu
+# @author: Discord: trevor
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'MooShu' in start text (display name was ambiguous).
+
+mass tp XYZ(19131.478515625, -43.59440231323242, 898.448486328125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+sleep 7
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-380.7317810058594, 1292.10205078125, 0.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.25
+mass sendkey X, 0.1
+mass waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+mass tp XYZ(-1810.4110107421875, 177.562255859375, 100.0)
+sleep 2
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 0.25
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-4454.330078125, -12.564016342163086, 767.7666015625)
+sleep 1
+mass walkto XYZ(-5405.6884765625, 79.77376556396484, 767.7666015625)
+mass waitforcombat completion
+sleep 1
+mass sendkey, END 0.1
+sleep 0.25
+mass sendkey, END 0.1
+mass waitforzonechange completion
+sleep 1

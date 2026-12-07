@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_AV_Gauntlet/AV_Gauntlet_01/AV_Gauntlet_01_01",
+  "world": "Housing_AV_Gauntlet",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Grand Tourney Arena (Pixie Energy Gear)",
+      "zone": "Housing_AV_Gauntlet/AV_Gauntlet_01/AV_Gauntlet_01_01",
+      "world": "Housing_AV_Gauntlet",
+      "author": "Discord: BIGMEATYCL0UT",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Housing_AV_Gauntlet/AV_Gauntlet_01/AV_Gauntlet_01_01/Grand Tourney Arena (Pixie Energy Gear).txt"
+    }
+  ]
+}

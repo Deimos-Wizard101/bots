@@ -1,0 +1,117 @@
+# @name: Graveyard (4PLAYER) (FULL DUNGEON)
+# @zone: G14_DM/DM_Z07_Graveyard
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+# darkmoor
+# setup clients outside the to graveyard portal
+
+mass usepotion 60, 15
+mass buypotions ifneeded
+
+p1 sendkey X, 0.5
+p1 waitforzonechange completion
+sleep 5
+
+p2 sendkey X, 0.5
+p2 waitforzonechange completion
+sleep 5
+
+p3 sendkey X, 0.5
+p3 waitforzonechange completion
+sleep 5
+
+p4 sendkey X, 0.5
+p4 waitforzonechange completion
+
+# outside graveyard
+
+mass tp XYZ(0, 2400, 0.69)
+sleep 1
+
+mass sendkey X, 0.5
+
+mass waitforzonechange completion
+sleep 1
+
+
+# graveyard
+# ygenvey
+
+p1 sendkey W, 2
+sleep 1
+
+p1 tp closestmob
+sleep 0.5
+p2 tp closestmob
+sleep 0.5
+p3 tp closestmob
+sleep 0.5
+p4 tp closestmob
+
+sleep 1
+
+mass waitforcombat completion
+sleep 1
+
+mass tp XYZ(0, 3100, 0)
+
+mass waitforzonechange completion
+sleep 1
+
+
+# shane
+
+p1 tp XYZ(0, 1200, -3)
+
+sleep 3
+
+p1 tp closestmob
+sleep 0.5
+p2 tp closestmob
+sleep 0.5
+p3 tp closestmob
+sleep 0.5
+p4 tp closestmob
+
+sleep 1
+
+mass waitforcombat completion
+sleep 1
+
+#tp in seperately because they tend to come in in different instances
+
+p1 tp XYZ(0, 3050, 200)
+p1 waitforzonechange completion
+sleep 1
+p2 tp XYZ(0, 3050, 200)
+p2 waitforzonechange completion
+sleep 1
+p3 tp XYZ(0, 3050, 200)
+p3 waitforzonechange completion
+sleep 1
+p4 tp XYZ(0, 3050, 200)
+p4 waitforzonechagne completion
+sleep 1
+
+
+# malistaire
+
+p1 tp XYZ(0, -1500, 0)
+sleep 12
+
+p1 tp closestmob
+sleep 0.5
+p2 tp closestmob
+sleep 0.5
+p3 tp closestmob
+sleep 0.5
+p4 tp closestmob
+
+sleep 1
+
+mass waitforcombat completion
+
+mass relog

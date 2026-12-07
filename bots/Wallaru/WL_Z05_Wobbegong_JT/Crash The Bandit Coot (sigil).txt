@@ -1,0 +1,28 @@
+# @name: Crash The Bandit Coot (sigil)
+# @zone: Wallaru/WL_Z05_Wobbegong_JT
+# @author: Discord: ĒÐ
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Crash the Bandit Coot'.
+
+mass tp XYZ(-5839.55517578125, -1944.768310546875, 196.93228149414062)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(2640.3798828125, -8517.884765625, -976.7601318359375)
+sleep 1
+mass waitforcombat completion
+mass entitytp Health
+sleep 0.5
+mass entitytp Health
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass entitytp Mana
+sleep 2
+mass tp XYZ(756.16259765625, -12068.82421875, -976.8968505859375)
+mass waitforzonechange completion
+sleep 1

@@ -1,0 +1,157 @@
+###deimos_expertmode
+# @name: Arc 3 Spellement Farmer EXPERTMODE
+# @zone: Empyrea/EM_Z16_Husk
+# @author: Discord: Kaii
+# @format: expertmode
+# @clients: <= 3
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'husk' in start text.
+
+# ARC 3 SPELLEMENT FARMER
+# AUTOMATICALLY REFILLS MANA AND HP NO POTS REQUIRED
+# FARMS Arachna Magna Magus 1 TURN STRAT
+# FULLY TESTED FARMS FOREVER UNTIL LOADING SCREEN BUG
+
+# REQUIREMENTS
+# Start the bot in the husk
+# Must have Auto-Combat Enabled
+
+# NOTES
+# Designed for only p1 grabbing elixir (Easy to modify to do all players just change p1 to mass in get_elixir)
+
+block get_elixir {
+	print "TELEPORTING TO ELIXIR"
+	p1 tp XYZ(10680.57421875, 17107.98828125, 3065.185791015625)
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+
+	print "HIT X ON SIGIL"
+	p1 sendkey X, 1
+	p1 waitforzonechange completion
+
+	sleep 1
+
+	print "TELEPORTING TO LEVEL SCALER"
+	p1 tp XYZ(-280.33477783203125, -1345.86669921875, 10.35906982421875)
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 1
+	p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+	sleep 1
+	p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+	sleep 0.2
+
+	print "TELEPORT TO EXIT"
+	p1 tp XYZ(-31.04989242553711, -2233.58642578125, -5.01641845703125)
+	p1 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	p1 waitforzonechange completion
+
+	sleep 1
+}
+
+block do_boss {
+	print "TELEPORTING TO SIGIL"
+	mass tp XYZ(-10017.3701171875, 15974.6572265625, 1093.64501953125)
+	wait 0.2
+	mass tp XYZ(-10017.3701171875, 15974.6572265625, 1093.64501953125)
+	wait 0.2
+	mass walkto XYZ(-10067.27734375, 16528.83203125, 1093.6451416015625)
+	wait 0.2
+	mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+	
+	print "HIT X ON SIGIL"
+	mass sendkey X, 1
+	mass waitforzonechange completion
+
+	sleep 2
+
+	print "TELEPORTING TO BOSS"
+	mass tp XYZ(6536.255859375, 8655.21484375, -46.115692138671875)
+	sleep 0.2
+	
+	print "BATTLE START"
+	p2 tp XYZ(6238.34814453125, 10545.0537109375, -74.27801513671875)
+	sleep 0.5
+	p1 tp XYZ(6238.34814453125, 10545.0537109375, -74.27801513671875)
+	sleep 0.5
+	p3 tp XYZ(6238.34814453125, 10545.0537109375, -74.27801513671875)
+	sleep 0.5
+
+	print "WAITING FOR BATTLE TO FINISH"
+	mass waitforcombat completion
+	print "BATTLE FINISH"
+	sleep 0.5
+
+	print "TP TO EXIT"
+	mass tp XYZ(-21.97757339477539, -1888.072265625, 13.039337158203125)
+	sleep 1
+	mass tp XYZ(-21.97757339477539, -1888.072265625, 13.039337158203125)
+	sleep 2
+	mass walkto XYZ(-113.59095001220703, -2383.67236328125, 54.448944091796875)
+	mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	sleep 1.5
+	mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+	mass waitforzonechange completion
+	# mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+	# mass waitforzonechange completion
+
+	sleep 2
+}
+
+
+block teleport_health {
+	times 2 {
+		mass entitytp Health
+		sleep 0.5
+	}
+}
+
+block teleport_mana {
+	times 2 {
+		mass entitytp Mana
+		sleep 0.5
+	}
+}
+
+block get_hp_mana {
+	print "GETTING HEALTH AND MANA"
+	print "HP ISLAND 1"
+	mass tp XYZ(-11926.3994140625, 9191.998046875, 472.1180419921875)
+	call teleport_health
+	call teleport_mana
+
+	print "HP ISLAND 2"
+	mass tp XYZ(-1359.357421875, 4986.90283203125, -484.67498779296875)
+	call teleport_health
+	call teleport_mana
+
+	print "HP ISLAND 3"
+	mass tp XYZ(364.767822265625, 3428.938720703125, -484.7589111328125)
+	call teleport_health
+	call teleport_mana
+
+	print "HP ISLAND 4"
+	mass tp XYZ(-10250.3310546875, 22361.783203125, 1093.64501953125)
+	call teleport_health
+	call teleport_mana
+
+	print "HP ISLAND 5"
+	mass tp XYZ(4021.715576171875, 22888.87109375, 1961.283935546875)
+	call teleport_health
+	call teleport_mana
+
+}
+
+block do_boss_runs {
+	times 5 {
+		call do_boss
+	}
+	times 1 {
+		call get_hp_mana
+	}
+}
+
+times 1 {
+	call get_elixir
+}
+times 14 {
+	call do_boss_runs
+}

@@ -1,0 +1,73 @@
+###deimos_expertmode
+# @name: Healing IV Reagent Farmers (Multi-client compatible)
+# @zone: Avalon/AV_Z04_TheWild
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'the wild' in start text.
+
+#Start in The Wild Avalon
+#Collects: Mist Wood, Rose, Deep Mushroom
+#Make sure to have at least one backpack space open or have already collected the Red Toadstool
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X, 0.1
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+block reagent {
+	sleep 0.25
+	if any inrange "Wood" {
+		any entitytp Wood
+		call x
+	}
+	if any inrange "Rose" {
+		any entitytp Rose
+		call x
+	}
+	if any inrange "Mushroom" {
+		any entitytp Mushroom
+		call x
+	}
+}
+
+block tps { 
+	mass tp XYZ(-1804.357, -6755.254, -63.112)
+	call reagent
+
+	mass tp XYZ(-1802.234, -3721.659, 203.267)
+	call reagent
+
+	mass tp XYZ(-6216.315, -4042.597, 456.499)
+	call reagent
+
+	mass tp XYZ(-1538.274, -396.720, 213.111)
+	call reagent
+
+	mass tp XYZ(995.050, 2992.745, -2.307)
+	call reagent
+
+	mass tp XYZ(3220.682, -6747.865, 234.503)
+	call reagent
+
+	mass tp XYZ(5503.210, -2554.248, 33.942)
+	call reagent
+
+	mass tp XYZ(7188.740, 5094.575, -316.974)
+	call reagent
+	
+	#Annoying rose that is inrange of spear trainer so hard coded grabbing it
+	mass tp XYZ(8271.471, 5819.607, -285.384)
+	sleep 0.5
+	mass sendkey X, 0.5
+
+}
+
+call tps

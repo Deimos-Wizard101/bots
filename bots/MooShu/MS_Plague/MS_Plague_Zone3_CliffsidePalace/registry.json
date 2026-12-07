@@ -1,0 +1,27 @@
+{
+  "zone": "MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace",
+  "world": "MooShu",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Shirataki Temple Cattail farm",
+      "zone": "MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace",
+      "world": "MooShu",
+      "author": "Discord: WillToLive",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace/Shirataki Temple Cattail farm.txt"
+    },
+    {
+      "name": "Shriataki Temple Retriever Farm Spellement Rank(1-5) (WIP)",
+      "zone": "MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace",
+      "world": "MooShu",
+      "author": "Discord: ApexDepth",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'shirataki temple' in post body.",
+      "path": "bots/MooShu/MS_Plague/MS_Plague_Zone3_CliffsidePalace/Shriataki Temple Retriever Farm Spellement Rank(1-5) (WIP).txt"
+    }
+  ]
+}

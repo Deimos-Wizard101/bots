@@ -1,0 +1,47 @@
+{
+  "zone": "Avalon/AV_Z02_HighRoad",
+  "world": "Avalon",
+  "count": 4,
+  "bots": [
+    {
+      "name": "Jabberwock (rewrite)",
+      "zone": "Avalon/AV_Z02_HighRoad",
+      "world": "Avalon",
+      "author": "Discord: jack",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Jabberwock'.",
+      "path": "bots/Avalon/AV_Z02_HighRoad/Jabberwock (rewrite).txt"
+    },
+    {
+      "name": "Jabberwock (stone key farm)",
+      "zone": "Avalon/AV_Z02_HighRoad",
+      "world": "Avalon",
+      "author": "Discord: 𝐛𝐞𝐚𝐫 ᥫ᭡",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Jabberwock'.",
+      "path": "bots/Avalon/AV_Z02_HighRoad/Jabberwock (stone key farm).txt"
+    },
+    {
+      "name": "Jabberwock (Stone Key farming)",
+      "zone": "Avalon/AV_Z02_HighRoad",
+      "world": "Avalon",
+      "author": "Discord: Ben 🦭",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'high road' in post body.",
+      "path": "bots/Avalon/AV_Z02_HighRoad/Jabberwock (Stone Key farming).txt"
+    },
+    {
+      "name": "Jabberwok Solo Farming (Stone Skeleton Keys)",
+      "zone": "Avalon/AV_Z02_HighRoad",
+      "world": "Avalon",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Jabberwock'.",
+      "path": "bots/Avalon/AV_Z02_HighRoad/Jabberwok Solo Farming (Stone Skeleton Keys).txt"
+    }
+  ]
+}

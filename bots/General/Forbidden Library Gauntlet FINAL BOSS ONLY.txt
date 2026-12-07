@@ -1,0 +1,31 @@
+# @name: Forbidden Library Gauntlet FINAL BOSS ONLY
+# @zone: General
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass sendkey X, 0.1
+sleep 0.5 
+mass waitforzonechange completion
+mass waitforfree
+sleep 0.5
+mass tp XYZ(-131.09625244140625, 14154.583984375, 284.8409423828125)
+sleep 0.5
+p1 walkto XYZ(151.37832641601562, 14686.1806640625, 284.8409423828125)
+sleep 0.5
+mass tp XYZ(151.37832641601562, 14686.1806640625, 284.8409423828125)
+mass waitforcombat completion
+sleep 0.5
+mass friendtp Emil
+sleep 2
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+mass waitforfree
+sleep 2

@@ -1,0 +1,100 @@
+###deimos_expertmode
+# @name: mobfarmer
+# @zone: General
+# @author: Discord: Infectious mononucleosis
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+# run the bot next to the mobs, make sure they can not pull you 
+# buys and uses potions 
+
+block set_marker {
+    # stall 30 second timer if its there 
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    while any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 2
+    }
+}
+
+block remove_marker {
+    sleep 0.1
+    cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    sleep 1
+    while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 1
+        any cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        # if we got rid of everyones marker, skip the sleep 2
+        if not windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+            break
+        }
+        sleep 2
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+
+block buypotions_ifneeded {
+    if any potioncount 0 {
+        call remove_marker
+        # set the marker on clients with potions because remove_marker removes them
+        if any potioncountabove 0 {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+            sleep 0.1
+        }
+        buypotions ifneeded
+        # ensure everyone is "free" because buypotions doesnt do that in itself 
+        while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+            sleep 0.1 
+        }
+        cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+    }
+}
+block recall_marker {
+    # stall 30 second timer if its there 
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+}
+
+
+
+# Setup 
+call remove_marker 
+call set_marker 
+
+# Bot 
+loop {
+    usepotion 40 5 
+    sleep 0.1 
+    call buypotions_ifneeded 
+    times 3 {
+        if incombat {
+            break
+        } else {
+            times 3 {
+                tp closestmob
+                sleep 0.1 
+            }
+            sleep 3
+        }
+    }
+    if incombat {
+        waitforcombat completion
+        sendkey A 
+        sendkey D 
+        sleep 1 
+        sendkey A, 1 
+        sendkey D, 1 
+        minustp XYZ(0, 0, 800)
+        sleep 1 
+        call recall_marker
+    }
+}

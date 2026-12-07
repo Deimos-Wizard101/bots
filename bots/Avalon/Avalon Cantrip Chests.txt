@@ -1,0 +1,55 @@
+###deimos_expertmode
+# @name: Avalon Cantrip Chests
+# @zone: Avalon
+# @author: Discord: iNeedRes
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+# Start in The Wild
+
+
+block Check {
+    times 4 {
+                if p1 inrange "AV-Chest-Ritual-003" {
+            print "Cantrip Chest Near. Cast Now"
+             entitytp nav AV-Chest-Ritual-003
+             clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+             waitforpath ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'TabBackground8']
+             clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'TabBackground8']
+             waitforpath ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+             clickwindow ['WorldView', 'CantripsWindow', 'CantripsSubWindow', 'BottomFrame', 'Icon1']
+                kill
+            } else {
+            sleep 0.5
+        }
+    }
+}
+
+
+turncam 5.692
+tp XYZ(616.638, -235.909, 28.319)
+call Check
+turncam 1.778
+tp XYZ(-9010.562, -7418.259, 752.867)
+call Check
+turncam 1.604
+tp XYZ(7725.444, 3799.225, -285.384)
+call Check
+turncam 5.000
+tp XYZ(4484.870, -720.092, 6.453)
+call Check
+turncam 3.386
+tp XYZ(-9480.789, 3936.597, 366.582)
+call Check
+tp XYZ(-9233.770,-5547.837,752.867)
+call Check
+turncam 2.693
+tp XYZ(443.700,6043.875,21.751)
+call Check
+turncam 4.414
+tp XYZ(5168.666,-9029.029,236.724)
+call Check
+turncam 3.313
+tp XYZ(-2703.467,-8628.196,-64.397)
+call Check

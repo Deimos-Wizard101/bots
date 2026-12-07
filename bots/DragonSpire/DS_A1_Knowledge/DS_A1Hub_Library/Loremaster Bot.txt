@@ -1,0 +1,51 @@
+# @name: Loremaster Bot
+# @zone: DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Loremaster'.
+
+PLAYSTYLE: (paste in 'Combat' tab)
+
+### p1
+{1} feint @ boss
+feint[potent] @ boss
+### p2
+tempest[epic]
+
+
+BOT: (paste in 'Bot' tab)
+
+#2 player loremaster bot
+#start in library in atheneum
+#enable combat
+#p2 is hitter
+
+mass tp XYZ(-2356.57349, 477.21445, -3.05176)
+sleep 0.1
+
+#tp dungeon entrance
+mass tp XYZ(-3297.77441, 488.62622, 0.00076)
+sleep 0.5
+mass sendkey X, 0.1
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+#tp battle 1
+p1 tp XYZ(1.07522, -194.80678, -3.05176)
+sleep 10
+p2 tp XYZ(1.07522, -194.80678, -3.05176)
+sleep 1
+mass waitforcombat completion
+
+#tp exit
+mass tp XYZ(7.88511, 1729.65613, 0)
+mass waitforzonechange completion
+
+mass usepotion 5 4 #use potion if 5% health 4% mana
+mass buypotions ifneeded

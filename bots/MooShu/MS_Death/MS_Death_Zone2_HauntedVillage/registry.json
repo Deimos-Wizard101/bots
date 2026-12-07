@@ -1,0 +1,17 @@
+{
+  "zone": "MooShu/MS_Death/MS_Death_Zone2_HauntedVillage",
+  "world": "MooShu",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Oyotomi Auto Farming Bot (Storm Elegant Hat Stitch)",
+      "zone": "MooShu/MS_Death/MS_Death_Zone2_HauntedVillage",
+      "world": "MooShu",
+      "author": "Discord: Centrosity",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Oyotomi the Defiler'.",
+      "path": "bots/MooShu/MS_Death/MS_Death_Zone2_HauntedVillage/Oyotomi Auto Farming Bot (Storm Elegant Hat Stitch).txt"
+    }
+  ]
+}

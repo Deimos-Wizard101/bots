@@ -1,0 +1,56 @@
+# @name: Midnight Sun Pagoda (Bosses Only, 2-4 Players)
+# @zone: Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01
+# @author: Discord: CRDodger
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#check potions, TP to friend and enter
+p1 buypotion ifneeded
+p1 usepotion 25, 10
+mass friendtp Kayla SpritePyre
+sleep 8
+mass sendkey X, 0.3
+mass waitforzonechange completion
+sleep 4
+
+#Begin dungeon and skip to first boss
+mass tp to XYZ(-3.176204204559326, -2092.44873046875, 50.287078857421875)
+sleep 3
+mass tp to XYZ(-3.176204204559326, -2092.44873046875, 50.287078857421875)
+sleep 3
+mass tp to XYZ(-3.176204204559326, -2092.44873046875, 50.287078857421875)
+sleep 3
+
+#First boss
+mass tp closestmob
+mass sendkey W, 0.3
+mass sendkey S, 0.3
+mass waitforcombat completion
+sleep 2
+
+#Skip to 2nd boss
+mass tp to XYZ(-3.176204204559326, -2092.44873046875, 50.287078857421875)
+sleep 3
+mass tp to XYZ(-3.176204204559326, -2092.44873046875, 50.287078857421875)
+sleep 3
+mass tp to XYZ(-3.176204204559326, -2092.44873046875, 50.287078857421875)
+sleep 3
+
+#Second boss
+mass tp closestmob
+mass sendkey W, 0.3
+mass sendkey S, 0.3
+mass waitforcombat completion
+sleep 2
+
+#Skip to final boss
+mass tp to XYZ(-3.176204204559326, -2092.44873046875, 50.287078857421875)
+sleep 3
+
+#Final boss & loop
+mass tp closestmob
+mass sendkey W, 0.3
+mass sendkey S, 0.3
+mass waitforcombat completion
+sleep 3

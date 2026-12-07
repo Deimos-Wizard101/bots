@@ -1,0 +1,2939 @@
+# @name: Wizard CityRavenwood Reagents
+# @zone: WizardCity
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmDiego
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDiego
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+#GoDiego
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmDrake
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDrake
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+#GoDrake
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmDryad
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDryad
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+#GoDryad
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmDworgyn
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDworgyn
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+#GoDworgyn
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmFalmea
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickFalmea
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+#GoFalmea
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmGhoul
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickGhoul
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+#GoGhoul
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmGreyrose
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickGreyrose
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+#GoGreyrose
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmHelephant
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+#ClickHelephant
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+#GoHelephant
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmHumongofrog
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+#ClickHumongofrog
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+#GoHumongofrog
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmImp
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+#ClickImp
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+#GoImp
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmIvan
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+#ClickIvan
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+#GoIvan
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmKelvin
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+#ClickKelvin
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+#GoKelvin
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmKraken
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+#ClickKraken
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+#GoKraken
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Mushroom1
+p1 tp XYZ(2171.050537109375, -1679.5379638671875, 1.709442138671875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(4445.31884765625, 840.6488037109375, -71.99664306640625)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Flower1
+p1 entitytp flower
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(4005.44287109375, 5940.22314453125, 1.710174560546875)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(1120.5784912109375, 8135.041015625, 1.717315673828125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood2
+p1 tp XYZ(76.98681640625, 5280.71923828125, 36.439788818359375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood3
+p1 tp XYZ(-4308.12841796875, 5813.12646484375, 1.720703125)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom5
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom6
+p1 tp XYZ(-4342.2099609375, 1320.0372314453125, 1.722991943359375)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom7
+p1 tp XYZ(-3894.51220703125, -731.7842407226562, 1.732818603515625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToCommons
+p1 tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+p1 waitforzonechange completion
+sleep 1
+#Mushroom1
+p1 tp XYZ(-2768.9912109375, -261.23114013671875, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom2
+p1 tp XYZ(-5940.61572265625, 876.1403198242188, 257.1866149902344)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mushroom3
+p1 tp XYZ(-7039.7333984375, -522.4528198242188, 257.18658447265625)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood1
+p1 tp XYZ(-4065.373291015625, 3711.9462890625, 258.39739990234375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Mistwood2
+p1 tp XYZ(3542.1279296875, -3365.256103515625, 2.566009521484375)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail1
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Cattail2
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mistwood3
+p1 tp XYZ(7748.4638671875, -1202.80224609375, -27.91375732421875)
+p1 entitytp wood
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail3
+p1 tp XYZ(5102.9296875, -691.9231567382812, -3.087493896484375)
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Cattail4
+p1 entitytp tail
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+#Mushroom4
+p1 tp XYZ(3014.69970703125, 4368.1171875, 2.28594970703125)
+p1 entitytp mushroom
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#ToRavenwood
+p1 tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+p1 waitforzonechange completion
+sleep 1
+
+#RealmLeprechaun
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+#ClickLeprechaun
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+#GoLeprechaun
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+
+
+
+
+
+

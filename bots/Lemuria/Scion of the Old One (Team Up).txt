@@ -1,0 +1,28 @@
+# @name: Scion of the Old One (Team Up)
+# @zone: Lemuria
+# @author: Discord: Wade
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Lemuria.
+
+# 1. Must start with wizard in the same zone as the scion chamber sigil
+# 2 Must have dialogue skipper turned on, auto combat turned on
+p1 tp XYZ(4967.06005859375, 21.988998413085938, 2.0)
+sleep 3
+p1 buypotions ifneeded
+sleep 2
+print 'Teleporting to Sigil'
+sleep 2
+p1 clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 2
+p1 clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep 2
+print 'Waiting for Team up + zone change'
+p1 waitforzonechange from Lemuria/Interiors/LM_Z00_I09_OldOnesComplex
+print 'Zone Changed, Dungeon started'
+p1 walkto XYZ(495.2308654785156, 346.58477783203125, 2.0000178813934326)S
+p1 waitforcombat completion
+sleep 3
+p1 tp XYZ(-15.230691909790039, 2728.3447265625, 7.507720947265625)
+p1 waitforzonechange Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber
+sleep 5

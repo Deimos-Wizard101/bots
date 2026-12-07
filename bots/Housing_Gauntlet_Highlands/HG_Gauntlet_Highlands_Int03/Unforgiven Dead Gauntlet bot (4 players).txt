@@ -1,0 +1,58 @@
+# @name: Unforgiven Dead Gauntlet bot (4 players)
+# @zone: Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03
+# @author: Discord: Medjuda
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Unforgiven Dead'.
+
+# Use pots if needed
+mass buypotions ifneeded #
+mass walkto XYZ(-1034.1611328125, -3289.3955078125, 125.49295043945312)
+sleep 2
+mass walkto XYZ(-1470.499755859375, -2772.842041015625, 125.49295043945312)
+sleep 0.5
+mass sendkey X, 0.1
+mass waitforzonechange completion
+p1 tp XYZ(168.3314666748047, 791.0841064453125, 128.582763671875) 
+sleep 8
+mass tp XYZ(387.3055114746094, -2377.180908203125, -376.1119384765625)
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.1
+sleep 0.5 
+mass walkto XYZ(-2532.461181640625, -15602.0751953125, -327.7619323730469)
+sleep 0.5
+mass tp XYZ(-2759.3720703125, -17541.3515625, -329.057373046875) 
+mass waitforcombat completion
+sleep 0.5 
+mass tp XYZ(551.4370727539062, -20630.318359375, -357.62518310546875)
+sleep 3
+p1 walkto XYZ(1978.649169921875, -20769.708984375, -332.2398681640625)
+sleep 0.5 
+p2 tp XYZ(1978.649169921875, -20769.708984375, -332.2398681640625)
+sleep 0.5 
+p3 tp XYZ(1978.649169921875, -20769.708984375, -332.2398681640625)
+sleep 0.5 
+p4 tp XYZ(1978.649169921875, -20769.708984375, -332.2398681640625)
+sleep 0.5 
+mass waitforcombat completion
+mass tp XYZ(6374.52978515625, -19961.650390625, -96.56015014648438)
+sleep 3 
+p1 walkto XYZ(7495.2099609375, -19566.345703125, -65.73086547851562)
+sleep 0.5 
+p2 tp XYZ(7495.2099609375, -19566.345703125, -65.73086547851562)
+sleep 0.5 
+p3 tp XYZ(7495.2099609375, -19566.345703125, -65.73086547851562)
+sleep 0.5 
+p4 tp XYZ(7495.2099609375, -19566.345703125, -65.73086547851562)
+sleep 0.5 
+mass waitforcombat completion
+sleep 0.5
+mass friendtp Emil
+sleep 0.5
+mass waitforzonechange completion
+sleep 0.5
+

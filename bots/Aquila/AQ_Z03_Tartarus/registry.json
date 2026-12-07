@@ -1,0 +1,47 @@
+{
+  "zone": "Aquila/AQ_Z03_Tartarus",
+  "world": "Aquila",
+  "count": 4,
+  "bots": [
+    {
+      "name": "My Tartarus bot",
+      "zone": "Aquila/AQ_Z03_Tartarus",
+      "world": "Aquila",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Aquila/AQ_Z03_Tartarus/My Tartarus bot (2).txt"
+    },
+    {
+      "name": "My Tartarus bot",
+      "zone": "Aquila/AQ_Z03_Tartarus",
+      "world": "Aquila",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Aquila/AQ_Z03_Tartarus/My Tartarus bot.txt"
+    },
+    {
+      "name": "Tartarus 1-4 Wizards",
+      "zone": "Aquila/AQ_Z03_Tartarus",
+      "world": "Aquila",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Aquila/AQ_Z03_Tartarus/Tartarus 1-4 Wizards.txt"
+    },
+    {
+      "name": "Tartarus Farming Bot (1-4 Wizards)",
+      "zone": "Aquila/AQ_Z03_Tartarus",
+      "world": "Aquila",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Aquila/AQ_Z03_Tartarus/Tartarus Farming Bot (1-4 Wizards).txt"
+    }
+  ]
+}

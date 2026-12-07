@@ -1,0 +1,2869 @@
+# @name: Wizard CityRavenwood Reagents
+# @zone: WizardCity
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#RealmDiego
+mass sendkey ESC 0.3
+sleep 5
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDiego
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+#GoDiego
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#RealmDrake
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDrake
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+#GoDrake
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#RealmDryad
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDryad
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+#GoDryad
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#RealmDworgyn
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickDworgyn
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+#GoDworgyn
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#RealmFalmea
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickFalmea
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+#GoFalmea
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#RealmGhoul
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickGhoul
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+#GoGhoul
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+
+#RealmGreyrose
+p1 sendkey ESC 0.3
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 5
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 3
+
+#ClickGreyrose
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+#GoGreyrose
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+p1 waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.5
+mass tp XYZ(4972.248046875, 1263.25830078125, -251.2930450439453)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Frostflower1
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.5
+mass tp XYZ(4836.3515625, 1685.4193115234375, -237.31488037109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.5
+mass tp XYZ(-4883.96240234375, 856.3231811523438, -225.45155334472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.5
+mass tp XYZ(-2073.177490234375, 2700.0712890625, -162.2937774658203)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.5
+mass tp XYZ(580.8181762695312, 4978.91015625, 43.71575927734375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.5
+mass tp XYZ(-3487.06689453125, -1106.072998046875, 1.732757568359375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.5
+mass tp XYZ(4839.796875, 613.1826171875, -348.8859558105469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.5
+mass tp XYZ(972.4310913085938, 7906.21533203125, -159.40707397460938)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.5
+mass tp XYZ(-5155.16796875, 4711.2392578125, -245.46449279785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.5
+mass tp XYZ(2410.13671875, -2010.9202880859375, -210.7085418701172)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.5
+mass tp XYZ(4363.099609375, 1317.1375732421875, -296.47845458984375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.5
+mass tp XYZ(2764.0126953125, -854.451904296875, -336.1701354980469)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.5
+mass tp XYZ(-4725.435546875, 5455.123046875, -191.41644287109375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.5
+mass tp XYZ(3577.095703125, -1097.13916015625, -269.5816650390625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.5
+mass tp XYZ(1729.500244140625, 4517.30078125, -162.80215454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom6
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.5
+mass tp XYZ(3345.4189453125, 6291.42333984375, -184.860107421875)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.5
+mass tp XYZ(827.9592895507812, 8349.62890625, -163.75746154785156)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#ToCommons
+mass tp XYZ(62.475975036621094, -2206.248779296875, -156.97470092773438)
+mass waitforzonechange completion
+sleep 1
+
+#Cattail1
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.5
+mass tp XYZ(4283.60302734375, 1661.8551025390625, -267.8079528808594)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom1
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.5
+mass tp XYZ(-5838.0390625, 1606.279052734375, 81.12133026123047)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood1
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.5
+mass tp XYZ(-4202.03515625, 3820.81201171875, 19.603580474853516)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom2
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.5
+mass tp XYZ(-7244.49609375, -1131.4681396484375, 29.301795959472656)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood2
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.5
+mass tp XYZ(9387.0341796875, -857.20654296875, -188.8843994140625)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail2
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.5
+mass tp XYZ(7005.9775390625, -2121.80712890625, -255.4809112548828)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom3
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.5
+mass tp XYZ(-3851.378662109375, -2561.30224609375, 35.25432586669922)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood3
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.5
+mass tp XYZ(-2180.019287109375, -2550.35205078125, -244.69216918945312)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail3
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.5
+mass tp XYZ(5556.57421875, -2767.36962890625, -349.9430847167969)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mushroom4
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.5
+mass tp XYZ(-2731.084716796875, 49.783470153808594, -7.526420593261719)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail4
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.5
+mass tp XYZ(4121.302734375, 314.86767578125, -289.15765380859375)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Cattail5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.5
+mass tp XYZ(5319.54736328125, 165.73703002929688, -274.580078125)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Mistwood4
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.5
+mass tp XYZ(9383.3798828125, -883.0849609375, -219.45840454101562)
+sleep 0.25
+mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+
+#ToRavenwood
+mass tp XYZ(-30.51999855041504, 1756.1029052734375, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1

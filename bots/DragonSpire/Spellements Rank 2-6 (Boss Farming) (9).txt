@@ -1,0 +1,178 @@
+###deimos_expertmode
+# @name: Spellements Rank 2-6 (Boss Farming)
+# @zone: DragonSpire
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones, all in DragonSpire.
+
+#COMBAT (ENABLED).
+#START P1 ANYWHERE IN DRAGONSPYRE
+
+
+
+
+#loadplaystyle `
+#`
+
+
+
+
+
+
+
+#P1
+block load {
+p1 waitforzonechange completion
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+ }
+}
+
+
+
+
+
+block scale {
+#GO TO SCALE
+if not p1 inzone DragonSpire/DS_Hub_Cathedral {
+p1 sendkey END, 0.1
+call load
+}
+
+
+p1 tp XYZ(1218.593, -1201.449, -0.074)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+call load
+
+p1 tp XYZ(-5416.082, 10067.001, 1998.800)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+call load
+
+while p1 inzone DragonSpire/DS_A3_Kings/DS_A3_FlightPath {
+                                                             p1 sendkey X, 0.1
+                                                             sleep .5
+}
+
+while not p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+                                                                               sleep .5
+}
+
+while p1 loading {
+                  sleep .5
+}
+
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+            p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+ }
+
+if p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+                                                                     p1 tp XYZ(-35.025, 6065.250, 100.000)
+                                                                     p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                                                     p1 sendkey X
+                                                                     p1 sendkey X, 0.1
+                                                                     p1 sendkey X, 0.1
+         p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+                                                                     call load
+}
+
+#SCALE
+if p1 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] { 
+        p1 sendkey B, 0.1
+        p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+        p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+        p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+        p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        p1 sendkey B, 0.1
+}
+
+p1 tp XYZ(66.900, 503.128, -274.890)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+
+p1 sendkey END, 0.1
+call load
+
+if p1 inzone DragonSpire/DS_Hub_Cathedral {
+                                           p1 tp XYZ(-1103.892, 1171.257, -0.056)
+                                           p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+                                           p1 sendkey X
+                                           p1 sendkey X, 0.1
+                                           p1 sendkey X, 0.1
+                                           call load
+}
+
+if p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library {
+                                           p1 tp XYZ(431.866, 11489.301, 791.105)
+                                           call load
+}
+
+}
+
+
+
+
+
+block battle {
+#POTIONS
+p1 buypotions ifneeded
+
+if p1 healthbelow 20% {
+     p1 usepotion
+}
+
+
+if p1 manabelow 3% {
+     p1 usepotion
+}
+
+
+
+
+#CRYSTAL (P3)
+while not p1 hasxyz XYZ(-2836.757, 4265.387, -549.997) {
+p1 tp XYZ(-2836.757, 4265.387, -549.997)
+}
+
+sleep 1
+
+times 10 {
+p1 sendkey X
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+}
+
+while not p1 incombat {
+                          times 10 {
+                          p1 tp XYZ(-930.862, 5188.395, -549.998)
+                          p1 entitytp Kraken-Boss-R8
+ }
+}
+
+while p1 incombat {
+                         sleep 1
+}
+
+}
+
+
+
+
+
+###STARTS HERE###
+call scale
+
+times 65 {
+          call battle
+}

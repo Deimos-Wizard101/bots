@@ -1,0 +1,191 @@
+# @name: 1-25 Power Leveling Bot (WIP)
+# @zone: General
+# @author: Discord: adams
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#Kesington Park
+	#Go to Dungeon Sigil
+		#Relog
+			mass sendkey ESC, .01
+			Sleep 2
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+			sleep 2
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+			sleep 2
+			mass sendkey ENTER, 0.1
+			mass waitforpath ['WorldView', 'mainWindow']
+			sleep 2
+			mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+			sleep 5
+		#TP to Sigil
+			p1 tp XYZ(-4305.47265625, 11657.841796875, -113.5535888671875)
+			sleep 1
+	#Enter Dungeon
+		p1 press X, 0.4
+		p1 press X, 0.4
+		p1 waitforzonechange completion
+		sleep 1
+		p2 friendtp friendname
+		p2 waitforzonechange completion
+		sleep 2
+	#Complete Dungeon
+		#Talk to Officer Terry
+			p1 tp XYZ(-473.4137268066406, 398.1925048828125, -3.0517578125e-05)
+			p1 press X, 0.4
+			p1 press X, 0.4
+			sleep 1
+		#Defeat Skritch
+			p1 tp XYZ(-14865.630859375, 4678.60986328125, -229.99998474121094)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Defeat Clonky
+			p1 tp XYZ(-12027.609375, 14904.4287109375, -230.0)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Defeat Skratch
+			p1 tp XYZ(-17882.861328125, 22586.630859375, -230.0)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Talk to Officer Terry
+			p1 tp XYZ(-11928.3896484375, 22819.779296875, -229.9998016357422)
+			p1 press X, 0.4
+			p1 press X, 0.4
+			sleep 1
+		#Defeat Ratchet
+			p1 tp XYZ(-10588.4296875, 38003.75, -179.4998016357422)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Install parts in Gyro
+			p1 tp XYZ(-12792.759765625, 38004.30078125, -7.795119762420654)
+			sleep 1
+		#Open Gate to Factory
+			p1 tp XYZ(-4168.2099609375, 37977.3203125, -212.20159912109375)
+			sleep 1
+		#Defeat Stoker
+			p1 tp XYZ(5664.87451171875, 35778.95703125, 609.151123046875)
+			p1 walkto XYZ(4916.20556640625, 35823.63671875, 775.260009765625)
+			sleep 1
+			p1 tp XYZ(3881.213134765625, 35226.75, 775.260009765625)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Talk to H.G. Waggs
+			p1 tp XYZ(2428.265380859375, 35369.96484375, 775.260009765625)
+			p1 press X, 0.4
+			p1 press X, 0.4
+			sleep 1
+		#Defeat Stoker
+			p1 walkto XYZ(2095.0654296875, 35778.05859375, 798.1319580078125)
+			p1 press X, 0.4
+			p1 press X, 0.4
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+
+#Kesington Park (Second)
+	#Go to Dungeon Sigil
+		#Relog
+			mass sendkey ESC, .01
+			Sleep 2
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+			sleep 2
+			mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+			sleep 2
+			mass sendkey ENTER, 0.1
+			mass waitforpath ['WorldView', 'mainWindow']
+			sleep 2
+			mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+			sleep 5
+		#TP to Sigil
+			p1 tp XYZ(-4305.47265625, 11657.841796875, -113.5535888671875)
+			sleep 1
+	#Enter Dungeon
+		p1 press X, 0.4
+		p1 press X, 0.4
+		p1 waitforzonechange completion
+		sleep 1
+		p2 friendtp friendname
+		p2 waitforzonechange completion
+		sleep 2
+	#Complete Dungeon
+		#Talk to Officer Terry
+			p1 tp XYZ(-473.4137268066406, 398.1925048828125, -3.0517578125e-05)
+			p1 press X, 0.4
+			p1 press X, 0.4
+			sleep 1
+		#Defeat Skritch
+			p1 tp XYZ(-14865.630859375, 4678.60986328125, -229.99998474121094)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Defeat Clonky
+			p1 tp XYZ(-12027.609375, 14904.4287109375, -230.0)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Defeat Skratch
+			p1 tp XYZ(-17882.861328125, 22586.630859375, -230.0)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Talk to Officer Terry
+			p1 tp XYZ(-11928.3896484375, 22819.779296875, -229.9998016357422)
+			p1 press X, 0.4
+			p1 press X, 0.4
+			sleep 1
+		#Defeat Ratchet
+			p1 tp XYZ(-9955.0322265625, 38399.42578125, -229.9998016357422)
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+		#Install parts in Gyro
+			p1 tp XYZ(-12792.759765625, 38004.30078125, -7.795119762420654)
+			sleep 1
+		#Open Gate to Factory
+			p1 tp XYZ(-4168.2099609375, 37977.3203125, -212.20159912109375)
+			sleep 1
+		#Defeat Stoker
+			p1 tp XYZ(-3631.5068359375, 37687.984375, -202.28875732421875)
+			p1 walkto XYZ(-2843.5849609375, 37832.1328125, -230.46435546875)
+			sleep 1
+			p1 tp XYZ(154.70794677734375, 38222.8203125, -423.2613830566406)
+			p1 tp XYZ(2838.572265625, 40244.37890625, -724.8539428710938)
+			sleep 1
+			p1 tp XYZ(3321.0908203125, 42298.546875, -524.90234375)
+			p1 walkto XYZ(1425.187744140625, 42279.53515625, -324.9949035644531)
+			sleep 0.3
+			p1 walkto XYZ(1479.1739501953125, 42674.8671875, -324.9949035644531)
+			sleep 0.3
+			p1 walkto XYZ(6214.3046875, 42656.48046875, 75.03631591796875)
+			sleep 0.3
+			p1 walkto XYZ(6180.1376953125, 35858.48046875, 475.0460510253906)
+			p1 walkto XYZ(4828.87060546875, 35862.79296875, 775.260009765625)
+			p1 walkto XYZ(4916.20556640625, 35823.63671875, 775.260009765625)
+			sleep 5
+			p1 tp XYZ(3881.213134765625, 35226.75, 775.260009765625)
+			p1 waitforcombat completion
+			sleep 1
+		#Talk to H.G. Waggs
+			p1 tp XYZ(2428.265380859375, 35369.96484375, 775.260009765625)
+			p1 press X, 0.4
+			p1 press X, 0.4
+			sleep 1
+		#Defeat Stoker
+			p1 walkto XYZ(2095.0654296875, 35778.05859375, 798.1319580078125)
+			sleep 1
+			p1 press X, 0.4
+			p1 press X, 0.4
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp closestmob
+			p1 waitforcombat completion
+			sleep 1
+kill

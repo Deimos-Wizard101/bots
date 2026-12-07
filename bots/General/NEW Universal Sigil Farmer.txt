@@ -1,0 +1,147 @@
+###deimos_expertmode
+# @name: NEW Universal Sigil Farmer
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+loadplaystyle `
+    ### p1
+
+    ### p2
+
+    ### p3
+
+    ### p4
+`
+
+setvar UseMarks = False
+setvar UseClosestMob = False
+setvar UseStandIn = False
+setvar WispsSpawnAfterFight = False
+setvar WispsSpawnOutside = False
+setvar AmountOfFights = 1
+setvar SigilXYZ = XYZ(0, 0, 0) # Sigil XYZ
+setvar ExitXYZ = XYZ(0, 0, 0) # Exit XYZ
+
+# DO NOT TOUCH
+setvar FightIndex = 1
+
+block WaitToLoad {
+    mass waitforzonechange completion
+    if any loading {
+        sleep 0.25
+    }
+    mass waitforfree
+}
+
+block HandleWisps {
+    while mass inrange "Health" or mass inrange "Mana" or any healthbelow 100% or any manabelow 100% {
+        if any inrange "Health" and any healthbelow 100% {
+            mass entitytp Health
+        }
+        elif any inrange "Mana" and any manabelow 100% {
+            mass entitytp Mana
+        }
+        else {
+            break
+        }
+    }
+}
+
+block StartCombatAt {
+    until mass incombat {
+        if UseClosestMob == True {
+            mass teleport closestmob
+        }
+        elif UseStandIn == True {
+            mass entitytp StandIn
+        }
+        else {
+            mass teleport TargetXYZ
+        }
+    }
+
+    mass waitforcombat completion
+    mass waitforfree
+}
+
+block RunFights {
+    if FightIndex == 1 and AmountOfFights == 1 or AmountOfFights == 2 or AmountOfFights == 3 {
+        setvar TargetXYZ = XYZ(0, 0, 0) # 1st mob XYZ
+        setvar FightIndex = 2
+    }
+    elif FightIndex == 2 and AmountOfFights == 2 or AmountOfFights == 3 {
+        setvar TargetXYZ = XYZ(0, 0, 0) # 2nd mob XYZ
+        setvar FightIndex = 3
+    }
+    elif FightIndex == 3 and AmountOfFights == 3 {
+        setvar TargetXYZ = XYZ(0, 0, 0) # 3rd mob XYZ
+        setvar FightIndex = 4
+    }
+    else {
+        return
+    }
+
+    call StartCombatAt
+    call RunFights
+}
+
+loop {
+    if UseMarks == True {
+        print "Setting recall mark"
+        mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','MarkButton']
+    }
+
+    if WispsSpawnOutside == True {
+        print "Getting Health if low"
+        if any healthbelow 100% {
+            while mass inrange "Health" {
+                mass entitytp Health
+            }
+        }
+    }
+
+    print "Going to sigil"
+    until mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+
+        if UseMarks == True {
+            mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+        }
+        else {
+            mass teleport SigilXYZ # Sigil XYZ
+        }
+    }
+
+    print "Waiting to be in cave"
+    until not mass inrange "Teleport Semi Circle 4 Player Generic" {
+        mass presskey X
+    }
+
+    print "Starting Fights"
+    call RunFights
+    setvar FightIndex = 1
+
+    if WispsSpawnAfterFight == True {
+        call HandleWisps
+    }
+
+    print "Waiting to be outside"
+    until mass inrange "Teleport Semi Circle 4 Player Generic" {
+        if UseMarks == True {
+            mass clickwindow ['WorldView','windowHUD','compassAndTeleporterButtons','RecallButton']
+        }
+        else {
+            mass teleport ExitXYZ # Exit XYZ
+        }
+
+        while mass windowvisible ['MessageBoxModalWindow','messageBoxBG','messageBoxLayout','AdjustmentWindow','Layout','centerButton'] {
+            mass presskey ENTER, 0.1
+        }
+
+        if any loading {
+            sleep 0.25
+        }
+    }
+}

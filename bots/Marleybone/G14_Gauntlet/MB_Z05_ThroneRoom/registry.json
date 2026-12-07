@@ -1,0 +1,37 @@
+{
+  "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+  "world": "Marleybone",
+  "count": 3,
+  "bots": [
+    {
+      "name": "[Expert Mode] Storm Hunter Stormbird + Empower + Street Sweeper Farmer",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+      "world": "Marleybone",
+      "author": "Discord: Kaii",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'barkingham palace' in post body.",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/[Expert Mode] Storm Hunter Stormbird + Empower + Street Sweeper Farmer.txt"
+    },
+    {
+      "name": "Barkingham palace rooftop bot",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+      "world": "Marleybone",
+      "author": "Discord: GROOVE",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title matches 2 zones.",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot (2).txt"
+    },
+    {
+      "name": "Barkingham palace rooftop bot",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom",
+      "world": "Marleybone",
+      "author": "Discord: GROOVE",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title matches 2 zones.",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom/Barkingham palace rooftop bot.txt"
+    }
+  ]
+}

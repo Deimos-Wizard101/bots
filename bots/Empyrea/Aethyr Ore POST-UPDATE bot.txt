@@ -1,0 +1,65 @@
+# @name: Aethyr Ore POST-UPDATE bot
+# @zone: Empyrea
+# @author: Discord: Nuclear Fission
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in start text.
+
+# Welcome to Nuclear Fission's Aethyr Ore bot! This is after reagent update which outshines outdated aethyr ore bots, hope you like it!
+#1. Start in Aerial Shore (Empyrea Hub) in empty realm
+#2. Run bot, you're welcome and enjoy!
+
+p1 tp XYZ(6,0,4)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(8127,-3569,-8)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(-8615,-5606,-32)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(683,-4176,3)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(-7845,-8587,-9)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(-2636,234,-8)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(-3815,-5229,-9)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(-11895,-6863,20)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(-3708,-2028,2)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(2684,-1042,-28)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+
+p1 tp XYZ(5589,-9924,-8)
+sleep 1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1

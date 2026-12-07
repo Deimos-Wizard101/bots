@@ -1,0 +1,208 @@
+###deimos_expertmode
+# @name: Solo Teles Only
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: TheFirerBurner5
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'garden of hesperides' in post body.
+
+#Run in Garden of Hesperides
+
+while not p1 incombat {#needed a seperate loop
+	#Sigil
+	p1 tp XYZ(11442.087, 9193.824, -1479.713)
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	mass sendkey X, 0.1
+	mass waitforzonechange completion
+	sleep 1
+	mass entitytp Mana
+	sleep 2
+	mass entitytp Mana
+	sleep 2
+
+	#Hermes
+	p1 tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	p1 waitforfree
+	sleep 3
+
+	#Locate
+	mass tp XYZ(-878.9259643554688, -2906.04638671875, 265.4986877441406)
+	sleep 0.5
+	mass walkto XYZ(-842.811767578125, -2306.533447265625, 99.88385009765625)
+	sleep 1
+	mass waitforfree
+
+	#Combat
+	p1 tp XYZ(-898.208, -326.649, 99.883)
+	sleep 1
+	p1 tp closestmob
+	mass waitforcombat completion
+	sleep 1
+
+	#Hermes
+	mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	p1 waitforfree
+	sleep 3
+
+	#Locate
+	p1 tp XYZ(3540.9521484375, -2019.0277099609375, 386.92767333984375)
+	p1 waitforzonechange completion
+	sleep 2
+	mass walkto XYZ(-69.002, 993.518, 2.066)
+	sleep 0.5
+
+	#Lamia Combat
+	p1 tp XYZ(5.076, 1885.842, 2.066)
+	p1 tp closestmob
+	mass waitforcombat completion
+	sleep 1
+
+	#Sea Cow
+	p1 tp XYZ(0.1268993318080902, 4334.294921875, 96.25018310546875)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	sleep 0.5
+	p1 sendkey X, 0.1
+	sleep 1
+
+	#Exit
+	mass tp XYZ(-16.94152069091797, -1035.134765625, 96.25021362304688)
+	mass waitforzonechange completion
+	sleep 1
+
+	#Hermes
+	mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	p1 waitforfree
+	sleep 3
+
+	#Locate
+	p1 tp XYZ(-5283.0390625, 1310.1876220703125, 386.9278564453125)
+	p1 waitforzonechange completion
+	sleep 1
+	mass walkto XYZ(2.2913732528686523, -1821.7191162109375, 31.76226806640625)
+	sleep 0.5
+
+	#Arion Combat
+	p1 tp XYZ(-2.666, -10.704, 0.000)
+	p1 tp closestmob
+	mass waitforcombat completion
+	sleep 1
+
+	#Sea Cow
+	p1 tp XYZ(-2399.676025390625, -10.155633926391602, 94.1431884765625)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	sleep 0.5
+	p1 sendkey X, 0.1
+	sleep 1
+
+	#Exit
+	mass tp XYZ(-7.139534950256348, -3236.449951171875, 188.48876953125)
+	mass waitforzonechange completion
+	sleep 1
+
+	#Hermes
+	mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	p1 waitforfree
+	sleep 3
+
+	#Locate
+	p1 tp XYZ(-5279.81103515625, -2146.86669921875, 386.92767333984375)
+	p1 waitforzonechange completion
+	sleep 1
+	mass walkto XYZ(48.6878776550293, -1947.1204833984375, 104.76223754882812)
+	sleep 0.5
+
+	#Akheilos Combat
+	p1 tp XYZ(0.351, -56.344, -0.000)
+	p1 tp closestmob
+	mass waitforcombat completion
+	sleep 1
+
+	#Exit
+	mass tp XYZ(-5.6648993492126465, -3794.453857421875, 188.4732666015625)
+	mass waitforzonechange completion
+	sleep 1
+
+	#Hermes
+	mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	p1 waitforfree
+	sleep 3
+
+	#Teles
+	p1 tp XYZ(-932.4697265625, 2655.128662109375, 341.5808410644531)
+	p1 waitforzonechange completion
+	sleep 1
+
+	#Dialogue
+	p1 tp XYZ(-29.093753814697266, 247.20721435546875, 77.50283813476562)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	p1 waitforfree
+	sleep 1
+
+	#Lever
+	p1 tp XYZ(-1048.126, 5954.475, 190.147)
+	p1 walkto XYZ(-1043.751, 6369.050, 190.147)
+	sleep 1
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	sleep 3
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	sleep 3
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	sleep 3
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	sleep 3
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	p1 sendkey X, 0.1
+	sleep 4
+	p1 sendkey X, 0.1#backup
+	sleep 2
+	p1 tp XYZ(-4.261, 2419.105, 0.166)
+	p1 tp closestmob
+	sleep 10
+
+	if not p1 incombat { #incase lever glitches
+		break
+	}
+
+	mass waitforcombat completion
+	sleep 1
+
+	if any itemdropped "Eternal Skeleturion" {
+		kill
+	}
+
+	if any bagcount 100% {
+		kill
+	}
+
+	#Exit
+	p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+	mass waitforzonechange completion
+	sleep 3
+}
+
+#Exit
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+mass waitforzonechange completion
+sleep 3

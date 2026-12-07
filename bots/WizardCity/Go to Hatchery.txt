@@ -1,0 +1,42 @@
+# @name: Go to Hatchery
+# @zone: WizardCity
+# @author: Discord: AWM
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in WizardCity.
+
+p2 sendkey HOME, 0.3
+p2 waitforzonechange completion
+
+sleep 1
+
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X, 0.1
+
+sleep 1
+
+p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+
+sleep 1
+
+p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+
+p2 waitforzonechange to WizardCity/WC_Ravenwood_Teleporter
+
+p2 tp XYZ(-0.5903396606445312, -3229.41748046875, 244.03009033203125)
+p2 waitforzonechange from WizardCity/WC_Ravenwood_Teleporter
+
+p2 tp XYZ(0.2111290842294693, -2206.960693359375, -156.99526977539062)
+p2 waitforzonechange to WizardCity/WC_Hub
+
+p2 tp XYZ(8384.509765625, -2252.0087890625, -27.913787841796875)
+p2 waitforzonechange from WizardCity/WC_Hub
+
+p2 tp XYZ(-1285.5238037109375, -2281.251953125, -9.87890625)
+kill
+
+

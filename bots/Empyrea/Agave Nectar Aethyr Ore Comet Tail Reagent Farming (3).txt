@@ -1,0 +1,5293 @@
+# @name: Agave Nectar Aethyr Ore Comet Tail Reagent Farming
+# @zone: Empyrea
+# @author: Discord: Monkeyman18
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Blossom Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+# Click Blossom Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+
+# Switch to Centaur Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+# Click Centaur Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Diego Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Diego Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Drake Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Drake Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Click Drake Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Dryad Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Dryad Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Click Dryad Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Dworgyn Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Dworgyn Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Click Dworgyn Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 7
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Falmea Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Falmea Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Ghoul Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Ghoul Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+
+# Switch to Greyrose Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Greyrose Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+
+# Switch to Helephant Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Helephant Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm0']
+sleep 8
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Humongofrog Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Humongofrog Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+
+
+
+sleep 8
+
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5
+
+# Switch to Imp Realm
+sleep 1
+
+
+p1 sendkey ESC 0.3
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnRealmRight']
+sleep 1
+
+
+# Click Imp Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+
+
+# Go to Realm
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 8
+
+
+#Agave
+p1 tp XYZ(-7200, 4039, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-1821, -5312, 47)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-71, -3999, -121)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(-3754, -1531, -6)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Agave
+p1 tp XYZ(3908, 5982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(898, 4165, 291)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-371, 8252, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1049, 6245, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(931, 7976, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3165, 7099, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2824, 4982, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4327.12109375, 42.81574249267578, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(7293.57861328125, 2620.480712890625, -10.00628662109375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(1133.37841796875, 6324.310546875, 390.297607421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(869.9400634765625, 317.43414306640625, -139.32696533203125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(959.2431030273438, 308.8245849609375, -139.32705688476562)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4054.1240234375, -3435.252685546875, -142.85693359375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(496.1151428222656, -1745.770263671875, -139.32699584960938)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-866.0056762695312, -8488.892578125, 623.687744140625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(4555, 1980, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-5607, -1462, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(3689, -2085, -146)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-4561, 4331, -10)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(2479, 4800, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#chest
+p1 tp XYZ(-445, 8636, 372)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Zone Change
+p1 tp XYZ(-1519, -11700, 1608)
+p1 waitforzonechange from Empyrea/EM_Z01_Jungle
+sleep .5
+
+#Aethyr Ore
+p1 tp XYZ(9166, -1560, 509)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1172, -423, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(7735, -2813, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(3770, 2788, -217)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-1062, -4612, -8)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(6161, -1544, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(-7523, -6965, -9)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Aethyr Ore
+p1 tp XYZ(2679, 1700, -60)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(2488, -5622, -5)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#Comet Tail
+p1 tp XYZ(5352, -602, -29)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(8091.15234375, -4081.53857421875, -8.49639892578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4155.70556640625, -5067.39404296875, 32.16400146484375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(-2014.842529296875, 1144.647216796875, -60.751007080078125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(23.72076416015625, 1168.114990234375, -60.7510986328125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(5774.50927734375, -3320.994873046875, -2.611358642578125)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(3110.350341796875, -3439.416259765625, 23.3963623046875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(6799.75732421875, -6488.93603515625, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#stone block
+p1 tp XYZ(4194.88037109375, -7564.546875, -8.496917724609375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-3576.717529296875, 1018.4935302734375, -60.75103759765625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(-1288.3680419921875, 2152.01904296875, -175.3795166015625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#deep mushroom
+p1 tp XYZ(8660.7333984375, -3706.121826171875, -8.49700927734375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(2439.4580078125, -6909.40673828125, -8.496337890625)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(4858.89453125, -8466.8515625, -8.4969482421875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(3344.75927734375, -2983.92333984375, 23.228240966796875)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+
+#deep mushroom
+p1 tp XYZ(6879.05126953125, -5497.64208984375, -8.496673583984375)
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3
+p1 sendkey X, 0.3 
+
+#Back to the jungle
+p1 tp XYZ(6871.767578125, -11059.1142578125, -13.75201416015625)
+p1 waitforzonechange from Empyrea/EM_Z00_Aeriel_HUB
+sleep .5

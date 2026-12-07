@@ -1,0 +1,37 @@
+{
+  "zone": "Novus/NV_Z06_NucleusGallery",
+  "world": "Novus",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Dasiens Duelist",
+      "zone": "Novus/NV_Z06_NucleusGallery",
+      "world": "Novus",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Dasein Duelist'.",
+      "path": "bots/Novus/NV_Z06_NucleusGallery/Dasiens Duelist.txt"
+    },
+    {
+      "name": "Dueling Space [Dasein] (1-4 players, BOSS ONLY)",
+      "zone": "Novus/NV_Z06_NucleusGallery",
+      "world": "Novus",
+      "author": "Discord: Emily",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Novus/NV_Z06_NucleusGallery/Dueling Space [Dasein] (1-4 players, BOSS ONLY).txt"
+    },
+    {
+      "name": "Manticore teamup bot",
+      "zone": "Novus/NV_Z06_NucleusGallery",
+      "world": "Novus",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Novus/NV_Z06_NucleusGallery/Manticore teamup bot.txt"
+    }
+  ]
+}

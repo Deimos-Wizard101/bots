@@ -1,0 +1,310 @@
+###deimos_expertmode
+# @name: Epic Opal farm (Sand of Time)
+# @zone: Mirage
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 3 zones, all in Mirage.
+
+##################################################################################
+block playstyle {
+    loadplaystyle `
+### p1
+{1} Pass
+Heqet[epic] @ boss
+### p2
+feint mass | feint [potent] @ boss
+    `
+}
+##################################################################################
+block jewelwork {
+
+    block p1_jewelwork {
+
+        block p1_openjewelbag {
+            until p1 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage'] {
+                p1 sendkey Y, 0.1
+                sleep 0.25
+            }
+        }
+
+        # open jewel page
+        call p1_openjewelbag
+
+        # only sell when jewels are full (100/100)
+        if not p1 windowtext ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'inventorySpace'] contains "100/100" {
+            p1 sendkey Y, 0.1
+            return
+        }
+
+        # go into quicksell -> Jewel tab -> Sell All
+        block p1_quicksellsetup {
+            if p1 windowvisible ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item'] {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'JewelSpellbookPage', 'windowForBtns', 'Layout', 'QuickSell_Item']
+                sleep 0.5
+            }
+            if p1 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff']
+                sleep 0.5
+            }
+            if p1 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+                sleep 0.5
+            }
+            if p1 windowvisible ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+                sleep 0.5
+            }
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'AllAction'] {
+                # SELL ALL (then we uncheck Epic Opal)
+                p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+                sleep 0.5
+            }
+        }
+
+        call p1_quicksellsetup
+
+        # ONLY PROTECT "Epic Opal"
+        block p1_jewelcheck {
+            # row 0
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist0'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num0']
+                }
+            }
+
+            # row 1
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist1'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num1']
+                }
+            }
+
+            # row 2
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist2'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num2']
+                }
+            }
+
+            # row 3
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist3'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num3']
+                }
+            }
+
+            # row 4
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist4'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num4']
+                }
+            }
+
+            # row 5
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist5'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num5']
+                }
+            }
+
+            # row 6
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist6'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num6']
+                }
+            }
+
+            # row 7
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist7'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num7']
+                }
+            }
+
+            # row 8
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist8'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num8']
+                }
+            }
+
+            # row 9
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] {
+                if p1 windowtext ['WorldView', 'shopGUI', 'buyWindow', 'column0', 'shoplist9'] contains "Epic Opal" {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'column1', 'num9']
+                }
+            }
+        }
+
+        block p1_quicksellfinish {
+            # if nothing to sell, just exit the window
+            if p1 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+                return
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton'] {
+                p1 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+                sleep 0.5
+            }
+
+            if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                sleep 0.5
+            }
+
+            times 5 {
+                if p1 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                    break
+                } else {
+                    sleep 1
+                }
+            }
+
+            if p1 windowvisible ['WorldView', 'DeckConfiguration', 'Close_Button'] {
+                p1 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+            }
+        }
+
+        block p1_jewelcheckloop {
+            loop {
+                call p1_jewelcheck
+                if p1 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll'] {
+                    break
+                } else {
+                    p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'rightscroll']
+                }
+            }
+            call p1_quicksellfinish
+        }
+
+        call p1_jewelcheckloop
+    }
+
+    # only p1 logic here; extend if you add more players later
+    if playercount 2 {
+        call p1_jewelwork
+    }
+}
+##################################################################################
+block waitforfree {
+    times 300 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+    sleep 0.5
+}
+block recall {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call waitforfree
+}
+##################################################################################
+block exit {
+    if inzone Mirage/Interiors/MR_Z10_WestTimeDune {
+        minustp XYZ(0, 0, 800) 
+        sleep 1 
+        tp XYZ(5822.998, 821.932, 0.000)
+        sleep 1    
+    }
+    call waitforfree
+}
+##################################################################################
+block check {
+    if not any inzone Mirage/Interiors/MR_Z10_WestTimeDune {
+        if inzone Mirage/MR_Z00_Hub {
+            if sameany inrange "mana" {
+                while not sameany manaabove 10%  {
+                    sameany entitytp mana
+                }
+            }
+            if sameany inrange "health" {
+                while not sameany healthabove 20% {
+                    sameany entitytp health
+                }
+            }
+            call recall
+        }
+    }
+}
+##################################################################################
+##################################################################################
+##################################################################################
+##################################################################################
+if inzone Mirage/Interiors/MR_Z10_SandsofTime {
+    call jewelwork
+    minustp XYZ(0, 0, 800)
+    sleep 1 
+    tp XYZ(6215.503, 936.097, 0.000)
+    times 20 {
+        if any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {     
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    times 3 {
+        sendkey X, 0.1
+    }
+    call waitforfree
+}
+times 50 {
+    if sameplace {
+        print okay okay
+        break
+    } else {
+        sleep 0.1
+    }
+}
+##################################################################################
+if not sameplace {
+    print ouch
+    if any inrange "mana" {
+        while not sameany manaabove 30%  {
+            sameany entitytp mana
+        }
+    }
+    if not any inrange "mana" {
+        while not sameany manaabove 30% {
+           sameany usepotion 10 5 
+        }
+    }
+    call recall
+} elif inzone Mirage/Interiors/MR_Z10_WestTimeDune {
+    entitytp "MR_Cyclops02WHelmet_Model_01"
+    until incombat {
+        sleep 0.1
+    } 
+    if incombat {
+        call playstyle 
+        waitforcombat completion
+        waitforfree
+    }
+    if any inrange "health" {
+        entitytp health
+    } elif any inrange "mana" {
+        entitytp mana
+    }
+    sleep 1
+    call exit
+    call check
+}   

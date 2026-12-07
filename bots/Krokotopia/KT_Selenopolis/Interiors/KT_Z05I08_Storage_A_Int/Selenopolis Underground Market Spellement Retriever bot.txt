@@ -1,0 +1,194 @@
+###deimos_expertmode
+# @name: Selenopolis Underground Market Spellement Retriever bot
+# @zone: Krokotopia/KT_Selenopolis/Interiors/KT_Z05I08_Storage_A_Int
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+# NEEDS EITHER ELEMENTAL RETRIEVER OR SPIRITUAL RETRIEVER PET TALENTS
+# MAKE SURE ALL CHARS IN SELENOPOLIS UNDERGROUND MARKET
+# FOR BEST RESULTS HAVE EACH IN DIFFERENT LOW POPULATED REALMS
+# CHANGE CHARNAME TO YOUR WIZ'S NAMES, NOT CASE SENSITIVE BUT HAVE IT SPELT EXACTLY THE SAME AS INGAME
+# I DO NOT TAKE CREDIT FOR MOST OF THIS BOT, I MERELY COPIED AND ADJUSTED PARTS OF DIFFERENT BOTS TO MY LIKING
+
+# START BOT ON CHAR SELECT SCREEN
+block refill_hap {
+	#Open Snacks window
+	p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+	wait 0.5
+	#Right Arrow
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'btnNextCards']
+	wait 0.5
+	#2nd Snack
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard1']
+	wait 1
+	#Feed Stack
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+	wait 0.5
+	#Close Snacks Window
+	p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'CloseFeedPetForHappinessWindow']
+	wait 0.5
+}
+
+block to_main {
+	sleep 1
+	mass sendkey ESC, .01
+	Sleep 1
+	mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+	sleep 1
+	mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+	sleep 7
+}
+
+block check {
+	sleep 2 # adjust this if you want to teleport faster
+	if p1 inrange "KT-Chest-Common-001" {
+		sleep 4
+		mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+		sleep 10
+	}
+	else {
+		if p1 inrange "KT-Chest-Common-002" {
+			sleep 4
+			mass clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+			sleep 10
+		}
+	}
+}
+
+
+block chests {
+	mass tp XYZ(6008.622, -13498.339, -465.059)
+	call check
+	mass tp XYZ(7004.610, -9741.362, -465.059)
+	call check
+	mass tp XYZ(7521.917, -3334.017, -465.059)
+	call check
+	mass tp XYZ(6467.629, 9644.095, -465.059)
+	call check
+	mass tp XYZ(-1818.709, 9488.708, -465.059)
+	call check
+	mass tp XYZ(-4834.128, 9802.362, -465.059)
+	call check
+	mass tp XYZ(-4975.546, 4516.662, -465.059)
+	call check
+	mass tp XYZ(-7092.597, -16.725, -465.059)
+	call check
+	mass tp XYZ(-7050.735, -5422.426, -465.059)
+	call check
+	mass tp XYZ(-705.141, -9154.690, -465.059)
+	call check
+	mass tp XYZ(-5974.454, -13204.180, -465.059)
+	call check
+
+	call refill_hap
+	call to_main
+}
+
+# Character Swap
+block FirstWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { 
+    			sendkey TAB 
+		}
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	sleep 6
+	call chests
+}
+
+block SecondWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { 
+    			sendkey TAB 
+		}
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	sleep 6
+	call chests
+}
+
+block ThirdWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { 
+    			sendkey TAB 
+		}
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	sleep 6
+	call chests
+}
+
+block FourthWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { 
+    			sendkey TAB 
+		}
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	sleep 6
+	call chests
+}
+
+block FifthWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { 
+    			sendkey TAB 
+		}
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	sleep 6
+	call chests
+}
+
+block SixthWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { 
+    			sendkey TAB 
+		}
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	sleep 6
+	call chests
+}
+
+block SeventhWizard {
+	until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+		p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+		times 6 { 
+    			sendkey TAB 
+		}
+		p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+		p1 sendkey TAB
+	}
+	p1 sendkey ENTER
+	sleep 6
+	call chests
+}
+
+call FirstWizard
+call SecondWizard
+call ThirdWizard
+call FourthWizard
+call FifthWizard
+call SixthWizard
+call SeventhWizard

@@ -1,0 +1,27 @@
+# @name: Golden Coffee Table Farmer (Housing Item) Collie Ranch, Wallaru
+# @zone: Wallaru/WL_Z06_CollieRanch
+# @author: Discord: Pěrçy
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+# Golden Coffee Table Farmer
+# Start anywhere in Collie Ranch, Wallaru
+# Use Adventure Party Sigil Selector for 2+ players
+# Combat [ON]
+# P1 Mass Feint P2 Bunnyip Epic
+
+sleep 2
+mass tp XYZ(1664.266, -9637.136, -190.949)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+mass tp closestmob
+sleep 2
+mass waitforcombat completion
+mass entitytp Mana
+sleep 2
+mass tp XYZ(-5.156, 84.956, 2.000)
+mass waitforzonechange completion

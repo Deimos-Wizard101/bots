@@ -1,0 +1,57 @@
+{
+  "zone": "Khrysalis/KR_Z12_ShadowPalace",
+  "world": "Khrysalis",
+  "count": 5,
+  "bots": [
+    {
+      "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
+      "zone": "Khrysalis/KR_Z12_ShadowPalace",
+      "world": "Khrysalis",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Archmagus Lorcan'.",
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p (2).txt"
+    },
+    {
+      "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
+      "zone": "Khrysalis/KR_Z12_ShadowPalace",
+      "world": "Khrysalis",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Archmagus Lorcan'.",
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p (3).txt"
+    },
+    {
+      "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
+      "zone": "Khrysalis/KR_Z12_ShadowPalace",
+      "world": "Khrysalis",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Archmagus Lorcan'.",
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Archmagus Lorcan (5-7 spellements per run) 4p.txt"
+    },
+    {
+      "name": "Galleries Shadow Palace",
+      "zone": "Khrysalis/KR_Z12_ShadowPalace",
+      "world": "Khrysalis",
+      "author": "Discord: GᛟdOfTheAccᛟrd",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Galleries Shadow Palace.txt"
+    },
+    {
+      "name": "Moros' Tree Roots bot (9 spellements of all schools per run) 4P",
+      "zone": "Khrysalis/KR_Z12_ShadowPalace",
+      "world": "Khrysalis",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Tree Root'.",
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Moros' Tree Roots bot (9 spellements of all schools per run) 4P.txt"
+    }
+  ]
+}

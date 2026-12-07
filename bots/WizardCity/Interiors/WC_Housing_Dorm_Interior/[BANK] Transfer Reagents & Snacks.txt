@@ -1,0 +1,133 @@
+###deimos_expertmode
+# @name: [BANK] Transfer Reagents & Snacks
+# @zone: WizardCity/Interiors/WC_Housing_Dorm_Interior
+# @author: Discord: homeyo
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+#MUST SET EITHER "REAGENT" OR "SNACK" TO "True".
+#SELECT ANY 0/999 REAGENT OR SNACK: BOTH SHARED & BAGPACK TABS WORK.
+#(Recommended) PICK AN ITEM AT # 999+.
+
+#(Suggestion) MANUALLY EQUIP DORMS (FOR GARDENERS) [NOT REQUIRED].
+#(Suggestion1) CTRL+F "67" IN NOTEPAD. CHANGE # TO INC/DEC SLIDERS.
+#(Niche) SET "START_REAGENT_PAGE2" TO "True" WHEN CARRYING NO-TRADE REAGENTS.
+#(Niche2) SET "ALL_GO_DORM_BANK" TO "True" FOR LAZIES.
+
+
+
+setvar REAGENT = False
+setvar START_REAGENT_PAGE2 = False
+setvar SNACK = False
+setvar ALL_GO_DORM_BANK = False
+
+
+
+
+
+block transfer {
+#GO TO DORM
+if ALL_GO_DORM_BANK = True {
+
+if not inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+ until inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+ }
+kill
+}
+
+}
+
+
+
+
+
+#CANT READ FAILSAFE
+if REAGENT = False {
+ if SNACK = False {
+                     log "skill issue w101 players cant read"
+                     kill
+ }
+}
+
+
+
+
+
+#STACK SLIDERS
+if any windowvisible ['WorldView', 'shopGUI', 'BankingSubWindow', 'SpaceLeftContainerWindow'] {
+
+until sameany windowvisible ['WorldView', 'shopGUI', 'ReagentLayout', 'ShopCategory_Reagent'] {
+       sameany clickwindow ['WorldView', 'shopGUI', 'ShopCategory_HousingStuff']
+}
+
+while not sameany windowvisible ['WorldView', 'shopGUI', 'BankingMoveMultipleItems'] {
+ times 67 {
+            sameany clickwindow ['WorldView', 'shopGUI', 'BankingSubWindow', 'Move2', 'MoveButton2']
+ }
+}
+
+
+
+#BAGPACK TAB
+until sameany windowvisible ['WorldView', 'shopGUI', 'BankingSubWindow', 'ItemActionsLayout', 'Equip_Item'] {
+       sameany clickwindow ['WorldView', 'shopGUI', 'inventoryTab']
+}
+
+
+
+#CATEGORY LAYOUT
+until sameany windowvisible ['WorldView', 'shopGUI', 'ReagentLayout', 'ShopCategory_Reagent'] {
+       sameany clickwindow ['WorldView', 'shopGUI', 'ShopCategory_HousingStuff']
+}
+
+
+
+#PREFERENCE
+if REAGENT = True {
+
+ times 3 {
+           sameany clickwindow ['WorldView', 'shopGUI', 'ReagentLayout', 'ShopCategory_Reagent']
+ }
+
+if START_REAGENT_PAGE2 = True {
+
+ until sameany windowtext ['WorldView', 'shopGUI', 'BankingSubWindow', 'labelScrollPage'] contains "2/" {
+        sameany clickwindow ['WorldView', 'shopGUI', 'BankingSubWindow', 'rightscroll']
+ }
+
+}
+
+} else {
+
+if SNACK = True {
+
+ times 3 {
+           sameany clickwindow ['WorldView', 'shopGUI', 'ReagentLayout', 'ShopCategory_PetSnack']
+ }
+
+}
+
+}
+
+
+
+#TRANSFER TO SHARED BANK
+until not sameany windowvisible ['WorldView', 'shopGUI', 'BankingMoveMultipleItems'] {
+           sameany clickwindow ['WorldView', 'shopGUI', 'BankingMoveMultipleItems', 'ValueSlider']
+            sameany clickwindow ['WorldView', 'shopGUI', 'BankingMoveMultipleItems', 'MoveButton']
+}
+
+kill
+ }
+}
+
+
+
+
+
+#####START HERE#####
+loop {
+       call transfer
+}

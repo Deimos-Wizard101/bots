@@ -1,0 +1,33 @@
+# @name: Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)
+# @zone: Wallaru
+# @author: Discord: JCS
+# @format: bot
+# @clients: <= 3
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+#Start on Doom Moon, David p1 Cody p2 JCS p3
+sleep 1
+mass usepotions 50 15
+sleep 1
+mass buypotions ifneeded
+sleep 1
+mass tp XYZ(-1527.802001953125, 1359.5535888671875, -1.933929443359375)
+sleep 1
+mass sendkey X, 0.5 #go inside
+mass waitforzonechange completion
+sleep 1
+p1 tp XYZ(-565.7925415039062, -14266.205078125, -0.19339579343795776)
+sleep 1
+p2 tp p1
+sleep 1
+p3 tp p1
+sleep 1
+mass waitforcombat #fight
+sleep 4
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(22.751890182495117, 182.12350463867188, -18.80596923828125)
+sleep 1
+mass walkto XYZ(63.26580047607422, 804.34619140625, -5.665069580078125)
+mass waitforzonechange completion
+sleep 1

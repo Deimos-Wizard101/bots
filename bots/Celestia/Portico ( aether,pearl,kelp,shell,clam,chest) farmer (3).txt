@@ -1,0 +1,94 @@
+# @name: Portico ( aether,pearl,kelp,shell,clam,chest) farmer
+# @zone: Celestia
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Celestia' in post body (display name was ambiguous).
+
+#prep and enter
+sleep 1
+mass tp XYZ(-862.1831665039062, 10909.9775390625, -899.699951171875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1.2
+
+#first
+mass tp XYZ(-2258.60400390625, 9803.498046875, -1170.00537109375)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#second
+mass tp XYZ(-3570.466064453125, 7534.3818359375, -1173.2088623046875)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+
+#third
+mass tp XYZ(-4991.33203125, 8405.4765625, -1191.45556640625)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fourth
+mass tp XYZ(-2451.805908203125, 3967.444091796875, -415.85052490234375)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fifth
+mass tp XYZ(-3003.1220703125, 2390.9599609375, -1190.789306640625)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#sixth
+mass tp XYZ(-4191.75, 3028.572021484375, -1186.5736083984375)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#seventh
+mass tp XYZ(-4686.494140625, 3983.154052734375, -1186.5736083984375)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X,, 0.1
+
+#eighth
+mass tp XYZ(-6424.35009765625, 3373.264892578125, -1186.5736083984375)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#ninth
+mass tp XYZ(-6876.31298828125, 11536.6103515625, -1187.5303955078125)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#tenth
+mass tp XYZ(6427.033203125, 3244.80810546875, -1187.29833984375)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#eleventh
+mass tp XYZ(-4591.94921875, 9689.681640625, -1187.5693359375)
+sleep 1.2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#relog and re run
+p1 tp XYZ(99.71814727783203, -700.459716796875, 0.0)
+sleep 0.5
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion

@@ -1,0 +1,25 @@
+# @name: Jewel Farmer (10% PIP & ACC Pips!) 1-4 Players
+# @zone: Empyrea
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in start text.
+
+# use a potion if client falls below 25% health or 20% mana
+mass usepotion 25 20
+
+# teleport to Blue OX
+mass teleport XYZ(8827.51953125, -5749.2109375, 33.763397216796875) # teleport to ghulture
+
+# wait for combat to end
+mass waitforcombat completion
+
+# make cooldown timer faster
+sleep 0.3
+mass sendkey A, 0.3
+sleep 0.3
+
+# teleport away and then back to original pos
+mass teleport XYZ(7508.41796875, -3415.376220703125, 189.80062866210938) # reset to ghulture pos make faster combat
+
+

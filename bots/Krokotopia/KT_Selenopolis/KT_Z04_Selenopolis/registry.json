@@ -1,0 +1,47 @@
+{
+  "zone": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
+  "world": "Krokotopia",
+  "count": 4,
+  "bots": [
+    {
+      "name": "fast Parchment no realm hop",
+      "zone": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: Zacharoni",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'selenopolis' in start text.",
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/fast Parchment no realm hop.txt"
+    },
+    {
+      "name": "SELENOPOLIS LIFE WEAVING BOT",
+      "zone": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: Diarlogic",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/SELENOPOLIS LIFE WEAVING BOT.txt"
+    },
+    {
+      "name": "Selenopolis Main Quest Tree",
+      "zone": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/Selenopolis Main Quest Tree (2).txt"
+    },
+    {
+      "name": "Selenopolis Main Quest Tree",
+      "zone": "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis",
+      "world": "Krokotopia",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis/Selenopolis Main Quest Tree.txt"
+    }
+  ]
+}

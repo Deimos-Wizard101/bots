@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/Interiors/KR_Z02_I09_ThroneRoom",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Gobblerton Throne Room Solo Farm",
+      "zone": "Khrysalis/Interiors/KR_Z02_I09_ThroneRoom",
+      "world": "Khrysalis",
+      "author": "Discord: TheFirerBurner5",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title matches 2 zones.",
+      "path": "bots/Khrysalis/Interiors/KR_Z02_I09_ThroneRoom/Gobblerton Throne Room Solo Farm.txt"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# @name: Tier 1-5 Elemental Spellements Farm
+# @zone: MooShu
+# @author: Discord: V
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in MooShu.
+
+mass tp XYZ(-45451.4765625, -48420.9453125, 0.100921630859375)
+
+mass buypotions ifneeded
+mass usepotion 30 20
+
+mass walkto XYZ(-44889.328125, -48417.66015625, 149.272216796875)
+
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+
+mass waitforzonechange zone MooShu/MS_War/Interiors/MS_WarHub_T4
+
+mass tp closestmob
+sleep 0.3
+mass tp closestmob
+sleep 0.3
+mass tp closestmob
+
+mass waitforcombat completion
+sleep 1
+
+mass tp XYZ(9.024721145629883, -1842.97021484375, -0.001007080078125)
+
+mass waitforzonechange zone MooShu/MS_War/MS_War_RuinedVillage_Hub
+sleep 1

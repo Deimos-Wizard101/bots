@@ -1,0 +1,295 @@
+###deimos_expertmode
+# @name: (EXPERTMODE) Waterworks
+# @zone: WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#Have all clients in the wizard city world and start the bot. 
+
+block xkey {
+	sleep 1
+	if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+		p1 sendkey X, 0.5
+		sleep 2
+	} else {
+		sleep 3
+		p1 sendkey X, 0.5
+		sleep 2
+	}
+}	
+
+#check if all are in same zones
+if samezone {
+	if NOT inzone WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater { 
+		print "Everyone not in crab alley. Resetting"
+		sendkey END, 0.5
+		sleep 15
+		print "reset complete"
+	}
+
+} else {
+	print "Not all in same zone"
+	sendkey END, 0.5
+	sleep 10
+}
+
+
+block waterworks {
+	if p1 inzone WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater { 
+		if samezone {
+
+			if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+				print "All standing on sigil"
+				sendkey X, 0.5
+				waitforzonechange completion
+				print "Successfully entered dungeon"
+				sleep 2
+				p1 tp XYZ(132.92799377441406, -520.897705078125, 56.86363983154297)
+				call xkey
+				p1 tp XYZ(-3.013076066970825, -1127.5899658203125, 6.836151123046875)
+				sleep 2
+				p1 tp XYZ(-539.02978515625, 1595.139404296875, -2.171783447265625)
+				call xkey
+				p1 tp XYZ(-1661.63720703125, 54.92262268066406, -2.14544677734375)
+				sleep 1
+				p1 walkto XYZ(-2310.112548828125, 12.592560768127441, -2.144775390625)
+				p1 waitforzonechange completion
+				sleep 2
+				p1 tp XYZ(-1624.617431640625, 5.42997407913208, 188.71734619140625)
+				p1 waitforzonechange completion
+				sleep 2
+				p1 tp XYZ(-309.8393249511719, -138.50616455078125, -48.924774169921875)
+				print "Doing mob fight"
+				p1 waitforcombat completion
+				print "Mob fight #1 done"
+				sleep 1
+				print "Going to lever"
+				p1 tp XYZ(-1122.1331787109375, -215.04315185546875, -48.924774169921875)
+				call xkey
+				print "Used first lever"
+				p1 tp XYZ(1050.5911865234375, -2.333280086517334, -48.924285888671875)
+				sleep 1
+				p1 walkto XYZ(1629.4228515625, 11.623578071594238, 24.375)
+				p1 waitforzonechange completion
+				sleep 2
+				p1 tp XYZ(1682.211181640625, -14.328991889953613, 149.11302185058594)
+				p1 waitforzonechange completion
+				sleep 2
+				print "moving everyone to ghost fight"
+				tp XYZ(1638.017822265625, 52.690574645996094, -2.145904541015625)
+				sleep 1
+				walkto XYZ(2328.891845703125, 73.91482543945312, -2.144775390625) 
+				print "Fighting ghosts"
+				waitforzonechange completion
+				tp XYZ(44.79948425292969, 1640.4283447265625, -48.11810302734375)
+				call xkey
+				waitforcombat completion
+				print "Ghost fight done"
+				tp XYZ(1510.511962890625, -1528.49951171875, -45.06343078613281)
+				sleep 1
+				walkto XYZ(2052.824462890625, -2048.291259765625, -19.598175048828125)
+				waitforzonechange completion
+				sleep 2
+				tp XYZ(95.38272094726562, -4538.91162109375, -104.9708251953125) 
+				print "Fighting squid dude"
+				waitforcombat completion
+				print "Squid dude fight done"
+				sleep 1
+				print "Using 2nd lever"
+				tp XYZ(311.3907165527344, -5053.1083984375, -104.97079467773438)
+				call xkey
+				print "Used 2nd lever"
+				tp XYZ(-14.90286636352539, 13.188422203063965, -104.97146606445312)
+				sleep 1
+				walkto XYZ(-22.64010238647461, 578.3052368164062, -104.97146606445312)
+				waitforzonechange completion
+				sleep 2
+				tp XYZ(-1562.689208984375, 1582.67724609375, -44.08714294433594)
+				sleep 1
+				walkto XYZ(-2047.625732421875, 2060.203125, 0.08807373046875)
+				waitforzonechange completion
+				sleep 2
+				print "moving others to safe zone"
+				tp XYZ(787.5565795898438, -1311.4444580078125, -2.145111083984375)
+				print "moved others to safe zone. Continuing with hitter/main"
+				sleep 1
+				p1 tp XYZ(-1195.521484375, 1542.72314453125, -2.15167236328125)
+				sleep 1
+				p1 walkto XYZ(-1610.7816162109375, 1889.7645263671875, 0.7258995771408081)
+				p1 waitforzonechange completion
+				sleep 1
+				p1 tp XYZ(-1717.504638671875, 0.04344019293785095, 85.04522705078125)
+				p1 waitforzonechange completion
+				sleep 2
+				print "doing 2nd mob fight"
+				p1 tp XYZ(-167.37351989746094, 66.60853576660156, -48.92494201660156)
+				p1 waitforcombat completion
+				sleep 1        
+				print "2nd mob fight done"
+				p1 tp XYZ(-1254.62109375, -267.65130615234375, -48.9246826171875)
+				call xkey
+				print "used 3rd lever"
+				p1 tp XYZ(1004.7769165039062, -5.748657703399658, -48.92437744140625)
+				sleep 1
+				p1 walkto XYZ(1754.7628173828125, -10.385641098022461, 60.41571044921875)
+				p1 waitforzonechange completion
+				sleep 2 
+				p1 tp XYZ(1602.4093017578125, -42.74129867553711, 153.32611083984375)
+				p1 waitforzonechange completion
+				sleep 2
+				tp XYZ(1288.08544921875, 1600.1141357421875, -2.148651123046875)
+				sleep 1
+				walkto XYZ(1579.9952392578125, 1896.60888671875, -2.144927978515625)
+				waitforzonechange completion
+				sleep 2
+				print "doing puzzle"
+				p1 tp XYZ(940.6152954101562, -879.623779296875, -47.96623229980469)
+				call xkey
+				p1 tp XYZ(48.658241271972656, -1197.3721923828125, -48.11808776855469)
+				call xkey
+				p1 tp XYZ(1138.1201171875, 64.41009521484375, -48.11808776855469)
+				call xkey
+				p1 tp XYZ(-20.06960678100586, 1131.275634765625, -48.11808776855469)
+				call xkey
+				print "puzzle done. Now healing"
+				entitytp Health
+				sleep 0.50
+				entitytp Health
+				sleep 0.50
+				entitytp Health
+				sleep 0.50
+				entitytp Health
+				sleep 0.50
+				print "healed. Sending others to safe place while main/hitter goes on"
+				except p1 tp XYZ(-1549.204345703125, 1561.233642578125, -44.20747375488281)
+				sleep 1
+				except p1 walkto XYZ(-2080.3076171875, 2039.4578857421875, 2.94610595703125)
+				except p1 waitforzonechange completion
+				sleep 1
+				except p1 tp XYZ(794.94140625, -1305.677001953125, -2.145111083984375)
+				print "other(s) in safe location"
+				p1 tp XYZ(1554.1048583984375, -1592.4833984375, -44.89697265625)
+				sleep 1
+				p1 walkto XYZ(2075.107666015625, -2039.717041015625, -23.05609130859375)
+				p1 waitforzonechange completion
+				sleep 2
+				print "doing last mob fight"
+				p1 tp XYZ(-221.03631591796875, -23.702157974243164, -48.92498779296875)
+				p1 waitforcombat completion
+				print "fight complete"
+				sleep 2          
+				p1 tp XYZ(-1210.4417724609375, -296.5841064453125, -48.92462158203125)
+				call xkey
+				p1 tp XYZ(890.027587890625, -6.6859450340271, -48.924407958984375)
+				sleep 1
+				p1 walkto XYZ(1738.9520263671875, -18.020587921142578, 55.120513916015625)
+				p1 waitforzonechange completion
+				sleep 2  
+				p1 tp XYZ(-1603.045166015625, 1576.009765625, -44.0797119140625)
+				sleep 1
+				p1 walkto XYZ(-2038.6805419921875, 2063.9716796875, -1.140899658203125)
+				p1 waitforzonechange completion
+				sleep 2
+				p1 tp XYZ(-541.7540283203125, 1588.8583984375, -2.171875)
+				call xkey
+				print "Time for final fight"
+				tp XYZ(-282.3673095703125, 327.56884765625, 28.42755126953125)
+				waitforcombat completion
+				sleep 1
+				print "Dungeon is complete. Restarting"
+				sendkey END, 0.5
+			} else {
+				tp XYZ(-1972.203857421875, -2830.74609375, 28.692840576171875)
+				sleep 2
+				tp XYZ(-2952.879638671875, -2801.570068359375, 28.642059326171875)
+				sleep 2
+			}  	
+		} else {
+			sendkey END, 0.5
+			sleep 10
+		}
+	}
+}
+
+block restart {
+	if p1 inzone WizardCity/WC_Hub {
+		if samezone {
+			tp XYZ(1319.2952880859375, -3198.12060546875, -27.9923095703125)
+			sleep 1
+			walkto XYZ(1362.5032958984375, -3758.298828125, -27.992279052734375)
+			waitforzonechange completion
+			sleep 2
+			tp XYZ(-5535.650390625, -3234.519287109375, -29.363555908203125)
+			sleep 1
+			walkto XYZ(-6285.78076171875, -3242.33203125, -29.630889892578125)
+			waitforzonechange completion
+			sleep 2
+			tp XYZ(-6816.42578125, -564.711669921875, -1397.8359375)
+			sleep 1
+			walkto XYZ(-7454.126953125, -406.1239929199219, -1397.8359375)
+			waitforzonechange completion
+			sleep 2
+			tp XYZ(-12584.361328125, -3272.4482421875, -1394.2335205078125)
+			sleep 1
+			if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+				sendkey X, 0.5
+				sleep 2
+			} else {
+				sleep 3
+				sendkey X, 0.5
+				sleep 2
+			}
+			waitforzonechange completion
+			sleep 2
+			tp XYZ(-2958.7861328125, -2843.53515625, 28.63970947265625)
+			sleep 2
+		}
+	}
+}
+
+block refill {
+	if p1 inzone WizardCity/WC_Hub {
+	print "p1 is in wizard city"
+		if samezone {
+		print "all clients are in wizard city. collecting mana"
+			tp XYZ(2199.75341796875, 279.52850341796875, 2.351593017578125)
+			sleep 1
+			entitytp Mana
+			sleep 0.5
+			entitytp Mana
+			sleep 0.5
+			entitytp Mana
+			sleep 0.5
+			entitytp Mana
+			sleep 0.5
+			print "mana collection complete. restarting bot"
+		}
+	}
+}
+ 
+print "running dungeon"
+call waterworks
+print "refilling mana"
+call refill
+print "restarting"
+call restart
+
+#Thanks for using my waterworks bot.
+	
+			           
+		 
+		   
+		   
+		  
+		
+		 
+		
+		   
+		
+		
+		   
+		    
+		  
+		  

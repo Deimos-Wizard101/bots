@@ -1,0 +1,17 @@
+{
+  "zone": "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03",
+  "world": "Housing_Gauntlet_Highlands",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Unforgiven Dead Gauntlet bot (4 players)",
+      "zone": "Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03",
+      "world": "Housing_Gauntlet_Highlands",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Unforgiven Dead'.",
+      "path": "bots/Housing_Gauntlet_Highlands/HG_Gauntlet_Highlands_Int03/Unforgiven Dead Gauntlet bot (4 players).txt"
+    }
+  ]
+}

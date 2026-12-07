@@ -1,0 +1,52 @@
+# @name: Loch and Key wand Bot
+# @zone: General
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+#Enable Combat and Dialogue.
+
+#p1 should be your MAIN account, p2-p3-p4 are alts. 
+
+#5 Accounts required. 4 In the dungeon and 1 afk in the gauntlet house.
+
+#Put all accounts ontop of the gauntlet sigil before running. 
+
+#Enter Dungeon
+mass sendkey X, 0.5
+sleep 1
+mass sendkey X, 0.5
+sleep 10
+mass waitforzonechange
+
+#Talk to first guy
+mass tp XYZ(254.19357299804688, 577.173828125, 101.73153686523438)
+sleep 5
+
+#Tp to boat and enter boat
+mass tp XYZ(322.1435241699219, -2386.16162109375, -376.1119689941406)
+sleep 1
+mass sendkey X, 0.5
+sleep 2
+mass sendkey X, 0.5
+sleep 5
+
+#Tp into Fight
+mass tp XYZ(-2817.697509765625, -17193.640625, -328.51129150390625)
+mass waitforcombat completion
+
+#Tp out of dungeon
+p1 friendtp #(ENTER FRIENDS NAME THAT IS IN THE HOUSE AFK LIKE THIS ex: "p1 friendtp Wolf Storm")
+sleep 2
+p1 waitforzonechange
+
+#Tp to dungeon in House
+p1 tp XYZ #(FIND THE COORDS OF THE GAUNTLET SIGIL IN THE HOUSE AND PUT THEM HERE)
+sleep 5
+
+#Alts tp to main account
+p2 friendtp #(YOUR MAIN ACCOUNT)
+p3 friendtp #(YOUR MAIN ACCOUNT)
+p4 friendtp #(YOUR MAIN ACCOUNT)
+sleep 5

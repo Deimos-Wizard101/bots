@@ -1,0 +1,17 @@
+{
+  "zone": "Marleybone/MB_BigBen/MB_CounterweightWest",
+  "world": "Marleybone",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Counterweight West Gold & Reagent Farm",
+      "zone": "Marleybone/MB_BigBen/MB_CounterweightWest",
+      "world": "Marleybone",
+      "author": "Discord: Ramzee",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Marleybone/MB_BigBen/MB_CounterweightWest/Counterweight West Gold & Reagent Farm.txt"
+    }
+  ]
+}

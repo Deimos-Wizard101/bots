@@ -1,0 +1,58 @@
+# @name: Cattail farm (simple)
+# @zone: Marleybone/MB_Station/MB_HydePark
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'hyde park' in start text.
+
+#Start in Hyde Park
+p1 tp XYZ(-8184.3115234375, 26545.470703125, -301.23431396484375)
+
+sleep 1
+
+p1 sendkey X, 0.3
+
+sleep 3 
+
+p1 tp XYZ(-8747.6259765625, 25966.892578125, -301.2342224121094)
+sleep 1
+
+p1 sendkey X, 0.3
+
+sleep 3 
+
+p1 tp XYZ(-6875.86328125, 26418.435546875, -301.2342834472656)
+sleep 1
+
+p1 sendkey X, 0.3
+
+sleep 3 
+p1 tp XYZ(-6572.73828125, 26007.0703125, -301.2342224121094)
+sleep 1
+
+p1 sendkey X, 0.3
+
+sleep 3 
+p1 tp XYZ(-6652.333984375, 26948.86328125, 28.765869140625)
+sleep 1
+
+p1 sendkey X, 0.3
+
+sleep 3 
+p1 tp XYZ(-6811.34130859375, 27528.12890625, 28.765899658203125)
+sleep 1
+
+p1 sendkey X, 0.3
+
+sleep 3 
+p1 tp XYZ(-7628.23828125, 27589.515625, 28.765899658203125)
+sleep 1
+
+p1 sendkey X, 0.3
+
+sleep 3 
+p1 tp XYZ(-8552.6015625, 27104.662109375, 28.765899658203125)
+sleep 1
+
+p1 sendkey X, 0.3
+

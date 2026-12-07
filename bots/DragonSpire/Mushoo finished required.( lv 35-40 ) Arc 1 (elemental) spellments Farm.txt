@@ -1,0 +1,112 @@
+###deimos_expertmode
+# @name: Mushoo finished required.( lv 35-40 ) Arc 1 (elemental) spellments Farm
+# @zone: DragonSpire
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in DragonSpire.
+
+##################################################################################
+block playstyle {
+    loadplaystyle `
+### p2
+{1} pass
+any<damage>[epic] @ boss
+### p1
+{1} pass
+"Pet - Storm Prism" @ boss | feint mass
+    `
+}
+##################################################################################
+block waitforfree {
+    times 300 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+    sleep 0.5
+}
+block recall {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call waitforfree
+}
+block kraken {
+    if inrange "Kraken-Boss-R8" {
+        entitytp Kraken-Boss-R8
+        until incombat {
+            sleep 0.1
+        }
+        if incombat {
+            call playstyle
+            waitforcombat completion
+            waitforfree
+            sleep 1
+            sendkey D, 1
+            sendkey A, 1
+        } 
+        if not inzone DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza {
+            return
+        } elif inrange "health" or "mana" {
+            times 2 {
+                entitytp health
+                entitytp mana
+                sleep 0.1       
+            }
+        }
+    }
+}
+block sigil {
+    if inzone DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza {
+        minustp XYZ(0, 0, 800)
+        sleep 1 
+        tp XYZ(-2746.914, 4290.032, -549.997)
+        times 20 {
+            if any windowvisible ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] {     
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        times 3 {
+            sendkey X, 0.1
+        }
+        sleep 1
+    }
+    loop {
+        if inzone DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza {
+            break
+        } elif any inzone DragonSpire/DS_Hub_Cathedral {
+            if sameany inrange "mana" {
+                while not sameany manaabove 30%  {
+                    sameany entitytp mana
+                }
+            }
+            if sameany inrange "health" {
+                while not sameany healthabove 30% {
+                    sameany entitytp health
+                }
+            }
+            call recall
+        }
+    }
+    
+           
+            
+}
+ 
+##################################################################################
+call sigil
+call kraken

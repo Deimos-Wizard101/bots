@@ -1,0 +1,41 @@
+# @name: Moros Auto Farmer
+# @zone: Khrysalis
+# @author: Discord: JCS
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Khrysalis.
+
+#Moros Doom Tree Farmer
+#Start this bot anywhere outside the shadow palace (where all the reagents are)
+#Have p4 be your hitter
+#Only farm with at least 1 wizard who has not completed Polaris
+
+mass buypotions ifneeded
+
+
+mass teleport XYZ(1103.4520263671875, -1547.6839599609375, -26.175140380859375)
+sleep 3
+mass sendkey X, 0.1
+
+# wait for zone change to boss room
+mass waitforzonechange to Khrysalis/Interiors/KR_Z12_I01_SpiritPlane
+sleep 1
+
+# start combat
+p1 walkto XYZ(174.59518432617188, 4799.07080078125, -6.323333740234375)
+sleep 1
+except p1:p4 tp p1
+sleep 1
+p4 tp p1
+mass waitforcombat completion
+sleep 1.0
+mass waitforfree
+
+# Leave the fight
+mass tp XYZ(11.254630088806152, -2259.9169921875, 155.37033081054688)
+mass walkto XYZ(23.514522552490234, -2525.137939453125, 155.37026977539062)
+mass waitforzonechange to Khrysalis/KR_Z12_ShadowPalace
+sleep 1
+
+mass entitytp Health
+sleep 1

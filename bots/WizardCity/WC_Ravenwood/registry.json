@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/WC_Ravenwood",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Wiz City Gardening Quest",
+      "zone": "WizardCity/WC_Ravenwood",
+      "world": "WizardCity",
+      "author": "Discord: Cheeto",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'ravenwood' in start text (2 zones share this name).",
+      "path": "bots/WizardCity/WC_Ravenwood/Wiz City Gardening Quest.txt"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# @name: Silver Trumpet Vine Farm
+# @zone: Celestia/Interiors/CL_Z10i1_Kingdom_Of_The_Crabs
+# @author: Discord: manny
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'nuncio's crag' in post body.
+
+#Sigil
+mass tp XYZ(3010.661, 14167.040, -667.916)
+mass sendkey X, 0.1
+sleep 2
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-2066.762, 100.816, 45.832)
+sleep 2
+mass walkto XYZ(-366.023, 119.162, -42.994)
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(3060.475, 14136.929, -666.530)
+sleep 1

@@ -1,0 +1,25 @@
+# @name: Farm Any Mob
+# @zone: General
+# @author: Discord: Deleted User
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+# read discord thread about the bot
+
+# use pots if clients fall below 25% health or 25% mana
+mass usepotion 25 15
+
+# teleports client 1 to any desireable mob in a area
+p1 tp closestmob
+sleep 1
+
+# teleport all other clients to p1's location
+except p1 tp p1
+
+# wait for combat to finish
+mass waitforcombat completion
+
+# moves client to make fight cooldown faster
+mass sendkey D, 1
+sleep 1

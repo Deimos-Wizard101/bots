@@ -1,0 +1,61 @@
+# @name: Galleries Shadow Palace
+# @zone: Khrysalis/KR_Z12_ShadowPalace
+# @author: Discord: GᛟdOfTheAccᛟrd
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#### # # #  ### # # ### #   #  R
+#    # # #  #   # # #   ##  #  A
+#    ### #  #   ##  ##  # # #  G
+#    # # #  #   # # #   #  ##  E
+#### # # #  ### # # ### #   #  !
+
+
+
+mass waitforfree
+mass usepotion 65 20
+mass buypotions ifneeded
+mass walkto XYZ(-850.0222778320312, -3371.263671875, 0.000213623046875)
+sleep 1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1 
+mass tp XYZ(-3241.89404296875, 121.64550018310547, 635.121826171875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-2323.40087890625, -38.38104248046875, 635.1218872070312)
+sleep 4
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+mass tp XYZ(-1161.47119140625, 2256.7685546875, 635.121826171875)
+mass waitfordialog completion
+sleep 1
+mass tp XYZ(-73.59526824951172, 3111.282958984375, 635.121826171875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-35.646400451660156, 2305.634521484375, 635.121826171875)
+sleep 4
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+mass tp XYZ(2270.024658203125, 1106.10546875, 635.121826171875)
+mass waitfordialog completion
+sleep 1
+mass tp XYZ(3085.114990234375, -17.51041030883789, 635.121826171875)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(2238.252197265625, -6.516990661621094, 635.1218872070312)
+sleep 4
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 4
+mass tp XYZ(2214.12841796875, -1088.4283447265625, 635.1218872070312)
+mass waitforzonechange completion
+sleep 1

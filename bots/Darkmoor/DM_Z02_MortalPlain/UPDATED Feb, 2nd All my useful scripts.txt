@@ -1,0 +1,394 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: Darkmoor/DM_Z02_MortalPlain
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+# SCROLL DOWN TO CONFIGURE XYZs TO LOAD IN AREAS THIS STEP IS REQUIRED
+# Put 'setvar RanAllAreas = True' after the last area is fully loaded
+
+# EXAMPLE: Darkmoor/DM_Z02_MortalPlain
+setvar ZoneName_1 = None
+setvar ZoneName_2 = None
+setvar ZoneName_3 = None
+setvar ZoneName_4 = None
+setvar ZoneName_5 = None
+setvar ZoneName_6 = None
+setvar ZoneName_7 = None
+setvar ZoneName_8 = None
+setvar ZoneName_9 = None
+setvar ZoneName_10 = None
+setvar ZoneName_11 = None
+setvar ZoneName_12 = None
+setvar ZoneName_13 = None
+setvar ZoneName_14 = None
+setvar ZoneName_15 = None
+setvar ZoneName_16 = None
+setvar ZoneName_17 = None
+setvar ZoneName_18 = None
+setvar ZoneName_19 = None
+setvar ZoneName_20 = None
+
+setvar DoNotCheckZoneName_1 = None
+setvar DoNotCheckZoneName_2 = None
+setvar DoNotCheckZoneName_3 = None
+
+block WaitToLoad {
+    until not mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    mass waitforfree
+}
+
+block Reagent {
+    if any inrange "AetherOre" {
+        sameany entitytp "AetherOre"
+    }
+    elif any inrange "Agave" {
+        sameany entitytp "Agave"
+    }
+    elif any inrange "Antiquity" {
+        sameany entitytp "Antiquity"
+    }
+    elif any inrange "Artifacts" {
+        sameany entitytp "Artifacts"
+    }
+    elif any inrange "AvalonRose" {
+        sameany entitytp "AvalonRose"
+    }
+    elif any inrange "Black Lotus" {
+        sameany entitytp "Black Lotus"
+    }
+    elif any inrange "CatTail" {
+        sameany entitytp "CatTail"
+    }
+    elif any inrange "CometTail" {
+        sameany entitytp "CometTail"
+    }
+    elif any inrange "Common" {
+        sameany entitytp "Common"
+    }
+    elif any inrange "DreamStone" {
+        sameany entitytp "DreamStone"
+    }
+    elif any inrange "Frost Flower" {
+        sameany entitytp "Frost Flower"
+    }
+    elif any inrange "FrostedFlax" {
+        sameany entitytp "FrostedFlax"
+    }
+    elif any inrange "Fulgurite" {
+        sameany entitytp "Fulgurite"
+    }
+    elif any inrange "Slime" {
+        sameany entitytp "Slime"
+    }
+    elif any inrange "Kelp" {
+        sameany entitytp "Kelp"
+    }
+    elif any inrange "Lava Lilly" {
+        sameany entitytp "Lava Lilly"
+    }
+    elif any inrange "Mandrake" {
+        sameany entitytp "Mandrake"
+    }
+    elif any inrange "Mushroom" {
+        sameany entitytp "Mushroom"
+    }
+    elif any inrange "Ore" {
+        sameany entitytp "Ore"
+    }
+    elif any inrange "Parchment" {
+        sameany entitytp "Parchment"
+    }
+    elif any inrange "Pearl" {
+        sameany entitytp "Pearl"
+    }
+    elif any inrange "Polygons" {
+        sameany entitytp "Polygons"
+    }
+    elif any inrange "PretzelSticks" {
+        sameany entitytp "PretzelSticks"
+    }
+    elif any inrange "Sandstone" {
+        sameany entitytp "Sandstone"
+    }
+    elif any inrange "Scraplron" {
+        sameany entitytp "Scraplron"
+    }
+    elif any inrange "Shell" {
+        sameany entitytp "Shell"
+    }
+    elif any inrange "Stone" {
+        sameany entitytp "Stone"
+    }
+    elif any inrange "Wood" {
+        sameany entitytp "Wood"
+    }
+    else {
+        return
+    }
+
+    until not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+        mass presskey X
+    }
+
+    mass teleport ReagentLoadXYZ
+}
+
+setvar SelectedRealmButton = None
+
+block RealmSelect {
+    while not any windowvisible ['WorldView','DeckConfiguration','SettingPage','TabWindow','RealmsButton'] {
+        sameany presskey ESC, 0.1
+    }
+
+    until mass windowvisible ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel'] {
+        mass clickwindow ['WorldView','DeckConfiguration','SettingPage','TabWindow','RealmsButton']
+    }
+
+    # Client 1 → page 2
+    until p1 windowtext ['WorldView','DeckConfiguration','SettingPage','RealmOptions','txtRealmPage'] contains "2/6" {
+        p1 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight']
+    }
+
+    # Client 2 → page 3
+    until p2 windowtext ['WorldView','DeckConfiguration','SettingPage','RealmOptions','txtRealmPage'] contains "3/6" {
+        p2 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight']
+    }
+
+    # Client 3 → page 4
+    until p3 windowtext ['WorldView','DeckConfiguration','SettingPage','RealmOptions','txtRealmPage'] contains "4/6" {
+        p3 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight']
+    }
+
+    # Client 4 → page 5
+    until p4 windowtext ['WorldView','DeckConfiguration','SettingPage','RealmOptions','txtRealmPage'] contains "5/6" {
+        p4 clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnRealmRight']
+    }
+
+    if SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm0'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm1']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm1'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm2']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm2'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm3']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm3'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm4']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm4'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm5']
+    }
+    elif SelectedRealmButton == ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm5'] {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm0']
+    }
+    else {
+        setvar SelectedRealmButton = ['WorldView','DeckConfiguration','SettingPage','RealmOptions','wndRealmPanel','btnRealm0']
+    }
+
+    mass clickwindow SelectedRealmButton
+
+    until not mass windowvisible ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnGoToRealm','txtTransferTimerRealm'] {
+        sleep 0.1
+    }
+
+    mass clickwindow ['WorldView','DeckConfiguration','SettingPage','RealmOptions','btnGoToRealm']
+}
+
+setvar RanAllAreas = False
+
+block AreaLocations {
+    if mass inzone DoNotCheckZoneName_1 or mass inzone DoNotCheckZoneName_2 or mass inzone DoNotCheckZoneName_3 {
+        print "Ignoring current zone"
+    }
+    else {
+        if mass inzone ZoneName_1 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+        }
+        elif mass inzone ZoneName_2 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_3 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_4 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_5 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_6 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_7 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_8 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_9 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_10 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_11 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_12 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_13 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_14 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_15 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_16 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_17 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_18 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_19 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        elif mass inzone ZoneName_20 {
+            mass teleport XYZ(0, 0, 0) # XYZ to load in reagents / entities
+
+            setvar ReagentLoadXYZ = None # Value needs to be the same as the teleport
+            call Reagent
+
+            # Repeat to entire zone is loaded in
+        }
+        else {
+            print "You did not add the current zone you are in"
+            kill
+        }
+    }
+
+    if RanAllAreas == True {
+        setvar RanAllAreas = False
+        call RealmSelect
+    }
+
+    call WaitToLoad
+    call AreaLocations
+}
+
+call AreaLocations

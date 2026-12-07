@@ -1,0 +1,33 @@
+# @name: Final Boss (Fleets) Bot wPlaystyle and Deck
+# @zone: General
+# @author: Discord: matt (unhappy to help)
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 1
+mass clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+sleep 1
+mass waitforzonechange completion
+sleep 4
+mass tp XYZ(133.07772827148438, -2097.341796875, 2.0)
+mass waitforcombat completion
+sleep 1 
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-10575.5888671875, -7154.69384765625, 2356.171875)
+mass walkto XYZ(-10716.8447265625, -8248.1064453125, 2606.8564453125)
+sleep 0.5
+mass sendkey X, 1
+mass waitforzonechange completion
+sleep 0.5
+mass tp XYZ(-2.183842420578003, 430.9943542480469, -1.926116943359375)
+mass walkto XYZ(3.6946487426757812, 820.9503784179688, -1.926116943359375)
+mass waitforzonechange completion
+mass usepotion 60 20
+mass tp XYZ(1503.644775390625, 555.1124267578125, 5.378692626953125)
+mass walkto XYZ(1812.698486328125, 830.5790405273438, 5.378692626953125)
+sleep 0.5
+mass buypotions ifneeded

@@ -1,0 +1,17 @@
+# @name: 4 player waterworks respawn
+# @zone: WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01
+# @author: Discord: clammy
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+mass waitforcombat completion
+
+sleep 1
+
+p4 tp XYZ(2329.350341796875, 94.642333984375, -2.144775390625)
+sleep 5
+
+p4 tp XYZ(-1927.317626953125, 1975.499267578125, -10.072662353515625)
+sleep 5
+p4 tp XYZ(76.68627166748047, 156.39572143554688, 28.428619384765625)

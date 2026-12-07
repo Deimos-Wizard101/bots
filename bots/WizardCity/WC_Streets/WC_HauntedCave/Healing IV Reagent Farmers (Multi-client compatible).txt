@@ -1,0 +1,56 @@
+###deimos_expertmode
+# @name: Healing IV Reagent Farmers (Multi-client compatible)
+# @zone: WizardCity/WC_Streets/WC_HauntedCave
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'haunted cave' in start text.
+
+#Start in Haunted Cave
+#Collects: Flax, Ore
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X, 0.1
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+block reagent {
+	sleep 0.25
+	if any inrange "ore" {
+		any entitytp ore
+		call x
+	}
+	if any inrange "flax" {
+		any entitytp flax
+		call x
+	}
+}
+
+block tps { 
+	mass tp XYZ(819.626, -2136.818, -68.138)
+	call reagent
+
+	mass tp XYZ(6305.599, -2711.591, 30.000)
+	call reagent
+
+	mass tp XYZ(11220.099, -1963.997, -16.495)
+	call reagent
+
+	mass tp XYZ(11795.333, 2920.636, 29.951)
+	call reagent
+	
+	mass tp XYZ(11560.859, 8783.928, -0.484)
+	call reagent
+
+	mass tp XYZ(10400.827, 10501.252, 85.093)
+	call reagent
+}
+
+call tps

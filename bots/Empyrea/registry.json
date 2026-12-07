@@ -1,0 +1,217 @@
+{
+  "zone": "Empyrea",
+  "world": "Empyrea",
+  "count": 21,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys]",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
+      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys] (2).txt"
+    },
+    {
+      "name": "(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys]",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
+      "path": "bots/Empyrea/(EXPERTMODE) Pet Jewel Farmer [Spider Monkeys].txt"
+    },
+    {
+      "name": "Aethyr Ore POST-UPDATE bot",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Nuclear Fission",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in start text.",
+      "path": "bots/Empyrea/Aethyr Ore POST-UPDATE bot.txt"
+    },
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
+      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (2).txt"
+    },
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
+      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming (3).txt"
+    },
+    {
+      "name": "Agave Nectar Aethyr Ore Comet Tail Reagent Farming",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Monkeyman18",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
+      "path": "bots/Empyrea/Agave Nectar Aethyr Ore Comet Tail Reagent Farming.txt"
+    },
+    {
+      "name": "All School Rank 10-11, Arc 3 Shads & King Art Spellements (Arachna Magna Magus)",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: homeyo",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
+      "path": "bots/Empyrea/All School Rank 10-11, Arc 3 Shads & King Art Spellements (Arachna Magna Magus).txt"
+    },
+    {
+      "name": "Empyrea Aeriel Shore and Aeriel Jungle aethyr ore farming script",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: MangoWizard",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Empyrea/Empyrea Aeriel Shore and Aeriel Jungle aethyr ore farming script.txt"
+    },
+    {
+      "name": "Empyrea Husk Cantrip ChestScion Spellement Bot",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: ! a",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Empyrea/Empyrea Husk Cantrip ChestScion Spellement Bot.txt"
+    },
+    {
+      "name": "Empyrea Port Aero Spellement Retriever bot",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Empyrea/Empyrea Port Aero Spellement Retriever bot.txt"
+    },
+    {
+      "name": "Empyrea Spider Monkey Bot (1-4 Players)",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Empyrea/Empyrea Spider Monkey Bot (1-4 Players).txt"
+    },
+    {
+      "name": "Empyrea Zeke Bot",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: AWM",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.",
+      "path": "bots/Empyrea/Empyrea Zeke Bot.txt"
+    },
+    {
+      "name": "Healing IV Reagent Farmers (Multi-client compatible)",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: mapby",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in post body.",
+      "path": "bots/Empyrea/Healing IV Reagent Farmers (Multi-client compatible).txt"
+    },
+    {
+      "name": "Jewel Farmer (10% PIP & ACC Pips!) 1-4 Players",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in start text.",
+      "path": "bots/Empyrea/Jewel Farmer (10% PIP & ACC Pips!) 1-4 Players.txt"
+    },
+    {
+      "name": "Paradox deck skip",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 2 zones, all in Empyrea.",
+      "path": "bots/Empyrea/Paradox deck skip.txt"
+    },
+    {
+      "name": "Storage-Based Gold Farming Bot",
+      "zone": "Empyrea",
+      "world": "Empyrea",
+      "author": "Discord: LaffyxTaffy13",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Empyrea' in post body.",
+      "path": "bots/Empyrea/Storage-Based Gold Farming Bot.txt"
+    },
+    {
+      "name": "spider monkey farmer that manages ur inventory. keeps couch potatoes and good jewels",
+      "zone": "WizardCity, Empyrea",
+      "world": "WizardCity",
+      "author": "Discord: LeBron",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 8 zones across 2 worlds.",
+      "path": "bots/WizardCity/spider monkey farmer that manages ur inventory. keeps couch potatoes and good jewels.txt"
+    },
+    {
+      "name": "(EXPERTMODE) Quality of Life",
+      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 33 zones across 13 worlds.",
+      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+    },
+    {
+      "name": "Ultimate Training Points 2.0",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
+      "world": "WizardCity",
+      "author": "Discord: syrup",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 81 zones across 19 worlds.",
+      "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 32 zones across 20 worlds.",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles (2).txt"
+    },
+    {
+      "name": "All ZekeEloise quests with toggles",
+      "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Grizzleheim, Celestia, Wysteria, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Darkmoor",
+      "world": "WizardCity",
+      "author": "Discord: kiki the wart",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 32 zones across 20 worlds.",
+      "path": "bots/WizardCity/All ZekeEloise quests with toggles.txt"
+    }
+  ]
+}

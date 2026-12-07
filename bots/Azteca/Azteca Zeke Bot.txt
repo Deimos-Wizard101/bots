@@ -1,0 +1,116 @@
+# @name: Azteca Zeke Bot
+# @zone: Azteca
+# @author: Discord: DooF
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+#Get Zeke Quest and Turn Auto Dialog on
+#Be in The Zocalo and hit Run Bot
+
+#The Zocalo
+mass tp XYZ(-2636.57666015625, -457.0540771484375, 876.7803955078125)
+sleep 3
+
+#Three Points
+mass tp XYZ(47.78744125366211, 9812.8857421875, 276.0054626464844)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-82.32763671875, 12977.94140625, 3003.787841796875)
+sleep 3
+
+#The Cenote
+mass tp XYZ(-5301.6650390625, 7363.310546875, 103.03097534179688)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(2024.7767333984375, -8696.896484375, -324.9477844238281)
+sleep 3
+
+#Mangrove Marsh
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(4695.59033203125, 2993.34033203125, 276.1783142089844)
+sleep 2
+mass tp XYZ(14086.015625, -820.3440551757812, -3.0517578125e-05)
+sleep 3
+
+#Saltmeadow Swamp
+mass tp XYZ(14835.150390625, 2386.8330078125, 3.0517578125e-05)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-3905.7265625, -5013.67236328125, 670.5902709960938)
+sleep 3
+
+#Zultan Dock
+sleep 14
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-8293.8046875, 4445.5341796875, 30.495147705078125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-3026.385009765625, -6482.10009765625, -597.465087890625)
+sleep 3
+
+#Cloudburst Forest
+mass tp XYZ(-1495.0560302734375, 8309.94140625, -976.8291625976562)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(7307.5673828125, 6036.43798828125, -647.8104248046875)
+sleep 3
+
+#Tierra De Brea
+mass tp XYZ(-8882.5234375, -1183.8389892578125, -94.91165161132812)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-782.7076416015625, -1458.4908447265625, 2454.1728515625)
+sleep 3
+
+#Alto Alto
+mass tp XYZ(8235.93359375, 5250.27734375, 2976.66259765625)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-7192.47900390625, 3000.98779296875, 9.16619873046875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(1284.990966796875, 1125.566162109375, 293.80224609375)
+sleep 3
+
+#Floating Mountains
+mass tp XYZ(1555.1510009765625, 6356.5732421875, 892.0404052734375)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-6985.03125, -719.2256469726562, 1486.600341796875)
+sleep 3
+
+#Twin Giants
+mass tp XYZ(12871.3447265625, -3805.0380859375, 3737.33740234375)
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-7813.28466796875, 291.7391052246094, 601.0300903320312)
+sleep 3
+
+#TP back to Zeke
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-5636.48974609375, 6605.5078125, 275.4949951171875)
+sleep 1
+kill

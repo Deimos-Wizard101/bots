@@ -1,0 +1,47 @@
+{
+  "zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+  "world": "DragonSpire",
+  "count": 4,
+  "bots": [
+    {
+      "name": "Arc 1 Elemental Spellements (Scaling)",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "world": "DragonSpire",
+      "author": "Discord: Jonnathanks",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'the crucible' in post body.",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Arc 1 Elemental Spellements (Scaling).txt"
+    },
+    {
+      "name": "Boris BlackRock (Rank 2-6 Elemental Spellements BOT)",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "world": "DragonSpire",
+      "author": "Discord: Twenty8Wins",
+      "format": "expertmode",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Boris BlackRock (Rank 2-6 Elemental Spellements BOT).txt"
+    },
+    {
+      "name": "Boris Blackrock afk",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "world": "DragonSpire",
+      "author": "Discord: Aj71479",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Boris Blackrock'.",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Boris Blackrock afk.txt"
+    },
+    {
+      "name": "Borris Blackstone Bot (Elemental Spellement farm)",
+      "zone": "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena",
+      "world": "DragonSpire",
+      "author": "Discord: SilentKuudere",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'the crucible' in start text.",
+      "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Borris Blackstone Bot (Elemental Spellement farm).txt"
+    }
+  ]
+}

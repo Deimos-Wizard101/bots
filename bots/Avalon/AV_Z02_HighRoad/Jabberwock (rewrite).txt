@@ -1,0 +1,21 @@
+# @name: Jabberwock (rewrite)
+# @zone: Avalon/AV_Z02_HighRoad
+# @author: Discord: jack
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Jabberwock'.
+
+# it is assumed that the following are true:
+# hitter is on p1, walker is on p2, everyone else has access to jabberwock.
+# start outside jabberwock
+
+mass sendkey X, 0.5
+mass waitforzonechange completion
+p2 tp XYZ(259.0513000488281, 1548.007080078125, -70.86587524414062)
+except p2 tp p2
+sleep 0.1
+mass waitforcombat completion
+mass tp XYZ(60.414154052734375, -3162.13720703125, -26.2974853515625)
+mass waitforzonechange completion
+
+mass usepotion ifneeded

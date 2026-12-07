@@ -1,0 +1,207 @@
+# @name: Tree of life mega reagent farmer
+# @zone: MooShu/MS_Death/MS_Death_Zone3_AncientTree
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#enter and prepare
+sleep 2
+mass tp XYZ(22340.44921875, 17011.44921875, -336.7829895019531)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+#first
+mass tp XYZ(-5773.88623046875, 6179.001953125, 10.02020263671875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#second
+mass tp XYZ(2703.073974609375, 12793.7099609375, -0.82196044921875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#third
+mass tp XYZ(-4299.9677734375, 14101.25, 10.020172119140625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fourth
+mass tp XYZ(-5347.1474609375, 14275.3759765625, 10.02020263671875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fifth
+mass tp XYZ(863.5147705078125, 19670.240234375, 10.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#sixth
+mass tp XYZ(-13463.7001953125, 26999.109375, 10.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#seventh
+mass tp XYZ(-16761.123046875, 27033.451171875, 15.99346923828125)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#eighth
+mass tp XYZ(617.8466796875, 36838.80078125, 183.2418212890625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#ninth
+mass tp XYZ(-2394.10888671875, 40995.3203125, 9.97607421875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#tenth
+mass tp XYZ(14550.509765625, 50825.30078125, 176.96142578125)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#eleventh
+mass tp XYZ(-5339.98974609375, 3270.0693359375, 10.020172119140625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twelfth
+mass tp XYZ(-7967.11083984375, 24540.029296875, 9.797607421875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#thirdteenth
+mass tp XYZ(13916.830078125, 33421.23046875, 61.972442626953125)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fourthteenth
+mass tp XYZ(3637.239013671875, 42915.16015625, 9.33404541015625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fifthteenth
+mass tp XYZ(13878.1796875, 47401.41015625, 65.23373413085938)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#sixteenth
+mass tp XYZ(-5834.3818359375, 36475.9609375, 14.545684814453125)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#seventhteenth
+mass tp XYZ(-21496.080078125, 26133.44921875, 181.56845092773438)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#eighthteenth
+mass tp XYZ(-19303.310546875, 29079.169921875, 10.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#ninteteenth
+mass tp XYZ(4773.18115234375, 41063.48046875, 8.156463623046875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty
+mass tp XYZ(3809.9130859375, 14600.7001953125, 10.02020263671875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty first
+mass tp XYZ(-1018.7520141601562, 18561.970703125, 10.000823974609375)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty second
+mass tp XYZ(-7895.01708984375, 25586.619140625, -0.004547119140625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty third
+mass tp XYZ(5821.80322265625, 50040.73828125, 9.992584228515625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty fourth
+mass tp XYZ(9202.1337890625, 47917.48046875, 9.992584228515625)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty fifth
+mass tp XYZ(-10337.6796875, 33960.41015625, 9.641357421875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty sixth
+mass tp XYZ(-14075.4111328125, 35034.21875, 0.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty seventh
+mass tp XYZ(-7891.5830078125, 20467.880859375, 10.0)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty eighth
+mass tp XYZ(2824.680908203125, 3874.927001953125, 0.02020263671875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#twenty ninte
+mass tp XYZ(-5676.9130859375, 10754.8603515625, 10.02020263671875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#thirty
+mass tp XYZ(-5373.5322265625, 13995.5791015625, 10.02020263671875)
+sleep 1.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#relog and rerun
+mass sendkey ESC, .01
+Sleep 1.2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 1.2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 1.2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 1.2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

@@ -1,0 +1,105 @@
+###deimos_expertmode
+# @name: UPDATED Feb, 2nd All my useful scripts
+# @zone: Arcanum, WizardCity
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 4 zones across 2 worlds.
+
+setvar GetManaWhenBuyingPotions = False
+setvar IsArcanumUnlocked = False
+setvar DoorXYZ = XYZ(0, 0, 0)
+
+block HandlePotionBuying {
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+
+    until not mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    until mass windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+
+    until mass windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "world gate" or mass inzone Arcanum/AR_Z01_Hub or mass inzone WizardCity/WC_Ravenwood or mass inzone WizardCity/WC_Hub or mass inzone WizardCity/WC_Ravenwood_Teleporter {
+        until mass hasxyz DoorXYZ {
+            mass teleport DoorXYZ
+        }
+    }
+
+    if not mass inzone Arcanum/AR_Z01_Hub or not mass inzone WizardCity/WC_Ravenwood {
+        while mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass presskey X
+        }
+
+        if IsArcanumUnlocked == True {
+            until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+            }
+
+            while mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        else {
+            until mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+            }
+
+            while mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity'] {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+    }
+
+    if mass potioncountabove 0 {
+        mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+
+    if mass inzone Arcanum/AR_Z01_Hub {
+        until mass hasxyz XYZ(-1172.883, -7040.768, -105.600) and mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass teleport XYZ(-1172.883, -7040.768, -105.600)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Ravenwood_Teleporter {
+        until mass hasxyz XYZ(4.700, -3249.994, 244.027) {
+            mass teleport XYZ(4.700, -3249.994, 244.027)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Ravenwood {
+        until mass hasxyz XYZ(-25.073, -2202.244, -156.501) {
+            mass teleport XYZ(-25.073, -2202.244, -156.501)
+        }
+    }
+
+    if mass inzone WizardCity/WC_Hub {
+        until mass hasxyz XYZ(-4278.863, 1041.604, 229.000) and mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass teleport XYZ(-4278.863, 1041.604, 229.000)
+        }
+    }
+
+    if mass hasxyz XYZ(-4278.863, 1041.604, 229.000) or mass hasxyz XYZ(-1172.883, -7040.768, -105.600) {
+        until mass windowvisible ['WorldView', 'main'] and not mass windowvisible ['WorldView','NPCRangeWin','imgBackground','NPCRangeTxtMessage'] {
+            mass presskey X
+        }
+
+        while any potioncount 0 {
+            mass clickwindow ['WorldView', 'main', 'fillallpotions']
+            mass clickwindow ['WorldView', 'main', 'buyAction']
+        }
+
+        mass clickwindow ['WorldView', 'main', 'exit']
+
+        if GetManaWhenBuyingPotions == True {
+            until mass mana 100% {
+                mass entitytp Mana
+            }
+        }
+    }
+}
+
+call HandlePotionBuying

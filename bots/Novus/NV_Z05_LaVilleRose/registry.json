@@ -1,0 +1,27 @@
+{
+  "zone": "Novus/NV_Z05_LaVilleRose",
+  "world": "Novus",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Maxines Office Team Up (Aeon boots)",
+      "zone": "Novus/NV_Z05_LaVilleRose",
+      "world": "Novus",
+      "author": "Discord: Trident",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Novus/NV_Z05_LaVilleRose/Maxines Office Team Up (Aeon boots).txt"
+    },
+    {
+      "name": "rententen teamup {aeon boots}",
+      "zone": "Novus/NV_Z05_LaVilleRose",
+      "world": "Novus",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Novus/NV_Z05_LaVilleRose/rententen teamup {aeon boots}.txt"
+    }
+  ]
+}

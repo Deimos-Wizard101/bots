@@ -1,8 +1,18 @@
 {
   "zone": "Aquila/AQ_Z00_Hub",
   "world": "Aquila",
-  "count": 1,
+  "count": 5,
   "bots": [
+    {
+      "name": "[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Xal'ath",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'garden of hesperides' in start text.",
+      "path": "bots/Aquila/AQ_Z00_Hub/[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented).txt"
+    },
     {
       "name": "Mount Olympus",
       "zone": "Aquila/AQ_Z00_Hub",
@@ -12,6 +22,36 @@
       "clients": "<=4",
       "description": "Mount Olympus: Puzzle & CM/Standard toggles.\nSPEEDHACK Optional\nCOMBAT Optional\nDialogue ON\nSettings for Challenge Mode and Puzzle Fight Only (default to False, can be set to True)\nChat Menu setting set to \"EASY CHAT\" or \"BOTH\" in-game\nStart in the hub area of Aquila (Garden of Hesperides)",
       "path": "bots/Aquila/AQ_Z00_Hub/MountOlympus.txt"
+    },
+    {
+      "name": "Mount Olympus GOTY Edition",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition (2).txt"
+    },
+    {
+      "name": "Mount Olympus GOTY Edition",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition.txt"
+    },
+    {
+      "name": "Solo Teles Only",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: TheFirerBurner5",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'garden of hesperides' in post body.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Solo Teles Only.txt"
     }
   ]
 }

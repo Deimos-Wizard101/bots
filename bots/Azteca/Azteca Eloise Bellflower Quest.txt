@@ -1,0 +1,64 @@
+# @name: Azteca Eloise Bellflower Quest
+# @zone: Azteca
+# @author: Discord: Ainz Ooal Gown
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+#Mangrove Marsh
+mass tp XYZ(4697.50048828125, 2977.410888671875, 276.1781921386719)
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(12240.697265625, 6358.689453125, 0.0)
+wait 1
+mass sendkey X, 0.5
+mass tp XYZ(14852.3955078125, 2452.92724609375, 6.103515625e-05)
+mass waitforzonechange completion
+wait 0.5
+
+#Saltmeadow Swamp
+mass tp XYZ(-5849.2236328125, 9585.712890625, 38.82000732421875)
+wait 1
+mass sendkey X, 0.5
+wait 0.5
+mass sendkey END, 0.1
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-6856.310546875, 3411.21484375, 45.187255859375)
+wait 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 0.5
+
+#Cloudburst Forest
+mass tp XYZ(-2625.837646484375, -1349.0030517578125, -421.9208068847656)
+wait 1
+mass sendkey X, 0.5
+mass tp XYZ(-7320.57421875, 2955.2958984375, 9.1634521484375)
+wait 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 0.5
+
+#Alto Alto
+mass tp XYZ(6698.796875, 2856.39599609375, 1844.22021484375)
+wait 1
+mass sendkey X, 0.1
+mass tp XYZ(1561.1717529296875, 6539.203125, 869.2257080078125)
+wait 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+wait 1
+
+#Floating Mountains
+mass tp XYZ(455.37109375, -10183.7900390625, 834.0952758789062)
+wait 1
+mass sendkey X, 0.1
+wait 10
+
+#BackToEloise
+mass sendkey END, 0.1
+mass waitforzonechange completion
+wait 0.5
+mass tp XYZ(-5529.63916015625, 7394.052734375, 275.4951171875)
+stop

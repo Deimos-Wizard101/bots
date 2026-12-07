@@ -1,0 +1,73 @@
+###deimos_expertmode
+# @name: WhirlyBurly Win Farm
+# @zone: General
+# @author: Discord: Lvsy
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+block Turns {
+    sleep 2
+
+    while mass windowvisible ['WorldView', 'WhirlyBurlyWindow', 'WhirlyBurlyExitWindow', 'ExitWindow', 'ExitLayoutWindow', 'ExitWindow', 'ExitButton'] {
+        mass clickwindow ['WorldView', 'WhirlyBurlyWindow', 'WhirlyBurlyExitWindow', 'ExitWindow', 'ExitLayoutWindow', 'ExitWindow', 'ExitButton']
+    }
+
+    until any windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+        sleep 0.1
+    }
+
+    times 3 {
+        # Rotate left 4 times
+        print "Rotating left"
+        if mass windowtext ['WorldView', 'WhirlyBurlyWindow', 'ScoreWindow', 'RoundBack', 'RoundText'] "<right>9/9</right>" {
+            times 4 {
+                except p1 clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'leftArrowButton']
+                sleep 0.2
+            }
+        }
+        else {
+            times 4 {
+                mass clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'leftArrowButton']
+                sleep 0.2
+            }
+        }
+        # Confirm rotation
+        sleep 0.2
+        print "Confirming rotation"
+        mass clickwindow ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow', 'DoneButton']
+        sleep 1.5
+    }
+}
+
+loop {
+    if any windowvisible ['WorldView', 'WhirlyBurlyWindow', 'ScoreWindow', 'RoundBack', 'RoundText']{
+        print "Already in game, skipping start sequence"
+    }
+    else {
+        if not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+            until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+                sleep 0.1
+            }
+        }
+
+        while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+            p1 presskey X, 0.1
+        }
+
+        until p1 windowvisible ['WorldView', 'WhirlyBurlyKioskWindow', 'PlayGroupGameButton'] {
+            sleep 0.1
+        }
+
+        while p1 windowvisible ['WorldView', 'WhirlyBurlyKioskWindow', 'PlayGroupGameButton'] {
+            p1 clickwindow ['WorldView', 'WhirlyBurlyKioskWindow', 'PlayGroupGameButton']
+        }
+
+        until any windowvisible ['WorldView', 'WhirlyBurlyWindow', 'RotateUnitWindow'] {
+            sleep 0.1
+        }
+    }
+
+    # Rotation sequence
+    call Turns
+}

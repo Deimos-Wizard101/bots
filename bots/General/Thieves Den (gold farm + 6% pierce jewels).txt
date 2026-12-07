@@ -1,0 +1,27 @@
+# @name: Thieves Den (gold farm + 6% pierce jewels)
+# @zone: General
+# @author: Discord: lxghtend
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+mass waitforfree 
+mass usepotion 25 15
+log "Tap Bot - POTION CHECK"
+
+mass waitforfree 
+sleep 1
+mass walkto XYZ(3223.828369140625, 3497.42041015625, -58.216522216796875)
+log "Tap Bot - TO FIGHT"
+sleep 1
+mass waitforcombat completion # Wait for fight to START and END
+log "Tap Bot - COMBAT ENDED"
+sleep 0.5
+
+log "Tap Bot - ANTI-AFK START"
+mass sendkey A, 0.1
+sleep 0.5
+mass walkto XYZ(3954.826904296875, 1467.49694824216875, -60.2782897949216875)
+mass sendkey W, 0.1
+sleep 0.5
+log "Tap Bot - ANTI-AFK END"

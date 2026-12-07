@@ -1,0 +1,62 @@
+# @name: Sandstonesunstonefrozen flower farmer
+# @zone: Marleybone/MB_BigBen/MB_Museum_XTRA_C04
+# @author: Discord: Capybara Onsen
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'royal museum' in start text.
+
+#prep and enter
+sleep 2
+mass tp XYZ(-2813.30908203125, 3652.6474609375, 249.97140502929688)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+#first location
+mass tp XYZ(-4842.24609375, -5083.41015625, -999.8001098632812)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#second
+mass tp XYZ(2062.69091796875, 1830.406982421875, -999.8001098632812)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#third
+mass tp XYZ(-3723.89990234375, 156.36720275878906, -999.800048828125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fourth
+mass tp XYZ(5682.94384765625, -1133.239990234375, -999.800048828125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#fifth
+mass tp XYZ(1542.81494140625, -4652.0849609375, -999.7999877929688)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#sixth
+mass tp XYZ(-1391.385009765625, 977.8958129882812, -999.8001098632812)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#relog and re run
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']

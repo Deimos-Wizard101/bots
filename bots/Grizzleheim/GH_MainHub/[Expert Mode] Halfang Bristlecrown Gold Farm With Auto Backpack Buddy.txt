@@ -1,0 +1,306 @@
+###deimos_expertmode
+# @name: [Expert Mode] Halfang Bristlecrown Gold Farm With Auto Backpack Buddy
+# @zone: Grizzleheim/GH_MainHub
+# @author: Discord: Mr.Fluff
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-Credit: <@1050235310887411733>=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+block world_handler_wizcity {
+    block world_checker {
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Wizard City" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Wizard City" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Wizard City" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Wizard City" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+    }
+    block first_page {
+        loop {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'pageCount'] contains "1" {
+                break
+            } else {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+            }
+        }
+    }
+    call first_page
+    loop {
+        call world_checker
+        if mass loading {
+            break
+        } else {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+        }
+    }
+}
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-Credit: <@1050235310887411733>=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+block world_handler_grizzleheim {
+    block world_checker {
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0'] contains "Grizzleheim" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt0']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1'] contains "Grizzleheim" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt1']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2'] contains "Grizzleheim" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt2']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+        if mass windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3'] contains "Grizzleheim" {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'opt3']
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+            }
+        }
+    }
+    block first_page {
+        loop {
+            if mass windowtext ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'pageCount'] contains "1" {
+                break
+            } else {
+                mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+            }
+        }
+    }
+    call first_page
+    loop {
+        call world_checker
+        if mass loading {
+            break
+        } else {
+            mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+        }
+    }
+}
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+block Go_Back_Fang_Cave {
+    # Boat
+    mass tp XYZ(-2385.311, -4867.146, -280.389)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass sendkey X, 0.1
+    sleep 2
+    mass waitforfree
+    sleep 2
+    # Next Door
+    mass tp XYZ(-15524.192, 2073.716, -900.000)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    # Fang Cave
+    mass tp XYZ(-11980.092, -12040.199, 615.377)
+    sleep 2
+    mass waitforfree
+    sleep 2
+}
+block Leave_WizCity {
+    mass waitforfree
+    if windowvisible ['WorldView', 'DeckConfiguration'] {
+        mass clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+        sleep 2
+    }
+    if windowvisible ['WorldView', 'BazaarMainWindow']{
+        mass clickwindow ['WorldView', 'BazaarMainWindow', 'CloseBazaarMainButton']
+        sleep 2
+    }
+    if windowvisible ['WorldView', 'BackpackBuddyWindow']{
+        mass clickwindow ['WorldView', 'BackpackBuddyWindow', 'CloseBackpackBuddyButton']
+        sleep 2
+    }
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+    sleep 2
+    if loading {
+        sleep 2
+    }
+    sleep 2
+    mass waitforfree
+    mass tp XYZ(-61.676, 1480.324, -27.992)
+    sleep 2
+    if loading {
+        sleep 2
+    }
+    sleep 2
+    mass waitforfree
+    mass goto XYZ(-71.690, 1894.728, -27.992)
+    sleep 2
+    if loading {
+        sleep 2
+    }
+    sleep 2
+    mass waitforfree
+    mass tp XYZ(34.619, 2009.747, 88.333)
+    sleep 2
+    if loading {
+        sleep 2
+    }
+    sleep 2
+    mass waitforfree
+    mass tp XYZ(69.631, -88.443, 89.213)
+    sleep 2
+    if loading {
+        sleep 2
+    }
+    sleep 2
+    mass waitforfree
+    mass sendkey X, 0.1
+    sleep 2
+    call world_handler_grizzleheim
+    sleep 2
+    if loading {
+        sleep 2
+    }
+    sleep 2
+    mass waitforfree
+    call Go_Back_Fang_Cave
+}
+block Backpack_Buddy {
+    mass clickwindow ['WorldView', 'BazaarMainWindow', 'BackpackBuddyButton']
+    sleep 2
+    mass clickwindow ['WorldView', 'BackpackBuddyWindow', 'BackpackBuddySellButton']
+    sleep 2
+    mass clickwindow ['WorldView', 'BackpackBuddyWindow', 'BackpackBuddySellButton']
+    sleep 2
+    mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+    while windowvisible ['WorldView', 'BackpackBuddyWindow'] {
+        sleep 2
+    }
+    call Leave_WizCity
+}
+block Mass_Sell {
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass tp XYZ(-20.694, -8636.532, 750.199)
+    sleep 2
+    mass sendkey X, 0.1
+    sleep 2
+    call world_handler_wizcity
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass tp XYZ(-52.302, -3251.674, 243.991)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass tp XYZ(1.535, -2206.982, -156.986)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass tp XYZ(1422.733, -3629.221, -27.992)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass tp XYZ(-6015.663, -3248.188, -29.363)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass tp XYZ(-1677.019, 2212.271, -276.503)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass tp XYZ(120.275, 354.971, 2.179)
+    sleep 2
+    mass waitforfree
+    sleep 2
+    mass sendkey X, 0.1
+    sleep 2
+    call Backpack_Buddy
+}
+block Check_HP_And_Mana {
+    if manabelow 75% {
+        mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+        sleep 2
+        mass waitforfree
+        sleep 2
+        while manabelow 100% {
+            mass tp XYZ(15.777, -629.662, 1.691)
+            mass entitytp mana
+            mass tp XYZ(4662.557, 2313.336, 127.773)
+            mass entitytp mana
+            mass tp XYZ(-4591.005, 2417.385, 144.655)
+            mass entitytp mana
+        }
+        sleep 2
+    }
+    if healthbelow 100% {
+        mass tp XYZ(-10526, -3452, -348)
+        sleep 2
+        while healthbelow 100% {
+            mass entitytp health
+        }
+    }
+    if mass inzone Grizzleheim/GH_MainHub {
+        call Go_Back_Fang_Cave
+    }
+}
+block Go_Fang {
+    call Check_HP_And_Mana
+    sleep 2
+    mass tp XYZ(-11977, -11981, 615)
+    sleep 2
+    mass sendkey X, 0.1
+    mass waitforfree
+    sleep 15
+    until incombat {
+        tp closestmob
+    }
+    mass waitforfree
+    sleep 2
+    mass goto XYZ(-200, -1500, 2)
+    mass waitforfree
+}
+print "꒰ᐢ. .ᐢ꒱ Mr.Fluff."
+# if players in GH_MainHub take them to the cave
+if gold 100% {
+    print "All players are rich!"
+    kill
+}
+if mass inzone Grizzleheim/GH_MainHub {
+    call Go_Back_Fang_Cave
+}
+# if bag is full stop bot
+if bagcount 100% {
+    call Mass_Sell
+    # or kill the bot to stop
+    #kill
+}
+# else run the bot
+else {
+    call Go_Fang
+}
+

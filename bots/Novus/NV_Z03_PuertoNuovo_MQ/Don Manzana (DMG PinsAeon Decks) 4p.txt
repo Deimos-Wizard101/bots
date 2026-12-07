@@ -1,0 +1,34 @@
+# @name: Don Manzana (DMG PinsAeon Decks) 4p
+# @zone: Novus/NV_Z03_PuertoNuovo_MQ
+# @author: Discord: matt (unhappy to help)
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Don Manzana'.
+
+##DungeonSigil
+
+mass tp XYZ(-10512.7509765625, 20909.767578125, -1656.412841796875)
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+##JoiningFight
+mass tp XYZ(-76.01329040527344, -3440.127197265625, -86.13723754882812)
+p1 walkto XYZ(156.4888916015625, -2648.209228515625, -86.13998413085938)
+sleep 0.5
+p2 walkto XYZ(156.4888916015625, -2648.209228515625, -86.13998413085938)
+sleep 0.5
+p3 walkto XYZ(156.4888916015625, -2648.209228515625, -86.13998413085938)
+sleep 0.5 
+p4 walkto XYZ(156.4888916015625, -2648.209228515625, -86.13998413085938)
+
+##AutoCombat
+mass waitforcombat completion
+
+##LeavingSigil
+sleep 2
+mass tp XYZ(10.760612487792969, -3722.5771484375, -85.427490234375)
+mass walkto XYZ(-139.26715087890625, -4303.15869140625, -86.13754272460938)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-10512.7509765625, 20909.767578125, -1656.412841796875)

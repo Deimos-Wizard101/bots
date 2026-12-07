@@ -1,0 +1,61 @@
+# @name: Barkingham palace rooftop bot
+# @zone: Marleybone/G14_Gauntlet/MB_Z05_ThroneRoom
+# @author: Discord: GROOVE
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title matches 2 zones.
+
+sleep 1
+mass tp XYZ(-2816.914794921875, -6143.62548828125, -4823.625) # to go in
+sleep 2
+p1 sendkey X 0.3 
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(133.0487518310547, -233.7962646484375, 0.62274169921875) # first fight
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(52.081912994384766, 2613.70556640625, -170.35922241210938) # first TP
+mass waitforzonechange completion 
+sleep 3
+mass tp XYZ(268.1789855957031, -208.2655029296875, 0.20001220703125) #2nd fight
+mass waitforcombat completion
+sleep 3
+mass tp XYZ(175.87554931640625, 2056.23876953125, 0.200103759765625) # second tp
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(356.9735107421875, -669.5074462890625, 0.20001220703125) #first puzzle
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(480.0977783203125, 140.70046997070312, 0.199981689453125) #second puzzle
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(514.8049926757812, -159.031005859375, 0.20001220703125) #third puzzle
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(-629.6539916992188, -663.8453369140625, 0.20001220703125) 4th puzzle
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(-603.3380737304688, -330.28314208984375, 0.20001220703125) 5th puzzle
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(-117.39385986328125, 166.01849365234375, 0.20001220703125) 6th puzzle
+sleep 2
+p1 sendkey X 0.3
+sleep 2
+mass tp XYZ(-120.7525863647461, 2982.70947265625, 0.200103759765625) third tp
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(17.920150756835938, -29.082637786865234, 5.203948974609375) 3rd fight
+mass waitforcombat completion
+p1 sendkey ESC 0.3
+sleep 3
+p1 waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 3
+p1 waitforpath ['WorldView', 'mainWindow']
+p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']

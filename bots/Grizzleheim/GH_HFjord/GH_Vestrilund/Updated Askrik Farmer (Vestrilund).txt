@@ -1,0 +1,35 @@
+# @name: Updated Askrik Farmer (Vestrilund)
+# @zone: Grizzleheim/GH_HFjord/GH_Vestrilund
+# @author: Discord: IdealUsername
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+mass tp XYZ(-4531.19189453125, -13817.8046875, -348.5143127441406)
+sleep .3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-130.4960174560547, -107.74256896972656, 229.19195556640625)
+sleep 0.3
+mass tp XYZ(-130.4960174560547, -107.74256896972656, 229.19195556640625)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-334.45428466796875, -1679.6776123046875, 1.942352294921875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2231.233154296875, -3809.2001953125, 186.7355499267578)
+sleep 1
+mass entitytp health
+sleep .2
+mass entitytp health
+sleep .2
+mass entitytp health
+sleep .3
+mass tp XYZ(-4531.19189453125, -13817.8046875, -348.5143127441406)
+sleep .3

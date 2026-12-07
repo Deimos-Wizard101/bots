@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/WC_Streets/WC_Sunken_City",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Sunken City 1-4 wizards",
+      "zone": "WizardCity/WC_Streets/WC_Sunken_City",
+      "world": "WizardCity",
+      "author": "Discord: funkyarmadillo",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/WC_Streets/WC_Sunken_City/Sunken City 1-4 wizards.txt"
+    }
+  ]
+}

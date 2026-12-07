@@ -1,8 +1,28 @@
 {
   "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
   "world": "WizardCity",
-  "count": 1,
+  "count": 10,
   "bots": [
+    {
+      "name": "(EXPERTMODE) Waterworks",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/(EXPERTMODE) Waterworks.txt"
+    },
+    {
+      "name": "4 player waterworks respawn",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: clammy",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/4 player waterworks respawn.txt"
+    },
     {
       "name": "[Multi-Client] Sylster Glowstorm (BOSS respawn) - Waterworks (Sigil)",
       "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
@@ -12,6 +32,76 @@
       "clients": "<=4",
       "description": "Read bot instructions below:",
       "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/[Multi-Client] Sylster Glowstorm (BOSS respawn) - Waterworks (Sigil).txt"
+    },
+    {
+      "name": "WaterWorks",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: yourboyjuli",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/WaterWorks.txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/Waterworks (the Full Dungeon) (2).txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/Waterworks (the Full Dungeon) (3).txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/Waterworks (the Full Dungeon).txt"
+    },
+    {
+      "name": "Waterworks Mega Snacks",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/Waterworks Mega Snacks (2).txt"
+    },
+    {
+      "name": "Waterworks Mega Snacks",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/Waterworks Mega Snacks.txt"
+    },
+    {
+      "name": "WaterWorks Only Luska Sharmbeak Farm",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: Reo420 [18+]",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/WaterWorks Only Luska Sharmbeak Farm.txt"
     }
   ]
 }

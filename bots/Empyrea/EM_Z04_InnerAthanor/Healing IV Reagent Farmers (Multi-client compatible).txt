@@ -1,0 +1,68 @@
+###deimos_expertmode
+# @name: Healing IV Reagent Farmers (Multi-client compatible)
+# @zone: Empyrea/EM_Z04_InnerAthanor
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'inner athanor' in start text.
+
+#Start in Inner Athanor in Empyrea
+#Collects: Ore, Aether Ore, Sandstone
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X, 0.1
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+block reagent {
+	sleep 0.25
+	if any inrange "ore" {
+		any entitytp ore
+		call x
+	}
+	sleep 0.1
+	if any inrange "AetherOre" {
+		any entitytp AetherOre
+		call x
+	}
+	sleep 0.1
+	if any inrange "Sandstone" {
+		any entitytp Sandstone
+		call x
+	}
+}
+
+block tps { 
+	mass tp XYZ(-111.243, 624.127, -24.037)
+	call reagent
+
+	mass tp XYZ(-4546.538, 5060.651, -599.037)
+	call reagent
+
+	mass tp XYZ(-15175.460, 6379.456, -699.025)
+	call reagent
+	
+	mass tp XYZ(-9545.763, 5800.762, -599.037)
+	call reagent
+
+	mass tp XYZ(-10856.541, 1221.863, -24.012)
+	call reagent
+
+	mass tp XYZ(-1957.371, 9753.667, -299.023)
+	call reagent
+	
+	mass tp XYZ(-11665.795, 11285.643, -699.037)
+	call reagent
+
+	mass tp XYZ(-14356.803, 15652.151, -699.037)
+	call reagent
+}
+
+call tps

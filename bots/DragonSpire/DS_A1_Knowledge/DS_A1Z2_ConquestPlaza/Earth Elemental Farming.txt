@@ -1,0 +1,17 @@
+# @name: Earth Elemental Farming
+# @zone: DragonSpire/DS_A1_Knowledge/DS_A1Z2_ConquestPlaza
+# @author: Discord: Painkiller
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Earth Elemental'.
+
+mass waitforcombat completion
+sleep 1.0
+mass walkto XYZ(2711, 4527, -549)
+sleep 1.0
+mass sendkey X 0.5
+mass walkto XYZ(1383, 4575, -549)
+
+# use a potion if client falls below 25& health or 10% mana
+mass usepotion 25 10
+mass buypotions ifneeded

@@ -1,0 +1,282 @@
+###deimos_expertmode
+# @name: [Reagents] Comet Tails, Mushroom, Ore, Stone Block Fort Rachias, Khrysalis
+# @zone: Khrysalis
+# @author: Discord: Limbow
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world named in title.
+
+# Location: Fort Rachias, Khrysalis
+# Reagents Collected: Comet Tail, Mushroom, Ore, Stone
+# Toggle which reagents you want to farm (True/False, case sensitive)
+
+setvar Mushroom = True
+setvar Ore = True
+setvar Stone = True
+setvar CometTail = False # Only set to True if you really want Comet Tails as it checks all positions.
+
+# -------------------------
+# Blocks
+# -------------------------
+
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X, 0.1
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+block timeout_x {
+    times 5 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            break
+        } else {
+            sleep 0.1 
+        }
+    }
+}
+
+# -------------------------
+# Regular Reagent Collection
+# -------------------------
+
+block reagents {
+    times 3 {
+        if Mushroom = True {
+            while any inrange "Mushroom" {
+                any entitytp nav Mushroom
+                call x
+            }
+        }
+        if Ore = True {
+            while any inrange "Ore" {
+                any entitytp nav Ore
+                call x
+            }
+        }
+        if Stone = True {
+            while any inrange "Stone" {
+                any entitytp nav Stone
+                call x
+            }
+        }
+    }
+}
+
+# -------------------------
+# Comet Tail Collection
+# -------------------------
+
+block comet_route {
+    # Spot 1
+    any tp XYZ(4640.837, 3723.183, 0.200)
+    call timeout_x
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(5489.338, 7471.333, 0.200)
+        call timeout_x
+    }
+
+    # Spot 2
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(8781.749, -2999.044, 0.200)
+        call timeout_x
+    }
+
+    # Spot 3
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(6432.327, -7155.057, 0.200)
+        call timeout_x
+    }
+
+    # Spot 4
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(2143.123, -7849.731, 0.200)
+        call timeout_x
+    }
+
+    # Spot 5
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-1844.646, -5795.401, 0.200)
+        call timeout_x
+    }
+
+    # Spot 6
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-7252.935, -6038.168, 0.200)
+        call timeout_x
+    }
+
+    # Spot 7
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-9277.246, -10184.420, -157.618)
+        call timeout_x
+    }
+
+    # Spot 8
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-14293.607, -10970.537, -277.350)
+        call timeout_x
+    }
+
+    # Spot 9
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-13946.688, -16444.832, -857.832)
+        call timeout_x
+    }
+
+    # Spot 10
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-17588.291, -15211.862, -867.391)
+        call timeout_x
+    }
+
+    # Spot 11
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-5870.633, -2078.222, 0.200)
+        call timeout_x
+    }
+
+    # Spot 12
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-8885.312, 2016.202, 0.200)
+        call timeout_x
+    }
+
+    # Spot 13
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-4459.118, 3447.043, 0.200)
+        call timeout_x
+    }
+
+    # Spot 14
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-2158.690, 8647.862, 0.200)
+        call timeout_x
+    }
+
+    # Spot 15
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-4285.400, 440.343, 1000.207)
+        call timeout_x
+    }
+
+    # Spot 16
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(-296.053, -2605.224, 1000.209)
+        call timeout_x
+    }
+
+    # Spot 17
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(3712.251, -4290.818, 1395.532)
+        call timeout_x
+    }
+
+    # Spot 18
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(2117.684, 3415.196, 1000.209)
+        call timeout_x
+    }
+
+    # Spot 19
+    if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    } else {
+        any tp XYZ(1038.767, 3668.493, 1000.209)
+        call timeout_x
+		if any windowvisible ['WorldView', 'NPCRangeWin'] {
+        any sendkey X
+    }
+  }
+}
+
+if CometTail = True {
+    call comet_route
+}
+
+# -------------------------
+# Regular Reagent TP Route
+# -------------------------
+
+block tps {
+    mass tp XYZ(1444.492, 2109.218, 1000.209)
+    call reagents
+    mass tp XYZ(2356.650, -4053.038, 1000.208)
+    call reagents
+    mass tp XYZ(-3475.271, -2562.079, 1000.209)
+    call reagents
+    mass tp XYZ(-2870.592, 3014.162, 1000.209)
+    call reagents
+    mass tp XYZ(-7053.701, 3479.350, 0.200)
+    call reagents
+    mass tp XYZ(-2617.762, 7321.553, 0.200)
+    call reagents
+    mass tp XYZ(1946.241, 7130.220, 0.200)
+    call reagents
+    mass tp XYZ(6374.543, 2821.946, 0.200)
+    call reagents
+    mass tp XYZ(8577.579, -2813.250, 0.200)
+    call reagents
+    mass tp XYZ(4224.810, -7158.757, 0.200)
+    call reagents
+    mass tp XYZ(-3256.503, -7168.700, 0.200)
+    call reagents
+    mass tp XYZ(-7747.296, -8614.643, 0.200)
+    call reagents
+    mass tp XYZ(-12423.499, -11467.625, -401.380)
+    call reagents
+    mass tp XYZ(-16149.224, -15302.617, -867.248)
+    call reagents
+    mass tp XYZ(-7051.109, -2529.263, 0.200)
+    call reagents
+    mass tp XYZ(4574.497, -4208.605, 0.200)
+    call reagents
+}
+
+# -------------------------
+# Main Execution
+# -------------------------
+
+call tps

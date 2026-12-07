@@ -1,0 +1,77 @@
+{
+  "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+  "world": "Empyrea",
+  "count": 7,
+  "bots": [
+    {
+      "name": "Flying Squid Ink - Secret Tunnel",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: Abir",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/Flying Squid Ink - Secret Tunnel.txt"
+    },
+    {
+      "name": "Secret Tunnel Farming",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: minemidnight",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/Secret Tunnel Farming (2).txt"
+    },
+    {
+      "name": "Secret Tunnel Farming",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: minemidnight",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: title and file agree.",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/Secret Tunnel Farming.txt"
+    },
+    {
+      "name": "Secret Tunnel with health gathering",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: zoumaldo",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/Secret Tunnel with health gathering.txt"
+    },
+    {
+      "name": "UPDATED Secret Tunnel + simplified spider monkeys",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys (2).txt"
+    },
+    {
+      "name": "UPDATED Secret Tunnel + simplified spider monkeys",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys (3).txt"
+    },
+    {
+      "name": "UPDATED Secret Tunnel + simplified spider monkeys",
+      "zone": "Empyrea/Interiors/EM_Z01_RaiderTunnels",
+      "world": "Empyrea",
+      "author": "Discord: Infectious mononucleosis",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
+      "path": "bots/Empyrea/Interiors/EM_Z01_RaiderTunnels/UPDATED Secret Tunnel + simplified spider monkeys.txt"
+    }
+  ]
+}

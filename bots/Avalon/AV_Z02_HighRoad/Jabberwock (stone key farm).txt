@@ -1,0 +1,30 @@
+# @name: Jabberwock (stone key farm)
+# @zone: Avalon/AV_Z02_HighRoad
+# @author: Discord: 𝐛𝐞𝐚𝐫 ᥫ᭡
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Jabberwock'.
+
+#Adapted partially from someone else's code this isnt all my doing!
+#Make sure all in same group
+##Player 1 or Client 1, needs to be support (just pack only two feints and a potent)
+##Player 2 or Client 2, need to be hitter (Prefered level 160, just pack sharpen, epic, 6 pip single hit, and school blade (**DO NOT PACK RESHUFFLE AUTO COMBAT WILL SELECT IT OVER 6 PIP HIT**)
+mass sendkey X, 0.5
+mass sendkey X, 0.1
+sleep 3
+mass waitforZoneChange completion
+sleep 2
+p1 tp closestmob
+sleep 1
+p2 tp closestmob
+sleep 2
+mass waitforcombat completion
+sleep 2
+mass entitytp Mana
+sleep 2
+mass entitytp Health
+sleep 2
+mass tp XYZ(-62.67548751831055, -3071.6611328125, -26.297515869140625)
+sleep 1
+mass waitforZoneChange completion
+sleep 2

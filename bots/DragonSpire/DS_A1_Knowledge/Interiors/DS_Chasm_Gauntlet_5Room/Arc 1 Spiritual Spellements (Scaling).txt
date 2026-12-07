@@ -1,0 +1,1914 @@
+# @name: Arc 1 Spiritual Spellements (Scaling)
+# @zone: DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_Gauntlet_5Room
+# @author: Discord: Jonnathanks
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'grand chasm' in post body.
+
+p2:p3:p4 sendkey END, 0.5
+p2:p3:p4 waitforzonechange completion #basilica
+sleep 1
+
+p2:p3:p4 tp XYZ(1241.4976806640625, -1258.091796875, -0.085235595703125)
+sleep 1
+p2:p3:p4 sendkey X, 0.5
+p2:p3:p4 sendkey X, 0.5
+p2:p3:p4 waitforzonechange completion #academy
+sleep 1
+
+p2:p3:p4 tp XYZ(-5421.11865234375, 10111.6484375, 1998.800048828125) #battledrake
+sleep 1
+p2:p3:p4 sendkey X, 0.5
+p2:p3:p4 sendkey X, 0.5
+sleep 8
+p2:p3:p4 sendkey X, 0.5
+p2:p3:p4 sendkey X, 0.5
+sleep 8 #dragon roost
+
+p2:p3:p4 tp XYZ(-54.6348991394043, 6193.830078125, 100.00003051757812)
+sleep 1
+p2:p3:p4 sendkey X 0.5
+p2:p3:p4 sendkey X 0.5
+p2:p3:p4 waitforzonechange completion #great spyre
+sleep 1
+
+p2:p3:p4 tp XYZ(27.33808708190918, 430.86029052734375, -274.89117431640625)
+sleep 1
+p2:p3:p4 sendkey X, 0.5
+p2:p3:p4 sendkey X, 0.5
+sleep 2
+p2:p3:p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+p2:p3:p4 friendtp Jonathan Lionbane #CHANGE NAME HERE back to carry in crucible
+p2:p3:p4 waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1
+
+mass tp XYZ(8209.3896484375, -6644.6953125, -915.5524291992188)
+sleep 1
+mass sendkey X 0.5
+mass sendkey X 0.5
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Vasek
+sleep 1
+except p1 tp p1 
+mass waitforcombat completion
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(-9.635833740234375, 1781.2918701171875, 0.0)
+mass waitforzonechange completion
+sleep 1

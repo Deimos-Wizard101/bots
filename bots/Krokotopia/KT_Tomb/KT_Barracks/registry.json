@@ -1,0 +1,17 @@
+{
+  "zone": "Krokotopia/KT_Tomb/KT_Barracks",
+  "world": "Krokotopia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Pink Dandelion Drop Farm",
+      "zone": "Krokotopia/KT_Tomb/KT_Barracks",
+      "world": "Krokotopia",
+      "author": "Discord: Verethragna",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.",
+      "path": "bots/Krokotopia/KT_Tomb/KT_Barracks/Pink Dandelion Drop Farm.txt"
+    }
+  ]
+}

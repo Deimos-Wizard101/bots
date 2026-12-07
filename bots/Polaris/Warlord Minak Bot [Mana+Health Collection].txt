@@ -1,0 +1,71 @@
+# @name: Warlord Minak Bot [Mana+Health Collection]
+# @zone: Polaris
+# @author: Discord: Disomos customer service
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Polaris' in start text.
+
+
+
+# 	- WARLORD MINAK -
+# 	Start at the world portal in Polaris
+# 	Use a quiet realm
+#	Activate "Auto Combat"
+
+# Go to Dungeon
+log "Let's go climbing"
+p1 tp XYZ(-940, 1992, -129)
+sleep 1
+p1 sendkey X, 2
+print "changing zones."
+p1 waitforzonechange completion
+print "zone change completed."
+sleep 1
+
+#Enter Dungeon
+log "Here I come, bby"
+p1 waitforfree
+p1 walkto XYZ(629, 1121, 338)
+sleep 2
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+
+log "Take me to Minak"
+p1 tp XYZ(2314, -517, 301)
+p1 waitforzonechange completion 
+sleep 1
+
+log "You ain't worth my time"
+p1 tp XYZ(2175, 4172, -1)
+p1 waitforzonechange completion 
+sleep 1 
+
+log "You asked for me?"
+p1 tp closestmob
+p1 waitforcombat completion
+sleep 1 
+
+#To the world portal
+log "Alright, here we go again"
+p1 sendkey END, 0.1
+p1 waitforzonechange completion
+sleep 1
+
+#Get Mana
+log "gimme power"
+p1 entitytp Mana
+sleep 1
+
+#Get Health
+log "I need to recharge"
+p1 tp XYZ(-4980.99072265625, 940.4507446289062, 635.0018310546875)
+p1 waitforzonechange completion 
+sleep 1
+p1 entitytp Health
+sleep 0.5
+
+#Go back to commons
+p1 tp XYZ(1140.050537109375, 5743.48828125, 346.2590637207031)
+p1 waitforzonechange completion
+sleep 1

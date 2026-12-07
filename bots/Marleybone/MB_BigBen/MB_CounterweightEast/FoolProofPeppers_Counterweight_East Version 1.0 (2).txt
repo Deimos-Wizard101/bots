@@ -1,0 +1,77 @@
+###deimos_expertmode
+# @name: FoolProofPeppers_Counterweight_East Version 1.0
+# @zone: Marleybone/MB_BigBen/MB_CounterweightEast
+# @author: Discord: Apollo
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'counterweight east' in post body.
+
+# FoolProofPeppers_Counterweight_East Version (Single Wizard)
+# Setup
+# Set   use_anti_afk = False 
+# STASH YOUR MEGASNACKS IN BANK OR ON WIZARD NOT PARTICIPATING!
+# Equip your pepper pets and make sure your participating wizard has a stack of feed snacks in slot 1
+# Enter Counterweight East
+# Quit to character selection and Run
+
+
+block quit {
+    until windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+        sendkey ESC, 0.1
+        }
+    until windowvisible ['MessageBoxModalWindow', 'messageBoxBG'] {
+        clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton' ]
+        sleep 1
+        }
+    any clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    sleep 0.1
+    waitforfree
+    until windowvisible [ 'WorldView', 'mainWindow', 'btnOptions' ] {
+        sleep 0.1
+    }
+    sleep 0.5
+    clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+}
+
+
+block pet {
+
+if not windowvisible ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton', 'PetPowerCooldownText'] and windowvisible ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']  {
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+        sleep 3
+        waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+        waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+        waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+        clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+        waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+        clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+        clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+    call quit
+        }
+    else {
+    call quit
+    }
+}
+
+block dungeon {
+p1 sendkey W 0.5
+    until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sleep 1
+    }
+    while windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sendkey X 0.1
+    }
+    waitforzonechange completion
+    tp XYZ(-12.494, -3576.323, 0.000)
+sleep 2
+call pet
+}
+    
+until p1 windowtext ['WorldView', 'mainWindow', 'sprSubBanner', 'txtLocation'] contains "Counterweight" {
+			p1 sendkey TAB, 0.3
+		        sleep 2
+	}
+	p1 sendkey ENTER, 0.1
+call dungeon

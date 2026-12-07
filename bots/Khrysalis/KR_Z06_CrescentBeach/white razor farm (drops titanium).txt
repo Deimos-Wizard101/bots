@@ -1,0 +1,29 @@
+# @name: white razor farm (drops titanium)
+# @zone: Khrysalis/KR_Z06_CrescentBeach
+# @author: Discord: Seras32
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'White Razor'.
+
+#	- White Razor Farm -
+#	Activate [Auto combat]
+#	Go to [Quiet Realm]
+#	Create [Group]
+
+log "Safezone entered"
+mass waitforfree
+mass tp XYZ(-3652.0, 4572.0, 485.19250)
+sleep 1
+
+
+log "Warzone entered"
+mass tp XYZ(-3490, 932, 608)
+sleep 1
+mass waitforcombat completion
+sleep 1
+
+log "Recharge"
+mass entitytp Health
+sleep 0.5
+mass entitytp Mana
+sleep 0.5

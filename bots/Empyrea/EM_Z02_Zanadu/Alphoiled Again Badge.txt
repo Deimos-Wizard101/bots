@@ -1,0 +1,78 @@
+# @name: Alphoiled Again Badge
+# @zone: Empyrea/EM_Z02_Zanadu
+# @author: Discord: BalanceKing
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'aethyrium' in post body.
+
+## Enter Dungeon
+mass tp XYZ(-10300.997, 5874.947, 451.905)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+## First Fight
+mass tp XYZ(3.851, 143.706, 1.119)
+sleep 0.5
+mass tp closestmob
+mass waitforcombat completion
+sleep 0.5
+mass sendkey A, 0.3 
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 2
+
+## Second Fight
+mass tp XYZ(-29.467, 4561.972, 1.119)
+sleep 0.5
+mass tp closestmob
+mass waitforcombat completion
+sleep 0.5
+mass sendkey A, 0.3 
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 2
+
+## Boss Fight (Optional)
+mass tp XYZ(2355.485, 5768.972, 1.119)
+sleep 0.5
+mass tp closestmob
+mass waitforcombat completion
+sleep 0.5
+mass sendkey A, 0.3 
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 2
+
+## Exit Dungeon
+mass tp XYZ(10.402, -70.211, 1.119)
+sleep 2
+mass walkto XYZ(65.645, -609.353, 1.119)
+mass waitforzonechange completion
+sleep 1

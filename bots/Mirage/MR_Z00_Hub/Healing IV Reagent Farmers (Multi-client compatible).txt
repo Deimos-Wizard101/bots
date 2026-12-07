@@ -1,0 +1,58 @@
+###deimos_expertmode
+# @name: Healing IV Reagent Farmers (Multi-client compatible)
+# @zone: Mirage/MR_Z00_Hub
+# @author: Discord: mapby
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'caravan' in start text.
+
+#Start in Caravan Mirage
+#Collects: Fulgurite, Antiquity
+block x {
+    times 30 {
+        if any windowvisible ['WorldView', 'NPCRangeWin'] {
+            times 3 {
+                sameany sendkey X, 0.1
+            }
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+
+block reagent {
+	sleep 0.25
+	if any inrange "Fulgurite" {
+		any entitytp nav fulgurite
+                call x
+	}
+}
+
+block antique {
+	sleep 0.25
+	if any inrange "Antiquity" {
+		any entitytp nav antiquity
+		call x
+	}
+}
+
+
+block tps { 
+	mass tp XYZ(-587.810, 5402.918, -82.090)
+	call reagent
+	
+	mass tp XYZ(348.713, 8287.952, -82.090)
+	call reagent
+	
+	mass tp XYZ(-5373.35595703125, 4837.36669921875, -59.762786865234375)
+	call reagent
+
+	mass tp XYZ(-9893.468, -1925.815, 80.696)
+	call antique
+
+	mass tp XYZ(-11758.143, 3235.794, 80.697)
+	call antique
+}
+
+call tps

@@ -1,0 +1,88 @@
+# @name: Grand Tourney Gauntlet
+# @zone: MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_01
+# @author: Discord: deicomos support hotline
+# @format: bot
+# @clients: <= 3
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#tp to sigil
+sleep 2
+except p3 tp XYZ(3650.21923828125, 712.5534057617188, 1374.3284912109375)
+mass sendkey X, 0.5
+mass sendkey X, 0.5
+except p3 waitforzonechange completion
+sleep 3
+
+#first fight
+p1 tp closestmob
+p2 tp closestmob
+except p3 waitforcombat completion
+sleep 2
+p1 tp XYZ(-1377.384521484375, -3396.733642578125, -9.158355712890625)
+p1 waitforzonechange completion
+sleep 2
+p1 tp XYZ(-2866.2080078125, 166.21913146972656, 2.20001220703125)
+sleep 1
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+sleep 5
+p1 tp XYZ(-2782.222412109375, -782.1939086914062, 2.200042724609375)
+p1 waitforzonechange completion
+sleep 2
+
+#second mob
+except p3 tp XYZ(-915.9039916992188, -1362.515625, 9.328521728515625)
+except p3 waitforcombat completion
+sleep 1
+p1 tp XYZ(-2180.35546875, -3034.217529296875, -6.17431640625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(26.330820083618164, 324.2948913574219, 15.478790283203125)
+sleep 1
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+sleep 5
+p1 tp XYZ(17.466909408569336, -814.4965209960938, 2.20001220703125)
+p1 waitforzonechange completion
+sleep 2
+
+#third mob
+except p3 tp XYZ(-915.9039916992188, -1362.515625, 9.328521728515625)
+except p3 waitforcombat completion
+sleep 2
+p1 tp XYZ(-470.440673828125, -3407.6513671875, -8.422515869140625)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-5575.00048828125, 220.56224060058594, 44.42816162109375)
+sleep 1
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+sleep 5
+p1 tp XYZ(-5588.66455078125, -770.5276489257812, 2.200042724609375)
+p1 waitforzonechange completion
+sleep 1
+
+#fourth mob
+except p3 tp XYZ(-915.9039916992188, -1362.515625, 9.328521728515625)
+except p3 waitforcombat completion
+sleep 2
+p1 tp XYZ(596.43896484375, -1375.0379638671875, -8.743621826171875)
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-8414.9912109375, 10.987069129943848, 2.199981689453125)
+sleep 1
+p1 sendkey X, 0.5
+p1 sendkey X, 0.5
+sleep 5
+p1 tp XYZ(-8391.9755859375, -860.820556640625, 2.20001220703125)
+p1 waitforzonechange completion
+sleep 2
+
+#final boss
+except p3 tp XYZ(-915.9039916992188, -1362.515625, 9.328521728515625)
+except p3 waitforcombat completion
+sleep 3
+
+#friendtp
+except p3 friendtp (insert who)
+sleep 2

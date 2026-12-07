@@ -1,0 +1,1702 @@
+# @name: 69 plot HELPER bot
+# @zone: Housing
+# @author: Discord: Infectious mononucleosis
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: world 'Housing' in post body.
+
+#1 Make sure the soil you want planted is in your favorites tab, in the first icon spot (or only spell in your favorites tab)
+#2 Make sure your sensitivity is all the way down (set to 20) in absolute movement settings, alongside with relative movement enabled.
+#3 Place your object down. Run this bot with the object down in front of you and no gardening/housing popups
+#4 You will need to do the planting and clicking on the housing object yourself, you have 4 seconds to plant
+#5 Must have cheat engine, speed has to be 4 at the minimal
+#6 IF ANY OF THE PREVIOUS STEPS ARE SKIPPED THE BOT WILL NOT WORK CORRECTLY
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass clickwindow ['WorldView']
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK X AXIS LEFT ARROW 6 TIMES (LEFT 6) 
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS LEFT ARROW 4 TIMES
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveLeftButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK Y AXIS RIGHT ARROW 4 TIMES (UP 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveBackwardButton']
+
+#CLICK X AXIS RIGHT ARROW 8 TIMES (RIGHT 8)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+
+#ENTER HOUSING
+mass sendkey H, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame']  
+
+#CLICK ON ITEM AND ENTER ADVANCED MOVEMENT
+mass waitforpath ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+mass clickwindow ['WorldView', 'windowHUD', 'LayoutWindow', 'AdvancedMoveObjectButton']
+
+#CLICK X AXIS RIGHT ARROW 4 TIMES (RIGHT 4)
+mass waitforpath ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+mass clickwindow ['WorldView', 'windowHUD', '', 'MovementWindow', 'MoveRightButton']
+
+#CLICK ACCEPT ON ADVANCED MOVEMENT
+mass clickwindow ['WorldView', 'windowHUD', '', 'AcceptButton']
+
+#PLACE SOIL ON ITEM 
+mass sendkey G, 0.1
+mass waitforpath ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+mass clickwindow ['WorldView', 'windowHUD', 'ObjectPlacementWindow', 'ObjectPlacementSubWindow', 'BottomFrame', 'Icon1']
+sleep 4
+print HELPER FINISHED.
+kill

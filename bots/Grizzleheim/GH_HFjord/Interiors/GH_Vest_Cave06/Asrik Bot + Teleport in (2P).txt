@@ -1,0 +1,31 @@
+# @name: Asrik Bot + Teleport in (2P)
+# @zone: Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+# @author: Discord: jackson
+# @format: bot
+# @clients: <= 2
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: only zone path in file.
+
+#On the friend tp line, replace "Aaron Storm" with the name of the character using the sigil
+#Also, change the the "p1" or "mass" according to your clients
+
+
+
+p1 tp XYZ(-4367.5634765625, -13858.5400390625, -348.5143127441406)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']  
+p1 sendkey X 0.1
+p1 waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 2.0
+p2 friendtp Aaron Storm
+p1 waitforzonechange to Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 2.0
+mass tp XYZ(-96.86052703857422, -1166.211181640625, 1.95001220703125)
+sleep 3.0
+mass tp XYZ(4.739068508148193, 1.588831901550293, 1.947967529296875)
+sleep 3.0
+mass waitforcombat completion
+sleep 2.0
+mass tp XYZ(-261.5939025878906, -1842.9124755859375, 1.937713623046875)
+mass waitforzonechange from Grizzleheim/GH_HFjord/Interiors/GH_Vest_Cave06
+sleep 2.0
+mass tp XYZ(-4474.64453125, -13868.34765625, -348.5143127441406)
+sleep 2.0

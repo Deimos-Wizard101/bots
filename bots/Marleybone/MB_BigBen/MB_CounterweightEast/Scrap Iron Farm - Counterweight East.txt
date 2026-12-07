@@ -1,0 +1,47 @@
+# @name: Scrap Iron Farm - Counterweight East
+# @zone: Marleybone/MB_BigBen/MB_CounterweightEast
+# @author: Discord: Pat
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.
+
+#Start in royal museum
+
+mass tp XYZ(948.215, 5936.284, 250.130)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass entitytp Scraplron
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+mass entitytp Scraplron
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+mass entitytp Scraplron
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+mass entitytp Scraplron
+sleep 1
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+mass sendkey X, 0.3
+sleep 1
+mass tp XYZ(10.477, -5165.592, 10.003)
+sleep 4
+mass sendkey ENTER, 0.1
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(1608.387, 5946.197, 249.971)
+sleep 1

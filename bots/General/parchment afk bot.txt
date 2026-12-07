@@ -1,0 +1,43 @@
+# @name: parchment afk bot
+# @zone: General
+# @author: Discord: Aj71479
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone could not be identified; needs correcting.
+
+p1 tp XYZ(1223.46533203125, -3506.5498046875, 17.5)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(4470.11279296875, -5744.703125, 124.11102294921875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(5702.6279296875, 3348.59033203125, 17.500030517578125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(1789.3641357421875, 6628.34716796875, 17.499969482421875)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2445.490234375, 2771.660400390625, 30.32305908203125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1113.96923828125, 449.2440185546875, 17.5)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-1300.2919921875, -1517.258056640625, 17.5)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-5037.5380859375, -3051.9248046875, 48.225738525390625)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
+p1 tp XYZ(-2925.5146484375, -4891.28076171875, 61.829132080078125)
+sleep 1
+p1 sendkey X, 0.5
+sleep 3
