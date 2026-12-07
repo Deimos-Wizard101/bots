@@ -1,11 +1,12 @@
 {
   "generated_by": "scripts/registry.py",
-  "count": 12,
+  "count": 15,
   "worlds": [
     "Celestia",
     "Darkmoor",
     "G14_DM",
     "General",
+    "Housing",
     "WizardCity"
   ],
   "zones": {
@@ -13,6 +14,7 @@
     "Darkmoor/DM_Z04_BlackLagoon": 3,
     "G14_DM/DM_Z01_CastleDarkmoor": 1,
     "General": 1,
+    "Housing": 3,
     "WizardCity/WC_Hub": 2,
     "WizardCity/WC_Streets/WC_OldeTown": 3,
     "WizardCity/WC_Streets/WC_Triton": 1
@@ -71,6 +73,33 @@
       "format": "expertmode",
       "clients": "==1",
       "path": "bots/General/Fantastic Fight Fest - Team Up Badges.txt"
+    },
+    {
+      "name": "[Multi-Client] Harvest - Couch Potatoes.txt",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "",
+      "path": "bots/Housing/[Multi-Client] Harvest - Couch Potatoes.txt"
+    },
+    {
+      "name": "[Multi-Client] Harvest - Evil Magma Peas.txt",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "",
+      "path": "bots/Housing/[Multi-Client] Harvest - Evil Magma Peas.txt"
+    },
+    {
+      "name": "[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "",
+      "path": "bots/Housing/[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt"
     },
     {
       "name": "[SIGIL - P1-P4] - Portal of Peril - (Fantastic Voyage Expedition)",

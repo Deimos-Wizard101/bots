@@ -1,0 +1,37 @@
+{
+  "zone": "Housing",
+  "world": "Housing",
+  "count": 3,
+  "bots": [
+    {
+      "name": "[Multi-Client] Harvest - Couch Potatoes.txt",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "",
+      "description": "START IN RANGE OF YOUR COUCH POTATOES.\n(Recommended) START AWAY FROM ANY INTERACTABLE.\n(Suggested) CAN REPLACE ALL \"CouchPotatoes\" WITH ANY PROPER SEED ENTITY NAME.",
+      "path": "bots/Housing/[Multi-Client] Harvest - Couch Potatoes.txt"
+    },
+    {
+      "name": "[Multi-Client] Harvest - Evil Magma Peas.txt",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "",
+      "description": "START IN RANGE OF YOUR EVIL MAGMA PEAS.\n(Recommended) START AWAY FROM ANY INTERACTABLE.\n(Suggested) CAN REPLACE ALL \"MagmaEvilSnowPeas\" WITH ANY PROPER SEED ENTITY NAME.",
+      "path": "bots/Housing/[Multi-Client] Harvest - Evil Magma Peas.txt"
+    },
+    {
+      "name": "[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "",
+      "description": "START IN RANGE OF COUCH POTATO OR/AND EVIL MAGMA PEA.\n(Recommended) HOOK HARVESTING CLIENTS ONLY.\n(Recommended) START AWAY FROM ANY INTERACTABLE.\n(Suggested) CAN REPLACE ALL \"CouchPotatoes\" OR/AND \"MagmaEvilSnowPeas\" WITH ANY PROPER SEED ENTITY NAME.",
+      "path": "bots/Housing/[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt"
+    }
+  ]
+}

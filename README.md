@@ -24,6 +24,12 @@ python scripts/zones.py sync --file-list wads.txt
 ```
 
 ## Creating bots
+`@zone` takes one zone or a comma-separated list. The first is the bot's home and decides which folder the
+file lives in; the rest just make it show up in those zones too, without a second copy of the file. A zone can
+also name an umbrella instead of one room — any ancestor path of a real zone works, so `WizardCity/WC_Streets`
+covers a bot for the whole street and `Housing` one that runs in a house. Change the first zone and `build`
+moves the file for you.
+
 Bots are `.txt` files that follow two formats:
 - [Bot Syntax](https://github.com/Deimos-Wizard101/Deimos-Wizard101/wiki/Bots)
 - [Expertmode Bot Syntax](https://github.com/Deimos-Wizard101/Deimos-Wizard101/wiki/Expertmode)
