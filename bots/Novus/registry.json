@@ -9,7 +9,7 @@
       "world": "Novus",
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Novus/friendtp Nucleus Gallery Final Boss of Novus 2-4 player.txt"
     },
@@ -19,7 +19,7 @@
       "world": "Novus",
       "author": "Discord: Deleted User",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Novus/Prospector Zeke Quest Novus [Conatus, Stones of Heaven, Puerto Nuovo, New Vicorgia, La Vil.txt"
     },
@@ -29,7 +29,7 @@
       "world": "WizardCity",
       "author": "Discord: KamarJ",
       "format": "expertmode",
-      "clients": "<= 4",
+      "clients": "== 4",
       "description": "",
       "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
     },
@@ -39,7 +39,7 @@
       "world": "WizardCity",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/WizardCity/Ultimate Training Points 2.0.txt"
     },

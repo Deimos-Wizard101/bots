@@ -2,7 +2,7 @@
 # @zone: WizardCity/WC_Streets/WC_Unicorn
 # @author: Discord: Twizzlers
 # @format: bot
-# @clients: <= 2
+# @clients: > 2
 
 p1 entitytp health
 sleep 1

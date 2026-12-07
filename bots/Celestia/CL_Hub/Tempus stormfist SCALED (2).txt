@@ -2,7 +2,7 @@
 # @zone: Celestia/CL_Hub
 # @author: Discord: Infectious mononucleosis
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 mass waitforfree
 mass buypotions ifneeded

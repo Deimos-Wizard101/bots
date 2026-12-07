@@ -3,7 +3,7 @@
 # @zone: Khrysalis
 # @author: Discord: Infectious mononucleosis
 # @format: expertmode
-# @clients: <= 4
+# @clients: == 4
 
 block return {
     times 10 {

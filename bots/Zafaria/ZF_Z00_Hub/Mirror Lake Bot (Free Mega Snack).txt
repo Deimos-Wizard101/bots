@@ -2,7 +2,7 @@
 # @zone: Zafaria/ZF_Z00_Hub
 # @author: Discord: Joe Cowdome
 # @format: bot
-# @clients: <= 4
+# @clients: > 4
 
 mass usepotion 50, 15
 sleep 2

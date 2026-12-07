@@ -3,7 +3,7 @@
 # @zone: Darkmoor/DM_Z05_ScholomanceEntrance
 # @author: Discord: Haaris
 # @format: expertmode
-# @clients: <= 4
+# @clients: == 4
 
 block P1_Handle_Ichor {
 	print "p1 found ichor. Gathering..."

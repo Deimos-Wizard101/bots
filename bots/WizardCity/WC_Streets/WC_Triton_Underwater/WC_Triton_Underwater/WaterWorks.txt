@@ -2,7 +2,7 @@
 # @zone: WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater
 # @author: Discord: yourboyjuli
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 print "Sigil"
 mass tp XYZ(-3094.042724609375, -2871.328125, 28.588836669921875)

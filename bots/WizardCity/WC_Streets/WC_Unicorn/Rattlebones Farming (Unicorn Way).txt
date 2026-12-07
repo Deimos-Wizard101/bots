@@ -2,7 +2,7 @@
 # @zone: WizardCity/WC_Streets/WC_Unicorn
 # @author: Discord: Twizzlers
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 p1 buypotions ifneeded
 mass usepotion 15 10

@@ -2,7 +2,7 @@
 # @zone: WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01
 # @author: Discord: clammy
 # @format: bot
-# @clients: == 4
+# @clients: > 4
 
 mass waitforcombat completion
 

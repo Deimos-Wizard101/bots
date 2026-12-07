@@ -2,7 +2,7 @@
 # @zone: DragonSpire
 # @author: Discord: syrup
 # @format: bot
-# @clients: <= 3
+# @clients: > 3
 
 p1:p2:p3 tp XYZ(-22.115352630615234, 6147.6103515625, 100.0)
 p1:p2:p3 clickwindow  ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']

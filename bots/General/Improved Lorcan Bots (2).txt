@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: matt (unhappy to help)
 # @format: bot
-# @clients: <= 2
+# @clients: > 2
 
 p1:p2 tp XYZ(-85.51915740966797, 1493.564208984375, 7.109832763671875)
 sleep 1.5

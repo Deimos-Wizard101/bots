@@ -3,7 +3,7 @@
 # @zone: Arcanum, WizardCity
 # @author: Discord: Lvsy
 # @format: expertmode
-# @clients: <= 4
+# @clients: > 4
 
 block CustomPlaystyles {
     if FightIndex == 1 {

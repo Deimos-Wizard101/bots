@@ -9,7 +9,7 @@
       "world": "DragonSpire",
       "author": "Discord: Jonnathanks",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Arc 1 Elemental Spellements (Scaling).txt"
     },
@@ -19,7 +19,7 @@
       "world": "DragonSpire",
       "author": "Discord: Twenty8Wins",
       "format": "expertmode",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Boris BlackRock (Rank 2-6 Elemental Spellements BOT).txt"
     },
@@ -29,7 +29,7 @@
       "world": "DragonSpire",
       "author": "Discord: Aj71479",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Boris Blackrock afk.txt"
     },
@@ -39,7 +39,7 @@
       "world": "DragonSpire",
       "author": "Discord: SilentKuudere",
       "format": "bot",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Borris Blackstone Bot (Elemental Spellement farm).txt"
     }

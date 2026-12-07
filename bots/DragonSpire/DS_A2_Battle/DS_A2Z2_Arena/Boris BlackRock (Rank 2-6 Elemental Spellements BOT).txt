@@ -3,7 +3,7 @@
 # @zone: DragonSpire/DS_A2_Battle/DS_A2Z2_Arena
 # @author: Discord: Twenty8Wins
 # @format: expertmode
-# @clients: <= 2
+# @clients: > 2
 
 while any inzone DragonSpire/DS_A2_Battle/DS_A2Z2_Arena {
     # TP to crystal that spawns boss

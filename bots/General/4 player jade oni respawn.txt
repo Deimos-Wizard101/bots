@@ -2,7 +2,7 @@
 # @zone: General
 # @author: Discord: clammy
 # @format: bot
-# @clients: == 4
+# @clients: >= 1
 
 #activate auto dialogue join battle then activate bot then auto combat
 mass waitforcombat completion

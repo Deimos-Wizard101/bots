@@ -2,7 +2,7 @@
 # @zone: Marleybone/MB_BigBen/MB_CounterweightEast
 # @author: Discord: manny
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 mass walkto XYZ(855.230712890625, 5732.52685546875, 250.07937622070312)
 sleep 1

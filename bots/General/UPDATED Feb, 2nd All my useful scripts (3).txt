@@ -3,7 +3,7 @@
 # @zone: General
 # @author: Discord: Lvsy
 # @format: expertmode
-# @clients: >= 1
+# @clients: > 1
 
 block Turns {
     sleep 2

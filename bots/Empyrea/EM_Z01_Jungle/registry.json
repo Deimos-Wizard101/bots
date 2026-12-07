@@ -9,7 +9,7 @@
       "world": "Empyrea",
       "author": "Discord: Abir",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Empyrea/EM_Z01_Jungle/Flying Squid Ink - Secret Tunnel.txt"
     },
@@ -29,7 +29,7 @@
       "world": "Empyrea",
       "author": "Discord: minemidnight",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel Farming (2).txt"
     },
@@ -49,7 +49,7 @@
       "world": "Empyrea",
       "author": "Discord: zoumaldo",
       "format": "bot",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/Empyrea/EM_Z01_Jungle/Secret Tunnel with health gathering.txt"
     },
@@ -59,7 +59,7 @@
       "world": "Empyrea",
       "author": "Discord: Infectious mononucleosis",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/Empyrea/EM_Z01_Jungle/UPDATED Secret Tunnel + simplified spider monkeys.txt"
     }

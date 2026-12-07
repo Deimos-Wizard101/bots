@@ -3,7 +3,7 @@
 # @zone: MooShu/MS_Hub
 # @author: Discord: The Mystic
 # @format: expertmode
-# @clients: == 1
+# @clients: > 1
 
 block p1_load {
 	while p1 loading {

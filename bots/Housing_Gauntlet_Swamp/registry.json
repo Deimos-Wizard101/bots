@@ -19,7 +19,7 @@
       "world": "Housing_Gauntlet_Swamp",
       "author": "Discord: V",
       "format": "bot",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/Housing_Gauntlet_Swamp/Night Mire Gauntlet (Based on BIGMEATYCLOUT's).txt"
     },
@@ -29,7 +29,7 @@
       "world": "Housing_SkyCastle",
       "author": "Discord: krzzy_boyz",
       "format": "expertmode",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Housing_SkyCastle/SPIRITUAL Retriever Token farm (Nightmire Gaunlet).txt"
     }

@@ -9,7 +9,7 @@
       "world": "Azteca",
       "author": "Discord: FriedChicken935",
       "format": "bot",
-      "clients": "== 4",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Azteca/AZ_Z10_FloatingMountains/Baba Yaga 4p Scald Incin bot.txt"
     },
@@ -19,7 +19,7 @@
       "world": "Azteca",
       "author": "Discord: Lvsy",
       "format": "expertmode",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Azteca/AZ_Z10_FloatingMountains/Hatch Pepper Farm (2).txt"
     },

@@ -19,7 +19,7 @@
       "world": "Wallaru",
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
-      "clients": "<= 4",
+      "clients": "== 4",
       "description": "",
       "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/(EXPERTMODE) Crash.txt"
     },
@@ -39,7 +39,7 @@
       "world": "Wallaru",
       "author": "Discord: Medjuda",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Wallaru/WL_Z05_Wobbegong_JT/crash bot.txt"
     },

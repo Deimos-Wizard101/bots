@@ -2,7 +2,7 @@
 # @zone: MonthlyEvents/ME_Sinbad/ME_Sinbad_Int02
 # @author: Discord: Joe Cowdome
 # @format: bot
-# @clients: <= 4
+# @clients: > 4
 
 mass buypotions ifneeded
 sleep 2

@@ -2,7 +2,7 @@
 # @zone: WizardCity/WC_Streets/Interiors/WC_Unicorn_T2
 # @author: Discord: lucky
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 # Start anywhere in Unicorn Way
 p1 tp XYZ(-16436.212890625, 18549.384765625, 241.1670379638672) Orient(0.2617993950843811, 0.0, 0.2617993950843811)

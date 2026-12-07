@@ -2,7 +2,7 @@
 # @zone: Empyrea/EM_Z16_Husk
 # @author: Discord: Haaris
 # @format: bot
-# @clients: <= 4
+# @clients: > 4
 
 print Checking if need to buy potions
 mass buypotions ifneeded

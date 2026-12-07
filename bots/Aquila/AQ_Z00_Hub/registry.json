@@ -9,7 +9,7 @@
       "world": "Aquila",
       "author": "Discord: Xal'ath",
       "format": "bot",
-      "clients": "== 2",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented).txt"
     },
@@ -19,7 +19,7 @@
       "world": "Aquila",
       "author": "Discord: TheFirerBurner5",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Atlantea pet bot.txt"
     },
@@ -69,7 +69,7 @@
       "world": "Aquila",
       "author": "Discord: slackaduts (pls don't ping me)",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot (1-4 Players).txt"
     },
@@ -79,7 +79,7 @@
       "world": "Aquila",
       "author": "Discord: JeFe",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards] (2).txt"
     },
@@ -89,7 +89,7 @@
       "world": "Aquila",
       "author": "Discord: JeFe",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards].txt"
     },
@@ -99,7 +99,7 @@
       "world": "Aquila",
       "author": "Discord: 라툴",
       "format": "expertmode",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition (2).txt"
     },
@@ -109,7 +109,7 @@
       "world": "Aquila",
       "author": "Discord: 라툴",
       "format": "expertmode",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition.txt"
     },
@@ -119,7 +119,7 @@
       "world": "Aquila",
       "author": "Discord: Hoss",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot (2).txt"
     },
@@ -129,7 +129,7 @@
       "world": "Aquila",
       "author": "Discord: Hoss",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot.txt"
     },
@@ -139,7 +139,7 @@
       "world": "Aquila",
       "author": "Discord: Medjuda",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Sand Squid Tentacle bot, (amber & Mastery Amulets).txt"
     },
@@ -169,7 +169,7 @@
       "world": "Aquila",
       "author": "Discord: JCS",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Tartarus 1-4 Wizards.txt"
     },
@@ -179,7 +179,7 @@
       "world": "Aquila",
       "author": "Discord: JCS",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Tartarus Farming Bot (1-4 Wizards).txt"
     }

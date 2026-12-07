@@ -2,7 +2,7 @@
 # @zone: Housing_Gauntlet/KH_Gauntlet60/KH_Gauntlet60_01
 # @author: Discord: CRDodger
 # @format: bot
-# @clients: <= 4
+# @clients: > 1
 
 #check potions, TP to friend and enter
 p1 buypotion ifneeded

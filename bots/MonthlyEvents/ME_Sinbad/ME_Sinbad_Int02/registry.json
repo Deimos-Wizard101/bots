@@ -9,7 +9,7 @@
       "world": "MonthlyEvents",
       "author": "Discord: Wade",
       "format": "bot",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/MonthlyEvents/ME_Sinbad/ME_Sinbad_Int02/Metallosus Bot (Drops Roc Mount).txt"
     },
@@ -19,7 +19,7 @@
       "world": "MonthlyEvents",
       "author": "Discord: Joe Cowdome",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/MonthlyEvents/ME_Sinbad/ME_Sinbad_Int02/Sinbad Metallossus Bot (Drops Roc Mount).txt"
     }

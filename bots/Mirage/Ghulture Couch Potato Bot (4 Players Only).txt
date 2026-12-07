@@ -2,7 +2,7 @@
 # @zone: Mirage
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: == 4
+# @clients: > 4
 
 mass tp XYZ(7464.57568359375, 1495.2330322265625, 60.263092041015625)
 p4 waitforcombat completion

@@ -3,7 +3,7 @@
 # @zone: WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater
 # @author: Discord: Reo420 [18+]
 # @format: expertmode
-# @clients: <= 4
+# @clients: > 4
 
 block load {
     while any loading {

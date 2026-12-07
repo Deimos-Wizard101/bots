@@ -2,7 +2,7 @@
 # @zone: Wallaru/WL_Z04_TheDreaming
 # @author: Discord: Infectious mononucleosis
 # @format: bot
-# @clients: <= 4
+# @clients: > 4
 
 mass tp XYZ(-216.52696228027344, 10013.681640625, -1.040191650390625)
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']

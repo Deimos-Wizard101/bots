@@ -3,7 +3,7 @@
 # @zone: Mirage/MR_Z00_Hub
 # @author: Discord: Infectious mononucleosis
 # @format: expertmode
-# @clients: >= 1
+# @clients: > 1
 
 block farm_fulg {
 	mass entitytp Fulgurite

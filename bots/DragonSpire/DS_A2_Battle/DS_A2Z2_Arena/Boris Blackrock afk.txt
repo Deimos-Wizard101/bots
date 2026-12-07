@@ -2,7 +2,7 @@
 # @zone: DragonSpire/DS_A2_Battle/DS_A2Z2_Arena
 # @author: Discord: Aj71479
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 mass buypotions ifneeded
 mass usepotion 25 22

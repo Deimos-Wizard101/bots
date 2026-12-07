@@ -3,7 +3,7 @@
 # @zone: MooShu/MS_Hub
 # @author: Discord: The Mystic
 # @format: expertmode
-# @clients: == 1
+# @clients: > 1
 
 while windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
 	print we are here 

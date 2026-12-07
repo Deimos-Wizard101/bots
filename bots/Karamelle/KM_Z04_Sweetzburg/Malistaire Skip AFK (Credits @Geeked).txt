@@ -2,7 +2,7 @@
 # @zone: Karamelle/KM_Z04_Sweetzburg
 # @author: Discord: unfilteredwater {retired member}
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 #stand on the sigil
 p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 

@@ -2,7 +2,7 @@
 # @zone: Krokotopia/KT_Pyramid/KT_PalaceOfFire
 # @author: Discord: Kaii
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 p1 tp XYZ(12004.5390625, -7496.18994140625, 100.0)
 log "TP TO ROOM"

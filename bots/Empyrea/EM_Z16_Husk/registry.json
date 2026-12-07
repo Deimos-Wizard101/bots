@@ -9,7 +9,7 @@
       "world": "Empyrea",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/Empyrea/EM_Z16_Husk/(EXPERTMODE) Elemental Forest Arc 3 Spellements (2).txt"
     },
@@ -19,7 +19,7 @@
       "world": "Empyrea",
       "author": "Discord: syrup",
       "format": "expertmode",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/Empyrea/EM_Z16_Husk/(EXPERTMODE) Elemental Forest Arc 3 Spellements.txt"
     },
@@ -29,7 +29,7 @@
       "world": "Empyrea",
       "author": "Discord: Kaii",
       "format": "expertmode",
-      "clients": "<= 3",
+      "clients": "> 3",
       "description": "",
       "path": "bots/Empyrea/EM_Z16_Husk/Arc 3 Spellement Farmer EXPERTMODE.txt"
     },
@@ -39,7 +39,7 @@
       "world": "Empyrea",
       "author": "Discord: Haaris",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/Empyrea/EM_Z16_Husk/Titan's trident(standard).txt"
     }

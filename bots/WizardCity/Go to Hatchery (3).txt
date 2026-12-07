@@ -2,7 +2,7 @@
 # @zone: WizardCity
 # @author: Discord: AWM
 # @format: bot
-# @clients: <= 4
+# @clients: == 4
 
 p4 sendkey HOME, 0.3
 p4 waitforzonechange completion

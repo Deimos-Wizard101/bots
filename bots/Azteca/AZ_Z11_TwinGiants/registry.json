@@ -9,7 +9,7 @@
       "world": "Azteca",
       "author": "Discord: GᛟdOfTheAccᛟrd",
       "format": "bot",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/Azteca/AZ_Z11_TwinGiants/XIBALBA - 2 Versions (2).txt"
     },
@@ -39,7 +39,7 @@
       "world": "Azteca",
       "author": "Discord: vinse.e",
       "format": "expertmode",
-      "clients": "<= 4",
+      "clients": "== 4",
       "description": "",
       "path": "bots/Azteca/AZ_Z11_TwinGiants/Xibalba Bot (only the first 3 bosses).txt"
     }

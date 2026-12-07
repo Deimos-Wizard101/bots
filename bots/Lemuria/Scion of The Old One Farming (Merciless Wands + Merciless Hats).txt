@@ -2,7 +2,7 @@
 # @zone: Lemuria
 # @author: Discord: lxghtend
 # @format: bot
-# @clients: <= 2
+# @clients: > 2
 
 mass buypotions ifneeded
 mass usepotion 50 15

@@ -2,7 +2,7 @@
 # @zone: Krokotopia/KT_Tomb/KT_Barracks
 # @author: Discord: Verethragna
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 	sleep 1
 p1 tp XYZ(-33085.1, 38102.8, 0.0)

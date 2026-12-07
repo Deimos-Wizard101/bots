@@ -3,7 +3,7 @@
 # @zone: Celestia
 # @author: Discord: Kevin
 # @format: expertmode
-# @clients: == 2
+# @clients: > 2
 
 block bg_sigil {
     while inzone Celestia/CL_Hub {

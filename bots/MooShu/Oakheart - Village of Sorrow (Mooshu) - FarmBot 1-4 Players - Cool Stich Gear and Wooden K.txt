@@ -2,7 +2,7 @@
 # @zone: MooShu
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: <= 4
+# @clients: > 2
 
 mass tp XYZ(68123.0078125, 48998.62890625, 153.56289672851562)
 mass sendkey A .5

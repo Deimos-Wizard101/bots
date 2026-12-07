@@ -2,7 +2,7 @@
 # @zone: DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_Gauntlet_5Room
 # @author: Discord: Jonnathanks
 # @format: bot
-# @clients: <= 4
+# @clients: > 4
 
 p2:p3:p4 sendkey END, 0.5
 p2:p3:p4 waitforzonechange completion #basilica

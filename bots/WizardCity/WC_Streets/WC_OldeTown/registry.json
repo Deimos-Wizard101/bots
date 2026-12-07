@@ -39,7 +39,7 @@
       "world": "WizardCity",
       "author": "Discord: Infectious mononucleosis",
       "format": "expertmode",
-      "clients": "<= 2",
+      "clients": "== 2",
       "description": "",
       "path": "bots/WizardCity/WC_Streets/WC_OldeTown/teamup kiosk bot.txt"
     }

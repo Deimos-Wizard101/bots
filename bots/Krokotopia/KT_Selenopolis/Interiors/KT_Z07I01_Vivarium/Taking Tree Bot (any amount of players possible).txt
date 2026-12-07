@@ -3,7 +3,7 @@
 # @zone: Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium
 # @author: Discord: Medjuda
 # @format: expertmode
-# @clients: <= 4
+# @clients: == 4
 
 block load {
     if playercount 1 {

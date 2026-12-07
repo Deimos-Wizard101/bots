@@ -2,7 +2,7 @@
 # @zone: WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater
 # @author: Discord: V
 # @format: bot
-# @clients: <= 2
+# @clients: > 2
 
 mass tp XYZ(-3609.93408203125, -2571.984130859375, 28.554901123046875)
 mass buypotions ifneeded

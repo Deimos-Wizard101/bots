@@ -2,7 +2,7 @@
 # @zone: Grizzleheim/GH_HFjord/Interiors/GH_HFjord_Well
 # @author: Discord: Deleted User
 # @format: bot
-# @clients: <= 4
+# @clients: == 3
 
 p3, waitforcombat, completion
 p3, sleep, 0.5

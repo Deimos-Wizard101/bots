@@ -2,7 +2,7 @@
 # @zone: Grizzleheim
 # @author: Discord: Timothy - A5 - 1944334 - 1178 lb
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 # use a potion if client falls below 50% health or 15% mana
 mass usepotion 50 15

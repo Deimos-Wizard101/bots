@@ -2,7 +2,7 @@
 # @zone: Mirage
 # @author: Discord: t0xicw1zard
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 mass buypotions ifneeded
 mass usepotion 50, 15

@@ -2,7 +2,7 @@
 # @zone: Khrysalis/KR_Z09_MantisCity
 # @author: Discord: Capybara Onsen
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 sleep 3
 p1 tp XYZ(2600.150390625, -6127.9697265625, 20.00048828125)

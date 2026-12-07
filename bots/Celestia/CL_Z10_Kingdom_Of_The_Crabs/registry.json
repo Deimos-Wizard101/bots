@@ -19,7 +19,7 @@
       "world": "Celestia",
       "author": "Discord: mushplomplom",
       "format": "bot",
-      "clients": "<= 4",
+      "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions.txt"
     },
@@ -29,7 +29,7 @@
       "world": "Celestia",
       "author": "Discord: manny",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm (2).txt"
     },
@@ -59,7 +59,7 @@
       "world": "Celestia",
       "author": "Discord: MoonExE",
       "format": "bot",
-      "clients": "<= 2",
+      "clients": "> 2",
       "description": "",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Warlord Minak.txt"
     }

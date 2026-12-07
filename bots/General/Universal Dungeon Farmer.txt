@@ -3,7 +3,7 @@
 # @zone: General
 # @author: Discord: Infectious mononucleosis
 # @format: expertmode
-# @clients: <= 2
+# @clients: > 2
 
 setvar multi_client = False 
 # False by default; set to True if you are using more than one client. doing so will put p1 last in combats 

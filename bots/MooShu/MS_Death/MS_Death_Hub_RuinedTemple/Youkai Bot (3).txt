@@ -2,7 +2,7 @@
 # @zone: MooShu/MS_Death/MS_Death_Hub_RuinedTemple
 # @author: Discord: Wade
 # @format: bot
-# @clients: >= 1
+# @clients: > 1
 
 sleep 2
 mass tp XYZ(22168.0, 16840.0, -337.3476867675781)

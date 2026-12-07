@@ -19,7 +19,7 @@
       "world": "G14_DM",
       "author": "Discord: matt (unhappy to help)",
       "format": "expertmode",
-      "clients": "<= 4",
+      "clients": "> 4",
       "description": "",
       "path": "bots/G14_DM/DM_Z01_CastleDarkmoor/Darkmoor Stone Key Chest Bot.txt"
     },
@@ -29,7 +29,7 @@
       "world": "G14_DM",
       "author": "Discord: unfilteredwater {retired member}",
       "format": "bot",
-      "clients": ">= 1",
+      "clients": "> 1",
       "description": "",
       "path": "bots/G14_DM/DM_Z01_CastleDarkmoor/Yevgeny Bot (FriendTP).txt"
     }

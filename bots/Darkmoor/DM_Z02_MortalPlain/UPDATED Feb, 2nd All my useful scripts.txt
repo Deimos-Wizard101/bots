@@ -3,7 +3,7 @@
 # @zone: Darkmoor/DM_Z02_MortalPlain
 # @author: Discord: Lvsy
 # @format: expertmode
-# @clients: <= 4
+# @clients: > 4
 
 # SCROLL DOWN TO CONFIGURE XYZs TO LOAD IN AREAS THIS STEP IS REQUIRED
 # Put 'setvar RanAllAreas = True' after the last area is fully loaded
