@@ -1,0 +1,17 @@
+{
+  "zone": "Celestia/CL_Hub",
+  "world": "Celestia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "[P1 Only + Scale] Big Salgio (BOSS) - All Schools Ranks 3-7 Spellements - Celestia - The Chancel (Sigil)",
+      "zone": "Celestia/CL_Hub",
+      "world": "Celestia",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "==1",
+      "description": "Excellent bot for Big Salgio / All Schools Ranks 3-7 Spellements.",
+      "path": "bots/Celestia/CL_Hub/[P1 Only + Scale] Big Salgio (BOSS) - All Schools Ranks 3-7 Spellements - Celestia - The Chancel (Sigil).txt"
+    }
+  ]
+}

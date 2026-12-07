@@ -5,6 +5,12 @@ name: Sync zones
 # the source of truth for "does this zone exist"; wizpatch reads it straight off
 # the patch server, with no game install involved.
 #
+# KingsIsle publishes no hook for "a new revision shipped", so this polls daily
+# instead. An idle run costs a cached binary and one file-list fetch, and stops
+# without a PR as soon as the reconcile finds every zone already covered -- so
+# the run that matters is the first one after a revision bumps. Dispatch it by
+# hand on patch day if a day's wait is too long.
+#
 # Changes land as a PR, never straight on main. zones.config.json decides which
 # wads count as zones, and a human should see what a new game revision brought
 # in before the registry accepts bots for it.
@@ -18,7 +24,7 @@ name: Sync zones
 # (Settings > Actions > General > Workflow permissions).
 on:
   schedule:
-    - cron: "17 7 * * 1" # Mondays, 07:17 UTC
+    - cron: "17 7 * * *" # daily, 07:17 UTC
   workflow_dispatch:
 
 permissions:
@@ -41,15 +47,33 @@ jobs:
         with:
           python-version: "3.x"
 
-      # Rust is preinstalled on the runner; wizpatch has five small deps, so a
-      # from-source build each week is cheaper than maintaining a cache key.
-      - name: Install wizpatch
+      # Keyed on wizpatch's own HEAD, so the build happens when wizpatch
+      # changes rather than on every poll.
+      - name: Resolve the wizpatch commit to build
+        id: wizpatch
+        run: |
+          sha="$(git ls-remote https://github.com/Deimos-Wizard101/wizpatch HEAD | cut -f1)"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Restore wizpatch
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cargo/bin/wizpatch
+          key: wizpatch-${{ runner.os }}-${{ steps.wizpatch.outputs.sha }}
+
+      - name: Build wizpatch
+        if: steps.cache.outputs.cache-hit != 'true'
         run: cargo install --locked --git https://github.com/Deimos-Wizard101/wizpatch
 
       - name: Read the live zone wad list
+        id: list
         run: |
           wizpatch search 'Data/GameData/*.wad' > "$RUNNER_TEMP/wads.txt"
-          head -n 3 "$RUNNER_TEMP/wads.txt"
+          revision="$(sed -n 's/^Revision: //p' "$RUNNER_TEMP/wads.txt" \
+            | head -n 1 | tr -cd 'A-Za-z0-9._-')"
+          echo "revision=${revision:-unknown}" >> "$GITHUB_OUTPUT"
+          echo "Revision: $revision"
 
       - name: Reconcile zones.json and the folder skeleton
         id: sync
@@ -62,8 +86,11 @@ jobs:
 
       - name: Publish the report
         if: always() && steps.sync.outcome != 'skipped'
+        env:
+          REVISION: ${{ steps.list.outputs.revision }}
         run: |
           {
+            echo "### $REVISION"
             echo '```'
             cat "$RUNNER_TEMP/report.txt"
             echo '```'
@@ -73,6 +100,7 @@ jobs:
         if: always() && steps.sync.outcome != 'skipped'
         env:
           GH_TOKEN: ${{ github.token }}
+          REVISION: ${{ steps.list.outputs.revision }}
         run: |
           git add -A zones.json bots
           if git diff --cached --quiet; then
@@ -82,7 +110,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$BRANCH"
-          git commit -m "chore: add zones introduced by the latest game revision"
+          git commit -m "add zones from $REVISION"
           git push --force origin "$BRANCH"
           open_pr="$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')"
           if [ -n "$open_pr" ]; then
@@ -90,7 +118,7 @@ jobs:
             exit 0
           fi
           {
-            echo "Reconciled against the live patch file list with"
+            echo "Reconciled against \`$REVISION\` with"
             echo '`wizpatch search '"'"'Data/GameData/*.wad'"'"'`.'
             echo
             echo '<details><summary>Report</summary>'
@@ -102,7 +130,7 @@ jobs:
             echo '</details>'
           } > "$RUNNER_TEMP/pr-body.md"
           gh pr create --base main --head "$BRANCH" \
-            --title "chore: sync the zone registry with the live game" \
+            --title "add zones from $REVISION" \
             --body-file "$RUNNER_TEMP/pr-body.md"
 
       - name: Fail on unrecognised wads

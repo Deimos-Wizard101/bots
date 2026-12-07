@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity/WC_Streets/WC_OldeTown",
   "world": "WizardCity",
-  "count": 2,
+  "count": 3,
   "bots": [
     {
       "name": "Foulgaze",
@@ -12,6 +12,16 @@
       "clients": "== 1",
       "description": "Teleports to Sapphyra's Tower and farms the sigil.",
       "path": "bots/WizardCity/WC_Streets/WC_OldeTown/Foulgaze.txt"
+    },
+    {
+      "name": "FrostedFlax Reagent Farm",
+      "zone": "WizardCity/WC_Streets/WC_OldeTown",
+      "world": "WizardCity",
+      "author": "jayzee9",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Automatically searches multiple locations and collects FrostedFlax. Must not have Baldur Goldpaws quest.",
+      "path": "bots/WizardCity/WC_Streets/WC_OldeTown/FrostedFlax.txt"
     },
     {
       "name": "PublishTest1",
