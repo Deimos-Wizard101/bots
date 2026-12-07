@@ -1,18 +1,8 @@
 {
   "zone": "Novus",
   "world": "Novus",
-  "count": 9,
+  "count": 7,
   "bots": [
-    {
-      "name": "Don Manzana",
-      "zone": "Novus",
-      "world": "Novus",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/Novus/Don Manzana.txt"
-    },
     {
       "name": "friendtp Nucleus Gallery Final Boss of Novus 2-4 player",
       "zone": "Novus",
@@ -22,16 +12,6 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/Novus/friendtp Nucleus Gallery Final Boss of Novus 2-4 player.txt"
-    },
-    {
-      "name": "Mr. Montgomery Farmer (Wallaru Decks + Square Jewels)",
-      "zone": "Novus",
-      "world": "Novus",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 3",
-      "description": "",
-      "path": "bots/Novus/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
     },
     {
       "name": "Novus",

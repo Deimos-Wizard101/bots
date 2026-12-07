@@ -1,0 +1,17 @@
+{
+  "zone": "Grizzleheim/GH_Raven",
+  "world": "Grizzleheim",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Eitri Shadowmirk",
+      "zone": "Grizzleheim/GH_Raven",
+      "world": "Grizzleheim",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Grizzleheim/GH_Raven/Eitri Shadowmirk.txt"
+    }
+  ]
+}

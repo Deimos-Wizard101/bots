@@ -1,7 +1,7 @@
 {
   "zone": "Mirage",
   "world": "Mirage",
-  "count": 14,
+  "count": 11,
   "bots": [
     {
       "name": "Epic Jewel Farmer - epic",
@@ -24,16 +24,6 @@
       "path": "bots/Mirage/Epic Opal farm (Sand of Time).txt"
     },
     {
-      "name": "Forbidden Vault-Easy Amber Farm Mirage",
-      "zone": "Mirage",
-      "world": "Mirage",
-      "author": "Discord: t0xicw1zard",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Mirage/Forbidden Vault-Easy Amber Farm Mirage.txt"
-    },
-    {
       "name": "Fulgrite and Sandstone - FulguriteSandstone",
       "zone": "Mirage",
       "world": "Mirage",
@@ -52,26 +42,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Mirage/Fulgrite and Sandstone - FulguriteSandstone 1.txt"
-    },
-    {
-      "name": "Ghulture Couch Potato Bot (4 Players Only)",
-      "zone": "Mirage",
-      "world": "Mirage",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulture CPbot 4players.txt"
-    },
-    {
-      "name": "Ghulture Couch Potato Bot (4 Players Only)",
-      "zone": "Mirage",
-      "world": "Mirage",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Mirage/Ghulture Couch Potato Bot (4 Players Only) - ghulturescps.txt"
     },
     {
       "name": "King Art - Mirage Spellement Farm Dumoozid",

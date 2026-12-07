@@ -1,7 +1,7 @@
 {
   "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
   "world": "Darkmoor",
-  "count": 2,
+  "count": 3,
   "bots": [
     {
       "name": "Cantrip Chests - Darkmoor Cantrips Scholomance",
@@ -12,6 +12,16 @@
       "clients": "> 3",
       "description": "",
       "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Cantrip Chests - Darkmoor Cantrips Scholomance.txt"
+    },
+    {
+      "name": "Darkmoor Scholomance Heretical Academy pick up swords only",
+      "zone": "Darkmoor/DM_Z05_ScholomanceEntrance",
+      "world": "Darkmoor",
+      "author": "Discord: grave",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Darkmoor/DM_Z05_ScholomanceEntrance/Darkmoor Scholomance Heretical Academy pick up swords only.txt"
     },
     {
       "name": "Ichor bots Darkmoor",

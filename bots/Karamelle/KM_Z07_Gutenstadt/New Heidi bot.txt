@@ -1,0 +1,41 @@
+# @name: New Heidi bot
+# @zone: Karamelle/KM_Z07_Gutenstadt
+# @author: Discord: Small pasta dude
+# @format: bot
+# @clients: > 1
+
+mass buypotions ifneeded
+
+#getting health
+mass entitytp Health
+sleep .5
+mass entitytp Health
+sleep .5
+
+# teleport to dungeon sigil
+mass teleport XYZ(2265.7841796875, -4176.6806640625, 17.779693603515625)
+sleep 1
+
+# press X to enter sigil
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 
+mass sendkey X, 0.1
+
+# wait for zone change to Heidi's Hideout
+mass waitforzonechange to Karamelle/Interiors/KM_Z07_HeidisHideout
+sleep 1
+
+# start combat
+p1 tp closestmob
+sleep 2.0
+except p1 tp p1
+mass waitforcombat completion
+sleep 1
+
+# wait for you to leave Heidi's Hideout
+mass entitytp Health
+sleep .5
+mass entitytp Mana
+sleep 1
+mass tp XYZ(587.7750244140625, 6469.2001953125, 2.1998291015625)
+mass waitforzonechange to Karamelle/KM_Z07_Gutenstadt
+sleep 1

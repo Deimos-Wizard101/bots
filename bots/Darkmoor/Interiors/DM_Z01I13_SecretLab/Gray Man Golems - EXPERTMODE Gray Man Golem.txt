@@ -1,0 +1,317 @@
+###deimos_expertmode
+# @name: Gray Man Golems - EXPERTMODE Gray Man Golem
+# @zone: Darkmoor/Interiors/DM_Z01I13_SecretLab
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 1
+
+# set multi_client to True if you are using multi client; this makes p1 hitter and last in combat
+# run with all client(s) together and p1 directly on top of the sigil
+# for enter, fight, and exit; buys and uses potions, grabs wisps if they are there.
+# relies on tp closestmob. if you are not within range, add a teleport in the code. its within block combat.
+
+setvar multi_client = True
+# False by default; Caps matter for True and False
+
+block load_playstyle_1 {
+    loadplaystyle `
+        ### p1
+        {1} Feint
+        {2} Pass
+
+        ### p2
+        {1} any<blade>[Sharp] @ ally(2)
+        {2} Pass
+
+        ### p3
+        {1} any<blade> @ ally(2)
+        {2} Pass
+
+        ### p4
+        {1} Tempest[Epic]
+        {2} Tempest[Epic]
+    `
+}
+
+block load_playstyle_2 {
+    loadplaystyle `
+        ### p1
+        {1} Feint
+        {2} any<blade> @ ally(2)
+        {3} any<blade> @ ally(2)
+        {4} Pass
+
+        ### p2
+        {1} any<blade>[Sharp] @ ally(2)
+        {2} Feint[Potent] @ boss
+        {3} Pass
+        {4} Pass
+
+        ### p3
+        {1} any<blade>[Sharp] @ ally(2)
+        {2} Purge @ ally(2)
+        {3} Pass
+        {4} Pass
+
+        ### p4
+        {1} Frenzy
+        {2} Lord[Epic]
+        {3} Bats[Epic] @ boss
+        {4} Tempest
+    `
+}
+
+block load_playstyle_3 {
+    loadplaystyle `
+        ### p1
+        {1} Feint
+        {2} any<blade> @ ally(2)
+        {3} any<blade> @ ally(2)
+
+        ### p2
+        {1} any<blade>[Sharp] @ ally(2)
+        {2} any<blade> @ ally(2)
+        {3} any<blade> @ ally(2)
+
+        ### p3
+        {1} any<blade>[Sharp] @ ally(2)
+        {2} Purge @ ally(2)
+        {3} Pass
+
+        ### p4
+        {1} Frenzy
+        {2} Lord[Epic]
+        {3} Tempest[Epic]
+    `
+}
+
+block load {
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    while any loading {
+        sleep 0.1
+    }
+
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+        sleep 0.1
+    }
+
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block recall_marker {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+}
+
+block remove_marker {
+    sleep 1
+    cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    sleep 0.5
+
+    while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+        any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 1
+        any cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        sleep 3
+    }
+
+    sleep 0.1
+}
+
+block buypotions_ifneeded {
+    if any potioncount 0 {
+        call remove_marker
+        
+        if any potioncountabove 0 {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+            sleep 0.1
+        }
+
+        buypotions ifneeded
+        sleep 3
+        waitforfree
+    }
+}
+
+block sigil {
+    while p1 inrange "Teleport Semi Circle 4 Player Generic" {
+        usepotion 40 5
+        sleep 0.1
+        call buypotions_ifneeded
+        minustp XYZ(0, 0, 800)
+        sleep 1
+        plustp XYZ(0, 0, 800)
+        sendkey A, 0.1
+
+        times 5 {
+            if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                break
+            } else {
+                sleep 1
+            }
+        }
+
+        times 5 {
+            sendkey X
+            sleep 1
+        }
+
+        call load
+    }
+}
+
+block fallback {
+    while not sameplace {
+        sleep 2
+        call recall_marker
+        call load
+    }
+}
+
+block exit {
+    while not inrange "Teleport Semi Circle 4 Player Generic" {
+        sleep 2
+        call recall_marker
+        call load
+    }
+}
+
+block combat {
+    if sameplace {
+        if not inrange "Teleport Semi Circle 4 Player Generic" {
+            usepotion 40 5
+            sleep 0.1
+
+            times 10 {
+                if incombat {
+                    break
+                } else {
+                    # add the teleport in range of mob here if it is needed gamers
+
+                    if multi_client = True {
+                        except p1 tp closestmob
+                        sleep 0.7
+                    }
+
+                    p1 tp closestmob 
+
+                    times 2 {
+                        if incombat {
+                            break
+                        } else {
+                            sleep 1
+                        }
+                    }
+                }
+            }
+
+            if incombat {
+                waitforcombat completion
+                sleep 2
+                waitforfree
+            }
+
+            while any healthbelow 90% and sameany inrange "Health" {
+                sameany entitytp Health
+                sleep 0.5
+            }
+
+            while any manabelow 90% and sameany inrange "Mana" {
+                sameany entitytp Mana
+                sleep 0.5
+            }
+        }
+    }
+}
+
+# Bot
+# One time setup
+tp XYZ(3600.0, 5700.0, 273.851)
+
+if multi_client = True {
+    if samezone {
+        except p1 tp p1
+        sleep 1
+    }
+
+    if not sameplace {
+        print please put all clients in the same realm and zone, make sure p1 is atop the sigil.
+        kill
+    }
+}
+
+call remove_marker
+sleep 1
+
+while any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+    any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    sleep 2
+}
+
+# Main loop
+loop {
+    call sigil
+    call fallback
+    
+    sleep 1
+    waitforfree
+    call load_playstyle_1
+    call combat
+
+    # Lab Notes 1
+    until any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        tp XYZ(-100.0, 1000.0, 2.240)
+        sleep 1
+        minustp XYZ(0, 0, 800)
+        sleep 1
+    }
+
+    while any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sendkey X
+    }
+    
+    sleep 2
+    waitforfree
+
+    tp XYZ(3535.0, -500.0, 2.240)
+    sleep 2
+    waitforfree
+    call load_playstyle_2
+    call combat
+
+    # Lab Notes 2
+    until any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        tp XYZ(5500.0, 900.0, 2.240)
+        sleep 1
+        minustp XYZ(0, 0, 800)
+        sleep 1
+    }
+
+    while any windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        sendkey X
+    }
+
+    sleep 2
+    waitforfree
+
+    tp XYZ(8395.0, -525.0, 2.240)
+    sleep 2
+    waitforfree
+    call load_playstyle_3
+    call combat
+
+    call exit
+}

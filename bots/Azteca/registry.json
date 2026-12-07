@@ -1,7 +1,7 @@
 {
   "zone": "Azteca",
   "world": "Azteca",
-  "count": 14,
+  "count": 11,
   "bots": [
     {
       "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
@@ -12,16 +12,6 @@
       "clients": "== 2",
       "description": "",
       "path": "bots/Azteca/(EXPERTMODE) ARC 2 Main Quest Tree Bots - AztecaMainQuestTreeP2-Client.txt"
-    },
-    {
-      "name": "(EXPERTMODE) Axantho Crab LVL95+ Jewel Farming Bot",
-      "zone": "Azteca",
-      "world": "Azteca",
-      "author": "Discord: Cloudy",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Azteca/(EXPERTMODE) Axantho Crab LVL95+ Jewel Farming Bot.txt"
     },
     {
       "name": "(EXPERTMODE) Pierce Jewel Farm",
@@ -82,26 +72,6 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Azteca/Bone Dragon Azteca (SOLO).txt"
-    },
-    {
-      "name": "La Jefa Quetzal - La Jefa Quetzal - 2 PERSON",
-      "zone": "Azteca",
-      "world": "Azteca",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/Azteca/La Jefa Quetzal - La Jefa Quetzal - 2 PERSON.txt"
-    },
-    {
-      "name": "La Jefa Quetzal - La Jefa Quetzal - 4 PERSON",
-      "zone": "Azteca",
-      "world": "Azteca",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Azteca/La Jefa Quetzal - La Jefa Quetzal - 4 PERSON.txt"
     },
     {
       "name": "Potent TrapSharpen Blade TC Farming Bot",

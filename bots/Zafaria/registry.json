@@ -1,7 +1,7 @@
 {
   "zone": "Zafaria",
   "world": "Zafaria",
-  "count": 6,
+  "count": 5,
   "bots": [
     {
       "name": "Ultimate Training Points 2.0",
@@ -32,16 +32,6 @@
       "clients": "== 2",
       "description": "",
       "path": "bots/Zafaria/(EXPERTMODE) ARC 2 Main Quest Tree Bots - ZafariaMainQuestTreeP2-Client.txt"
-    },
-    {
-      "name": "Iklaw Warrior Bot",
-      "zone": "Zafaria",
-      "world": "Zafaria",
-      "author": "Discord: S〽ojo",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Zafaria/Iklaw Warrior Bot.txt"
     },
     {
       "name": "Khrysalis",

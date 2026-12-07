@@ -1,0 +1,37 @@
+{
+  "zone": "Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber",
+  "world": "Lemuria",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Scion of the Old One (Team Up)",
+      "zone": "Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber",
+      "world": "Lemuria",
+      "author": "Discord: Wade",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber/Scion of the Old One (Team Up).txt"
+    },
+    {
+      "name": "Scion of The Old One Farming (Merciless Wands + Merciless Hats)",
+      "zone": "Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber",
+      "world": "Lemuria",
+      "author": "Discord: lxghtend",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber/Scion of The Old One Farming (Merciless Wands + Merciless Hats).txt"
+    },
+    {
+      "name": "Scion of the Old One Team Up (Walking version)",
+      "zone": "Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber",
+      "world": "Lemuria",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Lemuria/Interiors/LM_Z00_I12_SynthesizerChamber/Scion of the Old One Team Up (Walking version).txt"
+    }
+  ]
+}

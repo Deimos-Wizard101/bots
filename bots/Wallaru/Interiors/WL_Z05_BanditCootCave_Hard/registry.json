@@ -1,0 +1,27 @@
+{
+  "zone": "Wallaru/Interiors/WL_Z05_BanditCootCave_Hard",
+  "world": "Wallaru",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Crash the Bandit Coot",
+      "zone": "Wallaru/Interiors/WL_Z05_BanditCootCave_Hard",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Wallaru/Interiors/WL_Z05_BanditCootCave_Hard/Crash the Bandit Coot.txt"
+    },
+    {
+      "name": "Solo Crash the Bandit Coot Farm",
+      "zone": "Wallaru/Interiors/WL_Z05_BanditCootCave_Hard",
+      "world": "Wallaru",
+      "author": "Discord: mat²",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Wallaru/Interiors/WL_Z05_BanditCootCave_Hard/Solo Crash the Bandit Coot Farm.txt"
+    }
+  ]
+}

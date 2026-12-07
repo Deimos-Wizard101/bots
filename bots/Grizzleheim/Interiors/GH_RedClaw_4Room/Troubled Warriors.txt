@@ -1,0 +1,81 @@
+###deimos_expertmode
+# @name: Troubled Warriors
+# @zone: Grizzleheim/Interiors/GH_RedClaw_4Room
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 1
+
+block load {
+    loop {
+        if not p1 loading {
+            sleep 0.5
+            break
+        }
+    }
+}
+block go_to_pass {
+    if p1 inzone Grizzleheim/GH_MainHub {
+        loop {
+            if p1 inzone Grizzleheim/GH_Hero {
+                break
+            }
+            if p1 inzone Grizzleheim/GH_MainHub {
+                p1 tp XYZ(9466.931640625, 3819.51513671875, 556.0496826171875)
+            }
+            if p1 inzone Grizzleheim/GH_MainHub {
+                p1 tp XYZ(10680.91796875, 3753.492431640625, 503.9217224121094)
+                sleep 1
+            }
+        }
+        call load 
+    }
+}
+block farming {
+    block health_check {
+       if p1 healthbelow 51% {
+            while p1 inrange "KT_WispHealth" {
+                until p1 health 100% {
+                    p1 entitytp KT_WispHealth
+                }
+            } 
+       }
+    }
+    call health_check
+    block mana_check {
+        if p1 manabelow 20% {
+            while not p1 inzone Grizzleheim/GH_MainHub {
+                p1 sendkey END, 0.1
+            }
+            call load
+            while p1 inrange "WC_WispMana" {
+                until p1 mana 100% {
+                    p1 entitytp WC_WispMana
+                }
+            }
+        }
+    }
+    call mana_check
+    block battling {
+        if p1 inzone Grizzleheim/GH_Hero {
+            while not p1 hasxyz XYZ(-1698.7498779296875, 2330.46484375, 502.15771484375) {
+                p1 tp XYZ(-1698.7498779296875, 2330.46484375, 502.15771484375)
+            }
+        }
+        if p1 inrange "GH-Bear-Scout-1-R3" {
+            while not p1 incombat {
+                p1 entitytp GH-Bear-Scout-1-R3
+            }
+            if p1 incombat {
+                p1 waitforcombat completion
+                sleep 1
+                p1 sendkey D, 1
+                p1 sendkey A, 1
+            }
+        }
+    }
+    call battling
+}
+
+# Bot 
+call go_to_pass
+call farming

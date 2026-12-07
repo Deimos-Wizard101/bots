@@ -1,0 +1,205 @@
+###deimos_expertmode
+# @name: The Monster CM Farm 4 Clients 3 Round Strat ( Dev Branch Only, for now)
+# @zone: Marleybone/G14_Gauntlet/MB_G14_ThroneRoomB
+# @author: Discord: 1stalen
+# @format: expertmode
+# @clients: > 4
+
+#CHALLENGE MODE 4 Clients Barkingham Spellments BOT 
+#Must be this Playstyle with p4 max fire stats or Storm cosplaying MAX Fire.
+# IMPORTANT !!!!!!!!!!!!!! RESOLUTION MUST BE 953 X 530
+### Combat on
+block playstyle {
+    loadplaystyle `
+### p1
+{1} pass
+wyldfire
+any<trap> @ boss
+### p2
+{1} pass
+{2} pass
+any<trap> @ boss
+### p3
+{1} pass
+{2} pass
+any<trap> @ boss
+### p4
+{1} pass
+{2} pass
+phoenix @ boss
+    `
+}
+# =========================
+# WAIT FOR FREE
+# =========================
+block waitforfree {
+    times 200 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowvisible ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] {
+        sleep 0.1
+    }
+    sleep 0.5
+}
+# =========================
+# COMBAT
+# =========================
+block combat {
+    times 100 {
+        if incombat {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    if incombat {
+        call playstyle
+        waitforcombat completion
+        waitforfree
+    }
+}
+# =========================
+# RECALL
+# =========================
+block recall {
+    while any windowvisible ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton', 'txtRecallTimer'] {
+        sleep 1
+    }
+    times 3 {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    }
+    call waitforfree
+}
+# =========================
+# SIGIL
+# =========================
+block sigil {
+    if inzone Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard {
+        if any manabelow 20% {
+            times 3 {
+                sameany entitytp mana
+                sleep 0.5
+            }
+        }
+        if any manaabove 10% {
+            sameany minustp XYZ(0, 0, 800)
+            sleep 1 
+            sameany tp XYZ(2831.781, -6295.776, -4823.624)
+        }
+        until windowvisible ['WorldView', 'NPCRangeWin', 'sigilModeToggleButton'] {
+            sleep 0.1
+        }
+        clickwindow ['WorldView', 'NPCRangeWin', 'sigilModeToggleButton']
+        sleep 0.5
+        times 10 {
+            sendkey X, .1
+        }
+        call waitforfree 
+    }
+}
+# =========================
+# SAME PLACE CHECK
+# =========================
+block check {
+    times 50 {
+        if sameplace {
+            break
+        } else {
+            print ouch
+            sleep 0.1
+        }
+    }
+    if not sameplace {
+        if any inzone Marleybone/G14_Gauntlet/MB_G14_ThroneRoomB_Challenge {
+            while not sameany windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                sameany minustp XYZ(0, 0, 800)
+                sleep 1
+                sameany tp XYZ(45.267, -4874.777, 1.500)
+                sleep 2
+            }
+            while any windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                sameany clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+            }
+            call waitforfree
+        }
+    }
+}
+# =========================
+# FIGHT
+# =========================
+block fight { 
+    if inzone Marleybone/G14_Gauntlet/MB_G14_ThroneRoomB_Challenge {
+        if any inrange "G14-BP-Monster_Katzenstein_A_01" {
+            if any healthbelow 1% {
+                print Trying is Dying
+                return
+            } 
+            p1 tp XYZ(104.628, -3817.540, 1.500)
+            until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                sleep 0.1
+            }
+            times 2 {
+                p1 sendkey X .1 
+            }
+            if p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                times 3 {
+                    p1 sendkey X .1
+                    until p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+                        sleep 0.1
+                    }  
+                    p1 click 492 228
+                    until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                        sleep 0.1
+                    } 
+                }
+            }
+            sleep 0.5
+            p1 entitytp G14-BP-Monster_Katzenstein_A_01
+            sleep 1
+            p2 entitytp G14-BP-Monster_Katzenstein_A_01
+            sleep 1
+            p3 entitytp G14-BP-Monster_Katzenstein_A_01
+            sleep 1
+            p4 entitytp G14-BP-Monster_Katzenstein_A_01
+            call combat
+        }
+        sleep 1
+        if not incombat {  
+            while not windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                if not inrange "G14-BP-Monster_Katzenstein_A_01" {    
+                    minustp XYZ(0, 0, 800)
+                    sleep 1
+                    tp XYZ(45.267, -4874.777, 1.500)
+                    print didnt Die
+                    break
+                }
+                print died
+                minustp XYZ(0, 0, 800)
+                sleep 1
+                tp XYZ(45.267, -4874.777, 1.500)
+                sleep 2
+            }
+            if windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                times 3 {
+                    clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                }
+            } 
+            call waitforfree
+        }
+    }
+}
+
+# ===============================================================================#
+#                                   BOT SETUP                                    #
+# ===============================================================================#
+usepotion 10 5
+call sigil
+call check
+call fight

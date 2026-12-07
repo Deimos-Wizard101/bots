@@ -1,7 +1,7 @@
 {
   "zone": "Khrysalis/KR_Z12_ShadowPalace",
   "world": "Khrysalis",
-  "count": 5,
+  "count": 6,
   "bots": [
     {
       "name": "Archmagus Lorcan (5-7 spellements per run) 4p",
@@ -52,6 +52,16 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Moros' Tree Roots bot (9 spellements of all schools per run) 4P.txt"
+    },
+    {
+      "name": "Tree Root bot",
+      "zone": "Khrysalis/KR_Z12_ShadowPalace",
+      "world": "Khrysalis",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Khrysalis/KR_Z12_ShadowPalace/Tree Root bot.txt"
     }
   ]
 }

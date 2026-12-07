@@ -1,7 +1,7 @@
 {
   "zone": "Mirage/MR_Z00_Hub",
   "world": "Mirage",
-  "count": 6,
+  "count": 8,
   "bots": [
     {
       "name": "Fulgurite and Sandstone",
@@ -12,6 +12,26 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/Mirage/MR_Z00_Hub/Fulgurite and Sandstone - Fulgurite - Caravan.txt"
+    },
+    {
+      "name": "Ghulture Couch Potato Bot (4 Players Only)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/Ghulture Couch Potato Bot (4 Players Only) - ghulture CPbot 4players.txt"
+    },
+    {
+      "name": "Ghulture Couch Potato Bot (4 Players Only)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Mirage/MR_Z00_Hub/Ghulture Couch Potato Bot (4 Players Only) - ghulturescps.txt"
     },
     {
       "name": "Ghulture Farm",

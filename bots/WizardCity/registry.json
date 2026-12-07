@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity",
   "world": "WizardCity",
-  "count": 42,
+  "count": 37,
   "bots": [
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -94,16 +94,6 @@
       "path": "bots/WizardCity/Deckathalon Floor (1-4).txt"
     },
     {
-      "name": "Foulgaze",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/Foulgaze.txt"
-    },
-    {
       "name": "General Akillies",
       "zone": "WizardCity",
       "world": "WizardCity",
@@ -154,36 +144,6 @@
       "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p4.txt"
     },
     {
-      "name": "Lord Nightshade",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/Lord Nightshade.txt"
-    },
-    {
-      "name": "Lord Nightshade Bot (Farming)",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: bratsche",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) - Event Drops - Wizard City - Lord Nightshade BOSS - Stormdrain Tower Sigil.txt"
-    },
-    {
-      "name": "Lord Nightshade Bot (Farming)",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: bratsche",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/WizardCity/Lord Nightshade Bot (Farming) - lordnightshade.txt"
-    },
-    {
       "name": "Titanium- Steel- Brass - ConstanceWindsong",
       "zone": "WizardCity",
       "world": "WizardCity",
@@ -232,16 +192,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Wizard City Lost Pages Farmer.txt"
-    },
-    {
-      "name": "Wizard City Telegraph BOX",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: Hoss",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/Wizard City Telegraph BOX.txt"
     },
     {
       "name": "Wizard City Zeke Bot",

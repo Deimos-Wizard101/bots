@@ -1,18 +1,8 @@
 {
   "zone": "Karamelle",
   "world": "Karamelle",
-  "count": 12,
+  "count": 10,
   "bots": [
-    {
-      "name": "Heidi Bot",
-      "zone": "Karamelle",
-      "world": "Karamelle",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Karamelle/Heidi Bot.txt"
-    },
     {
       "name": "Karamelle",
       "zone": "Karamelle",
@@ -42,16 +32,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Karamelle/Karamelle ZekeEloise Bot.txt"
-    },
-    {
-      "name": "New Heidi bot",
-      "zone": "Karamelle",
-      "world": "Karamelle",
-      "author": "Discord: Small pasta dude",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Karamelle/New Heidi bot.txt"
     },
     {
       "name": "Parchment Bot (Sweetzburg, Karamelle)",

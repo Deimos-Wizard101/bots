@@ -1,7 +1,7 @@
 {
   "zone": "MooShu/MS_Hub",
   "world": "MooShu",
-  "count": 8,
+  "count": 9,
   "bots": [
     {
       "name": "Do Daga Feb 2025",
@@ -82,6 +82,16 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/MooShu/MS_Hub/Jade Oni (Solo & 2P Farm) - jade oni solo farm.txt"
+    },
+    {
+      "name": "Jade oni SCALED by Mon the goat",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: trevor",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Jade oni SCALED by Mon the goat.txt"
     }
   ]
 }

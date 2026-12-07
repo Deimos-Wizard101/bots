@@ -1,7 +1,7 @@
 {
   "zone": "Marleybone",
   "world": "Marleybone",
-  "count": 17,
+  "count": 11,
   "bots": [
     {
       "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
@@ -34,26 +34,6 @@
       "path": "bots/Marleybone/Cantrip Chest.txt"
     },
     {
-      "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
-      "zone": "Marleybone",
-      "world": "Marleybone",
-      "author": "Discord: Kuriisa",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements) - Jacques the Scratcher.txt"
-    },
-    {
-      "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
-      "zone": "Marleybone",
-      "world": "Marleybone",
-      "author": "Discord: Kuriisa",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Marleybone/Jacques the Scratcher. (Rank 1-4 Spellements) - Jacques.txt"
-    },
-    {
       "name": "Marleybone - Counterweight Scrap IronMistwood",
       "zone": "Marleybone",
       "world": "Marleybone",
@@ -84,16 +64,6 @@
       "path": "bots/Marleybone/Monster ( COMPLETED).txt"
     },
     {
-      "name": "Old Smokey",
-      "zone": "Marleybone",
-      "world": "Marleybone",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Marleybone/Old Smokey.txt"
-    },
-    {
       "name": "Scrap Iron",
       "zone": "Marleybone",
       "world": "Marleybone",
@@ -104,26 +74,6 @@
       "path": "bots/Marleybone/Scrap Iron.txt"
     },
     {
-      "name": "Smogger",
-      "zone": "Marleybone",
-      "world": "Marleybone",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Marleybone/Smogger.txt"
-    },
-    {
-      "name": "Spike the Crusher and Meowiarty Bot (Solo)",
-      "zone": "Marleybone",
-      "world": "Marleybone",
-      "author": "Discord: Ëmîłįã",
-      "format": "bot",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Marleybone/Spike the Crusher and Meowiarty Bot (Solo).txt"
-    },
-    {
       "name": "Spiritual Spellements Rank 1-4 (Meowiarty)",
       "zone": "Marleybone",
       "world": "Marleybone",
@@ -132,16 +82,6 @@
       "clients": "== 4",
       "description": "",
       "path": "bots/Marleybone/Spiritual Spellements Rank 1-4 (Meowiarty).txt"
-    },
-    {
-      "name": "The Monster CM Farm 4 Clients 3 Round Strat ( Dev Branch Only, for now)",
-      "zone": "Marleybone",
-      "world": "Marleybone",
-      "author": "Discord: 1stalen",
-      "format": "expertmode",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/Marleybone/The Monster CM Farm 4 Clients 3 Round Strat ( Dev Branch Only, for now).txt"
     },
     {
       "name": "Tier 1-4 Spellements - Jacques",

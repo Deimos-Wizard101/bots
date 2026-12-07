@@ -1,0 +1,93 @@
+# @name: Castle Darkmoor MASTERY AMULET (Duel Box)
+# @zone: G14_DM/DM_Z01_CastleDarkmoor
+# @author: Discord: Pluto
+# @format: bot
+# @clients: > 2
+
+# castle darkmoor
+# Make sure you begin in Darkmoor commons area
+# sigil
+
+mass tp XYZ(-74.97440338134766, 40.6796875, -1.1817626953125)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+# howling chaney
+
+mass walkto XYZ(22.165781021118164, -1945.1947021484375, 2.172576904296875)
+sleep 2
+p1 tp closestmob
+sleep 1
+p2 tp p1
+mass waitforcombat completion
+p1 entitytp Health
+sleep 1
+p1 entitytp Health
+sleep 1
+p1 entitytp Mana
+sleep 1
+p2 entitytp Health
+sleep 1
+p2 entitytp Health
+sleep 1
+p2 entitytp Mana
+sleep 1
+mass tp XYZ(8.419302940368652, 3220.345703125, 506.143310546875)
+mass walkto XYZ(-52.842041015625, 4044.8447265625, 506.143310546875)
+mass waitforzonechange completion
+sleep 2
+
+# sir blackwater
+
+p1 tp closestmob
+sleep 1
+p2 tp p1
+mass waitforcombat completion
+mass tp XYZ(-22.46691131591797, 2558.522216796875, 1.894683837890625)
+mass walkto XYZ(-8.771477699279785, 3383.323486328125, 1.89471435546875)
+mass waitforzonechange completion
+sleep 2
+
+# stone key
+
+mass tp XYZ(-564.3925170898438, -235.62586975097656, 400.19976806640625)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass walkto XYZ(-659.6076049804688, -302.0965881347656, 400.1996154785156)
+mass waitforzonechange completion
+sleep 2
+
+# chest
+
+mass tp XYZ(-128.80487060546875, -132.57797241210938, 45.2391357421875)
+sleep 4
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 5
+
+# teleport to main area
+mass sendkey END
+mass waitforzonechange completion
+p1 entitytp Health
+sleep 1
+p1 entitytp Health
+sleep 1
+p1 entitytp Mana
+sleep 1
+p2 entitytp Health
+sleep 1
+p2 entitytp Health
+sleep 1
+p2 entitytp Mana
+sleep 4

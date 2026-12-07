@@ -1,0 +1,58 @@
+# @name: Spike the Crusher and Meowiarty Bot (Solo)
+# @zone: Marleybone/MB_BigBen/MB_BigBen
+# @author: Discord: Ëmîłįã
+# @format: bot
+# @clients: == 1
+
+mass usepotion 25 15
+
+# This teleports you to Gearhead (Floor 6)
+p1 teleport XYZ(18351.767578125, 20970.6953125, -202.74778747558594)
+p1 waitforcombat completion
+
+# This teleports you to the first milk and spills it (Floor 6)
+p1 teleport XYZ(19663.4609375, 21306.384765625, -202.74842834472656)
+sleep 1
+p1 sendkey X, 0.1
+p1 waitfordialogue
+p1 sendkey SPACEBAR, 0.1
+
+# This teleports you to the second milk and spills it (Floor 10)
+p1 teleport XYZ(-10463.6640625, 10868.861328125, -202.73138427734375)
+sleep 1
+p1 sendkey X, 0.1
+p1 waitfordialogue completion
+p1 sendkey SPACEBAR, 0.1
+
+# This teleports you to the third milk and spills it (Floor 13)
+p1 teleport XYZ(19578.404296875, 10693.408203125, -202.7490234375)
+sleep 1
+p1 sendkey X, 0.1 
+p1 waitfordialogue completion
+p1 sendkey SPACEBAR, 0.1
+
+# This teleports you to the Potbellies and Spike the Crusher (Floor 14)
+p1 teleport XYZ(23605.69140625, 11968.2451171875, -202.7510986328125)
+p1 waitforcombat completion
+p1 teleport XYZ(22367.8359375, 12029.5615234375, -202.98422241210938)
+p1 waitfordialogue
+p1 sendkey SPACEBAR, 0.1 
+p1 teleport XYZ(24993.28515625, 12123.38671875, -202.75184631347656)
+p1 waitforcombat completion
+
+# This teleports you to Meowiarty
+p1 teleport XYZ(-0.8941364884376526, -555.696044921875, -279.1181945800781)
+p1 waitforcombat completion
+
+# This teleports you out of Big Ben
+p1 teleport XYZ(-32077.9453125, 21012.25, -192.9477081298828)
+p1 waitforzonechange from Marleybone/MB_BigBen/MB_BigBen
+
+# This makes you re-enter the Big Ben sigil
+p1 walkto XYZ(-0.0658416673541069, 4456.228515625, -350.0277099609375)
+sleep 1
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+p1 sendkey X 0.1
+
+p1 waitforzonechange from Marleybone/MB_BigBen/MB_Museum

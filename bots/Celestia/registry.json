@@ -1,28 +1,8 @@
 {
   "zone": "Celestia",
   "world": "Celestia",
-  "count": 21,
+  "count": 18,
   "bots": [
-    {
-      "name": "Achaelos",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: Ta'Den",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Celestia/Achaelos.txt"
-    },
-    {
-      "name": "Achaelos Badge Farm",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: manny",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Celestia/Achaelos Badge Farm.txt"
-    },
     {
       "name": "Big Salgo",
       "zone": "Celestia",
@@ -152,16 +132,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/Queen Calpyso Badge Farm.txt"
-    },
-    {
-      "name": "Queen Calypso",
-      "zone": "Celestia",
-      "world": "Celestia",
-      "author": "Discord: IdealUsername",
-      "format": "expertmode",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Celestia/Queen Calypso.txt"
     },
     {
       "name": "Shell Peral Kelp Chest Farm",

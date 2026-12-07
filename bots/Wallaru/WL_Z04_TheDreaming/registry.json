@@ -1,7 +1,7 @@
 {
   "zone": "Wallaru/WL_Z04_TheDreaming",
   "world": "Wallaru",
-  "count": 1,
+  "count": 3,
   "bots": [
     {
       "name": "Freddie Kroaker",
@@ -12,6 +12,26 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Wallaru/WL_Z04_TheDreaming/Freddie Kroaker.txt"
+    },
+    {
+      "name": "Freddie Kroaker - freddie",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Freddie Kroaker - freddie.txt"
+    },
+    {
+      "name": "Freddie Kroaker - freddy",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Freddie Kroaker - freddy.txt"
     }
   ]
 }

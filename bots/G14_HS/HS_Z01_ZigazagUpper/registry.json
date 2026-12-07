@@ -1,7 +1,7 @@
 {
   "zone": "G14_HS/HS_Z01_ZigazagUpper",
   "world": "G14_HS",
-  "count": 4,
+  "count": 5,
   "bots": [
     {
       "name": "4p House of Scales Bot [Ammit + Bellosh] (DESYNC FIX)",
@@ -12,6 +12,16 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/G14_HS/HS_Z01_ZigazagUpper/4p House of Scales Bot [Ammit + Bellosh] (DESYNC FIX).txt"
+    },
+    {
+      "name": "House of Scales",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales.txt"
     },
     {
       "name": "House of scales (team up)",

@@ -1,7 +1,7 @@
 {
   "zone": "Krokotopia",
   "world": "Krokotopia",
-  "count": 13,
+  "count": 12,
   "bots": [
     {
       "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
@@ -62,16 +62,6 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Krokotopia/Full Auto Krokotopia Beetle Collector.txt"
-    },
-    {
-      "name": "House of Scales",
-      "zone": "Krokotopia",
-      "world": "Krokotopia",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/Krokotopia/House of Scales.txt"
     },
     {
       "name": "Krokotopia Zeke Bot",

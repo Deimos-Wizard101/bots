@@ -1,0 +1,27 @@
+{
+  "zone": "Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom",
+  "world": "Khrysalis",
+  "count": 2,
+  "bots": [
+    {
+      "name": "morganthe (khrysalis) (p1 set to go in battle first)",
+      "zone": "Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom",
+      "world": "Khrysalis",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom/morganthe (khrysalis) (p1 set to go in battle first).txt"
+    },
+    {
+      "name": "Morganthe Bot",
+      "zone": "Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom",
+      "world": "Khrysalis",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Khrysalis/Interiors/KR_Z12_I04_MorgantheBossRoom/Morganthe Bot.txt"
+    }
+  ]
+}

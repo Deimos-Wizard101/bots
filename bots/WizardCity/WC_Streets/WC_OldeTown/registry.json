@@ -1,8 +1,18 @@
 {
   "zone": "WizardCity/WC_Streets/WC_OldeTown",
   "world": "WizardCity",
-  "count": 3,
+  "count": 5,
   "bots": [
+    {
+      "name": "Foulgaze",
+      "zone": "WizardCity/WC_Streets/WC_OldeTown",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_OldeTown/Foulgaze (2).txt"
+    },
     {
       "name": "Foulgaze",
       "zone": "WizardCity/WC_Streets/WC_OldeTown",
@@ -32,6 +42,16 @@
       "clients": "==1",
       "description": "# PublishTest1\nThis is a test of the Deimos bot registry system.",
       "path": "bots/WizardCity/WC_Streets/WC_OldeTown/PublishTest1.txt"
+    },
+    {
+      "name": "Wizard City Telegraph BOX",
+      "zone": "WizardCity/WC_Streets/WC_OldeTown",
+      "world": "WizardCity",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_OldeTown/Wizard City Telegraph BOX.txt"
     }
   ]
 }

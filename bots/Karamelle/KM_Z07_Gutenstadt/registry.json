@@ -1,0 +1,27 @@
+{
+  "zone": "Karamelle/KM_Z07_Gutenstadt",
+  "world": "Karamelle",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Heidi Bot",
+      "zone": "Karamelle/KM_Z07_Gutenstadt",
+      "world": "Karamelle",
+      "author": "Discord: Deleted User",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Karamelle/KM_Z07_Gutenstadt/Heidi Bot.txt"
+    },
+    {
+      "name": "New Heidi bot",
+      "zone": "Karamelle/KM_Z07_Gutenstadt",
+      "world": "Karamelle",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Karamelle/KM_Z07_Gutenstadt/New Heidi bot.txt"
+    }
+  ]
+}

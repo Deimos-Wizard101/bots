@@ -1,18 +1,8 @@
 {
   "zone": "Darkmoor",
   "world": "Darkmoor",
-  "count": 18,
+  "count": 13,
   "bots": [
-    {
-      "name": "Castle Darkmoor MASTERY AMULET (Duel Box)",
-      "zone": "Darkmoor",
-      "world": "Darkmoor",
-      "author": "Discord: Pluto",
-      "format": "bot",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/Darkmoor/Castle Darkmoor MASTERY AMULET (Duel Box).txt"
-    },
     {
       "name": "CM Heirophant",
       "zone": "Darkmoor",
@@ -44,16 +34,6 @@
       "path": "bots/Darkmoor/Darkmoor [NEW!].txt"
     },
     {
-      "name": "Darkmoor Scholomance Heretical Academy pick up swords only",
-      "zone": "Darkmoor",
-      "world": "Darkmoor",
-      "author": "Discord: grave",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/Darkmoor/Darkmoor Scholomance Heretical Academy pick up swords only.txt"
-    },
-    {
       "name": "Darkmoor Zeke + Eloise",
       "zone": "Darkmoor",
       "world": "Darkmoor",
@@ -72,36 +52,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Darkmoor/Darkmoor Zeke + Eloise - darkmoorsleeps.txt"
-    },
-    {
-      "name": "Gray Man Golems - EXPERTMODE Gray Man Golem",
-      "zone": "Darkmoor",
-      "world": "Darkmoor",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Darkmoor/Gray Man Golems - EXPERTMODE Gray Man Golem.txt"
-    },
-    {
-      "name": "Gray Man Golems - medicinalsGrayMan",
-      "zone": "Darkmoor",
-      "world": "Darkmoor",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Darkmoor/Gray Man Golems - medicinalsGrayMan.txt"
-    },
-    {
-      "name": "Headless Horseman",
-      "zone": "Darkmoor",
-      "world": "Darkmoor",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/Darkmoor/Headless Horseman.txt"
     },
     {
       "name": "Hierophant",

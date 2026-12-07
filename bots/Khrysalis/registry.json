@@ -1,7 +1,7 @@
 {
   "zone": "Khrysalis",
   "world": "Khrysalis",
-  "count": 18,
+  "count": 15,
   "bots": [
     {
       "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
@@ -132,36 +132,6 @@
       "clients": "== 4",
       "description": "",
       "path": "bots/Khrysalis/Lorcan.txt"
-    },
-    {
-      "name": "morganthe (khrysalis) (p1 set to go in battle first)",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: unfilteredwater {retired member}",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Khrysalis/morganthe (khrysalis) (p1 set to go in battle first).txt"
-    },
-    {
-      "name": "Morganthe Bot",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: Small pasta dude",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Khrysalis/Morganthe Bot.txt"
-    },
-    {
-      "name": "Tree Root bot",
-      "zone": "Khrysalis",
-      "world": "Khrysalis",
-      "author": "Discord: Small pasta dude",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Khrysalis/Tree Root bot.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

@@ -1,0 +1,205 @@
+###deimos_expertmode
+# @name: Lord Nightshade Bot (Farming)
+# @zone: WizardCity/WC_Streets/WC_HauntedCave
+# @author: Discord: bratsche
+# @format: expertmode
+# @clients: == 4
+
+#COMBAT (ON).
+#START ANYWHERE IN WIZARD CITY.
+#SUPPORTS P1 TO P4.
+#USE SIGIL GROUP.
+
+
+#REMOVE HASHTAGS TO USE CUSTOM PLAYSTYLE (DONT TOUCH).
+#loadplaystyle `
+#PLAYSTYLE
+#`
+
+
+
+
+
+block load {
+             p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+          times 10 {
+                     p1:p2:p3:p4 sendkey X, .1
+}
+
+sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, .1
+
+}
+
+
+
+
+
+block sigil {
+#POTION
+p1:p2:p3:p4 buypotions ifneeded
+p1:p2:p3:p4 waitforfree
+
+if p1 healthbelow 30% {
+     p1 usepotion
+}
+if p2 healthbelow 30% {
+     p2 usepotion
+}
+if p3 healthbelow 30% {
+     p3 usepotion
+}
+if p4 healthbelow 30% {
+     p4 usepotion
+}
+
+if p1 manabelow 5% {
+     p1 usepotion
+}
+if p2 manabelow 5% {
+     p2 usepotion
+}
+if p3 manabelow 5% {
+     p3 usepotion
+}
+if p4 manabelow 5% {
+     p4 usepotion
+}
+
+
+
+#HAUNTED CAVE
+if not p1:p2:p3:p4 inzone WizardCity/WC_Streets/WC_HauntedCave {
+                                                                 #COMMONS
+                                                                 until p1:p2:p3:p4 inzone WizardCity/WC_Hub {
+                                                                                                              p1:p2:p3:p4 sendkey END, .1
+                                                                                                              p1:p2:p3:p4 waitforfree
+ }
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+#TO SHOPPING DISTRICT
+ times 2 {
+                                                                 p1:p2:p3:p4 tp XYZ(1356.672, -3694.720, -27.992)
+ }
+                                                                 call load
+#TO OLDE TOWN
+ times 2 {
+                                                                 p1:p2:p3:p4 tp XYZ(-5938.229, -3279.129, -29.363)
+ }
+                                                                 call load
+#TO TRITON AVENUE
+ times 2 {
+                                                                 p1:p2:p3:p4 tp XYZ(-7454.879, -412.555, -1397.835)
+ }
+                                                                 call load
+#TO ZONE
+ times 2 {
+                                                                 p1:p2:p3:p4 tp XYZ(-37005.097, 2916.488, 1.229)
+ }
+                                                                 call load
+
+}
+
+
+
+#SIGIL
+while not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+while not p1:p2:p3:p4 hasxyz XYZ(9475.322, 11235.339, -133.645) {
+ times 2 {
+                                                                  p1:p2:p3:p4 tp XYZ(9475.322, 11235.339, -133.645)
+ }
+}
+
+ p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p1:p2:p3:p4 sendkey X, .1
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+ call x
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone WizardCity/WC_Streets/Interiors/WC_HauntedCave_T1 {
+                                                                                 sleep .25
+}
+
+
+
+#FIGHT
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1 tp XYZ(-104.812, -245.243, 4.500)  
+                                 sleep .25                             
+                                 p2 tp XYZ(-104.812, -245.243, 4.500)
+                                 p3 tp XYZ(-104.812, -245.243, 4.500)
+                                 p4 tp XYZ(-104.812, -245.243, 4.500)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+
+
+#WISP
+if any manabelow 50% {  
+   times 2 {
+                      p1:p2:p3:p4 entitytp health
+                      p1:p2:p3:p4 entitytp mana
+ }
+} elif any healthbelow 70% {
+    times 2 {
+                            p1:p2:p3:p4 entitytp health
+                            p1:p2:p3:p4 entitytp mana
+ }
+}
+
+
+
+#EXIT
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+while not p1:p2:p3:p4 hasxyz XYZ(-1311.760, 3.911, 4.499) {
+ times 2 {
+                                                            p1:p2:p3:p4 tp XYZ(-1311.760, 3.911, 4.499)
+ }
+}
+
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone WizardCity/WC_Streets/WC_HauntedCave {
+                                                                    sleep .25
+}
+
+}
+
+
+
+
+
+#####START HERE#####
+call sigil

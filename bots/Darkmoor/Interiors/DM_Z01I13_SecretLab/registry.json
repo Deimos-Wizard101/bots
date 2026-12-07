@@ -1,0 +1,27 @@
+{
+  "zone": "Darkmoor/Interiors/DM_Z01I13_SecretLab",
+  "world": "Darkmoor",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Gray Man Golems - EXPERTMODE Gray Man Golem",
+      "zone": "Darkmoor/Interiors/DM_Z01I13_SecretLab",
+      "world": "Darkmoor",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/Interiors/DM_Z01I13_SecretLab/Gray Man Golems - EXPERTMODE Gray Man Golem.txt"
+    },
+    {
+      "name": "Gray Man Golems - medicinalsGrayMan",
+      "zone": "Darkmoor/Interiors/DM_Z01I13_SecretLab",
+      "world": "Darkmoor",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/Interiors/DM_Z01I13_SecretLab/Gray Man Golems - medicinalsGrayMan.txt"
+    }
+  ]
+}

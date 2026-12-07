@@ -1,7 +1,7 @@
 {
   "zone": "MooShu",
   "world": "MooShu",
-  "count": 19,
+  "count": 16,
   "bots": [
     {
       "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
@@ -44,16 +44,6 @@
       "path": "bots/MooShu/Cantrip Chest Mooshu.txt"
     },
     {
-      "name": "Jade oni SCALED by Mon the goat",
-      "zone": "MooShu",
-      "world": "MooShu",
-      "author": "Discord: trevor",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/MooShu/Jade oni SCALED by Mon the goat.txt"
-    },
-    {
       "name": "Mooshu",
       "zone": "MooShu",
       "world": "MooShu",
@@ -82,16 +72,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/Mooshu Zeke Bot.txt"
-    },
-    {
-      "name": "Oakheart - Village of Sorrow (Mooshu) - FarmBot 1-4 Players - Cool Stich Gear and Wooden Keys Drop",
-      "zone": "MooShu",
-      "world": "MooShu",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/MooShu/Oakheart - Village of Sorrow (Mooshu) - FarmBot 1-4 Players - Cool Stich Gear and Wooden K.txt"
     },
     {
       "name": "Oyotomi",
@@ -162,16 +142,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/Tier 1-5 Elemental Spellements Farm.txt"
-    },
-    {
-      "name": "Yakedo",
-      "zone": "MooShu",
-      "world": "MooShu",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 2",
-      "description": "",
-      "path": "bots/MooShu/Yakedo.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

@@ -1,7 +1,7 @@
 {
   "zone": "Grizzleheim",
   "world": "Grizzleheim",
-  "count": 13,
+  "count": 9,
   "bots": [
     {
       "name": "(EXPERTMODE) Grizzleheim Main Quest Tree",
@@ -12,36 +12,6 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Grizzleheim/(EXPERTMODE) Grizzleheim Main Quest Tree - EXPERTMODE GrizzleheimMainQuestTree SOLO.txt"
-    },
-    {
-      "name": "(EXPERTMODE)Troubled Warrior Couch Potato Farm",
-      "zone": "Grizzleheim",
-      "world": "Grizzleheim",
-      "author": "Discord: def3c",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Grizzleheim/(EXPERTMODE)Troubled Warrior Couch Potato Farm.txt"
-    },
-    {
-      "name": "Asrik widebelt (optimized mass gold farming)",
-      "zone": "Grizzleheim",
-      "world": "Grizzleheim",
-      "author": "Discord: jack",
-      "format": "bot",
-      "clients": "> 2",
-      "description": "",
-      "path": "bots/Grizzleheim/Asrik widebelt (optimized mass gold farming).txt"
-    },
-    {
-      "name": "Eitri Shadowmirk",
-      "zone": "Grizzleheim",
-      "world": "Grizzleheim",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Grizzleheim/Eitri Shadowmirk.txt"
     },
     {
       "name": "Grizzleheim",
@@ -102,16 +72,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Grizzleheim/Shatter TC Farming for Azteca Raid.txt"
-    },
-    {
-      "name": "Troubled Warriors",
-      "zone": "Grizzleheim",
-      "world": "Grizzleheim",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Grizzleheim/Troubled Warriors.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

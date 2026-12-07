@@ -1,0 +1,17 @@
+{
+  "zone": "Avalon/AV_Z00_Hub",
+  "world": "Avalon",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Banewyrm",
+      "zone": "Avalon/AV_Z00_Hub",
+      "world": "Avalon",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Avalon/AV_Z00_Hub/Banewyrm.txt"
+    }
+  ]
+}

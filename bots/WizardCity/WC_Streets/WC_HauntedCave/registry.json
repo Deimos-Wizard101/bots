@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity/WC_Streets/WC_HauntedCave",
   "world": "WizardCity",
-  "count": 1,
+  "count": 4,
   "bots": [
     {
       "name": "Healing IV Reagent Farmers (Multi-client compatible)",
@@ -12,6 +12,36 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/WC_Streets/WC_HauntedCave/Healing IV Reagent Farmers (Multi-client compatible) - HauntedCave reagents.txt"
+    },
+    {
+      "name": "Lord Nightshade",
+      "zone": "WizardCity/WC_Streets/WC_HauntedCave",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_HauntedCave/Lord Nightshade.txt"
+    },
+    {
+      "name": "Lord Nightshade Bot (Farming)",
+      "zone": "WizardCity/WC_Streets/WC_HauntedCave",
+      "world": "WizardCity",
+      "author": "Discord: bratsche",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_HauntedCave/Lord Nightshade Bot (Farming) - Event Drops - Wizard City - Lord Nightshade BOSS - Stormdrain Tower Sigil.txt"
+    },
+    {
+      "name": "Lord Nightshade Bot (Farming)",
+      "zone": "WizardCity/WC_Streets/WC_HauntedCave",
+      "world": "WizardCity",
+      "author": "Discord: bratsche",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Streets/WC_HauntedCave/Lord Nightshade Bot (Farming) - lordnightshade.txt"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
   "world": "Marleybone",
-  "count": 5,
+  "count": 6,
   "bots": [
     {
       "name": "Clanker Stitch Farmer (Katzenstein's Lab)",
@@ -22,6 +22,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Katz bot.txt"
+    },
+    {
+      "name": "Smogger",
+      "zone": "Marleybone/MB_ScotlandYard/MB_Roof",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/MB_ScotlandYard/MB_Roof/Smogger (2).txt"
     },
     {
       "name": "Smogger",

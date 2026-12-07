@@ -1,7 +1,7 @@
 {
   "zone": "DragonSpire",
   "world": "DragonSpire",
-  "count": 32,
+  "count": 25,
   "bots": [
     {
       "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
@@ -12,16 +12,6 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/DragonSpire/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - DragonspyreMainQuestTreeP1-Client.txt"
-    },
-    {
-      "name": "Ascendant Staff - Gurtok Firebender",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: Abir",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/DragonSpire/Ascendant Staff - Gurtok Firebender.txt"
     },
     {
       "name": "Cantrip Chest Dragonspyre",
@@ -62,26 +52,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/DragonSpire/Labyrinth Reagents.txt"
-    },
-    {
-      "name": "Loremaster - lore",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/DragonSpire/Loremaster - lore.txt"
-    },
-    {
-      "name": "Loremaster - loremastertcfarmer",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/DragonSpire/Loremaster - loremastertcfarmer.txt"
     },
     {
       "name": "Malistaire Skip AFK bot (Dragonspyre 1 - 4)",
@@ -142,26 +112,6 @@
       "clients": "== 4",
       "description": "",
       "path": "bots/DragonSpire/Nebryx.txt"
-    },
-    {
-      "name": "Sea Lord - sealord",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/DragonSpire/Sea Lord - sealord.txt"
-    },
-    {
-      "name": "Sea Lord - sealordspelles",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/DragonSpire/Sea Lord - sealordspelles.txt"
     },
     {
       "name": "Spellements Rank 2-6 (Boss Farming)",
@@ -282,26 +232,6 @@
       "clients": "> 3",
       "description": "",
       "path": "bots/DragonSpire/Spellements Tier 2 - Tier 6 Level Scaled.txt"
-    },
-    {
-      "name": "Zarathax bot",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/DragonSpire/Zarathax bot - Zarathax Bot - 4p v2.txt"
-    },
-    {
-      "name": "Zarathax bot",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: Deleted User",
-      "format": "bot",
-      "clients": ">= 1",
-      "description": "",
-      "path": "bots/DragonSpire/Zarathax bot - Zarathax Bot.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

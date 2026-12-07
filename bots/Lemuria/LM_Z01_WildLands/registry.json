@@ -1,0 +1,17 @@
+{
+  "zone": "Lemuria/LM_Z01_WildLands",
+  "world": "Lemuria",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Mandrake the Maligician",
+      "zone": "Lemuria/LM_Z01_WildLands",
+      "world": "Lemuria",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Lemuria/LM_Z01_WildLands/Mandrake the Maligician.txt"
+    }
+  ]
+}

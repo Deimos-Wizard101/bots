@@ -1,8 +1,28 @@
 {
   "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
   "world": "Celestia",
-  "count": 5,
+  "count": 8,
   "bots": [
+    {
+      "name": "Achaelos",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: Ta'Den",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Achaelos.txt"
+    },
+    {
+      "name": "Achaelos Badge Farm",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Achaelos Badge Farm.txt"
+    },
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
       "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
@@ -22,6 +42,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Praetor Mako 1-4 players drops Rank 3 - 7 Spellments + Pink Dandelions.txt"
+    },
+    {
+      "name": "Queen Calypso",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: IdealUsername",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Queen Calypso.txt"
     },
     {
       "name": "Silver Trumpet Vine Farm",

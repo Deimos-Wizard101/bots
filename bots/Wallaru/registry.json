@@ -1,7 +1,7 @@
 {
   "zone": "Wallaru",
   "world": "Wallaru",
-  "count": 20,
+  "count": 16,
   "bots": [
     {
       "name": "Cantrip Chest Wallaru",
@@ -54,16 +54,6 @@
       "path": "bots/Wallaru/Cantrip Wallaru - message.txt"
     },
     {
-      "name": "Crash the Bandit Coot",
-      "zone": "Wallaru",
-      "world": "Wallaru",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/Wallaru/Crash the Bandit Coot.txt"
-    },
-    {
       "name": "Dreamstone Farmer - Dreamstone2.0",
       "zone": "Wallaru",
       "world": "Wallaru",
@@ -82,26 +72,6 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Wallaru/Fleets.txt"
-    },
-    {
-      "name": "Freddie Kroaker - freddie",
-      "zone": "Wallaru",
-      "world": "Wallaru",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/Wallaru/Freddie Kroaker - freddie.txt"
-    },
-    {
-      "name": "Freddie Kroaker - freddy",
-      "zone": "Wallaru",
-      "world": "Wallaru",
-      "author": "Discord: medicinals",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Wallaru/Freddie Kroaker - freddy.txt"
     },
     {
       "name": "Golden Coffee Table Farming Bot (Housing Item)",
@@ -132,16 +102,6 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Wallaru/Mr. Montgomery.txt"
-    },
-    {
-      "name": "Solo Crash the Bandit Coot Farm",
-      "zone": "Wallaru",
-      "world": "Wallaru",
-      "author": "Discord: mat²",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/Wallaru/Solo Crash the Bandit Coot Farm.txt"
     },
     {
       "name": "Template for cantrip bots",

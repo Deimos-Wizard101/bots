@@ -1,0 +1,94 @@
+###deimos_expertmode
+# @name: Loremaster - lore
+# @zone: DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 1
+
+block getHeMa {
+if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior {
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+}
+
+
+until p1 inzone DragonSpire/DS_Hub_Cathedral {
+	p1 sendkey END, 0.1
+}
+while manabelow 80% {
+p1 entitytp mana
+sleep 1
+}
+while healthbelow 99% {
+p1 entitytp health
+sleep 1
+}
+until p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior {
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+}
+until not p1 loading {
+sleep 2
+}
+}
+block sig {
+p1 tp XYZ(-2198.138916015625, 480.8992004394531, 0.0001220703125)
+loop {
+    if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter {
+        break
+    }
+    if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior {
+        p1 tp XYZ(-2198.138916015625, 480.8992004394531, 0.0001220703125)
+    }
+    if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior {
+        p1 tp XYZ(-3178.026611328125, 401.1903991699219, 0.0006103515625)
+    }
+    while p1 windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+        p1 sendkey X, 0.1
+    }
+    sleep 2
+}
+while not p1 incombat {
+p1 entitytp Loremaster
+sleep 2
+}
+if incombat {
+waitforcombat completion
+loop {
+if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_Interior {
+	break
+}
+if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter {
+	p1 tp XYZ(-4.377213001251221, 1110.6190185546875, 0.0)
+}
+if p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter {
+	p1 tp XYZ(-54.706058502197266, 1783.56591796875, 0.0)
+	sleep 1
+}
+}
+sleep 1
+}
+
+}
+block checkStats {
+if healthbelow 50% {
+log "healthbelow 50%"
+call getHeMa
+}
+elif manabelow 30% {
+log "manabelow 30%"
+call getHeMa
+}
+}
+
+block main {
+
+
+
+loop {
+call checkStats
+call sig
+}
+
+}
+
+
+call main
