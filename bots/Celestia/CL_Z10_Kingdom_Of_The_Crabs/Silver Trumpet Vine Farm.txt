@@ -3,18 +3,18 @@
 # @author: Discord: manny
 # @format: bot
 # @clients: == 1
-# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in post body.
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from CL_Z10_Kingdom_Of_The_Crabs.
 
-#Crustacean Empire - Nuncio's Crag
+#Sigil
 mass tp XYZ(3010.661, 14167.040, -667.916)
-sleep 0.4
 mass sendkey X, 0.1
 sleep 2
 mass waitforzonechange completion
 sleep 2
-mass tp closestmob
-sleep 3
-mass waitforcombat completion
+mass tp XYZ(-2066.762, 100.816, 45.832)
 sleep 2
-p1 tp XYZ(-332.844, 66.814, -49.641)
-sleep 3
+mass walkto XYZ(-366.023, 119.162, -42.994)
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(3060.475, 14136.929, -666.530)
+sleep 1

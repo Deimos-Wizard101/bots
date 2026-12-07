@@ -1,0 +1,127 @@
+# @name: Mirror Lake (Mega Snacks, Stitch + Energy Gear) -
+# @zone: Zafaria/ZF_Z00_Hub
+# @author: Discord: lxghtend
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from ZF_Z00_Hub.
+
+# start on mirror lake sigil
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+
+# tse-tse 
+sleep 2
+mass tp XYZ(105.72852325439453, -257.8873596191406, -1573.1597900390625)
+sleep 1.5
+mass tp quest
+sleep 1.5
+mass sendkey X, 0.1
+sleep 3
+mass tp XYZ(226.3470458984375, 1093.3912353515625, -1615.2869873046875)
+mass waitforcombat completion
+
+# spectal guardians
+sleep 2
+mass tp quest
+mass waitforzonechange completion
+sleep 1.5
+mass tp quest
+sleep 2
+mass tp XYZ(-329.8608093261719, 10714.060546875, 285.84393310546875)
+mass waitforbattle completion
+sleep 2
+mass waitforfree
+mass tp XYZ(129.99624633789062, 8741.3173828125, 285.8438415527344)
+sleep 12 # waiting for cutscene and portal to spawn lol
+mass walkto XYZ(176.83462524414062, 8091.0908203125, 390.7663269042969) 
+
+# goliath bruisers
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(147.34922790527344, -319.516845703125, -1551.51513671875)
+sleep 1
+mass waitforfree
+mass tp XYZ(253.66143798828125, 1212.709228515625, -1615.2869873046875)
+mass waitforcombat completion
+
+# starburst spiders
+sleep 2
+mass tp XYZ(23.95944595336914, 4007.164794921875, -1615.300048828125)
+sleep 1
+mass waitforfree
+mass tp XYZ(53.41582107543945, 4611.87890625, -1615.300048828125)
+mass waitforcombat completion
+sleep 1
+
+# back to hub
+mass sendkey END, 0.1
+
+# going to mirage alhamdulilah
+mass tp XYZ(20.700702667236328, 90.83018493652344, -709.6104736328125)
+sleep 4
+mass sendkey X 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+
+# mana and health in mirage mashallah
+sleep 2
+mass tp XYZ(-3004.0986328125, -549.6063232421875, 0.05194091796875)
+sleep 1
+mass entitytp Health
+sleep 0.5
+mass entitytp Health
+sleep 0.5
+mass entitytp Health
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+mass entitytp Mana
+sleep 0.5
+sleep 1
+
+# back2africa
+mass tp XYZ(863.4730834960938, 4169.95556640625, 2210.9501953125)
+sleep 4
+mass sendkey X, 0.1
+sleep 1
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnZafaria']
+sleep 0.5
+mass clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+mass waitforzonechange completion
+
+# loop 
+sleep 3
+mass tp XYZ(3125.822509765625, 2870.6318359375, -956.4193115234375)

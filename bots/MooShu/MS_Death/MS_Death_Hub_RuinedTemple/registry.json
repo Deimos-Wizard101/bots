@@ -1,8 +1,68 @@
 {
   "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
   "world": "MooShu",
-  "count": 4,
+  "count": 10,
   "bots": [
+    {
+      "name": "death oni afk farm (solo)",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: geelee",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MS_Death_Hub_RuinedTemple.",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (2).txt"
+    },
+    {
+      "name": "death oni afk farm (solo)",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: geelee",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MS_Death_Hub_RuinedTemple.",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (3).txt"
+    },
+    {
+      "name": "death oni afk farm (solo)",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: geelee",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MS_Death_Hub_RuinedTemple.",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (4).txt"
+    },
+    {
+      "name": "death oni afk farm (solo)",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: geelee",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MS_Death_Hub_RuinedTemple.",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo) (5).txt"
+    },
+    {
+      "name": "death oni afk farm (solo)",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: geelee",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MS_Death_Hub_RuinedTemple.",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/death oni afk farm (solo).txt"
+    },
+    {
+      "name": "Tree of life mega reagent farmer",
+      "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",
+      "world": "MooShu",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MS_Death_Hub_RuinedTemple.",
+      "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Tree of life mega reagent farmer.txt"
+    },
     {
       "name": "Youkai (Signia Gear & Wooden Keys) BOT",
       "zone": "MooShu/MS_Death/MS_Death_Hub_RuinedTemple",

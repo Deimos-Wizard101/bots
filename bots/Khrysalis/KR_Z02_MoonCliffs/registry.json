@@ -1,0 +1,17 @@
+{
+  "zone": "Khrysalis/KR_Z02_MoonCliffs",
+  "world": "Khrysalis",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Gobblerton Throne Room Solo Farm",
+      "zone": "Khrysalis/KR_Z02_MoonCliffs",
+      "world": "Khrysalis",
+      "author": "Discord: TheFirerBurner5",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from KR_Z02_MoonCliffs.",
+      "path": "bots/Khrysalis/KR_Z02_MoonCliffs/Gobblerton Throne Room Solo Farm.txt"
+    }
+  ]
+}

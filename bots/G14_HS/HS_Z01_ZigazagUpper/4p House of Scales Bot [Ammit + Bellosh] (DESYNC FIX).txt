@@ -1,0 +1,222 @@
+# @name: 4p House of Scales Bot [Ammit + Bellosh] (DESYNC FIX)
+# @zone: G14_HS/HS_Z01_ZigazagUpper
+# @author: Discord: dandy
+# @format: bot
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from HS_Z01_ZigazagUpper.
+
+# bot made by dandyjay
+
+# start in the upper zigzag
+# combat: ENABLED
+# dialogue: ENABLED
+# speedhack: ENABLED
+
+# see large comment blocks below for key boss
+
+
+
+
+# entrance
+mass tp XYZ(9708.390625, -3382.505615234375, 219.38571166992188)
+sleep 4
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+
+
+# area 1
+mass waitforzonechange completion
+sleep 1
+mass goto XYZ(600.0795288085938, -3245.284423828125, 81.45864868164062)
+sleep 2
+mass tp XYZ(731.395751953125, -3195.3330078125, 81.45635986328125)
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+mass sendkey X, 0.2
+sleep 5
+mass tp XYZ(-1.5729808807373047, 2346.130615234375, 81.46896362304688)
+mass tp closestmob
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(14.463912963867188, 6711.84326171875, 618.73095703125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-3.4166626930236816, -1860.4776611328125, 620.0350341796875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(14.463912963867188, 6711.84326171875, 618.73095703125)
+mass waitforzonechange completion
+sleep 1
+
+
+# area 2
+mass goto XYZ(51.28577423095703, 3317.959716796875, 242.95614624023438)
+sleep 1
+mass tp closestmob
+sleep 0.2
+mass tp closestmob
+mass waitforcombat completion
+mass sendkey A, 0.3 
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.5
+mass tp XYZ(4709.2890625, 9324.8017578125, 132.08615112304688)
+sleep 1
+
+#==================================================
+#
+# UNCOMMENT ALL BELOW THIS LINE TO INCLUDE KEY BOSS
+#
+#==================================================
+
+# mass tp XYZ(6745.4794921875, 9267.6396484375, 552.08935546875)
+# sleep 1
+# mass sendkey X, 0.3
+# sleep 0.1
+# mass sendkey X, 0.3
+# sleep 2
+# mass goto XYZ(6016.693359375, 9285.2890625, 356.60943603515625)
+# sleep 1
+# mass tp XYZ(6907.431640625, 9248.171875, 605.2454833984375)
+# mass waitforzonechange completion
+# sleep 1
+# mass tp XYZ(541.2422485351562, 8.656085014343262, 460.0274353027344)
+# mass waitforzonechange completion
+# sleep 1
+# mass tp XYZ(6907.431640625, 9248.171875, 605.2454833984375)
+# mass waitforzonechange completion
+# sleep 1
+# mass tp closestmob
+# mass waitforcombat completion
+# mass tp XYZ(541.2422485351562, 8.656085014343262, 460.0274353027344)
+# mass waitforzonechange completion
+# sleep 1
+# mass tp XYZ(6907.431640625, 9248.171875, 605.2454833984375)
+# mass waitforzonechange completion
+# sleep 1
+# mass tp XYZ(541.2422485351562, 8.656085014343262, 460.0274353027344)
+# mass waitforzonechange completion
+# sleep 1
+
+#==================================================
+#
+# UNCOMMENT ALL ABOVE THIS LINE TO INCLUDE KEY BOSS
+#
+#==================================================
+
+mass entitytp Health
+sleep 0.2
+mass entitytp Health
+sleep 0.2
+mass entitytp Mana
+sleep 0.2
+mass tp XYZ(4647.3798828125, 13716.6201171875, 85.39102172851562)
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(6459.13916015625, 14473.48828125, 151.17828369140625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-4551.15966796875, -76.55831909179688, 493.6812438964844)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(6459.13916015625, 14473.48828125, 151.17828369140625)
+mass waitforzonechange completion
+sleep 1
+
+
+# area 3
+mass goto XYZ(-3244.111083984375, -7.691872596740723, 79.17373657226562)
+sleep 1
+mass tp XYZ(-211.22598266601562, -28.946083068847656, -49.57598876953125)
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+mass sendkey A, 0.3 
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.1
+mass sendkey A, 0.3
+sleep 0.1
+mass sendkey D, 0.3
+sleep 0.5 
+mass tp XYZ(3446.21044921875, 47.94729232788086, 284.3140869140625)
+sleep 0.5
+
+#======================================================
+# REMOVE p4 LINES BELOW IF USING LESS THAN 4 PLAYER BOT
+#======================================================
+
+p1 tp XYZ(6596.13232421875, 67.24224090576172, -49.576019287109375)
+p1 tp closestmob
+sleep 1
+p2 tp XYZ(6596.13232421875, 67.24224090576172, -49.576019287109375)
+p2 tp closestmob
+sleep 1
+p3 tp XYZ(6596.13232421875, 67.24224090576172, -49.576019287109375)
+p3 tp closestmob
+sleep 1
+p4 tp XYZ(6596.13232421875, 67.24224090576172, -49.576019287109375)
+p4 tp closestmob
+mass waitforcombat completion
+
+# divides combat to avoid boss cheat
+# divides entry to area 4 to avoid bugs
+
+sleep 4
+mass tp XYZ(6625.65966796875, -920.2294921875, -49.576141357421875)
+sleep 0.2
+p1 goto XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p1 tp XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p1 waitforzonechange completion
+sleep 1
+p2 goto XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p2 tp XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p2 waitforzonechange completion
+sleep 1
+p3 goto XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p3 tp XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p3 waitforzonechange completion
+sleep 1
+p4 goto XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p4 tp XYZ(6604.9580078125, -2423.08447265625, 431.4311828613281)
+p4 waitforzonechange completion
+sleep 1
+
+#======================================================
+# REMOVE p4 LINES ABOVE IF USING LESS THAN 4 PLAYER BOT
+#======================================================
+
+
+# area 4
+mass tp XYZ(-4740.4267578125, -4745.90576171875, -3074.288818359375)
+sleep 1
+mass tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#======================================================
+# REMOVE THIS LINE IF YOU WANT THE BOT TO LOOP
+kill
+# ^^
+#======================================================
+
+mass sendkey END, 0.5
+sleep 0.1
+mass sendkey END, 0.5
+sleep 0.1
+mass sendkey END, 0.5
+mass waitforzonechange completion

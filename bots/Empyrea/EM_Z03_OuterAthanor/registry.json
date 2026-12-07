@@ -1,0 +1,17 @@
+{
+  "zone": "Empyrea/EM_Z03_OuterAthanor",
+  "world": "Empyrea",
+  "count": 1,
+  "bots": [
+    {
+      "name": "1933 Vault Spellmental Farming Bot",
+      "zone": "Empyrea/EM_Z03_OuterAthanor",
+      "world": "Empyrea",
+      "author": "Discord: Peep",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from EM_Z03_OuterAthanor.",
+      "path": "bots/Empyrea/EM_Z03_OuterAthanor/1933 Vault Spellmental Farming Bot.txt"
+    }
+  ]
+}

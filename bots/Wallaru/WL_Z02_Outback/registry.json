@@ -1,7 +1,7 @@
 {
   "zone": "Wallaru/WL_Z02_Outback",
   "world": "Wallaru",
-  "count": 2,
+  "count": 3,
   "bots": [
     {
       "name": "Lord Very-Tall farming bot",
@@ -22,6 +22,16 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: mob 'Lord Very-Tall'.",
       "path": "bots/Wallaru/WL_Z02_Outback/Lord Very-Tall farming bot.txt"
+    },
+    {
+      "name": "rebel mine (last boss only) 1-4p (drops 8% outgoing CIRCLE jewels & 6% pierce)",
+      "zone": "Wallaru/WL_Z02_Outback",
+      "world": "Wallaru",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WL_Z02_Outback.",
+      "path": "bots/Wallaru/WL_Z02_Outback/rebel mine (last boss only) 1-4p (drops 8% outgoing CIRCLE jewels & 6% pierce).txt"
     }
   ]
 }

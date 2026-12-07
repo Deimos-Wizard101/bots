@@ -1,0 +1,37 @@
+{
+  "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+  "world": "Grizzleheim",
+  "count": 3,
+  "bots": [
+    {
+      "name": "Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)",
+      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "world": "Grizzleheim",
+      "author": "Discord: Shirayuki",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from GH_EntranceHall.",
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed) (2).txt"
+    },
+    {
+      "name": "Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)",
+      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "world": "Grizzleheim",
+      "author": "Discord: Shirayuki",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from GH_EntranceHall.",
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed).txt"
+    },
+    {
+      "name": "Winterdeep Warren (Stone, Frost Flower)",
+      "zone": "Grizzleheim/GH_AbandCity/GH_EntranceHall",
+      "world": "Grizzleheim",
+      "author": "Discord: Shirayuki",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from GH_EntranceHall.",
+      "path": "bots/Grizzleheim/GH_AbandCity/GH_EntranceHall/Winterdeep Warren (Stone, Frost Flower).txt"
+    }
+  ]
+}

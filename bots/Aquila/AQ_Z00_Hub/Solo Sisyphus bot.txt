@@ -1,0 +1,37 @@
+# @name: Solo Sisyphus bot
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: TheFirerBurner5
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.
+
+# setting marker and going into dungeon
+mass tp XYZ(1180.283, 3764.682, -46.811)
+sleep 1
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+p1 tp closestmob
+p1 waitforcombat completion
+
+p1 tp XYZ(17.989, -3783.213, 189.573)
+mass waitforzonechange completion
+
+p1 tp XYZ(-669.188, 4202.559, -89.761)#heal
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+p1 entitytp Mana
+sleep 1
+p1 entitytp Health
+sleep 1
+p1 entitytp Health
+sleep 1
+p1 entitytp Health
+sleep 1
+p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+mass waitforzonechange completion
+sleep 2

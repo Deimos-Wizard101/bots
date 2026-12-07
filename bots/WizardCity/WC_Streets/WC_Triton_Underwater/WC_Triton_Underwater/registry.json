@@ -1,0 +1,87 @@
+{
+  "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+  "world": "WizardCity",
+  "count": 8,
+  "bots": [
+    {
+      "name": "(EXPERTMODE) Waterworks",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/(EXPERTMODE) Waterworks.txt"
+    },
+    {
+      "name": "WaterWorks",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: yourboyjuli",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/WaterWorks.txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) (2).txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon) (3).txt"
+    },
+    {
+      "name": "Waterworks (the Full Dungeon)",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: unfilteredwater {retired member}",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks (the Full Dungeon).txt"
+    },
+    {
+      "name": "Waterworks Mega Snacks",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks (2).txt"
+    },
+    {
+      "name": "Waterworks Mega Snacks",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: V",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/Waterworks Mega Snacks.txt"
+    },
+    {
+      "name": "WaterWorks Only Luska Sharmbeak Farm",
+      "zone": "WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater",
+      "world": "WizardCity",
+      "author": "Discord: Reo420 [18+]",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.",
+      "path": "bots/WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater/WaterWorks Only Luska Sharmbeak Farm.txt"
+    }
+  ]
+}

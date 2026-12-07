@@ -1,0 +1,57 @@
+{
+  "zone": "G14_HS/HS_Z01_ZigazagUpper",
+  "world": "G14_HS",
+  "count": 5,
+  "bots": [
+    {
+      "name": "4p House of Scales Bot [Ammit + Bellosh] (DESYNC FIX)",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: dandy",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from HS_Z01_ZigazagUpper.",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/4p House of Scales Bot [Ammit + Bellosh] (DESYNC FIX).txt"
+    },
+    {
+      "name": "House of scales (team up)",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from HS_Z01_ZigazagUpper.",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of scales (team up) (2).txt"
+    },
+    {
+      "name": "House of scales (team up)",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from HS_Z01_ZigazagUpper.",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of scales (team up).txt"
+    },
+    {
+      "name": "House of Scales - Sigil - Uses TP",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: A$CE",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from HS_Z01_ZigazagUpper.",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP (2).txt"
+    },
+    {
+      "name": "House of Scales - Sigil - Uses TP",
+      "zone": "G14_HS/HS_Z01_ZigazagUpper",
+      "world": "G14_HS",
+      "author": "Discord: A$CE",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from HS_Z01_ZigazagUpper.",
+      "path": "bots/G14_HS/HS_Z01_ZigazagUpper/House of Scales - Sigil - Uses TP.txt"
+    }
+  ]
+}

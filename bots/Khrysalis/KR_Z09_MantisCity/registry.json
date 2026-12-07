@@ -1,7 +1,7 @@
 {
   "zone": "Khrysalis/KR_Z09_MantisCity",
   "world": "Khrysalis",
-  "count": 3,
+  "count": 4,
   "bots": [
     {
       "name": "comet tail farm (sardonyx)",
@@ -32,6 +32,16 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: zone named in thread title.",
       "path": "bots/Khrysalis/KR_Z09_MantisCity/SardonyxComet Tails, Stardust.txt"
+    },
+    {
+      "name": "Soothsayer Gate Balor bot",
+      "zone": "Khrysalis/KR_Z09_MantisCity",
+      "world": "Khrysalis",
+      "author": "Discord: Small pasta dude",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from KR_Z09_MantisCity.",
+      "path": "bots/Khrysalis/KR_Z09_MantisCity/Soothsayer Gate Balor bot.txt"
     }
   ]
 }

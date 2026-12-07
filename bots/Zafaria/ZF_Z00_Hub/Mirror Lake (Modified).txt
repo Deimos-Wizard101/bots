@@ -1,0 +1,69 @@
+# @name: Mirror Lake (Modified)
+# @zone: Zafaria/ZF_Z00_Hub
+# @author: Discord: V
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from ZF_Z00_Hub.
+
+mass usepotion 50, 15
+sleep 0.5
+mass buypotions ifneeded
+sleep 1
+mass teleport XYZ(3133, 2771, -956)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass waitforpath ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+mass clickwindow ['WorldView', 'TeamUpConfirmationWindow', 'TeamUpConfirmationBackground', 'TeamUpButton']
+mass waitforzonechange completion
+sleep 2
+# tse tse
+mass walkto XYZ(48.85495376586914, -199.23741149902344, -1594.5054931640625)
+sleep 1
+mass waitforfree
+mass walkto XYZ(94.4511947631836, 206.09097290039062, -1615.2869873046875)
+sleep 1
+mass sendkey X, 0.1
+sleep 1
+mass waitforfree
+mass walkto XYZ(12.916312217712402, 1039.950439453125, -1615.2869873046875)
+mass waitforcombat completion
+sleep 1
+mass waitforfree
+mass walkto XYZ(-3071.629638671875, 1377.7242431640625, -1487.02880859375)
+mass walkto XYZ(-4047.404541015625, 3821.451416015625, -1123.7855224609375)
+
+# shining guardians
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(-21.303916931152344, 11661.3349609375, 285.8438720703125)
+sleep 1
+mass waitforfree
+mass walkto XYZ(-273.852783203125, 10964.2978515625, 285.84393310546875)
+mass waitforcombat completion
+sleep 1
+mass waitforfree
+mass walkto XYZ(129.99624633789062, 8741.3173828125, 285.8438415527344)
+sleep 1
+mass waitforfree
+mass walkto XYZ(115.45262145996094, 7876.119140625, 408.2718200683594)
+
+# bruisers and spiders
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(147.34922790527344, -319.516845703125, -1551.51513671875)
+sleep 1
+mass waitforfree
+mass walkto XYZ(253.66143798828125, 1212.709228515625, -1615.2869873046875)
+mass waitforcombat completion
+sleep 1
+mass waitforfree
+mass walkto XYZ(23.95944595336914, 4007.164794921875, -1615.300048828125)
+sleep 1
+mass waitforfree
+mass walkto XYZ(53.41582107543945, 4611.87890625, -1615.300048828125)
+mass waitforcombat completion
+sleep 1
+mass waitforfree
+mass tp XYZ(-2914.407470703125, 1229.7508544921875, -1522.091064453125)
+mass waitforzonechange completion
+sleep 1

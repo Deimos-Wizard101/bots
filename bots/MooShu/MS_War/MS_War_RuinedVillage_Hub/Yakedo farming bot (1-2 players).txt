@@ -1,0 +1,126 @@
+# @name: Yakedo farming bot (1-2 players)
+# @zone: MooShu/MS_War/MS_War_RuinedVillage_Hub
+# @author: Discord: xin 🔻
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MS_War_RuinedVillage_Hub.
+
+```sleep 2
+mass waitforfree
+mass tp XYZ(-6820, -27719, 79)
+sleep 1.5
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1.5
+mass tp XYZ(-8877, 11295, -399)
+sleep 1.3
+mass sendkey X, 0.1
+sleep 1.3
+mass tp XYZ(-3614, 18514, -149)
+sleep 1.3
+mass sendkey X, 0.1
+sleep 1.3
+mass tp XYZ(-9510, 15383, -149)
+sleep 1.3
+mass sendkey X, 0.1
+sleep 1.3
+mass tp XYZ(-4219, 13870, -399)
+sleep 1.3
+mass sendkey X, 0.1
+sleep 1.5
+mass tp XYZ(-1033, 53, 10)
+sleep 1
+mass sendkey X, 0.1
+sleep 1.5
+mass tp XYZ(-5914, 21879, 216)
+sleep 1.5
+mass sendkey X, 0.1
+sleep 1.5
+p1 tp XYZ(-3092, 15405, -153)
+sleep 1.5
+p1 sendkey X, 0.1
+sleep 1.5
+p1 tp XYZ(-6390, 16976, -149)
+sleep 1.5
+p1 sendkey X, 0.1
+sleep 1.5
+p1 tp XYZ(-11704, 17097, -149)
+sleep 1.3
+p1 sendkey X, 0.1
+sleep 1.3
+p1 tp XYZ(-12768, 18950, -151)
+sleep 1.5
+p1 sendkey X, 0.1
+sleep 1.5
+mass tp XYZ(-5914, 21879, 216)
+sleep 2
+mass sendkey X, 0.1
+sleep 2.3
+p1 tp XYZ(-6836, 19700, 216)
+sleep 2
+mass tp XYZ(-8841, 18018, 45)
+sleep 2
+mass tp XYZ(-4602, 18335, 136)
+sleep 2
+mass tp XYZ(-5914, 21879, 216)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-24930, 2716, 19)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-24745, 25044, -145)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-5914, 21879, 216)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-10209, 20852, -149)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-34504, 25014, 153)
+sleep 2
+mass tp XYZ(-34774, 24995, 153)
+mass waitforzonechange completion
+sleep 2
+mass tp closestmob
+mass waitforbattle completion
+sleep 2
+mass tp XYZ(3.6, -1836, 0)
+mass waitforzonechange completion
+sleep 2
+mass tp XYZ(-10219, 20879, -149)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-7033, 7551, 0)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-15229, 18042, 0)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-10308, 20889, -149)
+sleep 1.8
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-5937, 21858, 216)
+sleep 2
+mass sendkey X, 0.1
+sleep 2
+mass tp XYZ(-6621, 10934, -399)
+sleep 2
+mass waitforbattle completion
+sleep 1.5
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1.5
+mass tp XYZ(3001, 3976, 1)
+mass waitforzonechange completion
+sleep 1.5
+```

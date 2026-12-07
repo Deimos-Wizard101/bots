@@ -1,0 +1,112 @@
+###deimos_expertmode
+# @name: Gobblerton Throne Room Solo Farm
+# @zone: Khrysalis/KR_Z02_MoonCliffs
+# @author: Discord: TheFirerBurner5
+# @format: expertmode
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from KR_Z02_MoonCliffs.
+
+block Sigil {
+	if not p1 inzone Karamelle/KM_Z10_Gobblerton {
+		print not in Gobler
+		until loading {
+			clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+			sleep 1
+		}
+
+		mass waitforzonechange completion
+		sleep 1
+	}
+
+
+	while inzone Karamelle/KM_Z10_Gobblerton {
+		tp XYZ(-332.000, 4183.999, 776.031)
+		sleep 1
+	if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		sendkey X, 0.1
+		sendkey X, 0.1
+		sendkey X, 0.1
+		times 18 {
+			if any loading {
+				print entered
+				sleep 0.1
+				mass waitforzonechange completion
+				break
+			} else {
+				sleep 1
+			}
+		}
+	} else {
+		print Failsafe Activated
+		tp XYZ(-332.000, 4183.999, 776.031)
+		sleep 5
+		sendkey X, 0.1
+		sendkey X, 0.1
+		sendkey X, 0.1
+		times 18 {
+			if any loading {
+				sleep 0.1
+				print entered
+				mass waitforzonechange completion
+				break
+			} else {
+				sleep 1
+			}
+		}
+	}
+	}
+	sleep 2
+}
+
+block Combat {
+	if not p1 inzone Karamelle/Interiors/KM_Z10_ThroneRoom_B {
+		print not in room
+		call Sigil
+	}
+
+	while inzone Karamelle/Interiors/KM_Z10_ThroneRoom_B {
+		print in room
+		tp XYZ(-29.476, 1400.809, 2.000)
+		sleep 2
+
+		until incombat {
+			tp XYZ(-29.476, 1400.809, 2.000)
+			sleep 2
+			tp XYZ(506.067, 152.685, 2.000)
+			p1 entitytp KM_Trash_Booger_A_04
+			sleep 2
+		}
+		print fighting
+		mass waitforcombat completion
+		p1 waitforfree
+		print fight over
+		if any itemdropped "Uber Sciencer Boots" {
+			kill
+		}
+		sleep 2
+		p1 tp XYZ(-45.997, -2487.316, 2.000)
+		mass waitforzonechange completion
+		sleep 2
+	}
+}
+
+block HealthMana {
+	p1 entitytp health
+	sleep 1
+	p1 entitytp health
+	sleep 1
+	p1 entitytp health
+	sleep 1
+	p1 entitytp health
+	sleep 1
+	p1 entitytp health
+	sleep 1
+	p1 entitytp mana
+	sleep 1
+}
+
+loop {
+	call Sigil
+	call Combat
+	call HealthMana
+}

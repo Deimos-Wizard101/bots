@@ -1,7 +1,7 @@
 {
   "zone": "Empyrea/EM_Z02_Zanadu",
   "world": "Empyrea",
-  "count": 1,
+  "count": 2,
   "bots": [
     {
       "name": "Alphoiled Again Badge",
@@ -12,6 +12,16 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'aethyrium' in filename.",
       "path": "bots/Empyrea/EM_Z02_Zanadu/Alphoiled Again Badge.txt"
+    },
+    {
+      "name": "Barkigham Palace Wand Badge Farm",
+      "zone": "Empyrea/EM_Z02_Zanadu",
+      "world": "Empyrea",
+      "author": "Discord: 1stalen",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from EM_Z02_Zanadu.",
+      "path": "bots/Empyrea/EM_Z02_Zanadu/Barkigham Palace Wand Badge Farm.txt"
     }
   ]
 }

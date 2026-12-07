@@ -1,0 +1,17 @@
+{
+  "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I02_Gutter",
+  "world": "Krokotopia",
+  "count": 1,
+  "bots": [
+    {
+      "name": "The Great One Bot (NEW HIPPO PET)",
+      "zone": "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I02_Gutter",
+      "world": "Krokotopia",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from KT_Z07I02_Gutter.",
+      "path": "bots/Krokotopia/KT_Selenopolis/Interiors/KT_Z07I02_Gutter/The Great One Bot (NEW HIPPO PET).txt"
+    }
+  ]
+}

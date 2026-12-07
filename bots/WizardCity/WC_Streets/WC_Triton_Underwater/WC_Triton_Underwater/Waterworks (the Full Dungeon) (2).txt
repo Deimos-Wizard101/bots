@@ -1,0 +1,190 @@
+# @name: Waterworks (the Full Dungeon)
+# @zone: WizardCity/WC_Streets/WC_Triton_Underwater/WC_Triton_Underwater
+# @author: Discord: unfilteredwater {retired member}
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Triton_Underwater.
+
+#crab alley
+
+sleep 3
+
+#potions
+mass waitforfree 
+mass buypotions ifneeded
+mass usepotion 60 20
+
+mmass tp XYZ(-3094.042724609375, -2871.328125, 28.588836669921875)
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#waterworks
+p1 tp XYZ(132.92799377441406, -520.897705078125, 56.86363983154297)
+sleep 2
+p1 sendkey X, 0.1
+sleep 3
+
+p1 tp XYZ(108.32958984375, 1366.617919921875, -2.1890869140625)
+sleep 1
+p1 tp XYZ(-542.9320068359375, 1612.332763671875, -2.17108154296875)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+mass tp XYZ(-1426.0682373046875, 29.39603042602539, -2.150177001953125)
+sleep 1
+p1 walkto XYZ(-2309.511962890625, 54.08236312866211, -2.144775390625)
+sleep 1
+excep1 p1 walkto XYZ(-2309.511962890625, 54.08236312866211, -2.144775390625)
+excep1 p1 waitforzonechange completion
+sleep 3
+
+p1 tp XYZ(-1707.363037109375, -11.96714973449707, 47.179420471191406)
+sleep 1
+except p1 tp XYZ(-1707.363037109375, -11.96714973449707, 47.179420471191406)
+except p1 waitforzonechange completion
+sleep 3
+
+#first mob fight
+mass walkto XYZ(482.19378662109375, 191.5685272216797, -48.924652099609375)
+mass waitforcombat completion
+sleep 3
+
+#first lever
+p1 tp XYZ(-1123.9510498046875, -215.0491485595703, -48.9248046875)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+mass tp XYZ(1567.3909912109375, 8.105630874633789, 15.66802978515625)
+mass waitforzonechange completion
+sleep 3
+
+mass tp XYZ(1579.425048828125, 0.27558329701423645, 4.134582042694092)
+mass waitforzonechange completion
+sleep 3
+
+mass tp XYZ(1702.1380615234375, 32.92340850830078, -2.144775390625)
+sleep 1
+mass walkto XYZ(2161.137939453125, 32.493309020996094, -2.144775390625)
+mass waitforzonechange completion
+sleep 3
+
+#the clam puzzle room
+p1 tp XYZ(2081.48095703125, -2031.998046875, -11.469539642333984)
+sleep 1
+except p1 tp XYZ(2081.48095703125, -2031.998046875, -11.469539642333984)
+except p1 waitforzonechange completion
+sleep 3
+
+#the squid boss
+p1 walkto XYZ(-19.92947769165039, -1038.726318359375, -88.24319458007812)
+sleep 1
+mass tp XYZ(-143.11534118652344, -3735.432373046875, -104.970947265625)
+mass waitforcombat completion
+sleep 1
+mass entitytp Health
+sleep .2
+mass entitytp Health
+sleep .2
+mass entitytp Health
+sleep .2
+mass entitytp Health
+sleep .2
+mass entitytp Health
+sleep 1
+
+#second lever
+p1 tp XYZ(285.8624572753906, -5015.54541015625, -104.97079467773438)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+mass tp XYZ(2.795907974243164, 621.7318725585938, 4.135015964508057)
+mass waitforzonechange completion
+sleep 3
+
+#for some reason pulls you into a fight with the ghosts
+mass tp XYZ(-237.14031982421875, 658.40185546875, -48.11814880371094)
+mass waitforcombat completion
+sleep 1
+
+mass tp XYZ(-2035.137939453125, 2026.427001953125, 3.896876096725464)
+mass waitforzonechange completion
+sleep 3
+
+mass tp XYZ(-1620.969970703125, 1954.279052734375, 37.88077926635742)
+mass waitforzonechange completion
+sleep 3
+
+p1 tp XYZ(-1710.4859619140625, 14.267629623413086, 65.31273651123047)
+sleep 1
+except p1 tp XYZ(-1710.4859619140625, 14.267629623413086, 65.31273651123047)
+except p1 waitforzonechange completion
+sleep 3
+
+mass walkto XYZ(337.4109802246094, 455.2316589355469, -48.9244384765625)
+mass waitforcombat completion
+sleep 1
+
+#third lever
+p1 tp XYZ(-1235.709228515625, -227.85064697265625, -48.924774169921875)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+mass tp XYZ(1556.3780517578125, 8.431429862976074, 26.865589141845703)
+mass waitforzonechange completion
+sleep 3
+
+mass tp XYZ(1553.5059814453125, -8.71987533569336, 22.574859619140625)
+mass waitforzonechange completion
+sleep 3
+
+mass tp XYZ(1613.112060546875, 1946.5589599609375, -0.49684908986091614)
+mass waitforzonechange completion
+sleep 3
+
+#lever room
+p1 tp XYZ(2038.801025390625, -2057.672119140625, 19.614280700683594)
+sleep 1
+except p1 tp XYZ(2038.801025390625, -2057.672119140625, 19.614280700683594)
+except p1 waitforzonechange completion
+sleep 3
+
+mass walkto XYZ(548.0783081054688, 74.64360046386719, -48.92462158203125)
+mass waitforcombat completion
+sleep 1
+
+#fourth lever
+p1 tp XYZ(-1148.30908203125, -259.3253479003906, -48.924652099609375)
+sleep 2
+p1 sendkey X, 0.1
+sleep 1
+
+mass tp XYZ(1575.2939453125, 0.6557809114456177, 40.37493896484375)
+mass waitforzonechange completion
+sleep 3
+
+p1 tp XYZ(-1983.5069580078125, 1977.8489990234375, 2.6020970344543457)
+sleep 1
+except p1 tp XYZ(-1983.5069580078125, 1977.8489990234375, 2.6020970344543457)
+except p1 waitforzonechange completion
+sleep 3
+
+#control panel
+p1 tp XYZ(-533.0712890625, 1558.6029052734375, -2.173126220703125)
+sleep 2
+p1 sendkey X, 0.1
+sleep 2
+
+#sylvester
+mass tp XYZ(-240.2624969482422, 412.8075866699219, 28.425262451171875)
+mass waitforcombat completion
+sleep 2
+
+mass walkto XYZ(27.190824508666992, -1574.3758544921875, -2.145111083984375)
+mass waitforzonechange completion
+sleep 3

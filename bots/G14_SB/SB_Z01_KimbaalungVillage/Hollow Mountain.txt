@@ -1,0 +1,89 @@
+# @name: Hollow Mountain
+# @zone: G14_SB/SB_Z01_KimbaalungVillage
+# @author: Discord: Gorm Auslander
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from SB_Z01_KimbaalungVillage.
+
+#PREP
+p1 buypotion ifneeded
+p1 usepotion 40, 10
+
+#ENTER DUNGEON
+p1 tp XYZ(3776.005615234375, -11400.6767578125, 3738.933349609375)
+sleep 1
+p1 sendkey X, 0.1
+p1 waitforzonechange completion
+sleep 1
+p1 tp XYZ(-6289.96826171875, 2830.538818359375, 1104.2943115234375)
+p1 waitforzonechange completion
+sleep 1
+
+#PUZZLE
+
+#terminal1
+p1 tp XYZ(1474.438720703125, -6898.7919921875, -2435.248046875)
+sleep 1.5
+p1 sendkey X
+sleep 0.5
+
+#terminal2
+p1 tp XYZ(1025.8662109375, -7526.6806640625, -2447.83349609375)
+sleep 1.5
+p1 sendkey X
+sleep 2.5
+p1 sendkey X
+sleep 0.5
+
+#terminal3
+p1 tp XYZ(64.28649139404297, -7546.6904296875, -2412.218017578125)
+sleep 1.5
+p1 sendkey X
+sleep 2.5
+p1 sendkey X
+sleep 0.5
+
+#terminal4
+p1 tp XYZ(-482.0486145019531, -6851.6630859375, -2494.9462890625)
+sleep 1.5
+p1 sendkey X
+sleep 0.5
+
+#submitSolution
+p1 tp XYZ(499.8078918457031, -6934.75146484375, -2371.47998046875)
+sleep 1.5
+p1 sendkey X
+p1 tp XYZ(512.833251953125, -9969.515625, -1799.58544921875)
+#p1 waitfordialog completion
+sleep 2
+p1 walkto XYZ(498.0489196777344, -10413.556640625, -1808.8382568359375)
+p1 waitforzonechange completion
+sleep 1
+
+#HALL FIGHT
+
+#fight1
+p1 walkto XYZ(-2.0449788570404053, -2067.236328125, 50.75481033325195)
+sleep 2
+p1 waitforcombat completion
+p1 tp XYZ(-0.7504205703735352, -2168.46142578125, 175.49330139160156)
+
+#fight2
+p1 walkto XYZ(-241.990234375, 1785.38623046875, 122.10731506347656)
+sleep 2
+p1 waitforcombat completion
+p1 tp XYZ(-19.860607147216797, 1785.7117919921875, 175.49325561523438)
+sleep 2
+
+#proceedToDoor
+p1 walkto XYZ(-23.357595443725586, 6134.78857421875, 178.33287048339844)
+p1 waitforzonechange completion
+sleep 2
+
+#FINAL FIGHT
+p1 walkto XYZ(-53.754669189453125, 365.341064453125, 94.24703216552734)
+p1 waitforcombat completion
+sleep 1
+p1 sendkey END
+p1 waitforzonechange completion
+sleep 30

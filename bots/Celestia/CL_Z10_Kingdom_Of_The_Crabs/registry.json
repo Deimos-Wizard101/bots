@@ -1,7 +1,7 @@
 {
   "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
   "world": "Celestia",
-  "count": 4,
+  "count": 6,
   "bots": [
     {
       "name": "Arc 2 Spellements (Cantrip Chests)",
@@ -31,6 +31,16 @@
       "format": "bot",
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'crustacean empire' in post body.",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm (2).txt"
+    },
+    {
+      "name": "Silver Trumpet Vine Farm",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: manny",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from CL_Z10_Kingdom_Of_The_Crabs.",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Silver Trumpet Vine Farm.txt"
     },
     {
@@ -42,6 +52,16 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'vicegrip's hideout' in start text.",
       "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Vinnie Vicegrip Fire weaving yarn farming (sigil).txt"
+    },
+    {
+      "name": "Warlord Minak",
+      "zone": "Celestia/CL_Z10_Kingdom_Of_The_Crabs",
+      "world": "Celestia",
+      "author": "Discord: MoonExE",
+      "format": "bot",
+      "clients": "<= 2",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from CL_Z10_Kingdom_Of_The_Crabs.",
+      "path": "bots/Celestia/CL_Z10_Kingdom_Of_The_Crabs/Warlord Minak.txt"
     }
   ]
 }

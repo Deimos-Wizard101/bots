@@ -1,0 +1,58 @@
+# @name: Pagoda of Harmony (1-4)
+# @zone: G14_SB/SB_Z01_KimbaalungVillage
+# @author: Discord: justincredible
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from SB_Z01_KimbaalungVillage.
+
+# Pagoda of Harmony
+
+mass tp XYZ(-2898.15234375, -5773.2421875, 1358.709228515625)
+sleep 3
+mass sendkey X, 1
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(-22.387765884399414, -1951.590576171875, 133.93295288085938)
+sleep 1
+mass tp XYZ(1169.119873046875, -1816.170166015625, 133.9329833984375)
+sleep 2
+mass sendkey X, 1
+mass tp XYZ(122.29328155517578, -1370.6092529296875, -0.00018310546875)
+sleep 1
+mass walkto XYZ(485.4468688964844, -426.2760009765625, 0.00012207029794808477) # first battle
+mass waitforcombat completion
+sleep 2
+mass walkto XYZ(-1926.96875, -30.06736946105957, -3.0517578125e-05)
+sleep 2
+mass sendkey X, 1
+mass tp XYZ(34.365142822265625, 546.173095703125, 3.0517578125e-05)
+sleep 2
+mass walkto XYZ(-5.5691328048706055, 2538.7998046875, 275.2362365722656)
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(-6.707953453063965, -484.2349853515625, 9.1552734375e-05) # second battle
+mass waitforcombat completion
+sleep 2
+mass tp XYZ(-2004.48583984375, 45.10776901245117, 4.4840087890625)
+sleep 2
+mass sendkey X, 1
+mass tp XYZ(0.1206965446472168, 1542.5174560546875, 68.74667358398438)
+sleep 1
+mass walkto XYZ(-24.33248519897461, 2435.36865234375, 199.44589233398438)
+mass waitforzonechange completion
+sleep 2
+mass walkto XYZ(-10.106941223144531, -546.375, 0.0001220703125) # final battle
+mass waitforcombat completion
+sleep 2
+# relog and rerun
+mass sendkey ESC, .01
+Sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+sleep 2
+mass clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+sleep 2
+mass sendkey ENTER, 0.1
+mass waitforpath ['WorldView', 'mainWindow']
+sleep 2
+mass clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+sleep 3

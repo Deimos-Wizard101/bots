@@ -1,0 +1,352 @@
+###deimos_expertmode
+# @name: Xibalba Bot (only the first 3 bosses)
+# @zone: Azteca/AZ_Z11_TwinGiants
+# @author: Discord: vinse.e
+# @format: expertmode
+# @clients: <= 4
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AZ_Z11_TwinGiants.
+
+#COMBAT (ON).
+#START ANYWHERE IN AZTECA.
+#SUPPORTS P1 TO P4.
+#USE SIGIL GROUP.
+#QUICKSELLS P1 to P4s (ALL-Item).
+
+
+loadplaystyle `
+"Feint Mass - Amulet" | "Feint"["Potent Trap"] @ boss | Tempest["Epic"] | Bats["Epic"] @ boss
+`
+
+
+
+
+
+block sell {
+#Open Bag
+p1:p2:p3:p4 sendkey B, .1
+
+
+
+#QUICKSELL BUTTON
+p1:p2:p3:p4 waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item']
+p1:p2:p3:p4 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item']
+
+
+
+#ALL
+p1:p2:p3:p4 waitforpath ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_All']
+p1:p2:p3:p4 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_All']
+p1:p2:p3:p4 waitforpath ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+p1:p2:p3:p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+
+#CLICK SELL
+p1:p2:p3:p4 waitforpath ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+p1:p2:p3:p4 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+
+#CONFIRM SELL
+p1:p2:p3:p4 waitforpath ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+p1:p2:p3:p4 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+
+#CROWNS CONFIRM
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+#PET CONFIRM
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+#MAX GOLD CONFIRM
+p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+#CLOSE BAG
+p1:p2:p3:p4 waitforpath ['WorldView', 'windowHUD', 'btnSpellbook']
+p1:p2:p3:p4 clickwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+
+p1:p2:p3:p4 waitforfree
+
+}
+
+
+
+
+
+block load {
+             p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+ }
+
+}
+
+
+
+
+
+block x {
+          times 10 {
+                     p1:p2:p3:p4 sendkey X, .1
+}
+
+sleep 2
+p1:p2:p3:p4 sendkey X
+p1:p2:p3:p4 sendkey X, .1
+
+}
+
+
+
+
+
+block sigil {
+#POTION
+p1:p2:p3:p4 buypotions ifneeded
+p1:p2:p3:p4 waitforfree
+
+if p1 healthbelow 40% {
+     p1 usepotion
+}
+if p2 healthbelow 40% {
+     p2 usepotion
+}
+if p3 healthbelow 40% {
+     p3 usepotion
+}
+if p4 healthbelow 40% {
+     p4 usepotion
+}
+
+if p1 manabelow 5% {
+     p1 usepotion
+}
+if p2 manabelow 5% {
+     p2 usepotion
+}
+if p3 manabelow 5% {
+     p3 usepotion
+}
+if p4 manabelow 5% {
+     p4 usepotion
+}
+
+
+
+#AREA
+if not p1:p2:p3:p4 inzone Azteca/AZ_Z11_TwinGiants {
+                                                     until p1:p2:p3:p4 inzone Azteca/AZ_Z00_Zocalo {
+                                                                                                     p1:p2:p3:p4 sendkey END, .1
+ }
+p1:p2:p3:p4 waitforfree
+}
+
+
+
+#GO TO TWIN GIANTS
+if p1:p2:p3:p4 inzone Azteca/AZ_Z00_Zocalo {
+
+                                             #ZOCALO TO THREE POINTS
+ times 2 {
+                                             p1:p2:p3:p4 tp XYZ(-10.588, 9821.985, 276.005)
+}
+                                             call load
+
+#PORTAL TO TWIN GIANTS 
+times 2 {
+          p1 tp XYZ(-1125.779, 7096.545, 861.666)
+}
+
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X
+p1 sendkey X, .1
+sleep 3
+
+times 2 {
+          p2 tp XYZ(-1125.779, 7096.545, 861.666)
+}
+
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p2 sendkey X
+p2 sendkey X, .1
+sleep 3
+
+times 2 {
+          p3 tp XYZ(-1125.779, 7096.545, 861.666)
+}
+
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p3 sendkey X
+p3 sendkey X, .1
+sleep 3
+
+times 2 {
+          p4 tp XYZ(-1125.779, 7096.545, 861.666)
+}
+
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p4 sendkey X
+p4 sendkey X, .1
+
+while not p1:p2:p3:p4 inzone Azteca/AZ_Z11_TwinGiants {
+                                                        sleep .25
+}
+
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+                                         
+}
+
+
+
+#SIGIL
+while not p1:p2:p3:p4 hasxyz XYZ(11725.987, -12550.652, 3151.518) {
+ times 2 {
+                                                                    p1:p2:p3:p4 tp XYZ(11725.987, -12550.652, 3151.518)
+ }
+}
+
+ p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+ p1:p2:p3:p4 sendkey X, .1
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+ call x
+ p1:p2:p3:p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone Azteca/AZ_Z12_Xibalba {
+                                                     sleep .25
+}
+
+
+
+#FIGHT1: YACATE FARWALKER
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1 tp XYZ(127.412, 45.495, 6.044)  
+                                 sleep .25                             
+                                 p2 tp XYZ(127.412, 45.495, 6.044)
+                                 p3 tp XYZ(127.412, 45.495, 6.044)
+                                 p4 tp XYZ(127.412, 45.495, 6.044)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+if any manabelow 50% {  
+   times 2 {
+                      p1:p2:p3:p4 entitytp health
+                      p1:p2:p3:p4 entitytp mana
+ }
+} elif any healthbelow 70% {
+    times 2 {
+                            p1:p2:p3:p4 entitytp health
+                            p1:p2:p3:p4 entitytp mana
+ }
+}
+
+
+
+#FIGHT2: SKURKIS SCREAMING MOON
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1:p2:p3:p4 tp XYZ(-4367.906, 700.252, 5.693)
+                                 p1:p2:p3:p4 tp XYZ(-5081.962, 1044.378, 5.693)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+if any manabelow 50% {  
+   times 2 {
+                      p1:p2:p3:p4 entitytp health
+                      p1:p2:p3:p4 entitytp mana
+ }
+} elif any healthbelow 70% {
+    times 2 {
+                            p1:p2:p3:p4 entitytp health
+                            p1:p2:p3:p4 entitytp mana
+ }
+}
+
+
+
+#FIGHT3: HUAC CRIES BLOOD
+while not p1:p2:p3:p4 incombat {
+ times 3 {
+                                 p1:p2:p3:p4 tp XYZ(-4271.761, 7915.813, 238.377)
+                                 p1:p2:p3:p4 tp XYZ(-4169.853, 7210.354, 238.377)
+ }
+}
+
+while p1:p2:p3:p4 incombat {
+                             p1:p2:p3:p4 waitforcombat completion
+}
+
+if any manabelow 50% {  
+   times 2 {
+                      p1:p2:p3:p4 entitytp health
+                      p1:p2:p3:p4 entitytp mana
+ }
+} elif any healthbelow 70% {
+    times 2 {
+                            p1:p2:p3:p4 entitytp health
+                            p1:p2:p3:p4 entitytp mana
+ }
+}
+
+
+
+#EXIT
+while not p1:p2:p3:p4 windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+           p1:p2:p3:p4 cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+}
+
+while not p1:p2:p3:p4 hasxyz XYZ(2435.160, 1192.777, 6.037) {
+ times 2 {
+                                                              p1:p2:p3:p4 tp XYZ(2435.160, 1192.777, 6.037)
+ }
+}
+
+
+
+#PROMPT TO LEAVE
+p1 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p2 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p2 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p3 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p3 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+p4 waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+p4 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+
+
+
+#BACK TO TWIN GIANTS
+p1:p2:p3:p4 waitforzonechange completion
+
+while not p1:p2:p3:p4 inzone Azteca/AZ_Z11_TwinGiants {
+                                                        sleep .25
+}
+
+}
+
+
+
+
+
+#####START HERE#####
+times 7 {
+          call sigil
+}
+
+if any bagcountabove 240 {
+                           call sell
+                           sleep 10
+}

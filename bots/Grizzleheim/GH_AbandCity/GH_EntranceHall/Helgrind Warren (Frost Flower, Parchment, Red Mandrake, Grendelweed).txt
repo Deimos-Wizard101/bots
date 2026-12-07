@@ -1,0 +1,65 @@
+# @name: Helgrind Warren (Frost Flower, Parchment, Red Mandrake, Grendelweed)
+# @zone: Grizzleheim/GH_AbandCity/GH_EntranceHall
+# @author: Discord: Shirayuki
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from GH_EntranceHall.
+
+#Shirayuki's Helgrind Warren Reagent Farmer
+
+#Enter Helgrind Warren
+mass tp XYZ(-3094.902587890625, 8357.9267578125, -199.99990844726562)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 2
+
+#Second Reagent
+mass tp XYZ(-228.8896026611328, 8080.65478515625, -55.13114929199219)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Third Reagent
+mass tp XYZ(-4499.19384765625, 9820.8232421875, 47.899627685546875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Fourth Reagent
+mass tp XYZ(-3417.982421875, -4402.86474609375, -199.9998779296875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Fifth Reagent
+mass tp XYZ(4217.59521484375, 671.815185546875, -20.700164794921875)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Sixth Reagent
+mass tp XYZ(-1754.5849609375, 10703.2001953125, -26.360992431640625)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Seventh Reagent
+mass tp XYZ(5060.64208984375, 2665.260009765625, -15.440765380859375)
+sleep 2
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+sleep 2
+
+#Teleport To Exit
+mass tp XYZ(-1028.2027587890625, 957.7117309570312, 0.0)
+mass waitforpath ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+mass waitforzonechange completion
+sleep 2

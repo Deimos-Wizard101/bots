@@ -1,0 +1,234 @@
+# @name: My Tartarus bot
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: Hoss
+# @format: bot
+# @clients: == 1
+# @description: Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.
+
+#start in Aquila
+
+mass tp XYZ(7844.585, 12925.608, -1659.605)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'sigilModeToggleButton']
+sleep 1
+mass sendkey X, 0.3
+mass waitforzonechange completion
+sleep 0.5
+mass entitytp health
+sleep 1
+p1 entitytp health
+sleep 1
+
+#Orpheus
+p1 tp XYZ(-2131.108, 5187.601, 1140.966)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 1
+
+#Cronus
+#p1 tp XYZ(2652.989, 6268.047, 1763.638)
+#sleep 0.5
+#except p1 tp XYZ(2652.989, 6268.047, 1763.638)
+#mass waitforzonechange from Aquila/AQ_Z03_Tartarus
+#mass entitytp immortal
+#mass waitforcombat completion
+#mass tp XYZ(-114.759, -4293.352, 581.097)
+#mass waitforzonechange to Aquila/AQ_Z03_Tartarus
+#p1 waitforfree
+
+#Death Satyr
+p1 tp XYZ(912.369, 1860.418, 572.956)
+sleep 1
+except p1 tp XYZ(912.369, 1860.418, 572.956)
+mass waitforzonechange from Aquila/AQ_Z03_Tartarus
+sleep 1
+mass tp XYZ(29.349, -2036.350, 13.447)
+sleep 2
+mass entitytp Satyr
+mass waitforcombat completion
+sleep 2
+p1 tp XYZ(44.434, 705.048, 22.173)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 2
+mass tp XYZ(-4.720, -3329.984, 22.320)
+mass waitforzonechange to Aquila/AQ_Z03_Tartarus
+sleep 1
+
+#Charon
+p1 tp XYZ(-5299.502, -4410.409, -1290.428)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 2
+
+#Petrified Wood
+p1 tp XYZ(-1794.588, -3034.849, -646.244)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+p1 sendkey X, 0.3
+p1 tp XYZ(2866.137, -2453.278, -608.453)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+p1 sendkey X, 0.3
+sleep 1
+p1 sendkey X, 0.3
+p1 tp XYZ(-2476.705, -2020.124, 274.978)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+p1 sendkey X, 0.3
+p1 tp XYZ(-425.992, 1174.726, 572.533)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+p1 sendkey X, 0.3
+p1 tp XYZ(-1702.581, 3358.055, 568.373)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+p1 sendkey X, 0.3
+p1 tp XYZ(-3965.299, 2225.078, 1156.466)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.5
+p1 sendkey X, 0.3
+
+#Charon
+p1 tp XYZ(-5299.502, -4410.409, -1290.428)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 2
+
+#boat
+mass tp XYZ(-5323.858, -6486.104, -1393.543)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.3
+sleep 1
+
+# Minotaur
+mass tp XYZ(-20346.789, -30933.550, -2901.177)
+sleep 2
+mass entitytp Minotaur
+mass waitforcombat completion
+sleep 1
+mass entitytp health
+sleep 0.5
+
+#Stheno Urns
+p1 tp XYZ(-20139.849, -35702.945, -2785.396)
+p1 waitforzonechange from Aquila/AQ_Z03_Tartarus
+sleep 1
+p1 tp XYZ(-5.311, 764.993, 1.950)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 2
+p1 tp XYZ(12523.840, 12296.106, 2.216)
+sleep 2
+p1 entitytp AQ-TART-UrnPiece1-Maze
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 0.5
+p1 entitytp AQ-TART-UrnPiece2-Maze
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 0.5
+p1 entitytp AQ-TART-UrnPiece3-Maze
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 0.5
+p1 entitytp AQ-TART-UrnPiece4-Maze
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+sleep 1
+
+#make urn and skip
+p1 tp XYZ(939.520, 913.855, 60.902)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.3
+p1 sendkey X, 0.2
+p1 tp XYZ(927.368, -926.784, 60.910)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.3
+p1 sendkey X, 0.2
+p1 tp XYZ(-892.438, -913.494, 60.896)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.3
+p1 sendkey X, 0.2
+p1 tp XYZ(-897.939, 887.506, 58.091)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 0.3
+p1 sendkey X, 0.2
+p1 waitforfree
+p1 sleep 1
+
+#fail puzzle and fight
+#p1 tp XYZ(-850.612, -983.404, 58.641)
+#	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+#	sleep 1
+#	p1 sendkey X, 0.2
+#	p1 sendkey END, 0.3
+#	p1 waitforzonechange from Aquila/Interiors/AQ_Z03_TempleOfLonging
+#	p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton']
+#	p1 waitforzonechange to Aquila/AQ_Z03_Tartarus
+#	sleep 1
+#	p1 tp XYZ(-20139.849, -35702.945, -2785.396)
+#	sleep 1
+#	except p1 tp XYZ(-20139.849, -35702.945, -2785.396)
+#	mass waitforzonechange from Aquila/AQ_Z03_Tartarus
+#	mass entitytp Stheno
+#	p1 waitforcombat completion
+#	sleep 2
+
+#Grab Liontail and go to Cerebrus
+p1 tp XYZ(12448.919, 12889.935, 2.216)
+sleep 2
+p1 entitytp AQ-TAR-Liontail
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.3
+mass tp XYZ(-4.294, 1122.612, 1.937)
+sleep 1
+p1 walkto XYZ(12.987, 1747.574, 223.618)
+sleep 0.5
+except p1 walkto XYZ(12.987, 1747.574, 223.618)
+
+#Cerberus
+mass waitforzonechange to Aquila/AQ_Z03_Tartarus
+mass waitforfree
+p1 tp XYZ(-23097.050, -37800.441, -214.501)
+sleep 1
+p1 tp XYZ(-21675.179, -38569.421, -214.432)
+sleep 2
+p1 tp XYZ(-20177.376, -40774.874, -97.117)
+sleep 2
+
+mass tp XYZ(-21284.177, -39636.660, -214.501)
+sleep 1
+mass entitytp Cerberus-c
+mass waitforcombat completion
+mass waitforfree
+
+#Hades
+p1 tp XYZ(-20095.248, -40874.707, -54.045)
+sleep 1
+except p1 tp XYZ(-20095.248, -40874.707, -54.045)
+mass waitforzonechange from Aquila/AQ_Z03_Tartarus
+
+#Dialogue
+mass tp XYZ(-9.233, -1935.159, 31.998)
+sleep 3
+
+
+#Hades Combat
+mass entitytp Hades
+mass waitforcombat completion
+mass waitforfree
+
+#Exit
+mass tp XYZ(-69.087, -7314.824, 494.619)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.3
+sleep 1
+mass sendkey X, 0.3    
+mass waitforzonechange to Aquila/AQ_Z00_Hub
+sleep 1
+mass entitytp mana
+sleep 1
+mass tp XYZ(6182.439, 1040.458, -505.727)
+sleep 1
+mass entitytp mana
+sleep 1

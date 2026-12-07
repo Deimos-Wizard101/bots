@@ -1,8 +1,18 @@
 {
   "zone": "Marleybone/MB_Hub",
   "world": "Marleybone",
-  "count": 2,
+  "count": 3,
   "bots": [
+    {
+      "name": "Sandstonesunstonefrozen flower farmer",
+      "zone": "Marleybone/MB_Hub",
+      "world": "Marleybone",
+      "author": "Discord: Capybara Onsen",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from MB_Hub.",
+      "path": "bots/Marleybone/MB_Hub/Sandstonesunstonefrozen flower farmer.txt"
+    },
     {
       "name": "Simple Scrap Iron Regent's Square",
       "zone": "Marleybone/MB_Hub",

@@ -1,0 +1,27 @@
+{
+  "zone": "Krokotopia/KT_Tomb/KT_WellOfSpirits",
+  "world": "Krokotopia",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Krokopatra Bot",
+      "zone": "Krokotopia/KT_Tomb/KT_WellOfSpirits",
+      "world": "Krokotopia",
+      "author": "Discord: BalanceKing",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from KT_WellOfSpirits.",
+      "path": "bots/Krokotopia/KT_Tomb/KT_WellOfSpirits/Krokopatra Bot.txt"
+    },
+    {
+      "name": "Krokopatra farm for Krokopatra Duels",
+      "zone": "Krokotopia/KT_Tomb/KT_WellOfSpirits",
+      "world": "Krokotopia",
+      "author": "Discord: lucky",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from KT_WellOfSpirits.",
+      "path": "bots/Krokotopia/KT_Tomb/KT_WellOfSpirits/Krokopatra farm for Krokopatra Duels.txt"
+    }
+  ]
+}

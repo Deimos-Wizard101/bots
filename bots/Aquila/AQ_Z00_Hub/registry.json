@@ -1,7 +1,7 @@
 {
   "zone": "Aquila/AQ_Z00_Hub",
   "world": "Aquila",
-  "count": 5,
+  "count": 18,
   "bots": [
     {
       "name": "[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented)",
@@ -14,6 +14,16 @@
       "path": "bots/Aquila/AQ_Z00_Hub/[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented).txt"
     },
     {
+      "name": "Atlantea pet bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: TheFirerBurner5",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Atlantea pet bot.txt"
+    },
+    {
       "name": "Mount Olympus",
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
@@ -22,6 +32,66 @@
       "clients": "<=4",
       "description": "Mount Olympus: Puzzle & CM/Standard toggles.\nSPEEDHACK Optional\nCOMBAT Optional\nDialogue ON\nSettings for Challenge Mode and Puzzle Fight Only (default to False, can be set to True)\nChat Menu setting set to \"EASY CHAT\" or \"BOTH\" in-game\nStart in the hub area of Aquila (Garden of Hesperides)",
       "path": "bots/Aquila/AQ_Z00_Hub/MountOlympus.txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus (2).txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus (3).txt"
+    },
+    {
+      "name": "mount olympus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: trevor",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/mount olympus.txt"
+    },
+    {
+      "name": "Mount Olympus Bot (1-4 Players)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: slackaduts (pls don't ping me)",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot (1-4 Players).txt"
+    },
+    {
+      "name": "Mount Olympus Bot [1-4 Wizards]",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: JeFe",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards] (2).txt"
+    },
+    {
+      "name": "Mount Olympus Bot [1-4 Wizards]",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: JeFe",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus Bot [1-4 Wizards].txt"
     },
     {
       "name": "Mount Olympus GOTY Edition",
@@ -44,6 +114,46 @@
       "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus GOTY Edition.txt"
     },
     {
+      "name": "My Tartarus bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot (2).txt"
+    },
+    {
+      "name": "My Tartarus bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot.txt"
+    },
+    {
+      "name": "Sand Squid Tentacle bot, (amber & Mastery Amulets)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Sand Squid Tentacle bot, (amber & Mastery Amulets).txt"
+    },
+    {
+      "name": "Solo Sisyphus bot",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: TheFirerBurner5",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Solo Sisyphus bot.txt"
+    },
+    {
       "name": "Solo Teles Only",
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
@@ -52,6 +162,26 @@
       "clients": "== 1",
       "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: 'garden of hesperides' in post body.",
       "path": "bots/Aquila/AQ_Z00_Hub/Solo Teles Only.txt"
+    },
+    {
+      "name": "Tartarus 1-4 Wizards",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Tartarus 1-4 Wizards.txt"
+    },
+    {
+      "name": "Tartarus Farming Bot (1-4 Wizards)",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from AQ_Z00_Hub.",
+      "path": "bots/Aquila/AQ_Z00_Hub/Tartarus Farming Bot (1-4 Wizards).txt"
     }
   ]
 }

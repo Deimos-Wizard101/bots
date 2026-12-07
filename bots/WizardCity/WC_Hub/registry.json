@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity/WC_Hub",
   "world": "WizardCity",
-  "count": 2,
+  "count": 7,
   "bots": [
     {
       "name": "[SIGIL - P1-P4] - Portal of Peril - (Fantastic Voyage Expedition)",
@@ -22,6 +22,56 @@
       "clients": "== 1",
       "description": "Full bot for PoP: Fantastic Voyage Expedition: Team-Up.",
       "path": "bots/WizardCity/WC_Hub/[TEAM UP - P1 ONLY] - Portal of Peril - (Fantastic Voyage Expedition).txt"
+    },
+    {
+      "name": "Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP]",
+      "zone": "WizardCity/WC_Hub",
+      "world": "WizardCity",
+      "author": "Discord: WizPrincess",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Hub.",
+      "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP] (2).txt"
+    },
+    {
+      "name": "Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP]",
+      "zone": "WizardCity/WC_Hub",
+      "world": "WizardCity",
+      "author": "Discord: WizPrincess",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Hub.",
+      "path": "bots/WizardCity/WC_Hub/Accursed Play Gauntlet (Castle Tours) [Rank 1, 2-4 players, FriendTP].txt"
+    },
+    {
+      "name": "Grand Tourney Gauntlet",
+      "zone": "WizardCity/WC_Hub",
+      "world": "WizardCity",
+      "author": "Discord: deicomos support hotline",
+      "format": "bot",
+      "clients": "<= 3",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Hub.",
+      "path": "bots/WizardCity/WC_Hub/Grand Tourney Gauntlet.txt"
+    },
+    {
+      "name": "PERILOUS ACCURSED PLAY EVENT (FOR 4 CLIENTS)",
+      "zone": "WizardCity/WC_Hub",
+      "world": "WizardCity",
+      "author": "Discord: vinse.e",
+      "format": "bot",
+      "clients": "<= 4",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Hub.",
+      "path": "bots/WizardCity/WC_Hub/PERILOUS ACCURSED PLAY EVENT (FOR 4 CLIENTS).txt"
+    },
+    {
+      "name": "Updated Grand Tourney Gauntlet Bot",
+      "zone": "WizardCity/WC_Hub",
+      "world": "WizardCity",
+      "author": "Discord: Nicotine",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "Imported from the Deimos bots_archived Discord channel; untested against the current game. Zone from: enters a sigil; started from WC_Hub.",
+      "path": "bots/WizardCity/WC_Hub/Updated Grand Tourney Gauntlet Bot.txt"
     }
   ]
 }
