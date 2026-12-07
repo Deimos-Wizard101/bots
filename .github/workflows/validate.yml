@@ -42,7 +42,11 @@ jobs:
         run: |
           git fetch --no-tags --depth=1 origin "pull/${PR_NUMBER}/head"
           head="$(git rev-parse FETCH_HEAD)"
-          git diff --name-only --diff-filter=A "$BASE_SHA" "$head" -- '*.txt' \
+          # core.quotepath=false: git otherwise octal-escapes non-ASCII paths and
+          # wraps them in quotes ("bots/Caf\303\251.txt"), which fails the ^bots/
+          # match below -- so such a bot would skip validation entirely.
+          git -c core.quotepath=false diff --name-only --diff-filter=A \
+            "$BASE_SHA" "$head" -- '*.txt' \
             | grep -E '^bots/' > added_bots.txt || true
           if [ -s added_bots.txt ]; then
             echo "has_new=true" >> "$GITHUB_OUTPUT"
