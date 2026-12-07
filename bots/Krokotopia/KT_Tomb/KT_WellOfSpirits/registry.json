@@ -1,7 +1,7 @@
 {
   "zone": "Krokotopia/KT_Tomb/KT_WellOfSpirits",
   "world": "Krokotopia",
-  "count": 2,
+  "count": 3,
   "bots": [
     {
       "name": "Krokopatra Bot",
@@ -22,6 +22,16 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Krokotopia/KT_Tomb/KT_WellOfSpirits/Krokopatra farm for Krokopatra Duels.txt"
+    },
+    {
+      "name": "Tomb of the Beguiler",
+      "zone": "Krokotopia/KT_Tomb/KT_WellOfSpirits",
+      "world": "Krokotopia",
+      "author": "Discord: funkyarmadillo",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Tomb/KT_WellOfSpirits/Tomb of the Beguiler.txt"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "zone": "Avalon",
   "world": "Avalon",
-  "count": 19,
+  "count": 17,
   "bots": [
     {
       "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
@@ -112,26 +112,6 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Avalon/Five Boxes Event (Avalon) Bot - message.txt"
-    },
-    {
-      "name": "Lambent Fire Bot",
-      "zone": "Avalon",
-      "world": "Avalon",
-      "author": "Discord: Hoss",
-      "format": "bot",
-      "clients": "> 4",
-      "description": "",
-      "path": "bots/Avalon/Lambent Fire Bot.txt"
-    },
-    {
-      "name": "Lambent of Fire",
-      "zone": "Avalon",
-      "world": "Avalon",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Avalon/Lambent of Fire.txt"
     },
     {
       "name": "Rose Bot",

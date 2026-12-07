@@ -52,12 +52,12 @@
     "Aquila/AQ_Z00_Hub": 21,
     "Aquila/Interiors/AQ_Z00_I01_GorgonCave": 2,
     "Arcanum": 3,
-    "Avalon": 19,
+    "Avalon": 17,
     "Avalon/AV_Z00_Hub": 1,
     "Avalon/AV_Z02_HighRoad": 6,
     "Avalon/AV_Z03_CaerLyon": 2,
     "Avalon/AV_Z04_TheWild": 1,
-    "Avalon/AV_Z11_CrystalCaves": 2,
+    "Avalon/AV_Z11_CrystalCaves": 4,
     "Avalon/Interiors/AV_Z10_TombOfArtorius_Ruined": 1,
     "Azteca": 11,
     "Azteca/AZ_Z03_MangroveMarsh": 1,
@@ -86,9 +86,8 @@
     "DragonSpire/DS_A1_Knowledge/Interiors/DS_Library_LoreMasterEncounter": 2,
     "DragonSpire/DS_A2_Battle/DS_A2Hub_Necropolis": 3,
     "DragonSpire/DS_A2_Battle/DS_A2Z2_Arena": 4,
-    "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone": 2,
+    "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone": 3,
     "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano2": 1,
-    "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Cave1": 1,
     "DragonSpire/DS_Hub_Cathedral": 2,
     "Empyrea": 22,
     "Empyrea/EM_Z01_Jungle": 6,
@@ -169,9 +168,8 @@
     "Krokotopia/KT_Selenopolis/Interiors/KT_Z07I02_Gutter": 1,
     "Krokotopia/KT_Selenopolis/KT_Z04_Selenopolis": 4,
     "Krokotopia/KT_Selenopolis/KT_Z07_Garden": 1,
-    "Krokotopia/KT_Tomb/Interiors/KT_Crypt06_Map02_Ice": 1,
     "Krokotopia/KT_Tomb/KT_Barracks": 1,
-    "Krokotopia/KT_Tomb/KT_WellOfSpirits": 2,
+    "Krokotopia/KT_Tomb/KT_WellOfSpirits": 3,
     "Krokotopia/KT_WorldTeleporter": 3,
     "Lemuria": 7,
     "Lemuria/Interiors/LM_Z00_I08_HallofHeroesInner": 1,
@@ -231,11 +229,10 @@
     "ThePhantomZoneWorld": 1,
     "Wallaru": 16,
     "Wallaru/Interiors/WL_Z01_I01_Bank": 2,
-    "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon": 5,
     "Wallaru/Interiors/WL_Z05_BanditCootCave_Hard": 2,
     "Wallaru/WL_Z01_Hub": 2,
     "Wallaru/WL_Z02_Outback": 2,
-    "Wallaru/WL_Z04_TheDreaming": 3,
+    "Wallaru/WL_Z04_TheDreaming": 8,
     "Wallaru/WL_Z05_Wobbegong_JT": 5,
     "Wallaru/WL_Z06_CollieRanch": 1,
     "Wallaru/WL_Z08_BillabongResort": 1,
@@ -641,24 +638,6 @@
       "path": "bots/Avalon/Five Boxes Event (Avalon) Bot - message.txt"
     },
     {
-      "name": "Lambent Fire Bot",
-      "zone": "Avalon",
-      "world": "Avalon",
-      "author": "Discord: Hoss",
-      "format": "bot",
-      "clients": "> 4",
-      "path": "bots/Avalon/Lambent Fire Bot.txt"
-    },
-    {
-      "name": "Lambent of Fire",
-      "zone": "Avalon",
-      "world": "Avalon",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Avalon/Lambent of Fire.txt"
-    },
-    {
       "name": "Rose Bot",
       "zone": "Avalon",
       "world": "Avalon",
@@ -801,6 +780,24 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Avalon/AV_Z11_CrystalCaves/GUILD MUSEUM CRYSTAL CAVES.txt"
+    },
+    {
+      "name": "Lambent Fire Bot",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: Hoss",
+      "format": "bot",
+      "clients": "> 4",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Lambent Fire Bot.txt"
+    },
+    {
+      "name": "Lambent of Fire",
+      "zone": "Avalon/AV_Z11_CrystalCaves",
+      "world": "Avalon",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/Avalon/AV_Z11_CrystalCaves/Lambent of Fire.txt"
     },
     {
       "name": "Spellucher",
@@ -1964,6 +1961,15 @@
       "path": "bots/DragonSpire/DS_A2_Battle/DS_A2Z2_Arena/Borris Blackstone Bot (Elemental Spellement farm).txt"
     },
     {
+      "name": "Deckathalon Dragon's Maw Brandon Tc",
+      "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone",
+      "world": "DragonSpire",
+      "author": "Discord: jz♡",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "path": "bots/DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone/Deckathalon Dragon's Maw Brandon Tc.txt"
+    },
+    {
       "name": "Gurtok",
       "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone",
       "world": "DragonSpire",
@@ -1989,15 +1995,6 @@
       "format": "bot",
       "clients": "> 1",
       "path": "bots/DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano2/Ascendant Staff - Gurtok Firebender.txt"
-    },
-    {
-      "name": "Deckathalon Dragon's Maw Brandon Tc",
-      "zone": "DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Cave1",
-      "world": "DragonSpire",
-      "author": "Discord: jz♡",
-      "format": "expertmode",
-      "clients": ">= 1",
-      "path": "bots/DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Cave1/Deckathalon Dragon's Maw Brandon Tc.txt"
     },
     {
       "name": "Sea Lord (All Scaled)",
@@ -4916,15 +4913,6 @@
       "path": "bots/Krokotopia/KT_Selenopolis/KT_Z07_Garden/Healing IV Reagent Farmers (Multi-client compatible) - GardenOfKhonsu reagents.txt"
     },
     {
-      "name": "Tomb of the Beguiler",
-      "zone": "Krokotopia/KT_Tomb/Interiors/KT_Crypt06_Map02_Ice",
-      "world": "Krokotopia",
-      "author": "Discord: funkyarmadillo",
-      "format": "bot",
-      "clients": ">= 1",
-      "path": "bots/Krokotopia/KT_Tomb/Interiors/KT_Crypt06_Map02_Ice/Tomb of the Beguiler.txt"
-    },
-    {
       "name": "Taskmaster Djal",
       "zone": "Krokotopia/KT_Tomb/KT_Barracks",
       "world": "Krokotopia",
@@ -4950,6 +4938,15 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/Krokotopia/KT_Tomb/KT_WellOfSpirits/Krokopatra farm for Krokopatra Duels.txt"
+    },
+    {
+      "name": "Tomb of the Beguiler",
+      "zone": "Krokotopia/KT_Tomb/KT_WellOfSpirits",
+      "world": "Krokotopia",
+      "author": "Discord: funkyarmadillo",
+      "format": "bot",
+      "clients": ">= 1",
+      "path": "bots/Krokotopia/KT_Tomb/KT_WellOfSpirits/Tomb of the Beguiler.txt"
     },
     {
       "name": "Biti Nirini - BitiNiriniP1 1 1",
@@ -6536,51 +6533,6 @@
       "path": "bots/Wallaru/Interiors/WL_Z01_I01_Bank/Sell All seeds in Bank, other than Couch Potatoes.txt"
     },
     {
-      "name": "Dreamwater inside Nightmare Dungeon",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Dreamwater inside Nightmare Dungeon.txt"
-    },
-    {
-      "name": "Nightmare (Not Full Afk)",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: medicinals",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare (Not Full Afk).txt"
-    },
-    {
-      "name": "Nightmare Dream Water Bot Only",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: matt (unhappy to help)",
-      "format": "bot",
-      "clients": "> 1",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Dream Water Bot Only.txt"
-    },
-    {
-      "name": "Nightmare Standard Mode Dungeon Assist",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist - Nightmare Standard Mode.txt"
-    },
-    {
-      "name": "Nightmare Standard Mode Dungeon Assist",
-      "zone": "Wallaru/Interiors/WL_Z02_I10_OutbackDungeon",
-      "world": "Wallaru",
-      "author": "Discord: JCS",
-      "format": "bot",
-      "clients": "> 2",
-      "path": "bots/Wallaru/Interiors/WL_Z02_I10_OutbackDungeon/Nightmare Standard Mode Dungeon Assist - message.txt"
-    },
-    {
       "name": "Crash the Bandit Coot",
       "zone": "Wallaru/Interiors/WL_Z05_BanditCootCave_Hard",
       "world": "Wallaru",
@@ -6635,6 +6587,15 @@
       "path": "bots/Wallaru/WL_Z02_Outback/rebel mine (last boss only) 1-4p (drops 8% outgoing CIRCLE jewels & 6% pierce).txt"
     },
     {
+      "name": "Dreamwater inside Nightmare Dungeon",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Dreamwater inside Nightmare Dungeon.txt"
+    },
+    {
       "name": "Freddie Kroaker",
       "zone": "Wallaru/WL_Z04_TheDreaming",
       "world": "Wallaru",
@@ -6660,6 +6621,42 @@
       "format": "expertmode",
       "clients": "== 1",
       "path": "bots/Wallaru/WL_Z04_TheDreaming/Freddie Kroaker - freddy.txt"
+    },
+    {
+      "name": "Nightmare (Not Full Afk)",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare (Not Full Afk).txt"
+    },
+    {
+      "name": "Nightmare Dream Water Bot Only",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: matt (unhappy to help)",
+      "format": "bot",
+      "clients": "> 1",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare Dream Water Bot Only.txt"
+    },
+    {
+      "name": "Nightmare Standard Mode Dungeon Assist",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 2",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare Standard Mode Dungeon Assist - Nightmare Standard Mode.txt"
+    },
+    {
+      "name": "Nightmare Standard Mode Dungeon Assist",
+      "zone": "Wallaru/WL_Z04_TheDreaming",
+      "world": "Wallaru",
+      "author": "Discord: JCS",
+      "format": "bot",
+      "clients": "> 2",
+      "path": "bots/Wallaru/WL_Z04_TheDreaming/Nightmare Standard Mode Dungeon Assist - message.txt"
     },
     {
       "name": "(EXPERTMODE) Crash",
