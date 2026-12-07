@@ -1,10 +1,10 @@
 ###deimos_expertmode
-# @name: Lost Pages Mooshu Declan Under level 50
-# @zone: MooShu
+# @name: Mooshu Lost-Pages Under Level 50 For Rewards
+# @zone: MooShu/MS_Death/MS_Death_Zone1_BurialGround
 # @author: Discord: Reo420 [18+]
 # @format: expertmode
-# @clients: == 1
-# archived-import: Zone from: world named in title.
+# @clients: <= 4
+# @description: Farms the MooShu Lost Pages event on loop (Mirror -> Sigil -> Mobs -> Boss -> Exit).
 
 # BEFORE RUNNING:
 #   - Auto Dialogue ON | Auto Combat ON | Auto Potion OFF (It's not needed, the bot will use them if you have them on)

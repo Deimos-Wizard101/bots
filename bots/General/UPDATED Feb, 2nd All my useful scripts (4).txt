@@ -4,7 +4,6 @@
 # @author: Discord: Lvsy
 # @format: expertmode
 # @clients: == 1
-# archived-import: Zone could not be identified; needs correcting.
 
 until p1 windowvisible ['WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet'] {
 	p1 presskey U, 0.1

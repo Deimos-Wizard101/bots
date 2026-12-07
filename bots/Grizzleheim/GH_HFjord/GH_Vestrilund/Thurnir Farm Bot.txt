@@ -3,7 +3,6 @@
 # @author: Discord: doolittle
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: tozone command.
 
 # use a potion if client falls below 50% health or 15% mana
 mass usepotion 50 15

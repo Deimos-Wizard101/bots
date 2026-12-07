@@ -4,7 +4,6 @@
 # @author: Discord: Haaris
 # @format: expertmode
 # @clients: <= 4
-# archived-import: Zone from: only zone path in file.
 
 block P1_Handle_Ichor {
 	print "p1 found ichor. Gathering..."

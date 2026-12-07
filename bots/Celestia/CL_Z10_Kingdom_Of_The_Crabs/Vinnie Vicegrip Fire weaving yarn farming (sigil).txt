@@ -3,7 +3,6 @@
 # @author: Discord: Senny Sattori
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: 'vicegrip's hideout' in start text.
 
 mass sendkey X, 0.1
 mass waitforzonechange completion

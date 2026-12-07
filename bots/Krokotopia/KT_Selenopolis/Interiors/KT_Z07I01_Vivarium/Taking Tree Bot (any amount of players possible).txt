@@ -4,7 +4,6 @@
 # @author: Discord: Medjuda
 # @format: expertmode
 # @clients: <= 4
-# archived-import: Zone from: enters a sigil; started from KT_Z07I01_Vivarium.
 
 block load {
     if playercount 1 {

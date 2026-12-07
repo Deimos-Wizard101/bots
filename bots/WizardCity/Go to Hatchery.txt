@@ -3,7 +3,6 @@
 # @author: Discord: AWM
 # @format: bot
 # @clients: <= 2
-# archived-import: Zone from: 2 zones, all in WizardCity.
 
 p2 sendkey HOME, 0.3
 p2 waitforzonechange completion

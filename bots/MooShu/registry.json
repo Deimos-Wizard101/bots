@@ -1,7 +1,7 @@
 {
   "zone": "MooShu",
   "world": "MooShu",
-  "count": 41,
+  "count": 40,
   "bots": [
     {
       "name": "1-25 Power Leveling Bot (WIP)",
@@ -92,16 +92,6 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/MooShu/Jade oni SCALED by Mon the goat.txt"
-    },
-    {
-      "name": "Lost Pages Mooshu Declan Under level 50",
-      "zone": "MooShu",
-      "world": "MooShu",
-      "author": "Discord: Reo420 [18+]",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/MooShu/Lost Pages Mooshu Declan Under level 50.txt"
     },
     {
       "name": "Mooshu Zeke Bot",

@@ -4,7 +4,6 @@
 # @author: Discord: KamarJ
 # @format: expertmode
 # @clients: == 1
-# archived-import: Zone from: title and file agree.
 
 block Tp_To_Mule {
 	except p1 friendtp MULEACCOUNTNAME 

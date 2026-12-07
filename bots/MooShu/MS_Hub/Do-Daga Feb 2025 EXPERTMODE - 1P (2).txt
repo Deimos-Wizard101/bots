@@ -4,7 +4,6 @@
 # @author: Discord: The Mystic
 # @format: expertmode
 # @clients: == 1
-# archived-import: Zone from: sibling file in the same thread resolved to this.
 
 while windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
 	print we are here 

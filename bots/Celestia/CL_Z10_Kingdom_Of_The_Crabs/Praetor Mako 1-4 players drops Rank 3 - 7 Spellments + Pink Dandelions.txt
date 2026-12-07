@@ -3,7 +3,6 @@
 # @author: Discord: mushplomplom
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: 'crustacean empire' in start text.
 
 mass tp XYZ(-8461.6611328125, 29506.435546875, 114.23175048828125)
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']

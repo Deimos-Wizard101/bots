@@ -4,7 +4,6 @@
 # @author: Discord: Lvsy
 # @format: expertmode
 # @clients: == 1
-# archived-import: Zone from: 'well' in post body.
 
 block dungeon {
     until any windowtext ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton', 'PetPowerCooldownText'] contains "0" {

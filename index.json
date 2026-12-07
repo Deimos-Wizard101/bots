@@ -180,10 +180,11 @@
     "MonthlyEvents": 9,
     "MonthlyEvents/ME_Grand_Tourney/AV_Gauntlet_01_02": 2,
     "MonthlyEvents/ME_Sinbad/ME_Sinbad_Int02": 2,
-    "MooShu": 41,
+    "MooShu": 40,
     "MooShu/Interiors/MS_PageEvent_BossRoom": 1,
     "MooShu/MS_Catmandu": 2,
     "MooShu/MS_Death/MS_Death_Hub_RuinedTemple": 10,
+    "MooShu/MS_Death/MS_Death_Zone1_BurialGround": 1,
     "MooShu/MS_Death/MS_Death_Zone2_HauntedVillage": 1,
     "MooShu/MS_Hub": 6,
     "MooShu/MS_Plague/MS_Plague_Hub_FarmVillage": 3,
@@ -5290,15 +5291,6 @@
       "path": "bots/MooShu/Jade oni SCALED by Mon the goat.txt"
     },
     {
-      "name": "Lost Pages Mooshu Declan Under level 50",
-      "zone": "MooShu",
-      "world": "MooShu",
-      "author": "Discord: Reo420 [18+]",
-      "format": "expertmode",
-      "clients": "== 1",
-      "path": "bots/MooShu/Lost Pages Mooshu Declan Under level 50.txt"
-    },
-    {
       "name": "Mooshu Zeke Bot",
       "zone": "MooShu",
       "world": "MooShu",
@@ -5495,6 +5487,15 @@
       "format": "bot",
       "clients": "== 1",
       "path": "bots/MooShu/MS_Death/MS_Death_Hub_RuinedTemple/Youkai Bot.txt"
+    },
+    {
+      "name": "Mooshu Lost-Pages Under Level 50 For Rewards",
+      "zone": "MooShu/MS_Death/MS_Death_Zone1_BurialGround",
+      "world": "MooShu",
+      "author": "Discord: Reo420 [18+]",
+      "format": "expertmode",
+      "clients": "<= 4",
+      "path": "bots/MooShu/MS_Death/MS_Death_Zone1_BurialGround/Lost Pages Mooshu Declan Under level 50.txt"
     },
     {
       "name": "Oyotomi Auto Farming Bot (Storm Elegant Hat Stitch)",

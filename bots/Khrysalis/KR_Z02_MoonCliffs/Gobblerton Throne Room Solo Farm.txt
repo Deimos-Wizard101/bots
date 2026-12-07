@@ -4,7 +4,6 @@
 # @author: Discord: TheFirerBurner5
 # @format: expertmode
 # @clients: == 1
-# archived-import: Zone from: enters a sigil; started from KR_Z02_MoonCliffs.
 
 block Sigil {
 	if not p1 inzone Karamelle/KM_Z10_Gobblerton {

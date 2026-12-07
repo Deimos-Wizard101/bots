@@ -4,7 +4,6 @@
 # @author: Discord: grave
 # @format: expertmode
 # @clients: == 1
-# archived-import: Zone from: world named in title.
 
 block wait_after_teleport {
    sleep 1.0

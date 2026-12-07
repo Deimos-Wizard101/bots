@@ -3,7 +3,6 @@
 # @author: Discord: Haaris
 # @format: bot
 # @clients: <= 4
-# archived-import: Zone from: 'husk' in post body.
 
 print Checking if need to buy potions
 mass buypotions ifneeded

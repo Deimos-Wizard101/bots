@@ -3,7 +3,6 @@
 # @author: Discord: Centrosity
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: mob 'Oyotomi the Defiler'.
 
 # use a potion if client falls below 20% health or 22% mana
 mass buypotions ifneeded

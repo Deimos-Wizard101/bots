@@ -3,7 +3,6 @@
 # @author: Discord: hail{legend}
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: zone named in thread title.
 
 p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
 p1 sendkey HOME 0.1

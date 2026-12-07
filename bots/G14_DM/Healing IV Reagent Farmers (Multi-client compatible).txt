@@ -4,7 +4,6 @@
 # @author: Discord: mapby
 # @format: expertmode
 # @clients: == 1
-# archived-import: Zone from: 2 zones, all in G14_DM.
 
 # By default, everything is "False" please set to "True" (without the " " / Caps matter)
 setvar chests = False # wooden chests

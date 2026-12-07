@@ -3,7 +3,6 @@
 # @author: Discord: hail{legend}
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: sibling file in the same thread resolved to this.
 
 p1 sendkey X, 0.1
 p1 waitforzonechange completion

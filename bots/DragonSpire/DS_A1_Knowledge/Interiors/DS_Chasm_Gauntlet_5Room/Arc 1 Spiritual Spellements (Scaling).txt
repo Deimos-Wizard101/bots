@@ -3,7 +3,6 @@
 # @author: Discord: Jonnathanks
 # @format: bot
 # @clients: <= 4
-# archived-import: Zone from: 'grand chasm' in post body.
 
 p2:p3:p4 sendkey END, 0.5
 p2:p3:p4 waitforzonechange completion #basilica

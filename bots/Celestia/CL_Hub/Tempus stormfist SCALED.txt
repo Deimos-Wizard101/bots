@@ -3,7 +3,6 @@
 # @author: Discord: Infectious mononucleosis
 # @format: bot
 # @clients: <= 3
-# archived-import: Zone from: 'celestia base camp' in start text.
 
 mass tp XYZ(6236.13818359375, 7712.640625, -702.5845947265625)
 mass waitforzonechange completion

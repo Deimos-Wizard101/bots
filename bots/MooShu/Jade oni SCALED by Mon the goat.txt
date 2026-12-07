@@ -3,7 +3,6 @@
 # @author: Discord: trevor
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: world 'MooShu' in start text (display name was ambiguous).
 
 mass tp XYZ(19131.478515625, -43.59440231323242, 898.448486328125)
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']

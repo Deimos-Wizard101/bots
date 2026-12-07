@@ -3,7 +3,6 @@
 # @author: Discord: unfilteredwater {retired member}
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: mob 'Malistaire'.
 
 #stand on the sigil
 p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 

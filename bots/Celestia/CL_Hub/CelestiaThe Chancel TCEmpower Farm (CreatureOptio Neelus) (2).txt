@@ -3,7 +3,6 @@
 # @author: Discord: V
 # @format: bot
 # @clients: == 1
-# archived-import: Zone from: enters a sigil; started from CL_Hub.
 
 mass tp XYZ(831.572021484375, 11180.23046875, -899.699951171875)
 mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] 

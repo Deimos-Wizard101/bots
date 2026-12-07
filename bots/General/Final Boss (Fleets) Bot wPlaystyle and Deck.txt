@@ -3,7 +3,6 @@
 # @author: Discord: matt (unhappy to help)
 # @format: bot
 # @clients: == 1
-# archived-import: Zone could not be identified; needs correcting.
 
 mass clickwindow ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
 sleep 1
