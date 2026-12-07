@@ -1,7 +1,8 @@
 {
   "generated_by": "scripts/registry.py",
-  "count": 15,
+  "count": 16,
   "worlds": [
+    "Ahmarra",
     "Celestia",
     "Darkmoor",
     "G14_DM",
@@ -10,6 +11,7 @@
     "WizardCity"
   ],
   "zones": {
+    "Ahmarra/AH_Z10_DarkWaterTrench": 1,
     "Celestia/CL_Hub": 1,
     "Darkmoor/DM_Z04_BlackLagoon": 3,
     "G14_DM/DM_Z01_CastleDarkmoor": 1,
@@ -20,6 +22,15 @@
     "WizardCity/WC_Streets/WC_Triton": 1
   },
   "bots": [
+    {
+      "name": "Skall of Judgement - Solo - CM",
+      "zone": "Ahmarra/AH_Z10_DarkWaterTrench",
+      "world": "Ahmarra",
+      "author": "mugshot",
+      "format": "expertmode",
+      "clients": "==1",
+      "path": "bots/Ahmarra/AH_Z10_DarkWaterTrench/Skall_of_Judgement-Solo-CM.txt"
+    },
     {
       "name": "[P1 Only + Scale] Big Salgio (BOSS) - All Schools Ranks 3-7 Spellements - Celestia - The Chancel (Sigil)",
       "zone": "Celestia/CL_Hub",
