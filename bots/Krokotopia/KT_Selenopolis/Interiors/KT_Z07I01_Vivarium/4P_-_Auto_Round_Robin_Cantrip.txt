@@ -1,4 +1,10 @@
 ###deimos_expertmode
+# @name: 4P AFK Selanopolis Cantrip Chests Farmer
+# @zone: Krokotopia/KT_Selenopolis/Interiors/KT_Z07I01_Vivarium
+# @author: Github: malvpatel
+# @format: expertmode
+# @clients: == 4
+# @description: Round-robin cantrip chest farm over nine locations. p1-p3 rotate as the three Magic Touch casters while p4 opens every chest.
 
 # KT Chest-Ritual-002: Nine-location four-player cantrip farm
 # Each chest needs three different Magic Touch casters.

@@ -1,0 +1,17 @@
+{
+  "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+  "world": "WizardCity",
+  "count": 1,
+  "bots": [
+    {
+      "name": "[Multi-Client] Sylster Glowstorm (BOSS respawn) - Waterworks (Sigil)",
+      "zone": "WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01",
+      "world": "WizardCity",
+      "author": "Discord: homeyo / Github: zerosenses",
+      "format": "expertmode",
+      "clients": "<=4",
+      "description": "Read bot instructions below:",
+      "path": "bots/WizardCity/Gauntlets/WC_Triton_Gauntlet1/WC_Triton_Gauntlet_01/[Multi-Client] Sylster Glowstorm (BOSS respawn) - Waterworks (Sigil).txt"
+    }
+  ]
+}
