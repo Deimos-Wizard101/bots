@@ -1,7 +1,7 @@
 {
   "zone": "WizardCity",
   "world": "WizardCity",
-  "count": 40,
+  "count": 42,
   "bots": [
     {
       "name": "UPDATED Feb, 2nd All my useful scripts",
@@ -32,26 +32,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Arcanum/UPDATED Feb, 2nd All my useful scripts - universal sigil template.txt"
-    },
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Wizard City Main Quest Tree.txt"
-    },
-    {
-      "name": "[Expert Mode] Backpack Buddy",
-      "zone": "WizardCity",
-      "world": "WizardCity",
-      "author": "Discord: Mr.Fluff",
-      "format": "expertmode",
-      "clients": "== 1",
-      "description": "",
-      "path": "bots/WizardCity/[Expert Mode] Backpack Buddy.txt"
     },
     {
       "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
@@ -114,6 +94,26 @@
       "path": "bots/WizardCity/Deckathalon Floor (1-4).txt"
     },
     {
+      "name": "Foulgaze",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/Foulgaze.txt"
+    },
+    {
+      "name": "General Akillies",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/General Akillies.txt"
+    },
+    {
       "name": "Go to Hatchery",
       "zone": "WizardCity",
       "world": "WizardCity",
@@ -154,6 +154,16 @@
       "path": "bots/WizardCity/Go to Hatchery - GoToHatchery WorldDoor p4.txt"
     },
     {
+      "name": "Lord Nightshade",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/WizardCity/Lord Nightshade.txt"
+    },
+    {
       "name": "Lord Nightshade Bot (Farming)",
       "zone": "WizardCity",
       "world": "WizardCity",
@@ -172,6 +182,26 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/WizardCity/Lord Nightshade Bot (Farming) - lordnightshade.txt"
+    },
+    {
+      "name": "Titanium- Steel- Brass - ConstanceWindsong",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/Titanium- Steel- Brass - ConstanceWindsong.txt"
+    },
+    {
+      "name": "Titanium- Steel- Brass - Gotoshoeshop",
+      "zone": "WizardCity",
+      "world": "WizardCity",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/WizardCity/Titanium- Steel- Brass - Gotoshoeshop.txt"
     },
     {
       "name": "Triton Lost Pages Farming (Solo)",
@@ -262,16 +292,6 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/WizardCity/spider monkey farmer that manages ur inventory. keeps couch potatoes and good jewels.txt"
-    },
-    {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
     },
     {
       "name": "(EXPERTMODE) Unforgiven Gauntlet Loch and Key Knights",

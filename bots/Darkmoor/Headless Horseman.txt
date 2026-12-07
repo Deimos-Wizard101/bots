@@ -1,0 +1,250 @@
+###deimos_expertmode
+# @name: Headless Horseman
+# @zone: Darkmoor
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 4
+
+#BLOCKS
+
+block load_playstyle_1 {
+    loadplaystyle `
+### p1
+{1} Brimstone[potent] @ enemy
+{2} Fuel[potent] @ enemy
+{3} pass
+{4} pass
+{5} pass
+
+### p2
+{1} any<trap>[potent] @ enemy
+{2} any<trap>[potent] @ enemy
+{3} any<trap> @ enemy
+{4} Scion @ enemy
+{5} pass
+
+### p3
+{1} any<trap>[potent] @ enemy
+{2} Frenzy
+{3} Hound[epic] @ enemy
+{4} pass
+{5} pass
+
+### p4
+{1} Tri[potent] @ enemy
+{2} Attenuate @ enemy
+{3} any<aoe>
+{4} pass
+{5} pass
+
+    `
+}
+
+block load_playstyle_2 {
+    loadplaystyle `
+        ### p1
+        {1} Frenzy
+        {2} Dragon[epic]
+        {3} pass
+        {4} Brimstone @ enemy
+    `
+}
+
+
+block potion {
+if p1 healthbelow 53% {
+     p1 usepotion
+}
+if p2 healthbelow 53% {
+     p2 usepotion
+}
+if p3 healthbelow 53% {
+     p3 usepotion
+}
+if p4 healthbelow 53% {
+     p4 usepotion
+ }
+
+if p1 potioncountbelow 25% {
+    print "P1 needs more potions!"
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p1 waitforzonechange completion
+    sleep 1
+    p1 walkto XYZ(2129.105, 26.392, -0.002)
+    p1 waitforzonechange completion
+    sleep 1
+    p1 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p1 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p1 sendkey X, 1
+    p1 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p1 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p1 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p1 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p1 waitforzonechange completion
+    sleep 1
+
+}
+if p2 potioncountbelow 25% {
+    print "P2 needs more potions!"
+    p2 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p2 waitforzonechange completion
+    sleep 1
+    p2 walkto XYZ(2129.105, 26.392, -0.002)
+    p2 waitforzonechange completion
+    sleep 1
+    p2 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p2 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p2 sendkey X, 1
+    p2 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p2 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p2 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p2 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p2 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p2 waitforzonechange completion
+    sleep 1
+
+}
+if p3 potioncountbelow 25% {
+    print "P3 needs more potions!"
+    p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p3 waitforzonechange completion
+    sleep 1
+    p3 walkto XYZ(2129.105, 26.392, -0.002)
+    p3 waitforzonechange completion
+    sleep 1
+    p3 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p3 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p3 sendkey X, 1
+    p3 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p3 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p3 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p3 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p3 waitforzonechange completion
+    sleep 1
+
+}
+if p4 potioncountbelow 25% {
+    print "P4 needs more potions!"
+    p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+    p4 waitforzonechange completion
+    sleep 1
+    p4 walkto XYZ(2129.105, 26.392, -0.002)
+    p4 waitforzonechange completion
+    sleep 1
+    p4 tp XYZ(-679.808, -6641.413, -74.190)
+    sleep 0.5
+    p4 walkto XYZ(-1177.310, -7065.923, -105.536)
+    p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+    p4 sendkey X, 1
+    p4 waitforpath ['WorldView', 'main', 'fillallpotions']
+    p4 clickwindow ['WorldView', 'main', 'fillallpotions']
+    sleep 1
+    p4 clickwindow ['WorldView', 'main', 'buyAction']
+    sleep 0.75
+    p4 clickwindow ['WorldView', 'main', 'exit']
+    sleep 2
+    p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    p4 waitforzonechange completion
+    sleep 1
+
+}
+}
+
+
+
+block pumpkin { 
+while not p1 inrange DM_HeadlessHorseman_Head_PickUp {
+           sleep 0.1
+}
+
+
+p1 entitytp DM_HeadlessHorseman_Head_PickUp
+p1 minustp XYZ(80, 0, 0)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+p1 sendkey X,1
+if p1 incombat {
+	call load_playstyle_2
+	p1 waitforcombat completion
+	p1 entitytp DM_HeadlessHorseman_Head_PickUp
+	p1 minustp XYZ(50, 0, 0)
+	p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+	sleep 1
+	p1 sendkey X
+}
+}
+
+
+
+
+
+block fight {
+
+call load_playstyle_1           
+p1 tp XYZ(-21800.421, -98.419, -592.889)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+p1 sendkey X, 1
+tp XYZ(-20740.626, -94.121, -592.889)
+waitforcombat completion
+sleep 1
+
+
+}
+
+block wisp {
+           sleep .5
+           p1 entitytp health
+           sleep .5
+           p2 entitytp health
+           sleep .5
+           p3 entitytp health
+           sleep .5
+           p4 entitytp health
+           sleep .5
+}
+
+
+
+
+
+
+
+
+
+
+#POTION
+call potion
+#PUMPKIN HEAD
+p1 tp XYZ(-7103.112, -4552.236, -114.909)
+sleep 2
+if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+	sleep 1
+	p1 sendkey X, 1
+        call fight
+	call wisp
+	restartbot
+}
+
+call pumpkin
+#FIGHT
+call fight
+#HEAL
+call wisp

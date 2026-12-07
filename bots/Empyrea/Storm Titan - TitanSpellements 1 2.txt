@@ -1,0 +1,245 @@
+# @name: Storm Titan - TitanSpellements 1 2
+# @zone: Empyrea
+# @author: Discord: medicinals
+# @format: bot
+# @clients: > 4
+
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##SCALES
+p1 tp XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+p1 sendkey X, 1
+p1 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p2 tp XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875)
+p2 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+p2 sendkey X, 1
+p2 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p3 tp XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875)
+p3 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+p3 sendkey X, 1
+p3 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+p4 tp XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875)
+p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+p4 sendkey X, 1
+p4 waitforpath ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+sleep 1
+p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+
+##ENTER 
+mass tp XYZ(10351.830078125, 17403.30078125, 3065.185791015625)
+sleep 1
+mass walkto XYZ(10751.861328125, 17033.01953125, 3065.185791015625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 1
+mass waitforzonechange completion
+
+##DUNGEON
+mass tp XYZ(-67.94673919677734, -928.142333984375, 2.771453857421875)
+sleep 1
+p1 tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+sleep 1.5
+mass tp XYZ(-668.4688110351562, 189.77261352539062, 2.771484375)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+mass waitforzonechange completion
+sleep 1
+mass usepotion 20 10
+mass buypotions ifneeded
+
+

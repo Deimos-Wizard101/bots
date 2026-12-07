@@ -1,7 +1,7 @@
 {
   "zone": "Aquila/AQ_Z00_Hub",
   "world": "Aquila",
-  "count": 16,
+  "count": 21,
   "bots": [
     {
       "name": "[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented)",
@@ -12,6 +12,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/[2 Clients] Gladiator BOT (WIP - Battle Style not yet implemented).txt"
+    },
+    {
+      "name": "Atlantea",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Atlantea.txt"
     },
     {
       "name": "Atlantea pet bot",
@@ -64,6 +74,26 @@
       "path": "bots/Aquila/AQ_Z00_Hub/mount olympus - mount elephant.txt"
     },
     {
+      "name": "Mount Olympus - Mount Olympus Zeus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus - Mount Olympus Zeus.txt"
+    },
+    {
+      "name": "Mount Olympus - Zeus",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Mount Olympus - Zeus.txt"
+    },
+    {
       "name": "Mount Olympus Bot (1-4 Players)",
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
@@ -114,16 +144,6 @@
       "path": "bots/Aquila/AQ_Z00_Hub/My Tartarus bot - message.txt"
     },
     {
-      "name": "Sand Squid Tentacle bot, (amber & Mastery Amulets)",
-      "zone": "Aquila/AQ_Z00_Hub",
-      "world": "Aquila",
-      "author": "Discord: Medjuda",
-      "format": "bot",
-      "clients": "> 1",
-      "description": "",
-      "path": "bots/Aquila/AQ_Z00_Hub/Sand Squid Tentacle bot, (amber & Mastery Amulets).txt"
-    },
-    {
       "name": "Solo Sisyphus bot",
       "zone": "Aquila/AQ_Z00_Hub",
       "world": "Aquila",
@@ -142,6 +162,36 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Aquila/AQ_Z00_Hub/Solo Teles Only.txt"
+    },
+    {
+      "name": "Tartarus - Tart Expertmode updated",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Tartarus - Tart Expertmode updated.txt"
+    },
+    {
+      "name": "Tartarus - Tart Expertmode updated 1",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Tartarus - Tart Expertmode updated 1.txt"
+    },
+    {
+      "name": "Tartarus - TARTARUSBOT 1",
+      "zone": "Aquila/AQ_Z00_Hub",
+      "world": "Aquila",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Aquila/AQ_Z00_Hub/Tartarus - TARTARUSBOT 1.txt"
     },
     {
       "name": "Tartarus 1-4 Wizards",

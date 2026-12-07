@@ -1,0 +1,17 @@
+{
+  "zone": "Marleybone/Interiors/MB_MuseumStorage_A",
+  "world": "Marleybone",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Marleybone",
+      "zone": "Marleybone/Interiors/MB_MuseumStorage_A",
+      "world": "Marleybone",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Marleybone/Interiors/MB_MuseumStorage_A/Marleybone.txt"
+    }
+  ]
+}

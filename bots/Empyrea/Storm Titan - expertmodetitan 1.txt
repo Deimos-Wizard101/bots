@@ -1,0 +1,213 @@
+###deimos_expertmode
+# @name: Storm Titan - expertmodetitan 1
+# @zone: Empyrea
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 4
+
+# loading block to replace waitforzonechange completion
+block p1_load {
+    loop {
+        if not p1 loading {
+            sleep 2
+            break
+        }
+    }
+    print p1 loaded
+}
+block p2_load {
+    loop {
+        if not p2 loading {
+            sleep 2
+            break
+        }
+    }
+    print p2 loaded
+}
+block p3_load {
+    loop {
+        if not p3 loading {
+            sleep 2
+            break
+        }
+    }
+    print p3 loaded
+}
+block p4_load {
+    loop {
+        if not p4 loading {
+            sleep 2
+            break
+        }
+    }
+    print p4 loaded
+}
+block load_stall {
+    block p1_stall {
+        times 4 {
+            if p1 loading {
+                print p1 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p2_stall {
+        times 4 {
+            if p2 loading {
+                print p2 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p3_stall {
+        times 4 {
+            if p3 loading {
+                print p3 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p4_stall {
+        times 4 {
+            if p4 loading {
+                print p4 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    call p1_stall
+    if playercountabove 1 {
+        call p2_stall
+    }
+    if playercountabove 2 {
+        call p3_stall
+    }
+    if playercountabove 3 {
+        call p4_stall
+    }
+}
+block load {
+    call load_stall
+    call p1_load 
+    if playercountabove 1 {
+        call p2_load
+    }
+    if playercountabove 2 {
+        call p3_load
+    }
+    if playercountabove 3 {
+        call p4_load
+    }
+}
+
+block scaleall {
+    while not windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        entitytp scaling
+        sleep 3
+        sendkey A, 0.5
+        sendkey W, 2
+    }
+    if windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "scales" {
+        while not windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow'] {
+            sendkey X, 0.1
+        }
+    }
+    if playercount 1 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 0.5
+    } elif playercount 2 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercount 3 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+    } elif playercount 4 {
+        p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+        p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1 
+        p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow']
+        sleep 1
+    }
+}
+# YOU CAN REMOVE THESE, BUT IF YOU DO, SET YOUR OWN MARKER OUTSIDE THE SIGIL
+if inzone Empyrea/EM_Z16_Husk {
+    until hasxyz XYZ(10443.5439453125, 18174.4609375, 3124.538818359375) {
+        tp XYZ(10443.5439453125, 18174.4609375, 3124.538818359375)
+        sleep 1
+    }
+}
+
+if hasxyz XYZ(10443.5439453125, 18174.4609375, 3124.538818359375) {
+    clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+}
+# DONT TOUCH ANYTHING FROM HEREON
+loop {
+    mass usepotion 20 10
+
+    if inzone Empyrea/EM_Z16_Husk {
+        if hasxyz XYZ(10443.5439453125, 18174.4609375, 3124.538818359375) {
+            tp XYZ(10140.6044921875, 17416.025390625, 3065.185791015625)
+            sleep 1 
+            tp XYZ(10663.494140625, 17046.91796875, 3065.185791015625)
+            times 5 {
+                if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+                    break
+                } else {
+                    sleep 1
+                }
+            }
+            while windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+                sendkey X, 0.1
+            }
+            call load
+        }
+    }
+    sleep 1 
+
+    if inzone Empyrea/Interiors/EM_Z16_I04_StormTitan {
+        if sameplace {
+        tp XYZ(-87.26750183105469, -1100.87060546875, 2.771453857421875)
+        sleep 3
+        call scaleall 
+        sleep 1 
+        while not incombat {
+            entitytp EM_Titan_Storm_A_01
+        }
+        if incombat {
+            waitforcombat completion
+            sleep 1
+        }
+        until hasxyz XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875) {
+            tp XYZ(-92.52254486083984, -2381.3935546875, 13.56170654296875)
+        }
+        call load
+        sleep 1 
+    } else {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        call load 
+        sleep 1
+    }
+}
+
+    sleep 0.5 
+    if not sameplace {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        call load 
+        sleep 1
+    }
+
+    until hasxyz XYZ(10443.5439453125, 18174.4609375, 3124.538818359375) {
+        tp XYZ(10443.5439453125, 18174.4609375, 3124.538818359375)
+    }
+}

@@ -1,0 +1,186 @@
+###deimos_expertmode
+# @name: Nebryx
+# @zone: DragonSpire
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 4
+
+block load {
+    if playercount 1 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+    } elif playercount 2 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p2 loading {
+                sleep 0.5
+                break
+            }
+        }
+    } elif playercount 3 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p2 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p3 loading {
+                sleep 0.5
+                break
+            }
+        }
+    } elif playercount 4 {
+        loop {
+            if not p1 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p2 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p3 loading {
+                sleep 0.5
+                break
+            }
+        }
+        loop {
+            if not p4 loading {
+                sleep 0.5
+                break
+            }
+        }
+    }
+}
+block popup {
+    times 10 {
+        except p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']  
+      }
+}
+
+block friendtp {
+    except p1 friendtp FRIENDNAME
+    sleep 7
+    call popup
+    call load
+    call popup
+}
+
+# Sigil
+loop {
+    if p1 inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+        break
+    }
+    if p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+        p1 tp XYZ(-1236.6492919921875, 5641.76953125, 100.0)
+    }
+    if p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+        p1 tp XYZ(-1807.8533935546875, 5953.17578125, 99.9998779296875)
+    }
+    while p1 windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+        p1 sendkey X, 0.1
+    }
+    sleep 2
+    call load
+}
+sleep 1
+
+# Teleport 
+if not playercount 1 {
+    if p1 inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+        call friendtp
+    }
+}
+
+# Sameplace Check
+if p1 inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+    if not sameplace {
+        loop {
+            if p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+                break
+            }
+            if p1 inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+                p1 tp XYZ(2345.734130859375, -34.82546615600586, 0.199981689453125)
+            }
+            if p1 inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+                p1 tp XYZ(2906.9873046875, -3.79471492767334, 0.20001220703125)
+                sleep 1
+            }
+        }
+        call load
+    }
+}
+
+# Dungeon 
+if inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+    if sameplace {
+       if playercount 1 {
+        while not p1 hasxyz XYZ(1500.64306640625, 146.58836364746094, 0.200042724609375) {
+            p1 tp XYZ(1500.64306640625, 146.58836364746094, 0.200042724609375)
+        }
+        while not p1 incombat {
+            p1 entitytp DS-Boss-MAW
+        }
+        if p1 incombat {
+            p1 waitforcombat completion
+            sleep 1
+        }
+       }
+       if not playercount 1 {
+        while not hasxyz XYZ(1500.64306640625, 146.58836364746094, 0.200042724609375) {
+            tp XYZ(1500.64306640625, 146.58836364746094, 0.200042724609375)
+        }
+        while not except p1 incombat {
+            except p1 entitytp DS-Boss-MAW
+       }
+       while except p1 incombat {
+        while not p1 incombat {
+            p1 entitytp DS-Boss-MAW
+        }
+       }
+       if incombat {
+        waitforcombat completion
+        sleep 1
+       }
+       entitytp Mana 
+       sleep 0.5
+       entitytp Mana 
+       sleep 0.5
+       entitytp Health
+       sleep 0.5
+       }
+        loop {
+            if p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+                break
+            }
+            if p1 inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+                p1 tp XYZ(2345.734130859375, -34.82546615600586, 0.199981689453125)
+            }
+            if p1 inzone DragonSpire/DS_A3_Kings/Interiors/DS_MAW_Brandon {
+                p1 tp XYZ(2906.9873046875, -3.79471492767334, 0.20001220703125)
+                sleep 1
+            }
+        }
+        call load
+    }
+}

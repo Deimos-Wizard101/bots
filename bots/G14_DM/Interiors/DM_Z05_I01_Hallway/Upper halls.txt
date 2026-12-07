@@ -1,0 +1,352 @@
+###deimos_expertmode
+# @name: Upper halls
+# @zone: G14_DM/Interiors/DM_Z05_I01_Hallway
+# @author: Discord: Mon
+# @format: expertmode
+# @clients: == 4
+
+# loading block to replace waitforzonechange completion
+block p1_load {
+    while p1 loading {
+        sleep 1.5
+    }
+    print p1 loaded
+}
+block p2_load {
+    while p2 loading {
+        sleep 1.5
+    }
+    print p2 loaded
+}
+block p3_load {
+    while p3 loading {
+        sleep 1.5
+    }
+    print p3 loaded
+}
+block p4_load {
+    while p4 loading {
+        sleep 1.5
+    }
+    print p4 loaded
+}
+block load_stall {
+    block p1_stall {
+        times 4 {
+            if p1 loading {
+                print p1 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p2_stall {
+        times 4 {
+            if p2 loading {
+                print p2 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p3_stall {
+        times 4 {
+            if p3 loading {
+                print p3 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    block p4_stall {
+        times 4 {
+            if p4 loading {
+                print p4 loading
+                break
+            }
+            sleep 1.25
+        }
+    }
+    call p1_stall
+    if playercountabove 1 {
+        call p2_stall
+    }
+    if playercountabove 2 {
+        call p3_stall
+    }
+    if playercountabove 3 {
+        call p4_stall
+    }
+}
+block load {
+    call load_stall
+    call p1_load 
+    if playercountabove 1 {
+        call p2_load
+    }
+    if playercountabove 2 {
+        call p3_load
+    }
+    if playercountabove 3 {
+        call p4_load
+    }
+}
+
+block dialogue {
+    block dialoguestall {
+        times 3 {
+            if p1 windowvisible ['WorldView', 'wndDialogMain'] {
+                break
+            } else {
+                sleep 1
+            }
+        }
+    }
+    call dialoguestall
+    block dialoguebusiness {
+        while p1 windowvisible ['WorldView', 'wndDialogMain'] {
+            sendkey SPACEBAR, 0.1
+            sleep 0.1
+        }
+    }
+    call dialoguebusiness
+}
+
+# Bot 
+if inzone G14_DM/DM_Z04_LandingZone2 {
+    tp XYZ(-1864.152587890625, 1311.159423828125, 755.5137939453125)
+    sleep 1
+    clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+}
+
+loop {
+    # entry
+    if inzone G14_DM/DM_Z04_LandingZone2 {
+        loop {
+            print entering dungeon
+            if p1 loading { #  inzone G14_DM/Interiors/DM_Z05_I01_Hallway
+                break
+            }
+            if p1 inzone G14_DM/DM_Z04_LandingZone2 {
+                tp XYZ(-2051.253662109375, 1554.2479248046875, 755.5137939453125)
+                sleep 1
+            }
+            if p1 inzone G14_DM/DM_Z04_LandingZone2 {
+                tp XYZ(-2028.655029296875, 1891.8931884765625, 755.5137939453125)
+                sleep 1
+            }
+            if p1 inzone G14_DM/DM_Z04_LandingZone2 {
+                while p1 windowvisible ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'containerForTeamUp', 'btnTeamUp'] {
+                    sendkey X, 0.1
+                    print waiting for sigil timer
+                }
+            }
+            
+        }
+        call load
+        print entered dungeon 
+    }
+
+    sleep 1
+
+    # playercheck 
+    if inzone G14_DM/Interiors/DM_Z05_I01_Hallway {
+        if not sameplace {
+            print missing a client, re-entering
+            times 10 {
+                clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+                sleep 0.05
+            }
+            call load
+            print recalled back to sigil 
+        }
+    }
+
+    sleep 1
+
+    # dungeon work
+    # explore upper hallway 
+    if inzone G14_DM/Interiors/DM_Z05_I01_Hallway {
+        if sameplace {
+           tp XYZ(-2000.0321044921875, 6120.791015625, 755.513427734375)
+           call dialogue
+           sleep 1
+
+           # continue exploring upper hallway
+           until hasxyz XYZ(-1902.7833251953125, 15387.984375, 755.5181274414062) {
+            tp XYZ(-1902.7833251953125, 15387.984375, 755.5181274414062)
+           }
+           call load 
+           print skipped first mobs
+           sleep 1
+        }
+    }
+    
+    # fight first boss 
+    if inzone G14_DM/Interiors/DM_Z05_I02_Hallway {
+        tp XYZ(2641.779052734375, 8388.669921875, 755.5134887695312)
+        call dialogue 
+        sleep 1 
+
+        if playercount 1 {
+            if inrange "G14-DM-Draconian_Boss" {
+                while not p1 incombat {
+                    p1 entitytp G14-DM-Draconian_Boss
+                }
+            }
+            sleep 1
+            if p1 incombat {
+                p1 waitforcombat completion
+                sleep 1 
+                call dialogue
+                sleep 1
+            }
+        } elif not playercount 1 {
+           if inrange "G14-DM-Draconian_Boss" {
+                while not except p1 incombat {
+                    except p1 entitytp G14-DM-Draconian_Boss
+                }
+            }
+            sleep 1
+            if p1 inrange "G14-DM-Draconian_Boss" {
+                while not p1 incombat {
+                    p1 entitytp G14-DM-Draconian_Boss
+                }
+            }
+            sleep 1
+            if incombat {
+                waitforcombat completion
+                sleep 1
+                call dialogue 
+                sleep 1
+            }
+            print first boss defeated
+        }
+
+        # move room
+        until hasxyz XYZ(2654.57177734375, 19239.28125, 755.521484375) {
+            tp XYZ(2654.57177734375, 19239.28125, 755.521484375)
+        }
+        call load
+        sleep 1
+    } 
+
+    # move room 
+    if inzone G14_DM/Interiors/DM_Z05_I03_Staircase {
+        until hasxyz XYZ(-538.5343017578125, -339.3060607910156, 1100.19970703125) {
+            tp XYZ(-538.5343017578125, -339.3060607910156, 1100.19970703125)
+        }
+        call load
+        sleep 1
+    }
+
+    # second boss
+    if inzone G14_DM/Interiors/DM_Z05_I05_Hallway {
+        tp XYZ(-1974.52001953125, 11754.150390625, 755.5169067382812)
+        call dialogue 
+        sleep 1 
+        if playercount 1 {
+            if inrange "G14-DM-Tatyana_Boss" {
+                while not p1 incombat {
+                    p1 entitytp G14-DM-Tatyana_Boss
+                }
+                sleep 1
+                if p1 incombat {
+                    p1 waitforcombat completion
+                    sleep 1
+                    call dialogue
+                    sleep 1
+                }
+            }
+        } elif not playercount 1 {
+            if inrange "G14-DM-Tatyana_Boss" {
+                while not except p1 incombat {
+                    except p1 entitytp G14-DM-Tatyana_Boss
+                }
+                sleep 1 
+                while not p1 incombat {
+                    p1 entitytp G14-DM-Tatyana_Boss
+                }
+                sleep 1 
+                if incombat {
+                    waitforcombat completion
+                    sleep 1 
+                    call dialogue
+                    sleep 1
+                }
+            }
+        }
+        print second boss defeated
+        tp XYZ(-1956.6348876953125, 8981.8203125, 755.5145874023438)
+        sleep 2
+        times 5 {
+            sendkey X, 0.1
+        }
+        call dialogue 
+        sleep 1
+
+        # move room 
+        until hasxyz XYZ(-1969.867919921875, 4780.80712890625, 755.513671875) {
+            tp XYZ(-1969.867919921875, 4780.80712890625, 755.513671875)
+        }
+        call load
+        sleep 1 
+        call dialogue
+        sleep 1
+    }
+
+    if inzone G14_DM/DM_Z05_Library {
+        tp XYZ(-42.3453483581543, -1367.7205810546875, 31.818389892578125)
+        sleep 1 
+        if inrange "G14-DM-ShaneVonShane_Boss" {
+            if playercount 1 {
+                while not p1 incombat {
+                    p1 entitytp G14-DM-ShaneVonShane_Boss
+                }
+                sleep 1
+                if p1 incombat {
+                    p1 waitforcombat completion
+                    sleep 1
+                    call dialogue
+                    sleep 1
+                }
+            } elif not playercount 1 {
+                while not except p1 incombat {
+                    except p1 entitytp G14-DM-ShaneVonShane_Boss
+                }
+                sleep 1 
+                while not p1 incombat {
+                    p1 entitytp G14-DM-ShaneVonShane_Boss
+                }
+                sleep 1
+                if incombat {
+                    waitforcombat completion
+                    sleep 1 
+                    call dialogue
+                    sleep 1
+                }
+            }
+        }
+        print shane defeated
+        tp XYZ(1731.317626953125, -24.240161895751953, 1.89471435546875)
+        call dialogue
+        sleep 1
+        tp XYZ(688.0584106445312, 125.1461410522461, 87.1944580078125)
+        sleep 1
+        times 5 {
+            sendkey X, 0.1
+        }
+        call dialogue
+        sleep 1 
+        times 10 {
+            clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        }
+        call load 
+        sleep 1 
+        print returned and relooping 
+    }
+}
+
+
+
+

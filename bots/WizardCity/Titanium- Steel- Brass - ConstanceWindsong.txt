@@ -1,0 +1,300 @@
+# @name: Titanium- Steel- Brass - ConstanceWindsong
+# @zone: WizardCity
+# @author: Discord: medicinals
+# @format: bot
+# @clients: >= 1
+
+#Open shop
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+
+#Select 19gold shoes
+mass waitforpath ['WorldView', 'shopGUI']
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'shoplist1', 'RentalIcon']
+
+#Buy shoes 10x
+mass waitforpath ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+sleep 0.25
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'buyAction']
+
+#Exit shop
+mass waitforpath ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+mass clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+
+#Open backpack
+#Have shoes tab selected prior to running bot or it will fail
+mass waitforpath ['WorldView', 'windowHUD', 'btnSpellbook']
+mass clickwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+
+#Feed pet 10x
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'btnFeedPet']
+mass waitforpath ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG']
+mass clickwindow ['WorldView', 'DeckConfiguration', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+sleep 0.3
+mass waitforpath ['WorldView', 'windowHUD', 'btnSpellbook']
+mass clickwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+

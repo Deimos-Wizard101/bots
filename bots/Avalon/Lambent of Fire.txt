@@ -1,0 +1,34 @@
+# @name: Lambent of Fire
+# @zone: Avalon
+# @author: Discord: medicinals
+# @format: bot
+# @clients: > 1
+
+mass tp XYZ(408.54681396484375, 6412.66259765625, 2.0)
+sleep 1
+mass walkto XYZ(190.18988037109375, 6652.0302734375, 2.0)
+sleep 2
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(206.88143920898438, -1208.245361328125, 2.250946044921875)
+sleep 1
+mass walkto XYZ(174.11392211914062, -1642.0096435546875, -12.977691650390625)
+sleep 2
+mass sendkey X, 0.1
+mass tp XYZ(206.88143920898438, -1208.245361328125, 2.250946044921875)
+sleep 1
+mass walkto XYZ(174.11392211914062, -1642.0096435546875, -12.977691650390625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(23.62419891357422, 1328.864501953125, -2.888671875)
+sleep 1
+p1 walkto XYZ(-156.47645568847656, 306.58575439453125, 2.25091552734375)
+sleep 1.5
+mass tp XYZ(-156.47645568847656, 306.58575439453125, 2.25091552734375)
+mass waitforcombat completion
+sleep 1 
+mass tp XYZ(-103.75830078125, 1514.224609375, -17.8636474609375)
+sleep 1
+mass walkto XYZ(-106.28376770019531, 1875.720947265625, -5.85601806640625)
+mass waitforzonechange completion
+sleep 1

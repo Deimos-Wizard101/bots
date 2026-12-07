@@ -1,0 +1,115 @@
+###deimos_expertmode
+# @name: Fleets
+# @zone: Wallaru
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 4
+
+block waitforfree {
+    times 200 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+        while any hasdialogue {
+            any sendkey SPACEBAR
+        }
+    }
+    while any hasdialogue {
+        any sendkey SPACEBAR
+    }
+}
+
+if any inzone Novus/Interiors/NV_Z07_I03_DoomMoonBridge {
+    print clients entering sigil 
+    print anyplayerlist 
+    any minustp XYZ(0, 0, 500)
+    sleep 1 
+    any tp XYZ(1835.489, 812.804, 5.378)
+    times 50 {
+        if sameany windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+            break 
+        } else {
+            sleep 0.1 
+        }
+    }
+    times 3 {
+        any sendkey X
+    }
+    call waitforfree
+    times 100 {
+        if sameplace {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+}
+if not sameplace {
+    while any inzone Novus/Interiors/NV_Z07_I04_NovusSkies {
+        any minustp XYZ(0, 0, 500)
+        sleep 1 
+        any tp XYZ(-17.586, -101.605, 1.999)
+        times 30 {
+            if any windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+                break
+            } else {
+                sleep 0.1 
+            }
+        }
+        while any windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+            any clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] 
+        }
+        call waitforfree
+        sleep 1
+    }
+    sleep 0.1 
+} else {
+    if inzone Novus/Interiors/NV_Z07_I04_NovusSkies {
+        usepotion 10 10 
+        while any hasdialogue {
+            any sendkey SPACEBAR
+        }
+        if any hasxyz XYZ(-27.809, -421.242, 2.000) and not incombat {
+            p1 tp closestmob
+            sleep 1 
+            p2 tp closestmob
+            sleep 1 
+            p3 tp closestmob
+            sleep 1 
+            p4 tp closestmob
+            sleep 1
+        }
+        times 100 {
+            if incombat {
+                break
+            } else {
+                sleep 0.1
+            }
+        }
+        waitforfree 
+        sleep 0.1 
+        times 3 {
+            if any inrange "mana" {
+                any entitytp mana
+            }
+            if any inrange "health" {
+                any entitytp health
+            }
+        }
+        if not any hasxyz XYZ(-27.809, -421.242, 2.000) and not any incombat {
+            while any inzone Novus/Interiors/NV_Z07_I04_NovusSkies {
+                any minustp XYZ(0, 0, 500)
+                sleep 1 
+                any tp XYZ(-17.586, -101.605, 1.999) 
+                call waitforfree
+                sleep 1
+            }
+            sleep 0.1
+        }
+    }
+}

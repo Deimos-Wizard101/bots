@@ -1,0 +1,117 @@
+###deimos_expertmode
+# @name: Voltergeist
+# @zone: Empyrea
+# @author: Discord: JOHNNY
+# @format: expertmode
+# @clients: > 2
+
+block Speed_Delay {
+	sleep .5
+}
+
+block Port_To_Dungeon {
+	print " Porting to sigil "
+	until inzone Empyrea/EM_Z09_NWAeroplains {
+		until windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ] {
+			mass clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+			sleep 1
+		}
+		while NOT inzone Empyrea/EM_Z09_NWAeroplains {
+			sleep 4
+		}
+	}
+	print " Port success "
+} 
+
+block Heal_And_Mana {
+	print " Going for heal &/ mana "
+	until inzone Empyrea/EM_Z00_Aeriel_HUB {
+		mass sendkey END, 0.1
+	}
+	if inzone Empyrea/EM_Z00_Aeriel_HUB {
+		until manaabove 90% {
+			until inrange "WC_WispMana" {
+				call Speed_Delay
+				mass tp XYZ(5686.05322265625, -2264.195556640625, -43.611328125) 
+				call Speed_Delay
+				mass tp XYZ(-6192.564453125, -6137.83740234375, 3.924285888671875)
+			}
+			mass entitytp mana
+			call Speed_Delay
+		}
+		until inzone Empyrea/EM_Z01_Jungle {
+			mass tp XYZ(7032.60791015625, -11018.240234375, -13.75189208984375)
+			call Speed_Delay
+			mass tp XYZ(0,100000,0)
+			call Speed_Delay
+		}
+		until hasxyz XYZ(3372.625244140625, -2618.761474609375, -169.60438537597656) {
+			mass tp XYZ(3372.625244140625, -2618.761474609375, -169.60438537597656)
+			call Speed_Delay
+			mass tp XYZ(0,100000,0)
+			call Speed_Delay
+		}
+		until healthabove 90% {
+			mass entitytp health
+			call Speed_Delay
+		}
+	}
+	print " Heal and Mana requirements fulfilled "
+}
+
+# ASSUMING P1 HAS DUNGEON ACCESS P2 IS HITTER
+block Volter_Run {
+	print " Starting Run "
+	mass tp XYZ(-9735.169921875, -8900.6005859375, -446.8115234375)
+	if NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		print " waiting "
+		p1 waitforwindow ['WorldView', 'NPCRangeWin', 'imgBackground']
+	}
+	if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "voltergeist cave" {
+			times 20 {
+				p1 sendkey X, 0.1
+			}
+		}
+	}
+	p1 waitforzonechange completion
+	call Speed_Delay
+	except p1 friendtp Dungeon AccessWizard StormFlower # Change to Dungeon AccessWizard name
+	except p1 waitforzonechange completion
+	if inrange "EM_StandIn_Voltergeist" {
+		until incombat { 
+		except p2 tp XYZ(870.519775390625, -8577.955078125, 1.413787841796875) 
+		call Speed_Delay
+		p2 tp XYZ(870.519775390625, -8577.955078125, 1.413787841796875)
+		call Speed_Delay
+		mass tp XYZ(0,100000,0)
+		call Speed_Delay
+		}
+	}
+	mass waitforcombat completion
+	times 3 {
+		mass entitytp health
+		mass entitytp mana
+	}
+	times 3 {
+		mass tp XYZ(2654.904296875, -10975.6171875, 8.526519775390625)
+	}
+	print " Run finished "		
+}
+
+block Main {
+	if healthbelow 90% {
+		call Heal_And_Mana
+	}
+	if manabelow 90% {
+		call Heal_And_Mana
+	}
+	call Port_To_Dungeon
+	while NOT sameplace {
+		sleep .1
+	}
+	sleep 1
+	call Volter_Run
+}
+
+call Main

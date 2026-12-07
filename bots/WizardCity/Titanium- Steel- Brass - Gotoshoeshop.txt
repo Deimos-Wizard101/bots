@@ -1,0 +1,39 @@
+# @name: Titanium- Steel- Brass - Gotoshoeshop
+# @zone: WizardCity
+# @author: Discord: medicinals
+# @format: bot
+# @clients: >= 1
+
+#This takes you to Constance Windsong from Dorm Room
+#Have no houses equipped, this ports to the dorm for you
+
+#Go home
+mass sendkey HOME, 0.1
+mass sendkey HOME, 0.1
+mass sendkey HOME, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#Exit dorm
+mass sendkey S, 0.5
+mass waitforzonechange completion
+sleep 1
+
+#Commons
+mass tp XYZ(20.454635620117188, -2026.936767578125, -128.88677978515625)
+mass waitforzonechange completion
+sleep 1
+
+#Shopping district
+mass tp XYZ(1422.15478515625, -3766.53662109375, -27.992279052734375)
+mass waitforzonechange completion
+sleep 1
+
+#Shoes shop
+mass tp XYZ(3715.47265625, -4728.65869140625, -0.06341552734375)
+mass waitforzonechange completion
+sleep 1
+
+#Constance
+mass tp XYZ(-4.5583038330078125, 519.8451538085938, 1.149627685546875)
+kill

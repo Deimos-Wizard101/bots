@@ -1,0 +1,366 @@
+###deimos_expertmode
+# @name: Trial of the Spheres (Mithraya)
+# @zone: Celestia/CL_Hub
+# @author: Discord: Kevin
+# @format: expertmode
+# @clients: > 1
+
+# This script is intended for farming the new level 60 gear, not spellements.
+# You can add the scaling potion to the clients if you want
+# This script uses p1 to complete the entire dungeon, the friendtp will bring other clients into final battle.
+# If you need multiple wizards to defeat earlier bosses, you can simply add a friend tp before the battle.
+##################################################
+block Tele_To_Main {							 #
+	except p1 friendtp <name here>	 #		<----- All accounts need to be friends with the max/booster.
+}												 #
+##################################################
+
+block Wait_Loading {
+    if loading {
+        print "Wait_Loading: waiting on load screen..."
+        times 10 {
+            if not loading {
+                break
+            }
+            print Loading...
+            sleep 1
+        }
+    }
+}
+
+block sigil {
+    print "Healing:"
+    if p1 healthbelow 90% {
+        times 30 {
+            if p1 healthabove 90% {
+                break
+            }
+            print Waiting for p1 to heal...
+            sleep 1
+        }
+    }
+    print "Sigil: moving p1 to TOS sigil"
+    p1 tp XYZ(48.73157501220703, 14869.3798828125, -1083.0198974609375)
+    sleep 1
+    p1 walkto XYZ(68.22457122802734, 15429.87890625, -1049.6998291015625)
+    sleep 1.5
+    print "Sigil: pressing X on p1"
+    p1 sendkey X, 0.1
+    p1 sendkey X, 0.1
+    p1 sendkey X, 0.1
+    sleep 13
+    call Wait_Loading
+    sleep 2
+    # p1 is now inside the main room
+    if inrange "Player Object" {
+        print "Enemy detected, resetting"
+        sleep 1
+        while not p1 inzone Celestia/CL_Hub {
+            if not p1 loading {
+                sleep 1
+                p1 tp XYZ(140.42445373535156, -5175.6884765625, 0.0)
+                sleep 1
+                p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+                p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+            }
+            sleep 1
+            print "Waiting for p1 to exit TOS"
+        }
+        sleep 2
+        print "Calling sigil again"
+        call sigil
+	}
+}
+
+block exit_TOTS {
+    while not p1 inzone Celestia/CL_Hub {
+        # all clients exiting
+        if not loading {
+            sleep 1
+            p1 tp XYZ(140.42445373535156, -5175.6884765625, 0.0)
+            sleep 1
+            except p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+            except p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+            except p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        }
+        sleep 1
+        print Waiting for p1 to exit TOS
+    }
+}
+
+
+block starsPuzzle {
+    sleep 2
+    p1 tp XYZ(-3625.27783203125, -3478.64794921875, 0.0)
+    sleep 2
+    p1 sendkey X, 0.1
+    sleep 2
+    p1 tp XYZ(-3453.232666015625, -4690.35107421875, -3.0517578125e-05)
+    sleep 2
+    p1 sendkey X, 0.1
+    sleep 2
+    p1 tp XYZ(-2312.35546875, -4526.90087890625, 0.0)
+    sleep 2
+    p1 sendkey X, 0.1
+}
+
+block headsPuzzle {
+    ####  heads
+    # head 1
+    p1 tp XYZ(-3692.72705078125, 1832.7655029296875, 18.099273681640625)
+    sleep 3
+    p1 sendkey X, 0.1
+    sleep 2
+
+    #head 2, 2 presses
+    p1 tp XYZ(-4850.33740234375, 2257.218017578125, 18.09930419921875)
+    sleep 3
+    p1 sendkey X, 0.1
+    sleep 3
+    p1 sendkey X, 0.1
+    sleep 2
+
+    # head 3, 3 presses
+    p1 tp XYZ(-5276.22216796875, 1101.7066650390625, 18.099273681640625)
+    sleep 3
+    p1 sendkey X, 0.1
+    sleep 3
+    p1 sendkey X, 0.1
+    sleep 3
+    p1 sendkey X, 0.1
+}
+
+block firstRoom {
+    print "first room"
+    p1 tp XYZ(-183.455, -2897.709, 0.000)
+    sleep 2
+    p1 tp XYZ(730.30029296875, -3648.852783203125, -9.1552734375e-05)
+    sleep 2
+    p1 walkto XYZ(1228.9141845703125, -3374.831787109375, -0.00018310546875)
+    sleep 2
+    p1 sendkey X, 0.1
+    sleep 2
+    p1 tp XYZ(2283.59423828125, -2427.571044921875, -0.00048828125)
+    sleep 2
+    p1 walkto XYZ(2629.595703125, -2349.9677734375, -0.000518798828125)
+    sleep 2
+    p1 sendkey X, 0.1
+    sleep 2
+    p1 tp XYZ(3662.5576171875, -3522.08056640625, -9.1552734375e-05)
+    sleep 2
+    p1 walkto XYZ(3729.490478515625, -3948.717529296875, 0.0)
+    sleep 2
+    p1 sendkey X, 0.1
+    sleep 2
+    p1 tp XYZ(3327.407958984375, -4778.50634765625, -6.103515625e-05)
+    sleep 2
+    p1 walkto XYZ(2865.619384765625, -4732.56640625, -9.1552734375e-05)
+    sleep 2
+    p1 sendkey X, 0.1
+    sleep 2
+    p1 tp XYZ(1574.9202880859375, -4037.0048828125, 3.0517578125e-05)
+    sleep 2
+    p1 walkto XYZ(1445.4564208984375, -3675.48681640625, -6.103515625e-05)
+    sleep 2
+    p1 sendkey X, 0.1
+    sleep 2
+    call headsPuzzle
+    sleep 2
+    # Next puzzle
+    call starsPuzzle
+    sleep 2
+    # Go to second room
+    print "First Room: moving p1 to second room teleporter"
+    p1 tp XYZ(2.4919605255126953, 3393.348388671875, -0.000152587890625)
+    sleep 5
+    p1 walkto XYZ(39.29615020751953, 3832.81005859375, -0.000152587890625)
+    sleep 2
+    call Wait_Loading
+    if p1 inzone Celestia/CL_Z12_Test_of_the_Spheres/StarRoom {
+        # this means it failed the puzzle
+        if not p1 tracking_goal "defeat astraeus in sanctum of the stars" {
+            # redo puzzle part 3
+            call starsPuzzle
+            sleep 1
+            # if player isnt tracking at this point, its probably cooked
+        }
+        if p1 tracking_goal "defeat astraeus in sanctum of the stars" {
+            # this means it passed the puzzle
+            print "Passed puzzle, going to next zone"
+            # quest is tracking, going to next zone
+            print "First Room: retrying p1 to second room teleporter"
+            p1 tp XYZ(2.4919605255126953, 3393.348388671875, -0.000152587890625)
+            sleep 3
+            p1 walkto XYZ(39.29615020751953, 3832.81005859375, -0.000152587890625)
+            sleep 2
+            call Wait_Loading
+        } else {
+            # reenter the dungeon
+            print "First Room: puzzle/teleporter failed, resetting TOS"
+            call exit_TOTS
+            sleep 1
+            call sigil
+        }
+    }
+}
+
+block secondRoom {
+
+    if p1 manabelow 5% {
+        p1 usepotion
+    }
+
+    sleep 1
+    print "Second Room: Boss"
+    p1 tp XYZ(-22.543046951293945, -1130.0693359375, -3.0517578125e-05)
+    sleep 1
+    p1 walkto XYZ(6.465590476989746, -94.55340576171875, 0.0)
+    sleep 1.5
+    p1 tp XYZ(6.465590476989746, -94.55340576171875, 0.0)
+    print "In Combat"
+    p1 waitforcombat completion
+    sleep 1
+    print "Second Room: moving p1 to moon room teleporter"
+    p1 tp XYZ(0.7080221176147461, 1408.2237548828125, 0.0)
+    sleep 1
+    p1 walkto XYZ(8.844386100769043, 1813.141357421875, -0.0001220703125)
+    sleep 2
+    call Wait_Loading
+}
+
+block thirdRoom {
+    print "third room"
+    sleep 1
+    p1 tp XYZ(40.079776763916016, 5542.283203125, 1036.117431640625)
+    sleep 1
+    p1 walkto XYZ(82.25069427490234, 6760.56201171875, 1036.1165771484375)
+    sleep 1.5
+    p1 tp XYZ(82.25069427490234, 6760.56201171875, 1036.1165771484375)
+    print "In combat with PLotomus"
+    p1 waitforcombat completion
+    sleep 1
+    print "Third Room: moving p1 to sun room teleporter"
+    p1 tp XYZ(-31.969558715820312, 8084.125, 1036.116455078125)
+    sleep 1
+    p1 walkto XYZ(34.90058135986328, 8556.4130859375, 1036.1165771484375)
+    sleep 2
+    call Wait_Loading
+}
+
+block fourthRoom {
+    while not p1 inzone Celestia/Interiors/CL_Z12i2_Test_Of_The_Spheres {
+        sleep 2
+        p1 tp XYZ(-3767.192626953125, 3112.0498046875, 539.9998779296875)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(3141.927490234375, 3832.73193359375, 539.9998779296875)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(3782.591064453125, -3106.7802734375, 539.9998779296875)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(-3126.629150390625, -3742.028076171875, 539.9998779296875)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(-1976.766357421875, 2177.89990234375, 0.0)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(2197.906005859375, 1955.1719970703125, 0.0)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(1978.091064453125, -2192.301025390625, -3.0517578125e-05)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(-2194.13134765625, -1974.233642578125, -3.0517578125e-05)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(-526.760009765625, 522.1357421875, 0.0)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(541.367431640625, 531.8345947265625, 0.0)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(503.9847717285156, -564.7833251953125, 0.0)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 2
+        p1 tp XYZ(-544.6572265625, -497.4629821777344, 0.0)
+        sleep 2
+        p1 sendkey X, 0.1
+        sleep 3
+        print "Fourth Room: moving p1 to final teleporter"
+        p1 tp XYZ(-319.4726257324219, -182.5808868408203, 0.0)
+        sleep 2
+        # go through portal
+        p1 walkto XYZ(35.67405700683594, -14.295886993408203, 0.0)
+        sleep 2
+        call Wait_Loading
+    }
+}
+
+block mithraya {
+    sleep 4
+    # bring all clients
+    print "Mithraya: teleporting other clients to p1"
+    call Tele_To_Main
+    sleep 5
+    call Wait_Loading
+    # kill boss
+    sleep 1
+    print "Mithraya: staging all clients near arena"
+    mass tp XYZ(-194.28248596191406, -1505.3017578125, -3.0517578125e-05)
+    sleep 1
+    print "Mithraya: moving p1 to start combat"
+    p1 tp XYZ(-54.56783676147461, -410.1780700683594, 0.0)
+    sleep 1.5
+    print "Mithraya: moving all clients into combat"
+    mass tp XYZ(-54.56783676147461, -410.1780700683594, 0.0)
+    print "Mithraya: waiting for combat completion"
+    mass waitforcombat completion
+    print "Mithraya Defeated"
+    sleep 2
+}
+
+block exit {
+    sleep 2
+    mass tp XYZ(303.761, 2332.958, -0.000)
+    p1 waitforzonechange completion
+    sleep 1
+}
+
+if p1 inzone Celestia/CL_Hub {
+    call sigil
+}
+if not p1 inzone Celestia/CL_Hub {
+    call firstRoom
+    if not p1 inzone Celestia/Interiors/CL_Z12i1_Test_Of_The_Spheres {
+        print "MAIN: firstRoom did not reach second room, stopping"
+        kill
+    }
+    call secondRoom
+    call thirdRoom
+    call fourthRoom
+    call mithraya
+    call exit
+}
+
+# room 1: Celestia/CL_Z12_Test_of_the_Spheres/StarRoom
+
+# room 2: Celestia/Interiors/CL_Z12i1_Test_Of_The_Spheres
+
+# room 3: Celestia/CL_Z12_Test_of_the_Spheres/MoonRoom
+
+# room 4: Celestia/CL_Z12_Test_of_the_Spheres/SunRoom
+
+# room 5: Celestia/Interiors/CL_Z12i2_Test_Of_The_Spheres

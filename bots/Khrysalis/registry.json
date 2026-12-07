@@ -1,7 +1,7 @@
 {
   "zone": "Khrysalis",
   "world": "Khrysalis",
-  "count": 17,
+  "count": 18,
   "bots": [
     {
       "name": "(EXPERTMODE) ARC 2 Main Quest Tree Bots",
@@ -122,6 +122,16 @@
       "clients": "> 2",
       "description": "",
       "path": "bots/Khrysalis/Khrysalis, Fort Rachias Titanium Farm (2 Wizards) - TitaniumFarm.txt"
+    },
+    {
+      "name": "Lorcan",
+      "zone": "Khrysalis",
+      "world": "Khrysalis",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Khrysalis/Lorcan.txt"
     },
     {
       "name": "morganthe (khrysalis) (p1 set to go in battle first)",

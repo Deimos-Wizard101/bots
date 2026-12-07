@@ -1,7 +1,7 @@
 {
   "zone": "Lemuria",
   "world": "Lemuria",
-  "count": 8,
+  "count": 11,
   "bots": [
     {
       "name": "Bantam (Arc 3 apellements)",
@@ -12,6 +12,16 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Lemuria/Bantam (Arc 3 apellements).txt"
+    },
+    {
+      "name": "Lemuria",
+      "zone": "Lemuria",
+      "world": "Lemuria",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Lemuria/Lemuria.txt"
     },
     {
       "name": "Lemuria Zeke Bot",
@@ -32,6 +42,26 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Lemuria/Lemuria ZekeEloise Bot.txt"
+    },
+    {
+      "name": "Mandrake the Maligician",
+      "zone": "Lemuria",
+      "world": "Lemuria",
+      "author": "Discord: Medjuda",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Lemuria/Mandrake the Maligician.txt"
+    },
+    {
+      "name": "Old One Artifacts",
+      "zone": "Lemuria",
+      "world": "Lemuria",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Lemuria/Old One Artifacts.txt"
     },
     {
       "name": "Scion of the Old One (Team Up)",

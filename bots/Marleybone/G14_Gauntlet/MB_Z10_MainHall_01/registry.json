@@ -1,0 +1,17 @@
+{
+  "zone": "Marleybone/G14_Gauntlet/MB_Z10_MainHall_01",
+  "world": "Marleybone",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Main Hall (COMPLETED)",
+      "zone": "Marleybone/G14_Gauntlet/MB_Z10_MainHall_01",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Marleybone/G14_Gauntlet/MB_Z10_MainHall_01/Main Hall (COMPLETED).txt"
+    }
+  ]
+}

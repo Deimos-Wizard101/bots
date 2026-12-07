@@ -1,7 +1,7 @@
 {
   "zone": "Darkmoor",
   "world": "Darkmoor",
-  "count": 10,
+  "count": 18,
   "bots": [
     {
       "name": "Castle Darkmoor MASTERY AMULET (Duel Box)",
@@ -12,6 +12,36 @@
       "clients": "> 2",
       "description": "",
       "path": "bots/Darkmoor/Castle Darkmoor MASTERY AMULET (Duel Box).txt"
+    },
+    {
+      "name": "CM Heirophant",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/CM Heirophant.txt"
+    },
+    {
+      "name": "CM Sanderson",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Darkmoor/CM Sanderson.txt"
+    },
+    {
+      "name": "Darkmoor [NEW!]",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Darkmoor/Darkmoor [NEW!].txt"
     },
     {
       "name": "Darkmoor Scholomance Heretical Academy pick up swords only",
@@ -44,6 +74,46 @@
       "path": "bots/Darkmoor/Darkmoor Zeke + Eloise - darkmoorsleeps.txt"
     },
     {
+      "name": "Gray Man Golems - EXPERTMODE Gray Man Golem",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/Gray Man Golems - EXPERTMODE Gray Man Golem.txt"
+    },
+    {
+      "name": "Gray Man Golems - medicinalsGrayMan",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/Gray Man Golems - medicinalsGrayMan.txt"
+    },
+    {
+      "name": "Headless Horseman",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Darkmoor/Headless Horseman.txt"
+    },
+    {
+      "name": "Hierophant",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/Hierophant.txt"
+    },
+    {
       "name": "Hierophant Of Destruction (Outsider Relic Farm)",
       "zone": "Darkmoor",
       "world": "Darkmoor",
@@ -72,6 +142,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Darkmoor/Hierophant Of Destruction (Outsider Relic Farm) - PART 1.txt"
+    },
+    {
+      "name": "Sanderson (4-Client)",
+      "zone": "Darkmoor",
+      "world": "Darkmoor",
+      "author": "Discord: adam",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Darkmoor/Sanderson (4-Client).txt"
     },
     {
       "name": "Shane Von Shane SKIP [Darkmoor]",

@@ -1,8 +1,18 @@
 {
   "zone": "Novus",
   "world": "Novus",
-  "count": 6,
+  "count": 9,
   "bots": [
+    {
+      "name": "Don Manzana",
+      "zone": "Novus",
+      "world": "Novus",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Novus/Don Manzana.txt"
+    },
     {
       "name": "friendtp Nucleus Gallery Final Boss of Novus 2-4 player",
       "zone": "Novus",
@@ -24,6 +34,36 @@
       "path": "bots/Novus/Mr. Montgomery Farmer (Wallaru Decks + Square Jewels).txt"
     },
     {
+      "name": "Novus",
+      "zone": "Novus",
+      "world": "Novus",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Novus/Novus.txt"
+    },
+    {
+      "name": "Novus Cantrip Chests",
+      "zone": "Novus",
+      "world": "Novus",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/Novus/Novus Cantrip Chests.txt"
+    },
+    {
+      "name": "Polygons",
+      "zone": "Novus",
+      "world": "Novus",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Novus/Polygons.txt"
+    },
+    {
       "name": "Prospector Zeke Quest Novus [Conatus, Stones of Heaven, Puerto Nuovo, New Vicorgia, La Ville Rose]",
       "zone": "Novus",
       "world": "Novus",
@@ -32,16 +72,6 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/Novus/Prospector Zeke Quest Novus [Conatus, Stones of Heaven, Puerto Nuovo, New Vicorgia, La Vil.txt"
-    },
-    {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

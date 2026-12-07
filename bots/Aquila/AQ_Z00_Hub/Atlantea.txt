@@ -1,0 +1,280 @@
+# @name: Atlantea
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: medicinals
+# @format: bot
+# @clients: > 2
+
+#Run in Garden of Hesperides
+
+#Sigil
+mass tp XYZ(11234.572265625, 8970.7216796875, -1479.7139892578125)
+sleep 0.2
+mass tp XYZ(11234.572265625, 8970.7216796875, -1479.7139892578125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 7
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+
+#Hermes
+p1 tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 1
+
+#Locate
+mass tp XYZ(-878.9259643554688, -2906.04638671875, 265.4986877441406)
+sleep 0.5
+mass walkto XYZ(-842.811767578125, -2306.533447265625, 99.88385009765625)
+sleep 0.3
+
+#Combat
+except p1 tp closestmob
+except p1 tp closestmob
+except p1 tp closestmob
+except p1 waitforcombat
+p1 tp p2
+mass waitforcombat completion
+sleep 1
+
+#Hermes
+mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 1
+
+#Locate
+p1 tp XYZ(3540.9521484375, -2019.0277099609375, 386.92767333984375)
+p1 waitforzonechange completion
+sleep 1
+except p1 tp XYZ(3540.9521484375, -2019.0277099609375, 386.92767333984375)
+except p1 waitforzonechange completion
+sleep 1
+mass walkto XYZ(-29.28742790222168, 120.30789184570312, 96.25018310546875)
+sleep 0.5
+
+#Lamia Combat
+except p1 entitytp AQ-Shark-Lamia
+except p1 waitforcombat
+p1 entitytp AQ-Shark-Lamia
+mass waitforcombat completion
+sleep 1
+
+#Sea Cow
+p1 tp XYZ(0.1268993318080902, 4334.294921875, 96.25018310546875)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Exit
+mass tp XYZ(-16.94152069091797, -1035.134765625, 96.25021362304688)
+mass waitforzonechange completion
+sleep 1
+
+#Hermes
+mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 1
+
+#Locate
+p1 tp XYZ(-5283.0390625, 1310.1876220703125, 386.9278564453125)
+p1 waitforzonechange completion
+sleep 1
+except p1 tp XYZ(-5283.0390625, 1310.1876220703125, 386.9278564453125)
+except p1 waitforzonechange completion
+sleep 1
+mass walkto XYZ(2.2913732528686523, -1821.7191162109375, 31.76226806640625)
+sleep 0.5
+
+#Arion Combat
+except p1 entitytp AQ-Centaur-Arion
+except p1 waitforcombat
+p1 entitytp AQ-Centaur-Arion
+mass waitforcombat completion
+sleep 1
+
+#Sea Cow
+p1 tp XYZ(-2399.676025390625, -10.155633926391602, 94.1431884765625)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Exit
+mass tp XYZ(-7.139534950256348, -3236.449951171875, 188.48876953125)
+mass waitforzonechange completion
+sleep 1
+
+#Hermes
+mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 1
+
+#Locate
+p1 tp XYZ(-5279.81103515625, -2146.86669921875, 386.92767333984375)
+p1 waitforzonechange completion
+sleep 1
+except p1 tp XYZ(-5279.81103515625, -2146.86669921875, 386.92767333984375)
+except p1 waitforzonechange completion
+sleep 1
+mass walkto XYZ(48.6878776550293, -1947.1204833984375, 104.76223754882812)
+sleep 0.5
+
+#Akheilos Combat
+except p1 entitytp AQ-Shark-Akheilos
+except p1 waitforcombat
+p1 entitytp AQ-Shark-Akheilos
+mass waitforcombat completion
+sleep 1
+
+#Exit
+mass tp XYZ(-5.6648993492126465, -3794.453857421875, 188.4732666015625)
+mass waitforzonechange completion
+sleep 1
+
+#Hermes
+mass tp XYZ(-887.591552734375, -6522.41015625, 340.5521545410156)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 2
+
+#Teles
+p1 tp XYZ(-932.4697265625, 2655.128662109375, 341.5808410644531)
+p1 waitforzonechange completion
+sleep 1
+except p1 tp XYZ(-932.4697265625, 2655.128662109375, 341.5808410644531)
+except p1 waitforzonechange completion
+sleep 1
+
+#Dialogue
+p1 tp XYZ(-29.093753814697266, 247.20721435546875, 77.50283813476562)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 1
+
+#Puzzle
+p1 tp XYZ(-907.819580078125, 5822.9296875, 190.14791870117188)
+sleep 0.2
+p1 walkto XYZ(-670.7825317382812, 6021.15771484375, 203.6767578125)
+sleep 1
+
+p1 tp XYZ(4.955620765686035, 5272.287109375, 190.14822387695312)
+sleep 0.2
+p1 walkto XYZ(4.8827433586120605, 5521.88818359375, 203.67672729492188)
+sleep 1
+
+p1 tp XYZ(552.2814331054688, 5425.06591796875, 190.14639282226562)
+sleep 0.2
+p1 walkto XYZ(435.0186767578125, 5689.42578125, 203.67669677734375)
+sleep 1
+
+#Lever
+p1 tp XYZ(-1051.51611328125, 6364.44189453125, 190.14773559570312) 
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Room
+p1 tp XYZ(-1322.7969970703125, 5486.86962890625, 190.16543579101562)
+p1 waitforzonechange completion
+sleep 1
+except p1 tp XYZ(-1322.7969970703125, 5486.86962890625, 190.16543579101562)
+except p1 waitforzonechange completion
+sleep 1
+
+#Dialogue and Heal
+mass walkto XYZ(-1650.2474365234375, 4663.01416015625, 341.5833740234375)
+sleep 0.5
+mass entitytp health
+sleep 0.5
+mass entitytp mana
+sleep 0.5
+mass entitytp health
+sleep 0.5
+mass entitytp mana
+sleep 0.5
+mass entitytp health
+sleep 0.5
+mass entitytp mana
+
+#Lost Maiden Combat
+except p1 entitytp AQ-Undead-LostMaiden 
+except p1 waitforcombat
+p1 entitytp AQ-Undead-LostMaiden
+mass waitforcombat completion
+sleep 1
+mass sendkey D, 1
+
+#Heal 
+mass entitytp health
+sleep 0.5
+mass entitytp mana
+sleep 0.5
+mass entitytp health
+sleep 0.5
+mass entitytp mana
+
+#Dialogue
+mass tp XYZ(-2130.081787109375, 7706.44775390625, 625.2113037109375)
+sleep 1
+mass walkto XYZ(-2132.47509765625, 8182.71923828125, 672.4571533203125)
+sleep 1
+
+#Combat
+except p1 tp closestmob
+except p1 tp closestmob
+except p1 tp closestmob
+except p1 waitforcombat
+p1 tp p2 
+mass waitforcombat completion
+sleep 1
+
+#Cows
+p1 tp XYZ(-1476.8765869140625, 10700.8369140625, 672.45703125)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+p1 tp XYZ(-2695.45849609375, 10776.599609375, 672.4571533203125)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+p1 sendkey X, 0.1
+sleep 1
+
+#Room
+p1 tp XYZ(-2065.139404296875, 11424.17578125, 672.4571533203125)
+p1 waitforzonechange completion
+sleep 1
+except p1 tp XYZ(-2065.139404296875, 11424.17578125, 672.4571533203125)
+except p1 waitforzonechange completion
+sleep 1
+
+#Dialogue
+mass walkto XYZ(4.013040542602539, 970.798828125, -345.79998779296875)
+sleep 1
+
+#Poseidon Combat
+except p1 entitytp AQ-Immortal-Poseidon-A 
+except p1 waitforcombat
+p1 entitytp AQ-Immortal-Poseidon-A
+mass waitforcombat completion
+sleep 1
+
+#Exit
+mass sendkey END, 0.1 
+mass sendkey END, 0.1 
+mass sendkey END, 0.1 
+mass waitforzonechange completion
+sleep 3

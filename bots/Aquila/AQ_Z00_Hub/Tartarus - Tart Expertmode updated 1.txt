@@ -1,0 +1,388 @@
+###deimos_expertmode
+# @name: Tartarus - Tart Expertmode updated 1
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 1
+
+# marker on all clients, same spot, next to sigil, no popup should be visible in your location
+# going to contain print notes, remove if desired
+# fixed ghost realm
+# updated puzzle, might fight stheno
+
+### Blocks section ###
+
+block loading {
+    times 3 { # number of seconds it will wait for clients TO load
+        if any loading {
+            sleep 0.1
+            break
+        } else {
+            sleep 1
+        }
+    }
+    while any loading {
+        sleep 0.1 
+    }
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" { # loop reading tooltip where the loading screen ends
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] # put our cursor over the menu chat 
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+block matthewlovesmon {
+    if any windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] {
+        sleep 2
+        cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        sleep 0.2 
+        while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+            sleep 2
+            any cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+            sleep 0.2 
+        }
+        until XYZ(8287.691, 12583.541, -1646.103) {
+           tp XYZ(8287.691, 12583.541, -1646.103)
+        }
+        sleep 0.1 
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    }
+}# Only interfere with this if you know what you are doing 
+
+block waitforfree {
+    sleep 1
+    times 30 {
+        if not windowvisible ['WorldView', 'TransitionWindow'] {
+            if not incombat {
+                if not windowvisible ['WorldView', 'wndDialogMain'] {
+                    break
+                }
+            }
+        }
+        waitforfree
+        sleep 3
+        waitforfree
+    }
+}
+
+block return {
+    until loading {
+        clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        sleep 3
+    }
+    call waitforfree
+    sleep 1 
+    call waitforfree
+    restartbot
+}
+
+block sameshit {
+sleep 2
+if not sameplace {
+    call return
+} else {
+    print we are together
+	}
+}
+	
+block combat {
+    times 8 {
+        if any incombat {
+            break
+        } else {
+            sleep 1
+        }
+    }
+    if any incombat {
+        waitforfree
+        sleep 1
+    }
+}
+
+### End of blocks section ###
+
+### Bot ###
+# Setup 
+waitforfree 
+usepotion 25 5
+sleep 1
+call matthewlovesmon
+
+# Sigil 
+# Check if we are in range of a sigil
+until windowvisible ['WorldView', 'NPCRangeWin', 'sigilModeToggleButton'] {
+    if inrange "Teleport Semi Circle 4 Player Generic" {
+        print inrange initiation
+        # teleport to the sigil with guaranteed success 
+        entitytp nav semi  
+        print nav teleport complete 
+        
+        # time out x prompt 
+        times 5 {
+            if windowvisible ['WorldView', 'NPCRangeWin', 'sigilModeToggleButton'] {
+                print CM found, pressing button
+            
+                break
+            }
+            sleep 1
+        }
+    }
+    sleep 3 # stability sleep that will end because of until functionality 
+} 
+if inzone Aquila/AQ_Z00_Hub {
+times 5 {
+	if not inrange "Teleport Semi Circle 4 Player Generic" {
+	clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+	sleep 2
+	}
+}
+    # hop onto sigil 
+    times 3 {
+		
+		sleep 1
+	        sendkey X, 1
+    }
+
+    # delay sigil timer 
+    print stalling the sigil timer
+    sleep 13
+
+    # handle loading 
+    call waitforfree
+    print loading handled 
+}
+
+# Stability 
+waitforfree
+
+mass tp XYZ(-2098.400, 5903.810, 1135.155)
+sleep 1
+mass walkto XYZ(-2112.733, 5258.969, 1141.473)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+mass sendkey X, 1
+sleep 3
+p1 tp XYZ(627.449, 2038.632, 572.533)
+sleep 1
+p1 walkto XYZ(937.314, 1882.304, 573.325)
+call loading
+sleep 1
+except p1 tp XYZ(627.449, 2038.632, 572.533)
+sleep 1
+except p1 walkto XYZ(937.314, 1882.304, 573.325)
+call loading
+call sameshit
+sleep 1
+mass tp XYZ(-77.767, -1882.271, 22.267)
+sleep 2
+p1 tp XYZ(56.520, -347.675, 22.212)
+sleep 1
+mass tp XYZ(56.520, -347.675, 22.212)
+mass waitforcombat completion
+sleep 3
+mass walkto XYZ(24.829, 734.831, 22.172)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+mass sendkey X, 1
+mass sendkey X, 1
+mass tp XYZ(-12.268, -2942.475, 22.306)
+sleep 1
+mass walkto XYZ(-5.847, -3327.935, 22.320)
+call loading
+call sameshit
+sleep 1
+mass tp XYZ(-5352.720, -3796.673, -1325.204)
+sleep 1
+mass walkto XYZ(-5352.784, -4267.673, -1290.428)
+mass waitforpath ['WorldView']
+sleep 1
+mass sendkey X, 1
+sleep 2
+p1 tp XYZ(-1716.014, -3021.941, -660.014)
+sleep 1
+mass waitforpath ['WorldView']
+sleep 1
+mass sendkey X, 1
+sleep 0.5
+p1 tp XYZ(-1699.857, 3344.311, 568.221)
+sleep 1
+mass waitforpath ['WorldView']
+sleep 1
+mass sendkey X, 1
+sleep 0.5
+p1 tp XYZ(-484.984, 1183.402, 572.533)
+sleep 1
+mass waitforpath ['WorldView']
+sleep 1
+mass sendkey X, 1
+sleep 0.5
+p1 tp XYZ(-2516.189, -2001.580, 277.197)
+sleep 1
+mass waitforpath ['WorldView']
+sleep 1
+mass sendkey X, 1
+sleep 0.5
+p1 tp XYZ(2773.768, -2486.191, -616.739)
+sleep 1
+mass waitforpath ['WorldView']
+sleep 1
+mass sendkey X, 1
+sleep 0.5
+p1 tp XYZ(-3944.293, 2211.812, 1163.982)
+sleep 1
+mass waitforpath ['WorldView']
+sleep 1
+mass sendkey X, 1
+sleep 0.5
+mass tp XYZ(-5343.150, -3981.347, -1290.428)
+sleep 1
+mass walkto XYZ(-5358.408, -4404.072, -1290.428)
+sleep 1
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+mass sendkey X, 1
+sleep 2
+mass tp XYZ(-5367.376, -6170.450, -1391.838)
+sleep 1
+mass tp XYZ(-20346.789, -30933.550, -2901.177)
+sleep 2
+p1 tp XYZ(-20275.244, -32725.556, -2999.592)
+sleep 1
+mass tp XYZ(-20275.244, -32725.556, -2999.592)
+mass waitforcombat completion
+sleep 1
+mass tp XYZ(-20163.347, -35165.550, -2905.874)
+sleep 1
+mass walkto XYZ(-20176.730, -35694.410, -2789.287)
+call loading
+sleep 1
+
+# Puzzle Zone
+p1 tp XYZ(-5.311, 842.392, 1.947)
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+sleep 1
+p1 sendkey X, 1
+sleep 2
+
+# Urn Collect
+print "P1 initiating Urn sequence..."
+mass tp XYZ(13396.298, 13208.512, 2.216)
+sleep 1.5
+
+p1 entitytp Urn
+sleep 2
+p1 sendkey X, 1
+call waitforfree
+sleep 2
+
+p1 entitytp Urn
+sleep 2
+p1 sendkey X, 1
+call waitforfree
+sleep 2
+
+p1 entitytp Urn
+sleep 2
+p1 sendkey X, 1
+call waitforfree
+sleep 2
+
+p1 entitytp Urn
+sleep 2
+p1 sendkey X, 1
+call waitforfree
+sleep 2.5
+# --- END OF URN COLLECTION ---
+
+# Braziers sequence
+p1 tp XYZ(894.481, -922.678, 60.895)
+call waitforfree
+sleep 1.2
+p1 sendkey X, 1
+sleep 2
+if any incombat { 
+    call waitforfree 
+}
+
+p1 tp XYZ(-925.079, -924.916, 60.909)
+call waitforfree
+sleep 1.2
+mass sendkey X, 1
+sleep 2
+if any incombat { 
+    call waitforfree 
+}
+
+p1 tp XYZ(-899.016, 917.913, 60.898)
+call waitforfree
+sleep 1.2
+mass sendkey X, 1
+sleep 2
+if any incombat { 
+    call waitforfree 
+}
+
+# --- STABILIZED LIONTAIL SEQUENCE ---
+print "Teleporting to LionTail chamber..."
+mass tp XYZ(-13590.069, 13732.808, 2.217)
+call waitforfree
+sleep 2
+
+# Synchronize client tabs to let the room assets/NPCs render
+call loading
+call waitforfree
+call sameshit
+sleep 1.5
+
+print "Targeting and interacting with Lion..."
+mass entitytp Lion
+sleep 2.0
+mass sendkey X, 1
+sleep 1.5
+mass sendkey X, 1
+sleep 2.5
+# --------------------------------------
+
+mass tp XYZ(-81.297, -1416.466, 31.978)
+sleep 1
+mass walkto XYZ(-42.802, -1882.281, 31.994)
+call loading
+call sameshit
+sleep 1
+mass tp XYZ(-23097.050, -37800.441, -214.501)
+sleep 1
+mass tp XYZ(-21968.869, -38288.171, -204.688)
+sleep 1.5
+mass tp XYZ(-20032.302, -40474.480, -214.501)
+sleep 1
+p1 walkto XYZ(-20067.398, -39572.167, -214.501)
+sleep 1
+mass tp XYZ(-20067.398, -39572.167, -214.501)
+mass waitforcombat completion
+sleep 1
+p1 tp XYZ(-20091.939, -40449.101, -214.501)
+sleep 1
+p1 walkto XYZ(-20078.294, -41155.523, 36.325)
+call loading
+sleep 1
+except p1 tp XYZ(-20091.939, -40449.101, -214.501)
+sleep 1
+except p1 walkto XYZ(-20078.294, -41155.523, 36.325)
+call loading
+call sameshit
+sleep 1
+mass tp XYZ(-102.164, -1472.930, 2.971)
+sleep 1
+p1 tp XYZ(28.295, -2985.493, 2.971)
+sleep 1
+mass tp XYZ(28.295, -2985.493, 2.971)
+mass waitforcombat completion
+sleep 1
+
+# End of dungeon teleport home/reset loop
+mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+call loading
+call sameshit
+sleep 1
+mass tp XYZ(8245.535, 12601.315, -1647.152)
+restartbot

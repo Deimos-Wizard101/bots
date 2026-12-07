@@ -1,0 +1,175 @@
+###deimos_expertmode
+# @name: Rate My Stitch (event only) - Rate My Stitch Bot Fight Fest
+# @zone: WizardCity/WC_Shop_Area
+# @author: Discord: Jure
+# @format: expertmode
+# @clients: == 1
+
+#ONLY WORKS DURING RATE MY STITCH EVENT
+#Make sure the client you want to run this bot for is P1 (you may have more clients hooked but they'll be unaffected)
+#Automatically rates 10 event and 5 overall stiches on up to 6 wizards then kills the bot
+#Replace WIZNAME with your wizards' names in the character swap section (not case sensitive)
+#If you're using less than 6 wizards comment out/delete "call sixth/fifth/fourth/etc.wizard" at the bottom
+#Start this bot from the main menu
+#The current locations of your wizards are irrelevant, they can be in the shopping district or narnia
+
+block rateOutfit {
+	until p1 windowtext ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'titleText'] contains "RATE THIS STITCH" {
+		sleep 1
+	}
+	sleep 1
+	
+	p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'StarLayout', 'Star10Button']
+	sleep 2
+	p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'NextOutfitButton']
+}
+
+block rateOverall {
+	p1 clickwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'OverallCheckBox']
+	sleep 2
+	p1 clickwindow  ['WorldView', 'RateMyStitchChooseTypeWindow', 'ChooseTypeButton']
+	times 5 {
+		call rateOutfit
+	}
+}
+
+block rateEvent {
+	p1 clickwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'EventCheckBox']
+	sleep 2
+	p1 clickwindow ['WorldView', 'RateMyStitchChooseTypeWindow', 'ChooseTypeButton']
+	times 10 {
+		call rateOutfit
+	}
+}
+
+block toMain {
+	sleep 2
+	p1 sendkey ESC
+	Sleep 1
+	p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] 
+	sleep 1
+	p1 clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+	sleep 7
+}
+
+block openSelection {
+	p1 sendkey X
+	sleep 0.5
+	p1 sendkey X
+	sleep 2
+	p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+	sleep 2
+	p1 clickwindow ['WorldView', 'RateMyStitchMainWindow', 'RateOutfitButton']
+	sleep 2
+	call rateEvent
+	until p1 windowtext ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RatingBackground', 'titleText'] contains "RATE THIS STITCH" {
+		sleep 1
+	}
+	sleep 2
+	p1 clickwindow ['WorldView', 'RateMyStitchDisplayOutfitWindow', 'RateMyStitchDisplayOutfitBackButton']
+	sleep 2
+	p1 clickwindow ['WorldView', 'RateMyStitchMainWindow', 'RateOutfitButton']
+	sleep 2
+	call rateOverall
+	sleep 2
+	call toMain
+}
+
+block zonecheckAndCloseShop {
+	p1 sendkey ESC
+	sleep 2
+	p1 sendkey ESC
+	sleep 2
+	
+	if p1 inzone WizardCity/WC_Shop_Area {
+		p1 tp XYZ(-404.000, -2711.999, -28.000)
+	}
+	else {
+		p1 clickwindow ['WorldView', 'windowHUD', 'windowForTopRowButtons', 'ClassEventButton']
+		sleep 2
+		p1 clickwindow ['WorldView', 'ClassProjectLaunchWindow', 'BottomWindow', 'rightscroll']
+		sleep 2
+		p1 clickwindow ['WorldView', 'ClassProjectLaunchWindow', 'EventButton1']
+		sleep 2
+		p1 clickwindow ['WorldView', 'ClassProjectWindow', 'ButtonLayout', 'TeleportButton']
+		p1 waitforzonechange completion
+		sleep 1
+	}
+	sleep 2
+	call openSelection
+}
+
+# Character Swap
+block FirstWizard {
+	until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZNAME" {
+		sendkey TAB
+		sleep 0.5
+	}
+	p1 sendkey ENTER
+	p1 waitforzonechange completion
+	sleep 3
+	call zonecheckAndCloseShop
+}
+
+block SecondWizard {
+	until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZNAME" {
+		sendkey TAB
+		sleep 0.5
+	}
+	p1 sendkey ENTER
+	p1 waitforzonechange completion
+	sleep 3
+	call zonecheckAndCloseShop
+}
+
+block ThirdWizard {
+	until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZNAME" {
+		sendkey TAB
+		sleep 0.5
+	}
+	p1 sendkey ENTER
+	p1 waitforzonechange completion
+	sleep 3
+	call zonecheckAndCloseShop
+}
+
+block FourthWizard {
+	until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZNAME" {
+		sendkey TAB
+		sleep 0.5
+	}
+	p1 sendkey ENTER
+	p1 waitforzonechange completion
+	sleep 3
+	call zonecheckAndCloseShop
+}
+
+block FifthWizard {
+	until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZNAME" {
+		sendkey TAB
+		sleep 0.5
+	}
+	p1 sendkey ENTER
+	p1 waitforzonechange completion
+	sleep 3
+	call zonecheckAndCloseShop
+}
+
+block SixthWizard {
+	until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "WIZNAME" {
+		sendkey TAB
+		sleep 0.5
+	}
+	p1 sendkey ENTER
+	p1 waitforzonechange completion
+	sleep 3
+	call zonecheckAndCloseShop
+}
+
+call FirstWizard
+call SecondWizard
+call ThirdWizard
+call FourthWizard
+call FifthWizard
+call SixthWizard
+kill

@@ -1,7 +1,7 @@
 {
   "zone": "General",
   "world": "General",
-  "count": 85,
+  "count": 98,
   "bots": [
     {
       "name": "4 player jade oni respawn",
@@ -134,14 +134,24 @@
       "path": "bots/General/Azoth Commons with Walking - Azoth Commons v2.1.txt"
     },
     {
-      "name": "Azoth Scout Bots",
+      "name": "azoth-scout-replenishing-happiness - AzothCommons",
       "zone": "General",
       "world": "General",
-      "author": "Discord: Infectious mononucleosis",
+      "author": "Discord: Mon",
       "format": "bot",
       "clients": ">= 1",
       "description": "",
-      "path": "bots/General/Azoth Scout Bots.txt"
+      "path": "bots/General/azoth-scout-replenishing-happiness - AzothCommons.txt"
+    },
+    {
+      "name": "azoth-scout-replenishing-happiness - AzothPepperFarmer",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Mon",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/azoth-scout-replenishing-happiness - AzothPepperFarmer.txt"
     },
     {
       "name": "baba yaga (2+ players) for morganthe triangle jewel",
@@ -164,6 +174,16 @@
       "path": "bots/General/Baba yaga bot (4 players).txt"
     },
     {
+      "name": "backpack-buddy",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Mr.Fluff",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/backpack-buddy.txt"
+    },
+    {
       "name": "Balor Soothsayers Gate",
       "zone": "General",
       "world": "General",
@@ -182,6 +202,36 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/General/Brandon farming with Playstyle.txt"
+    },
+    {
+      "name": "breadcrumb-pet-xp-bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: adam",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/breadcrumb-pet-xp-bot.txt"
+    },
+    {
+      "name": "character-creation-and-tutorial - CharacterCreation",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Mon",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/character-creation-and-tutorial - CharacterCreation.txt"
+    },
+    {
+      "name": "character-creation-and-tutorial - TutorialBot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Mon",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/character-creation-and-tutorial - TutorialBot.txt"
     },
     {
       "name": "Coding Template for Expertmode",
@@ -324,6 +374,56 @@
       "path": "bots/General/Forbidden Library Gauntlet FINAL BOSS ONLY.txt"
     },
     {
+      "name": "gardening-quests - Avalon Khrysalis Gardening Quests",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: adam",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/gardening-quests - Avalon Khrysalis Gardening Quests.txt"
+    },
+    {
+      "name": "gardening-quests - Gardening Quest Avalon",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: adam",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/gardening-quests - Gardening Quest Avalon.txt"
+    },
+    {
+      "name": "gardening-quests - Gardening Quest Khrysalis",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: adam",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/gardening-quests - Gardening Quest Khrysalis.txt"
+    },
+    {
+      "name": "gardening-quests - Gardening Quest WIzard City",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: adam",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/General/gardening-quests - Gardening Quest WIzard City.txt"
+    },
+    {
+      "name": "germ-ghost-farm",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/General/germ-ghost-farm.txt"
+    },
+    {
       "name": "Grizz + Wintertusk Zeke Bot",
       "zone": "General",
       "world": "General",
@@ -424,14 +524,14 @@
       "path": "bots/General/lore team up.txt"
     },
     {
-      "name": "MOB AUTO farming",
+      "name": "mob-farmer",
       "zone": "General",
       "world": "General",
-      "author": "Discord: hail{legend}",
+      "author": "Discord: Verethragna",
       "format": "bot",
       "clients": "== 1",
       "description": "",
-      "path": "bots/General/MOB AUTO farming.txt"
+      "path": "bots/General/mob-farmer.txt"
     },
     {
       "name": "mobfarmer",
@@ -614,6 +714,26 @@
       "path": "bots/General/Portal of Peril (Perilous Cup).txt"
     },
     {
+      "name": "powerlevel-1-80",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/General/powerlevel-1-80.txt"
+    },
+    {
+      "name": "quality-of-life",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/General/quality-of-life.txt"
+    },
+    {
       "name": "Rabbit hole",
       "zone": "General",
       "world": "General",
@@ -672,6 +792,16 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/General/Street Mob Bot (Anything Bot).txt"
+    },
+    {
+      "name": "teamup-kiosk-bot",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Mr. Green",
+      "format": "expertmode",
+      "clients": "== 2",
+      "description": "",
+      "path": "bots/General/teamup-kiosk-bot.txt"
     },
     {
       "name": "Thieves Den (gold farm + 6% pierce jewels)",
@@ -794,26 +924,6 @@
       "path": "bots/General/Wandering Mob Farmer.txt"
     },
     {
-      "name": "whirlyburly bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 3",
-      "description": "",
-      "path": "bots/General/whirlyburly bot - whirlyburly.txt"
-    },
-    {
-      "name": "whirlyburly bot",
-      "zone": "General",
-      "world": "General",
-      "author": "Discord: Infectious mononucleosis",
-      "format": "expertmode",
-      "clients": "== 3",
-      "description": "",
-      "path": "bots/General/whirlyburly bot - whirlyburlyrevised.txt"
-    },
-    {
       "name": "WhirlyBurly Win Farm",
       "zone": "General",
       "world": "General",
@@ -822,6 +932,26 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/General/WhirlyBurly Win Farm.txt"
+    },
+    {
+      "name": "whirlyburly-booster - whirlyburly",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Mon",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/General/whirlyburly-booster - whirlyburly.txt"
+    },
+    {
+      "name": "whirlyburly-booster - whirlyburlyrevised",
+      "zone": "General",
+      "world": "General",
+      "author": "Discord: Mon",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/General/whirlyburly-booster - whirlyburlyrevised.txt"
     },
     {
       "name": "Wiz Addiction Solver",

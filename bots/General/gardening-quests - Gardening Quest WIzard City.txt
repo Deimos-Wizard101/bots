@@ -1,0 +1,210 @@
+# @name: gardening-quests - Gardening Quest WIzard City
+# @zone: General
+# @author: Discord: adam
+# @format: bot
+# @clients: >= 1
+
+# START in Ravenwood
+# Set Dialogue OFF
+mass tp XYZ(-2876.813232421875, 642.0940551757812, 1.71514892578125)
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(656.2105712890625, -12.721704483032227, 81.6533203125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ["WorldView", "NPCServicesWin", "ControlSprite", "optionsLayout", "NPCServicesOptionWindow", "OptionButton"]
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass walkto XYZ(-254.6177215576172, 46.49261474609375, 3.023162841796875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(70.93073272705078, -2206.747314453125, -157.12777709960938)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-6291.62255859375, 2746.6376953125, 229.00079345703125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1774.8726806640625, 545.2410278320312, 30.295684814453125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(217.9696807861328, -841.757080078125, 48.316802978515625)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-76.51873779296875, 1902.5645751953125, -27.9923095703125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-1921.3453369140625, -598.3552856445312, -28.786102294921875)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(70.93073272705078, -2206.747314453125, -157.12777709960938)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-6291.62255859375, 2746.6376953125, 229.00079345703125)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(1774.8726806640625, 545.2410278320312, 30.295684814453125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ["WorldView", "NPCServicesWin", "ControlSprite", "optionsLayout", "NPCServicesOptionWindow", "OptionButton"]
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(2561.126953125, 775.6585083007812, 30.269775390625)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass walkto XYZ(2427.6787109375, 1071.163330078125, 30.221466064453125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass walkto XYZ(2296.427490234375, 1319.1287841796875, 30.181732177734375)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass walkto XYZ(2208.219482421875, 1556.116943359375, 30.146270751953125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(1831.4056396484375, 496.2991943359375, 30.307891845703125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ["WorldView", "NPCServicesWin", "ControlSprite", "optionsLayout", "NPCServicesOptionWindow", "OptionButton"]
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass walkto XYZ(2165.551513671875, 217.59512329101562, 30.378143310546875)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass walkto XYZ(1853.936279296875, 76.96053314208984, 30.46185302734375)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(1818.820068359375, 601.6268310546875, 30.2835693359375)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+kill

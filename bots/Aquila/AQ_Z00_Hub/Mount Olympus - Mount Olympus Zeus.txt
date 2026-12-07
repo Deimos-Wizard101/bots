@@ -1,0 +1,253 @@
+# @name: Mount Olympus - Mount Olympus Zeus
+# @zone: Aquila/AQ_Z00_Hub
+# @author: Discord: medicinals
+# @format: bot
+# @clients: > 1
+
+#Sigil
+mass tp XYZ(-506.1583251953125, 4375.3583984375, -89.76168823242188)
+mass sendkey X, 0.1
+sleep 3
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+ 
+#Athena
+mass tp XYZ(192.09957885742188, 505.3796081542969, -68.28720092773438)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1 
+
+#Sun Chamber
+mass tp XYZ(6632.6650390625, 8264.1611328125, -10.1395263671875)
+mass waitforzonechange completion
+sleep 1
+
+#Apollo Combat
+mass tp XYZ(-207.72390747070312, 187.303466796875, -32.86260986328125)
+mass waitforcombat
+mass waitforcombat completion
+sleep 1
+
+#Legion Token
+mass tp XYZ(-284.82159423828125, 1425.207275390625, 4.130706787109375)
+sleep 0.3
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground'] 
+mass sendkey X, 0.1
+sleep 1
+
+#Exit
+sleep 1
+mass tp quest
+mass waitforzonechange completion
+sleep 1
+
+#Athena
+mass tp XYZ(192.09957885742188, 505.3796081542969, -68.28720092773438)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 2
+
+#Moon Chamber
+mass tp XYZ(-6640.119140625, 8322.826171875, -10.1395263671875)
+mass waitforzonechange completion
+sleep 1
+
+#Moon Chamber Combat
+mass tp XYZ(-180.6905975341797, 103.62845611572266, -33.030670166015625)
+mass waitforcombat
+mass waitforcombat completion
+sleep 1
+
+#Legion Token
+mass tp XYZ(-189.0252685546875, 1525.7325439453125, 4.13037109375)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1 
+
+#Exit
+mass tp XYZ(-179.99884033203125, -1761.0069580078125, 109.26507568359375)
+sleep 0.1
+mass walkto XYZ(-203.09027099609375, -2383.914794921875, 109.26507568359375)
+mass waitforzonechange completion
+sleep 1
+
+#Athena
+mass tp XYZ(192.09957885742188, 505.3796081542969, -68.28720092773438)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 2
+
+#Sky Balcony
+mass tp XYZ(-63.101463317871094, 14050.6005859375, 317.76324462890625)
+mass waitforcombat
+mass waitforcombat completion
+sleep 1
+
+#Legion Token
+mass tp XYZ(748.509521484375, 15234.517578125, 317.7624206542969)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Athena
+mass tp XYZ(192.09957885742188, 505.3796081542969, -68.28720092773438)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Eris
+mass tp XYZ(56.5811882019043, 11392.099609375, -1446.0009765625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Puzzle
+sleep 3
+p1 tp XYZ(173.3329620361328, 9377.87890625, -1671.386962890625)
+sleep 5
+p1 tp XYZ(440.0232849121094, 8839.7392578125, -1671.384521484375)
+sleep 1
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 5
+p1 tp XYZ(-1132.3924560546875, 8746.841796875, -1671.384033203125)
+sleep 0.5
+p1 tp XYZ(-520.6644897460938, 8774.6533203125, -1671.38427734375)
+sleep 0.1
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 5
+p1 tp XYZ(-7.253629684448242, 9502.7060546875, -1671.3875732421875)
+sleep 0.5
+p1 tp XYZ(-4.178097724914551, 8916.390625, -1671.3848876953125)
+sleep 0.1
+p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1 sendkey X, 0.1
+sleep 5
+
+#Athena
+mass tp XYZ(192.09957885742188, 505.3796081542969, -68.28720092773438)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Hall of Eye
+mass tp XYZ(43.939170837402344, 13658.3271484375, -1290.5880126953125)
+mass waitforzonechange completion
+sleep 1
+
+#Combat
+mass tp XYZ(27.02919578552246, -15.014557838439941, 0.0)
+mass waitforcombat
+mass waitforcombat completion
+sleep 1
+ 
+#Heph Room
+mass tp XYZ(-68.59062957763672, 5019.984375, 200.00018310546875)
+mass waitforzonechange completion
+sleep 1
+
+#Hephaestus
+mass tp XYZ(13.8789701461792, 1038.4969482421875, 100.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 2
+
+#Exit Hephaestus
+mass tp XYZ(27.19051742553711, -1476.1162109375, 3.0517578125e-05)
+mass waitforzonechange completion
+sleep 1
+
+#Exit Hall
+mass tp XYZ(7.135519027709961, -5033.9521484375, 200.00027465820312)
+mass waitforzonechange completion
+sleep 1 
+
+#First Eagle
+mass tp XYZ(-2514.775634765625, 12391.7412109375, -979.534423828125)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Second Eagle
+mass tp XYZ(-1459.0279541015625, -1130.76318359375, -68.28622436523438)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Third Eagle
+mass tp XYZ(-4910.90283203125, 6163.82421875, -10.141770362854004)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Final Eagle
+mass tp XYZ(6632.6650390625, 8264.1611328125, -10.1395263671875)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(247.18736267089844, -2016.985107421875, 109.26504516601562)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 1
+
+#Exit
+mass tp XYZ(-214.854, -2511.747, 109.265)
+mass waitforzonechange completion
+sleep 1
+
+#Hall of Eye
+mass tp XYZ(43.939170837402344, 13658.3271484375, -1290.5880126953125)
+mass waitforzonechange completion
+sleep 1
+
+#Heph Room
+mass tp XYZ(-68.59062957763672, 5019.984375, 200.00018310546875)
+mass waitforzonechange completion
+sleep 1
+
+#Hephaestus
+mass tp XYZ(13.8789701461792, 1038.4969482421875, 100.0)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+sleep 2
+
+#Exit Hephaestus
+mass tp XYZ(27.19051742553711, -1476.1162109375, 3.0517578125e-05)
+mass waitforzonechange completion
+sleep 1
+
+#Exit Hall
+mass tp XYZ(7.135519027709961, -5033.9521484375, 200.00027465820312)
+mass waitforzonechange completion
+sleep 1 
+
+#Hall of Battle
+mass tp XYZ(10.773178100585938, 15782.916015625, 317.7620544433594)
+mass waitforzonechange completion
+sleep 1
+
+#Ares Combat
+mass tp XYZ(1.2553709745407104, -69.98748016357422, 0.0)
+mass waitforcombat
+mass waitforcombat completion
+sleep 2
+
+#Throne Room
+mass tp XYZ(-60.852603912353516, 5012.6708984375, 200.00018310546875)
+mass waitforzonechange completion
+sleep 1  
+
+#Zeus Combat
+mass tp XYZ(65.7618179321289, -726.6568603515625, 0.169586181640625)
+mass waitforcombat
+mass waitforcombat completion
+sleep 1
+
+#Reloop
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1

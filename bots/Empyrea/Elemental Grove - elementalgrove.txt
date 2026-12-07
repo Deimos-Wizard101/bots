@@ -1,0 +1,514 @@
+###deimos_expertmode
+# @name: Elemental Grove - elementalgrove
+# @zone: Empyrea
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 4
+
+# set marker on top of sigil (this is a failsafe) one time setup will also set a marker for you 
+# adjust the friendname to the name of p1 
+block teleport_to_p1 {
+    except p1 friendtp Alex Titan # adjust this to the name of your p1 
+}
+
+block playstyle {
+    loadplaystyle `
+    ### p1 
+    feint @ boss | tempest[epic] | any<damage> @ enemy 
+    
+    ### p2 
+    feint mass 
+    
+    ### p3
+    feint[potent] @ boss | tempest[epic] | any<damage> @ enemy 
+    
+    ### p4 
+    meteor[epic] | any<aoe>[epic] | any<damage> @ enemy 
+    `
+}
+
+# leave the rest alone unless you know what you are doing
+
+block wait_for_x {
+    times 100 {
+        if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+            break
+        } else {
+            sleep 0.1 
+        }
+    }
+}
+block wait_for_zone_change {
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+    while any loading {
+        sleep 0.1
+    }
+    while not windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" { 
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat'] 
+        while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+            any sendkey ESC 
+            sleep 2
+            while any windowvisible ['WorldView', 'DeckConfiguration'] {
+                any sendkey ESC 
+                sleep 2 
+            }
+        }
+    }
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook'] 
+}
+block wait_for_exit { 
+    times 100 {
+        if windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] { 
+            break
+        } else {
+            sleep 0.1 
+        }
+    }
+}
+block grab_health {
+    if any healthbelow 50% {
+        while not sameany hasxyz XYZ(-11581.578, 22730.193, 1156.302) {
+            sameany tp XYZ(-11581.578, 22730.193, 1156.302)
+            sleep 1
+        }
+        while any inrange "health" {
+            if sameany healthabove 75% {
+                break
+            } else {
+                sameany entitytp health 
+                sleep 0.6
+            }
+        }
+    }
+}
+block remove_elixir {
+    if any windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] { 
+        sleep 1 
+        any sendkey B 
+        sleep 1 
+        any clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'ButtonLayout', 'Tab_Elixir']
+        sleep 1
+        any clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'Item_1']
+        sleep 1
+        any clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'windowForBtns', 'Layout', 'Trash_Item']  
+        sleep 1
+        any clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        sleep 1 
+        any sendkey B 
+        sleep 1
+    }
+}
+block grab_elixir {
+    while not windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] { 
+        sendkey X 
+        sleep 1
+        clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] 
+        sleep 2 
+    }
+    sleep 1 
+}
+block buypotions_ifneeded {
+    if any potioncount 0 {
+        sleep 2
+        cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+        sleep 0.2 
+        while any windowtext ['ToolTipContainer', 'ToolTipText'] contains "teleport to" {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+            sleep 2
+            any cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+            sleep 0.2 
+        }
+        buypotions ifneeded
+        waitforfree 
+        if not sameplace {
+            call teleport_to_p1 
+            call wait_for_zone_change
+        }
+    }
+}
+
+block relog_lag {
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+
+    while not p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        p1 sendkey ESC 
+        sleep 1
+    }
+
+    while p1 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+    }
+
+    while not p1 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        sleep 1
+    }
+
+    while p1 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay'] 
+    }
+
+    call wait_for_zone_change 
+
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+
+    while not p2 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        p2 sendkey ESC 
+        sleep 1
+    }
+
+    while p2 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+    }
+
+    while not p2 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        sleep 1
+    }
+
+    while p2 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        p2 clickwindow ['WorldView', 'mainWindow', 'btnPlay'] 
+    }
+
+    call wait_for_zone_change 
+
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+
+    while not p3 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        p3 sendkey ESC 
+        sleep 1
+    }
+
+    while p3 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+    }
+
+    while not p3 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        sleep 1
+    }
+
+    while p3 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        p3 clickwindow ['WorldView', 'mainWindow', 'btnPlay'] 
+    }
+
+    call wait_for_zone_change 
+
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+
+    while not p4 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        p4 sendkey ESC 
+        sleep 1
+    }
+
+    while p4 windowvisible ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton'] { 
+        clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton']
+    }
+
+    while not p4 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        sleep 1
+    }
+
+    while p4 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] { 
+        p4 clickwindow ['WorldView', 'mainWindow', 'btnPlay'] 
+    }
+
+    call wait_for_zone_change 
+
+    while any windowvisible ['WorldView', 'PermanentShopModalWindow'] {
+        any sendkey ESC 
+        sleep 2
+        while any windowvisible ['WorldView', 'DeckConfiguration'] {
+            any sendkey ESC 
+            sleep 2 
+        }
+    }
+    
+}
+
+block one_time_setup {
+    p1 clickwindow ['WorldView', 'windowHUD', 'SocialSystemsContainer', 'SocialButton'] 
+    sleep 1 
+    p1 clickwindow ['WorldView', 'SocialSystemsWindow', 'TabLayout', 'Tab_AdventureParty']
+    sleep 1
+    p1 clickwindow ['WorldView', 'SocialSystemsWindow', 'PartyDetailsLayout', 'PageButtonWindow', 'DetailPageNumber']
+    sleep 1
+    p1 clickwindow ['WorldView', 'SocialSystemsWindow', 'LeftButtonLayout', 'CreateGroupButton']
+    sleep 1 
+    p1 clickwindow ['WorldView', 'InviteFriendToGroupWindow', 'InviteFriendsButton']
+    sleep 2
+    times 5 {
+        except p1 clickwindow ['PartyInviteWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+    }
+    sleep 1
+    clickwindow ['WorldView', 'SocialSystemsWindow', 'CloseSocialSystemsButton']
+    sleep 1
+    while not hasxyz XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625) {
+        tp XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625)
+    }
+    sleep 1 
+    cursorwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    sleep 0.5
+    if not p1 windowtext ['ToolTipContainer', 'ToolTipText'] "teleport to husk" {
+        p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 0.2 
+    }
+    if not p2 windowtext ['ToolTipContainer', 'ToolTipText'] "teleport to husk" {
+        p2 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 0.2 
+    }
+    if not p3 windowtext ['ToolTipContainer', 'ToolTipText'] "teleport to husk" {
+        p3 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 0.2 
+    }
+    if not p4 windowtext ['ToolTipContainer', 'ToolTipText'] "teleport to husk" {
+        p4 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+        sleep 0.2 
+    }
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+    sleep 0.1
+    minustp XYZ (0, 0, 800) 
+    sleep 1
+}
+block fallback {
+    while not inzone Empyrea/EM_Z16_Husk {
+        if any inzone Empyrea/EM_Z00_Aeriel_HUB {
+            any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+            call wait_for_zone_change
+        }
+        if not sameplace {
+            call teleport_to_p1 
+            call wait_for_zone_change 
+        }
+    }
+}
+
+block grab_mana {
+    if any manabelow 10% {
+        sleep 1 
+        any sendkey END 
+        call wait_for_zone_change
+        if any manabelow 10% {
+            sleep 0.1 
+        }
+        while sameany manabelow 75% {
+            if not sameany inzone Empyrea/EM_Z00_Aeriel_HUB {
+                return 
+            }
+            while sameany inrange "mana" {
+                sameany entitytp mana 
+                sleep 0.6
+                if sameany manaabove 75% {
+                    break
+                }
+            }
+            times 3 {
+                if sameany inrange "health" {
+                    sameany entitytp health 
+                    sleep 0.6
+                }
+            }
+            if sameany manaabove 75% {
+                call fallback
+                return 
+            }
+            sameany tp XYZ(-595.82, -4483.39, -9.43)
+            while sameany inrange "mana" {
+                sameany entitytp mana 
+                sleep 0.6
+                if sameany manaabove 75% {
+                    break
+                }
+            }
+            times 3 {
+                if sameany inrange "health" {
+                    sameany entitytp health 
+                    sleep 0.6
+                }
+            }
+            call fallback
+        }
+    }
+}
+
+block botwork {
+    if windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] { 
+        sleep 0.1 
+        while not hasxyz XYZ(-10099.559, 15841.671, 1093.645) {
+            tp XYZ(-10099.559, 15841.671, 1093.645)
+            sleep 0.1
+        }
+        sleep 1
+        while not hasxyz XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625) {
+            tp XYZ(-10226.1845703125, 16569.197265625, 1093.6451416015625)
+            sleep 0.1
+        }
+        call buypotions_ifneeded 
+        sendkey A, 0.1 
+        call wait_for_x 
+        times 3 {
+            sendkey X 
+        }
+        sleep 5
+        call wait_for_zone_change
+        usepotion 45 5 
+        if not sameplace {
+            while any inzone Empyrea/Interiors/EM_Z16_I02_ElementalGrove {
+                any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+                call wait_for_zone_change
+            }
+            if not sameplace {
+                call teleport_to_p1 
+                call wait_for_zone_change 
+            }
+            return 
+        }
+        call playstyle 
+        while not hasxyz XYZ(6323.9375, 10018.529296875, -74.27801513671875) {
+            tp XYZ(6323.9375, 10018.529296875, -74.27801513671875) 
+            if incombat {
+                break
+            }
+        }
+        times 15 {
+            if incombat {
+                break
+            } else {
+                sleep 1
+            }
+        }
+        if incombat {
+            waitforcombat completion
+            sleep 1 
+        }
+        while not hasxyz XYZ(-82.48497772216797, -2719.57421875, 112.74887084960938) {
+            tp XYZ(-82.48497772216797, -2719.57421875, 112.74887084960938)
+            sleep 0.1
+        }
+        call wait_for_exit 
+        times 3 {
+            clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']  
+        }
+        call wait_for_zone_change
+        call fallback 
+        call grab_mana
+        call grab_health
+    } else {
+        sleep 0.1 
+        call fallback 
+        call relog_lag
+        call one_time_setup 
+        minustp XYZ(0, 0, 800)
+        sleep 1
+        while not hasxyz XYZ(10729.17, 16980.31, 3065.19) {
+            tp XYZ(10729.17, 16980.31, 3065.19) 
+            sleep 0.1
+        }
+        sendkey A, 0.1 
+        call wait_for_x 
+        times 3 {
+            sendkey X 
+        }
+        sleep 2 
+        call wait_for_zone_change
+        if not sameplace {
+            while any inzone Empyrea/Interiors/EM_Z16_I04_StormTitan {
+                any clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+                call wait_for_zone_change
+            }
+            if not sameplace {
+                call teleport_to_p1 
+                call wait_for_zone_change
+            }
+            return 
+        }
+        call remove_elixir 
+        while not hasxyz XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875) {
+            tp XYZ(-286.1667175292969, -1165.129638671875, 2.771453857421875)
+            sleep 0.1 
+        } 
+        sendkey A, 0.1 
+        sleep 1
+        call wait_for_x
+        call grab_elixir 
+        while not hasxyz XYZ(-57.539, -2231.483, -5.016) {
+            tp XYZ(-57.539, -2231.483, -5.016)
+            sleep 0.1 
+        }
+        call wait_for_exit 
+        times 3 {
+            clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+        }
+        call wait_for_zone_change
+    }
+}
+
+
+# Bot 
+# call one_time_setup 
+loop {
+    call botwork 
+}

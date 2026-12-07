@@ -1,7 +1,7 @@
 {
   "zone": "Housing",
   "world": "Housing",
-  "count": 5,
+  "count": 13,
   "bots": [
     {
       "name": "69 plot HELPER bot",
@@ -42,6 +42,86 @@
       "clients": "",
       "description": "START IN RANGE OF COUCH POTATO OR/AND EVIL MAGMA PEA.\n(Recommended) HOOK HARVESTING CLIENTS ONLY.\n(Recommended) START AWAY FROM ANY INTERACTABLE.\n(Suggested) CAN REPLACE ALL \"CouchPotatoes\" OR/AND \"MagmaEvilSnowPeas\" WITH ANY PROPER SEED ENTITY NAME.",
       "path": "bots/Housing/[Multi-Client] Multi Seed Harvest - Couch Potatoes AND Evil Magma Peas.txt"
+    },
+    {
+      "name": "Huac Cries Blood Playstyle",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 5",
+      "description": "",
+      "path": "bots/Housing/Huac Cries Blood Playstyle.txt"
+    },
+    {
+      "name": "Jade Oni Playstyle",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 5",
+      "description": "",
+      "path": "bots/Housing/Jade Oni Playstyle.txt"
+    },
+    {
+      "name": "Mithraya Playstyle",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 5",
+      "description": "",
+      "path": "bots/Housing/Mithraya Playstyle.txt"
+    },
+    {
+      "name": "Pendragon Playstyle",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 5",
+      "description": "",
+      "path": "bots/Housing/Pendragon Playstyle.txt"
+    },
+    {
+      "name": "Portal of Peril- Grand Voyage",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 5",
+      "description": "",
+      "path": "bots/Housing/Portal of Peril- Grand Voyage.txt"
+    },
+    {
+      "name": "Rematch Gauntlets Respawn",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 5",
+      "description": "",
+      "path": "bots/Housing/Rematch Gauntlets Respawn.txt"
+    },
+    {
+      "name": "The Rat Playstyle",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 5",
+      "description": "",
+      "path": "bots/Housing/The Rat Playstyle.txt"
+    },
+    {
+      "name": "Tritan Trident Playstyle",
+      "zone": "Housing",
+      "world": "Housing",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 5",
+      "description": "",
+      "path": "bots/Housing/Tritan Trident Playstyle.txt"
     },
     {
       "name": "Winterbane Mega Snack Farm",

@@ -1,0 +1,17 @@
+{
+  "zone": "Heroic_Dungeons_01/Dungeon_Rematch_MS_JadeOni",
+  "world": "Heroic_Dungeons_01",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Jade Oni",
+      "zone": "Heroic_Dungeons_01/Dungeon_Rematch_MS_JadeOni",
+      "world": "Heroic_Dungeons_01",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Heroic_Dungeons_01/Dungeon_Rematch_MS_JadeOni/Jade Oni.txt"
+    }
+  ]
+}

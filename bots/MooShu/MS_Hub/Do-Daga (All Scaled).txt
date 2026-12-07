@@ -1,0 +1,193 @@
+###deimos_expertmode
+# @name: Do-Daga (All Scaled)
+# @zone: MooShu/MS_Hub
+# @author: Discord: 라툴
+# @format: expertmode
+# @clients: > 1
+
+# Rank 1-5 Elemental Spellements
+# EVERYONE takes the Scales of Knowledge
+# Start in Jade Palace
+# Combat ON / Dialogue ON
+# Change P1NAME to P1's name
+
+############################################################
+######################### SETTINGS #########################
+############################################################
+
+block Delay {
+    print "Calling Delay"
+    sleep 2                                 # <-- Change delay according to your latency 
+}
+
+block TeleportToP1 {
+    print "Teleporting to P1"
+
+    except p1 friendtp P1NAME             # <-- Change P1NAME to P1's name
+    except p1 waitforzonechange completion
+}
+
+############################################################
+
+block P1GoToJadePalace {
+    print "P1 Going to Jade Palace"
+
+    until p1 inzone MooShu/MS_Hub {
+        p1 sendkey END, 0.1
+        p1 sendkey END, 0.1
+        p1 sendkey END, 0.1
+        p1 waitforzonechange completion
+    }
+}
+
+block P1GoToThroneRoom {
+    print "P1 Going to Throne Room"
+
+    until p1 inzone MooShu/MS_Hub {
+        call P1GoToJadePalace
+        call Delay
+    }
+
+    until p1 inzone MooShu/Interiors/MS_Emperor_Palace {
+
+        until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 tp XYZ(18500.0, 0, 898.448)
+            p1 walkto XYZ(19000.0, 0, 898.448)
+            call Delay
+        }
+
+        while p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+            p1 sendkey X, 0.1
+        }
+
+        p1 waitforzonechange completion
+        call Delay
+    }
+}
+
+block ApplyScaleOfKnowledge {
+    print "Going to Apply Scale of Knowledge"
+
+    call P1GoToThroneRoom
+    call TeleportToP1
+    call Delay
+
+    until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass tp XYZ(200.0, 0, 0)
+        mass walkto XYZ(-400.0, 1260.0, 0.000)
+        call Delay
+    }
+
+    while mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass sendkey X, 0.1
+    }
+
+    while mass windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+        mass clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+        call Delay
+    }
+}
+
+block CheckScaleOfKnowledge {
+    print "Checking Scale of Knowledge Status"
+
+    if mass windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+        return
+    }
+
+    call ApplyScaleOfKnowledge
+    call Delay
+}
+
+block P1GoToHametsuVillage {
+    print "P1 Going to Hametsu Village"
+
+    until p1 inzone MooShu/MS_Hub {
+        call P1GoToJadePalace
+        call Delay
+    }
+
+    until p1 inzone MooShu/MS_War/MS_War_RuinedVillage_Hub {
+        p1 tp XYZ(3100.0, 2400.0, 1.1)
+        p1 walkto XYZ(3050.0, 3750.0, 1.1)
+        p1 waitforzonechange completion
+    }
+}
+
+block GoToDoDagaDojo {
+    print "Going to Do-Daga Dojo"
+
+    if mass inzone MooShu/MS_War/Interiors/MS_WarHub_T4 {
+        mass tp XYZ(-10.0, -1450.0, 0)
+        mass walkto XYZ(-15.0, -1840.0, -0.001)
+        mass waitforzonechange completion
+        call Delay
+    }
+
+    if not mass inzone MooShu/MS_War/MS_War_RuinedVillage_Hub {
+        call P1GoToHametsuVillage
+        call TeleportToP1
+        call Delay
+    }
+
+    until mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass tp XYZ(-45500.0, -48420.0, 0.1)
+        mass walkto XYZ(-44875.0, -48375.0, 149.272)
+        call Delay
+    }
+
+    while mass windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        mass sendkey X, 0.1
+    }
+
+    mass waitforzonechange completion
+    call Delay
+}
+
+block HealthMana {
+    print "Getting Health and Mana Wisps"
+
+    while any healthbelow 100% and any inrange "CombatBonus_WispHealth" {
+        sameany entitytp Health
+        call Delay
+    }
+
+    while any manabelow 100% and any inrange "CombatBonus_WispMana" {
+        sameany entitytp Mana
+        call Delay
+    }
+}
+
+block Combat {
+    print "Entering Combat"
+
+    if not playercount 1 {
+        until except p1 incombat {
+            except p1 entitytp Pig-War-Warrior-MSBoss-L42
+        }
+    }
+
+    until p1 incombat {
+        p1 entitytp Pig-War-Warrior-MSBoss-L42
+    }
+
+    mass waitforcombat completion
+    call Delay
+    call HealthMana
+    call Delay
+}
+
+block Main {
+    print "=== START OF ITERATION ==="
+
+    mass buypotions ifneeded
+    mass usepotion 20 5
+
+    call CheckScaleOfKnowledge
+    call GoToDoDagaDojo
+    call Combat
+
+    print "=== END OF ITERATION ==="
+}
+
+call Main

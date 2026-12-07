@@ -1,0 +1,5073 @@
+###deimos_expertmode
+# @name: quality-of-life
+# @zone: General
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 4
+
+#Last Update: 10/14/2024
+
+#Run the script and continue playing like normal. Kill the script if you ever need to!
+#Please check that this version is up to date. For all features, please look at the deimos post for this bot!
+#To run commands, simply walk up to whatever feature is available, and press F twice. To cancel a dungeon or loop, press F twice and wait until the loop is finished. (Be sure the friends list is open to cancel a loop)
+#______________________________________
+block WaitForInteractBoxSOLO {
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		sleep .1
+	}
+	sleep 1.35
+}
+block WaitForInteractBoxMASS {
+	until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		sleep .1
+	}
+	sleep 2
+}
+block WaitForDialogueBoxSOLO {
+	while p1 hasdialogue {
+		sleep 1
+	}
+}
+block WaitForDialogueBoxMASS {
+	while hasdialogue {
+		sleep 1
+	}
+}
+block zonechangeSOLO {
+	p1 waitforzonechange completion
+	sleep 1
+}
+block zonechangeMASS {
+	waitforzonechange completion
+	sleep 2
+}
+block combatdoneSOLO {
+	p1 waitforcombat completion
+	times 4 {
+		p1 entitytp Health
+		sleep .2
+		p1 entitytp Mana
+		sleep .2
+	}
+}
+block combatdoneMASS {
+	waitforcombat completion
+	times 4 {
+		entitytp Health
+		sleep .2
+		entitytp Mana
+		sleep .2
+	}
+}
+
+block refillpotions {
+	until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+		sleep .5
+	}
+	sleep 5
+	p1 buypotions ifneeded
+	sleep 0.5
+}
+
+block refill {
+	if p1 inzone WizardCity/WC_Hub {
+		until NOT p1 manabelow 90% {
+			p1 tp XYZ(3492.833740234375, 1091.3607177734375, 2.351593017578125)
+			sleep .5
+			p1 entitytp Mana
+			sleep 0.5
+		}
+		p1 tp XYZ(6359.60986328125, 5550.32177734375, -27.90765380859375)
+		p1 waitforzonechange completion
+		sleep 2
+		until NOT p1 healthbelow 90% {
+			p1 tp XYZ(-10371.0625, 7513.14404296875, 57.693206787109375)
+			sleep .5
+			p1 entitytp Health
+			sleep 0.5
+		}
+	}
+}
+
+block AutoCollect {
+	block AutoCollectSpeed {
+		sleep .5
+	}
+	loop {
+		until p1 windowvisible ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingTips'] {
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				p1 entitytp agave
+				p1 entitytp ancient
+				p1 entitytp blood
+				p1 entitytp brass
+				p1 entitytp diamond
+				p1 entitytp fossil
+				p1 entitytp glass
+				p1 entitytp grendelweed
+				p1 entitytp nightshade
+				p1 entitytp scales
+				p1 entitytp stardust
+				p1 entitytp steel
+				p1 entitytp turqouise
+				p1 entitytp lily
+				p1 entitytp sandstone
+				p1 entitytp stone
+				p1 entitytp chest
+				p1 entitytp wood
+				p1 entitytp dream
+				p1 entitytp cat
+				
+			}
+			call AutoCollectSpeed
+			p1 sendkey X, .5
+		}
+		sleep 1
+		p1 sendkey ESC, .5
+		print Auto Collect Stopped
+		break
+		return
+	}
+}
+
+block HelpPrint {
+	print Quality of Life - Last Update: 10/14/2024
+	print To run commands, simply walk up to whatever feature is available, and press F twice. To cancel a dungeon or loop, press F twice again.
+	print To teleport across the spiral, open your chat box and type in TT (Your Area/World), wait a few seconds, and you'll be on your way! Don't forget to clear your chat box after arrival.
+	print *** All Available Locations for teleporting ***
+	print TT Bazaar // TT (Any World. Ex TT Wizard City) // TT Emp Monkey Spiders // TT Bandit Coot // TT Pets // TT Ambrose
+	print *** All Dungeons able to be Farmed ***
+	print Mirror Lake // Halfang // Zarathax // Tangleroot // Crash the Bandit Coot // Freddie Kroaker
+	print *** All Locations able to be Farmed ***
+	print Thieves Den // Monkey Spiders 
+	print For a complete list of all features, please view the Quality of Life READ ME txt file. Thanks!
+}
+
+block WorldDoorPort {
+	if p1 inzone Housing_AR_Dormroom/Interior {
+		while p1 inzone Housing_AR_Dormroom/Interior {
+			p1 sendkey S, .1
+		}
+		sleep 3
+		p1 tp XYZ(8.035619735717773, -6340.11572265625, -2.005828857421875)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey X, .5
+		until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			sleep .1
+		}
+	} elif p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+		while p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+			p1 sendkey S, .5
+		}
+		sleep 3
+		p1 tp XYZ(24.490848541259766, 1831.5318603515625, 65.81082153320312)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-17.241596221923828, -52.78003692626953, 89.21307373046875)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey X, .5
+		until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			sleep .1
+		}
+	} else {
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			p1 sendkey S, .1
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 sendkey X, .5
+		p1 sendkey X, .5
+		until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+			sleep .1
+		}
+	}
+}
+
+block devlesscode { #Checks houses and ends when you're at the wizard city hub
+	if NOT p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+		print House is not the dorm. Checking if it's the arcanum.
+		if NOT p1 inzone Housing_AR_Dormroom/Interior {
+			print "House is not the dorm or arcanum. Attempting to reach world door"
+			while not p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				p1 sendkey S, 0.3
+			}
+			if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				if NOT windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',] {
+					p1 sendkey X, 0.5
+				}
+				while NOT p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton'] {
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton'] 
+					sleep 0.50
+				}
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+				sleep 1
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+				p1 waitforzonechange completion
+				sleep 1
+				p1 tp XYZ(8.091719627380371, -3239.14306640625, 244.02450561523438)
+				p1 waitforzonechange completion
+				sleep 1
+				p1 tp XYZ(23.344636917114258, -2196.546142578125, -155.18826293945312)
+				p1 waitforzonechange completion
+				sleep 1  
+			}
+		} else {
+			print House is the arcanum. Going to wizard city
+			while p1 inzone Housing_AR_Dormroom/Interior {
+				p1 sendkey S, 0.1
+			}
+			sleep 2
+			p1 tp XYZ(-7.888152122497559, -6339.99560546875, -2.00579833984375)
+			while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .5
+			}
+			if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				if NOT windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow',] {
+					p1 sendkey X, 0.5
+				}
+				while NOT p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton'] {
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton'] 
+					sleep 0.50
+				}
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWizardCity']
+				sleep 1
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+				p1 waitforzonechange completion
+				sleep 1
+				p1 tp XYZ(8.091719627380371, -3239.14306640625, 244.02450561523438)
+				p1 waitforzonechange completion
+				sleep 1
+				p1 tp XYZ(23.344636917114258, -2196.546142578125, -155.18826293945312)
+				p1 waitforzonechange completion
+				sleep 1 
+			}
+		}	   
+	} else {
+		print "Our house is the dorm. Leaving normally"
+		while p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+			p1 sendkey S, 0.1
+		}
+		while not p1 inzone WizardCity/WC_Ravenwood {
+			sleep 1
+		}
+		sleep 2
+		p1 tp XYZ(24.135135650634766, -2201.646484375, -155.96334838867188)
+		p1 waitforzonechange completion
+		while NOT p1 inzone WizardCity/WC_Hub {
+			sleep 1
+		}  
+	}
+}
+
+block healthcheck {
+	if NOT p1 incombat {
+		if p1 healthbelow 90% {
+			print "refilling health"
+			if p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+				p1 sendkey F, 0.5
+			}
+			if NOT p1 manabelow 5% {
+				print "We have the necessary mana. Marking location and teleporting home."
+				p1 sendkey PAGE_DOWN, 0.5
+				sleep 1
+				until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+					sleep .1
+				}
+				p1 sendkey HOME, 0.5
+				p1 waitforzonechange completion
+				sleep 2
+				print "Returned home. Checking the type of house"
+				call devlesscode
+				sleep 2
+				if p1 inzone WizardCity/WC_Hub {
+					call refill
+				}
+				p1 sendkey PAGE_UP, 0.5
+				sleep 10
+			} else {
+				print "Mana below certain threshold. Not saving location. You have 30 seconds to kill the bot if you do not wish to go to wizard city."
+				sleep 30
+				print "Bot not killed. Refilling health and mana."
+				until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+					sleep .1
+				}
+				p1 sendkey HOME, 0.5
+				p1 waitforzonechange completion
+				sleep 2
+				print "Returned home. Checking the type of house"
+				call devlesscode
+				sleep 2
+				if p1 inzone WizardCity/WC_Hub {
+					call refill
+				}
+				p1 sendkey END, 0.5
+				sleep 10
+			}
+		} else {
+			print "No need for a refill."
+			p1 print health
+			p1 print mana
+		}
+	}
+}
+
+block gotoBazaar {
+	p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+	sleep 1
+	until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+		sleep .5
+	}
+	sleep 1
+	p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+	sleep 2
+	until NOT p1 loading {
+		sleep 1
+	}
+	sleep 3
+	print "Returned home. Checking the type of house"
+	call devlesscode
+	sleep 2
+	p1 tp XYZ(1367.9517822265625, -3769.0068359375, -27.992279052734375)
+	p1 waitforzonechange completion
+	sleep 2
+	p1 tp XYZ(-6286.3173828125, -3285.103759765625, -29.632080078125)
+	p1 waitforzonechange completion
+	sleep 2
+	p1 tp XYZ(-1644.055419921875, 2250.644775390625, -277.3851623535156)
+	p1 waitforzonechange completion
+	sleep 2
+	p1 tp XYZ(151.16851806640625, 365.93890380859375, 2.179443359375)
+	sleep 2
+}    
+
+block BazaarAutoSeller {
+	block sleeptimer {
+		sleep 1 	#Adjust to how fast you want the bot to sell your items
+	}
+	
+	p1 print "Running bazaar auto seller. Current gold/inventory count"
+	p1 print gold
+	p1 print bagcount
+	
+	while not p1 windowvisible ["WorldView", "shopGUI", "sellTab"] {
+		sleep 0.1
+	}	
+	p1 clickwindow ["WorldView", "shopGUI", "sellTab"]
+	sleep 2
+
+	block BZNextPageRIGHT {
+		if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			p1 print "Going to next page"
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "rightscroll"]
+			sleep 0.5
+		} else {
+			p1 print "End of pages."
+		} 
+	}	
+
+	block SellItemRow {
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist0"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist0"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist0"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist0"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist1"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist1"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist1"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist1"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist2"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist2"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist2"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist2"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist3"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist3"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist3"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist3"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist4"] { 
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist4"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist4"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist4"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist5"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist5"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist5"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist5"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist6"] {
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist6"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist6"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist6"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+		if p1 windowvisible ["WorldView", "shopGUI", "sellWindow", "shoplist7"] { 
+			p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist7"]
+			if NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] {
+				while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "sellAction"] { 
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "shoplist7"]
+					p1 print windowtext ["WorldView", "shopGUI", "sellWindow", "shoplist7"]
+					sleep 0.25
+					p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "sellAction"]
+					call sleeptimer
+					p1 sendkey ENTER, 0.5
+					p1 print "Item has been sold"
+				}
+			} else {
+				p1 print "Item unable to be sold. Moving to next item."
+			}
+		}
+	}
+	
+	#If we can't scroll to the right anymore, go to the next item tab
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Hat"] {
+		p1 print "Selling all hats"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Hat"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+		 
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Robe"] {
+		p1 print "Selling all robes"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Robe"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Shoes"] {
+		p1 print "Selling all shoes"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Shoes"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Weapon"] {
+		p1 print "Selling all wands"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Weapon"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Athame"] {
+		p1 print "Selling all athames"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Athame"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Amulet"] {
+		p1 print "Selling all amulets"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Amulet"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Ring"] {
+		p1 print "Selling all rings"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Ring"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "NextCategory_HousingStuff"] {
+		sleep 0.5 
+		p1 clickwindow ["WorldView", "shopGUI", "NextCategory_HousingStuff"]
+	}
+	if p1 windowvisible ["WorldView", "shopGUI", "ShopCategory_Seed"] {
+		p1 print "Selling all seeds"
+		p1 clickwindow ["WorldView", "shopGUI", "ShopCategory_Seed"]
+		sleep 0.25
+		if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			if p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "leftscroll"] {
+				call SellItemRow
+			}
+		} 
+		while NOT p1 windowdisabled ["WorldView", "shopGUI", "sellWindow", "rightscroll"] {
+			call SellItemRow
+			call BZNextPageRIGHT
+			call SellItemRow
+		}
+	}
+	
+	p1 print "All item(s) are sold. Gold amount and item count"
+	p1 print gold
+	p1 print bagcount
+	p1 clickwindow ["WorldView", "shopGUI", "sellWindow", "exit"]
+}
+
+block QuickSell {
+	until p1 windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item'] {
+		sleep .1
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item']
+	until p1 windowvisible ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_All'] {
+		sleep .1
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_All']
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	until p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		sleep .1
+	}
+	sleep .5
+	p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_Pet']
+	sleep 1
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction'] 
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	} 
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'ShopCategory_Deck']
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'BackpackStuff', 'NextCategory_HousingStuff'] 
+	until p1 windowvisible ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_PlantLife'] {
+		sleep .1
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_PlantLife']	
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_WallHangings']	
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_Outdoor']	
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_Furniture']	
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_Decoration']	
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'ShopCategory_Seed']	
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'HousingStuff', 'NextCategory_JewelStuff']
+	until p1 windowvisible ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_SquareJewel'] {
+		sleep .1
+	}
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'JewelStuff', 'ShopCategory_Jewel']
+	sleep .5
+	p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'AllAction']
+	sleep 1
+	if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+		p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	}
+	sleep .5
+	if NOT p1 windowdisabled ['WorldView', 'shopGUI', 'buyWindow', 'sellAction'] { 
+		until p1 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'QuickSellConfirmationCloseButton'] {
+			p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'sellAction']
+			sleep .1
+		}
+		sleep 5
+		until p1 windowvisible ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'QuickSellConfirmationCloseButton'] {
+			sleep .1
+		}
+		sleep .5
+		p1 clickwindow ['WorldView', 'shopGUI', 'QuickSellConfirmationWindow', 'SellButton']
+		sleep 2
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton'] {
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton']
+		}
+		until NOT p1 windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item'] {
+			p1 sendkey B, 0.5
+		}
+		return
+	} else {
+		print Nothing able to be sold.
+		p1 clickwindow ['WorldView', 'shopGUI', 'buyWindow', 'exit']
+		sleep 1
+		p1 sendkey B, .5
+		return
+	} 
+}
+	 
+#__________ Quests
+block QFindTheSmiths {
+	sleep 2
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		p1 tp XYZ(-5073.93310546875, -2761.16064453125, 257.1866149902344)
+		sleep 2
+		p1 tp XYZ(-6323.349609375, 2657.4658203125, 229.00079345703125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-417.421630859375, 4860.64501953125, 30.100006103515625)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(6312.9658203125, 5565.90380859375, -27.907440185546875)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-25713.814453125, 17810.94921875, 30.031585693359375)
+		sleep 2
+		p1 tp XYZ(-23.749605178833008, -1167.1107177734375, 0.031005859375)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-87.90999603271484, 1835.529052734375, -27.9923095703125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-4383.47265625, 5670.65966796875, 1.729949951171875)
+		sleep 2
+		p1 tp XYZ(22.915027618408203, -2197.185791015625, -155.290283203125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(1377.6732177734375, -3760.183349609375, -27.9923095703125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-1780.5889892578125, 408.22314453125, 0.0343017578125)
+		sleep 2
+		p1 tp XYZ(-6098.3623046875, -3261.68896484375, -29.363555908203125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(51.09360122680664, 2756.9970703125, -269.4527893066406)
+		sleep 2
+		p1 tp XYZ(-7467.97021484375, -469.1180114746094, -1397.8359375)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-15943.849609375, -4534.869140625, -1401.102783203125)
+		sleep 2
+		p1 tp XYZ(-7.697125434875488, 2428.731201171875, 0.1177978515625)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-12135.041015625, -1962.3135986328125, -2195.940185546875)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-24418.123046875, -4512.30224609375, 30.9998779296875)
+		sleep 2
+		p1 tp XYZ(2647.870361328125, -40.01519012451172, 1.00048828125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-5396.01708984375, 3167.177490234375, -595.3900146484375)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-5612.41943359375, 15526.30859375, 29.131927490234375)
+		sleep 2 
+		p1 tp XYZ(4029.726806640625, 2954.11572265625, 0.886749267578125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(3096.614990234375, 328.3876037597656, 4.829193115234375)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-2071.70947265625, -5598.80859375, -29.36358642578125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(39888.85546875, 10833.30859375, -618.1009521484375)
+		sleep 2          
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2 
+		p1 tp XYZ(4868.54248046875, -1604.3687744140625, 2.5660400390625)
+		return
+	}
+}  
+
+block QFindTheBeetles {
+	sleep 2
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		p1 tp XYZ(4461.62548828125, 5363.279296875, -216.68162536621094)
+		sleep 2
+		p1 tp XYZ(-6114.85888671875, 2132.399658203125, -173.96246337890625)
+		sleep 2
+		p1 tp XYZ(16.139469146728516, 8026.623046875, 496.31005859375)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-3082.67919921875, 7785.79248046875, -999.9998779296875)
+		sleep 2
+		p1 tp XYZ(-4458.1572265625, 3834.031005859375, -349.9999694824219)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-13235.17578125, -18882.4921875, 1500.5260009765625)
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(4524.2509765625, 3165.570556640625, 25.792266845703125) 
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		while p1 inzone Krokotopia/KT_HubFlyingShip_ToIsland {
+			p1 sendkey X, .5
+		}     
+		sleep 3
+		p1 tp XYZ(18551.736328125, 5496.1728515625, 1324.3580322265625)
+		sleep 2
+		p1 tp XYZ(15589.8583984375, 3921.102783203125, 703.10791015625)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(7761.32373046875, 802.118896484375, 850.0484619140625)
+		sleep 2
+		p1 tp XYZ(4595.46875, 3689.554443359375, 0.00054931640625)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(10561.724609375, 23799.49609375, 21.939239501953125)
+		sleep 2 
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2  
+		p1 tp XYZ(-4264.55224609375, -1367.469482421875, -35.353668212890625)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		p1 sendkey X, .5
+		sleep 1
+		p1 tp XYZ(-4506.50634765625, -2623.2490234375, -35.3533935546875) 
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		p1 sendkey X, .5
+		sleep 1
+		p1 tp XYZ(-3292.30712890625, -2829.953369140625, -35.35308837890625)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		p1 sendkey X, .5
+		sleep 1
+		p1 tp XYZ(-2632.044921875, -1356.560546875, -118.40505981445312)
+		sleep 20
+		p1 tp XYZ(-3295.842041015625, -1760.112060546875, -35.351715087890625)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-7315.30126953125, -5538.91455078125, -372.99908447265625)
+		sleep 2
+		p1 tp XYZ(-10552.5, -8433.6484375, -372.9990539550781)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-547.4840087890625, 7968.05029296875, -3.0517578125e-05)
+		sleep 2
+		p1 tp XYZ(1498.3922119140625, 7888.6943359375, -994.4935913085938)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-8796.580078125, 22682.068359375, -7.01336669921875)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(1823.9918212890625, 5275.962890625, -220.22213745117188)
+		sleep 3
+		p1 sendkey X, .5
+		return
+	}
+} 
+
+block QStrayCats {
+	sleep 2
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		p1 tp XYZ(-7853.22900390625, 3947.981689453125, -0.004730224609375)
+		sleep 2
+		p1 tp XYZ(9548.2724609375, -7471.3359375, 29.998870849609375)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-1323.78076171875, -414.52508544921875, -293.83056640625)
+		sleep 2
+		p1 tp XYZ(4675.60546875, 8383.099609375, -113.5535888671875)
+		p1 waitforzonechange completion
+		sleep 2
+		until NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			p1 sendkey X, .5		
+		}
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-9898.51171875, 20805.02734375, -301.234375)
+		sleep 2
+		p1 tp XYZ(922.47705078125, -3789.24560546875, 0.0)
+		p1 waitforzonechange completion
+		sleep 2
+		until NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			p1 sendkey X, .5		
+		}
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(4374.7158203125, 11431.873046875, -113.55349731445312)
+		p1 waitforzonechange completion
+		sleep 2
+		until NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			p1 sendkey X, .5		
+		}
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(1208.56884765625, 11810.1181640625, -479.92578125)
+		sleep 2
+		p1 tp XYZ(-15146.58984375, 2869.801513671875, 3.0517578125e-05)
+		p1 waitforzonechange completion
+		sleep 2
+		until NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			p1 sendkey X, .5		
+		}
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-4511.26171875, 8138.81396484375, -113.55352783203125)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 2
+		until NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			p1 sendkey X, .5		
+		}
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(10467.875, 34894.24609375, 475.04827880859375)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-9370.79296875, 2305.35498046875, 0.000518798828125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(1.8079808950424194, 2047.2159423828125, 10.00604248046875)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-5391.796875, 1223.872802734375, -239.48797607421875)
+		sleep 2
+		p1 tp XYZ(-2225.35400390625, -2529.416259765625, -239.99905395507812)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-2450.9892578125, 28972.9453125, -239.61647033691406)
+		sleep 2
+		p1 tp XYZ(179.7450408935547, -2248.005615234375, -230.0)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-7013.228515625, -409.8871154785156, -239.48809814453125)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-1516.7440185546875, 7874.38671875, -479.92877197265625)
+		sleep 2
+		p1 tp XYZ(-493.4086608886719, -9411.6630859375, -240.0)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-2219.650634765625, 2328.102294921875, -220.08294677734375)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-13573.9130859375, 50717.9296875, -1249.75)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-189.4615478515625, 9125.8857421875, -3.0517578125e-05)
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-76.01551818847656, 4491.89111328125, -350.0277099609375)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(11069.607421875, 13362.30078125, -202.74301147460938)  
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 2
+		p1 tp XYZ(-2150.8916015625, 892.9365234375, 20.0)
+		print Completed Stray Cats quest
+		return   
+	}
+	if p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		p1 sendkey F, .5
+	}
+}   	
+
+block QBlueOysters {
+	sleep 2
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		p1 tp XYZ(12361.125, 10676.125, 19.83990478515625)
+		sleep 2
+		p1 tp XYZ(16477.47265625, -10456.576171875, -158.65478515625)
+		sleep 2
+		p1 tp XYZ(11539.41796875, -13039.0751953125, 53.9388427734375)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1880.7813720703125, -1709.746826171875, 6.103515625e-05)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(8082.96240234375, 19513.99609375, -979.1240234375)
+		sleep 2
+		p1 tp XYZ(9495.828125, 32809.5625, -79.59469604492188)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(31073.525390625, 33324.7421875, -320.3994140625)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(11733.349609375, 14090.7666015625, 261.1421203613281)     
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1807.4766845703125, -1674.2481689453125, 6.103515625e-05)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-3145.384033203125, 3917.8671875, 3.867156982421875)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(3035.69189453125, 3858.11181640625, 1.100311279296875) 
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-16512.23046875, -21140.35546875, -320.4060974121094)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(11740.7158203125, 14089.7265625, 261.1421203613281)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1882.2138671875, -1674.213134765625, 3.0517578125e-05)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-13975.4541015625, 6898.89794921875, 479.6007385253906)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(17412.12109375, 3226.255126953125, 227.22808837890625)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(3054.36669921875, 4020.602783203125, 1.100311279296875)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(3534.83935546875, -22395.142578125, -320.40606689453125)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(5310.78564453125, -19455.69140625, 0.662689208984375)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(11536.130859375, -13044.7548828125, 53.93463134765625)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1878.4622802734375, -1710.1378173828125, 6.103515625e-05)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(22323.794921875, 16801.845703125, -336.83056640625)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-46.72254943847656, 12342.13671875, 0.080108642578125)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(11699.525390625, 14087.123046875, 261.1421203613281)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1770.2421875, -1672.6248779296875, 6.103515625e-05)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-221.10179138183594, 15960.861328125, 702.072509765625)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(47830.1484375, 1556.4503173828125, 610.8112182617188)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1 
+		p1 tp XYZ(17.148841857910156, -3721.695068359375, 1.100341796875)
+		print Completed Blue Oysters Quest
+		return
+	}
+}
+
+block QStoneRoses {
+	sleep 2
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		p1 tp XYZ(5031.23681640625, -6398.265625, 2466.52001953125)
+		sleep 2
+		p1 tp XYZ(-1215.075439453125, 1267.374755859375, -0.084930419921875)
+		until NOT p1 inzone DragonSpire/DS_Hub_Cathedral {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		p1 tp XYZ(2607.091552734375, 3294.018310546875, 400.0888671875)
+		sleep 2
+		p1 tp XYZ(6399.53271484375, 7106.0556640625, 382.1527099609375)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-29581.6640625, -9583.640625, -390.00628662109375)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1 
+		p1 tp XYZ(-1275.885009765625, -1304.1951904296875, -0.097381591796875)
+		until NOT p1 inzone DragonSpire/DS_Hub_Cathedral {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		p1 tp XYZ(-7780.6611328125, 10094.0205078125, 200.04013061523438)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-11276.625, -31290.28125, 30.004913330078125)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1275.885009765625, -1304.1951904296875, -0.097381591796875)
+		until NOT p1 inzone DragonSpire/DS_Hub_Cathedral {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		p1 tp XYZ(26.89055633544922, -1792.9010009765625, -185.29864501953125)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-7959.6357421875, -10132.8671875, 30.00244140625)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-3638.947998046875, 6452.27783203125, 661.8297119140625)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-28.66742706298828, 6049.5234375, 30.0032958984375) 
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-9.635833740234375, 254.2939453125, 25.0)
+		sleep 1	
+		until NOT p1 inzone DragonSpire/DS_A1_Knowledge/Interiors/DS_Chasm_HallOfTime {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		p1 tp XYZ(-4132.4443359375, 4219.193359375, 30.19842529296875)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1275.885009765625, -1304.1951904296875, -0.097381591796875)
+		until NOT p1 inzone DragonSpire/DS_Hub_Cathedral {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		p1 tp XYZ(8016.86767578125, 11552.892578125, -399.9267578125)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1   
+		p1 tp XYZ(1240.7974853515625, -1216.508056640625, -0.079315185546875)
+		until NOT p1 inzone DragonSpire/DS_Hub_Cathedral {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		p1 tp XYZ(-5419.85302734375, 7325.84619140625, 1998.8441162109375)
+		sleep 2
+		p1 tp XYZ(-2683.5205078125, 6515.21875, 599.9680786132812)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-2498.154296875, 17092.525390625, -418.19464111328125)
+		sleep 2
+		p1 tp XYZ(7942.6845703125, 55138.88671875, 30.0059814453125)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-5423.94140625, 10084.990234375, 1998.800048828125)
+		until NOT p1 inzone DragonSpire/DS_A3_Kings/DS_A3Hub_Academy {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		until NOT p1 inzone DragonSpire/DS_A3_Kings/DS_A3_FlightPath {
+			p1 sendkey X, .5
+		}  
+		sleep 3
+		p1 tp XYZ(-3156.0, 1428.0, 96.0)
+		sleep 2
+		p1 tp XYZ(8.348287582397461, 6263.6044921875, 100.00006103515625)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(3775.12255859375, 11450.1201171875, -403.5150146484375)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-774.5167236328125, -10513.171875, -2404.17138671875)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1353.3875732421875, 5440.412109375, -5777.423828125)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		p1 waitforzonechange completion
+		sleep 1
+		until NOT p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano_Elevator_Up {
+			p1 tp XYZ(-15.125484466552734, -179.49761962890625, -14.57257080078125)
+			sleep 1
+			p1 tp XYZ(-92.54339599609375, 482.385009765625, -14.5706787109375)
+			sleep 1
+		}
+		sleep 3 
+		p1 tp XYZ(-992.3650512695312, 1179.489013671875, 4734.0830078125)
+		until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			sleep .1		
+		}
+		sleep 1
+		p1 sendkey X, .5
+		sleep 1
+		p1 tp XYZ(-1382.146240234375, 11623.4970703125, 4734.20947265625)
+		p1 waitforzonechange completion
+		sleep 1
+		p1 tp XYZ(-1006.0914306640625, 4915.83935546875, 561.754150390625)
+		sleep 2
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		sleep 1
+		p1 sendkey END, .5
+		p1 waitforzonechange completion
+		sleep 1  
+		p1 tp XYZ(-232.26058959960938, 4376.2099609375, -999.996826171875)
+		print Completed stone roses quest
+		return
+	}
+}
+  		 
+#__________ Scaling Elixirs
+block DragonspyreScalingElixir {
+	if NOT p1 inzone DragonSpire/DS_Hub_Cathedral {
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, 0.5
+		while NOT p1 inzone DragonSpire/DS_Hub_Cathedral {
+			sleep .1
+		}
+		sleep 2
+	}
+	p1 tp XYZ(1267.607666015625, -1284.66552734375, -0.092529296875)
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		sleep .1		
+	}   	
+	while p1 inzone DragonSpire/DS_Hub_Cathedral {
+		p1 sendkey X, .5
+	} 
+	sleep 2
+	p1 tp XYZ(-5421.576171875, 10107.791015625, 1998.800048828125)
+ 	while p1 inzone DragonSpire/DS_A3_Kings/DS_A3Hub_Academy {
+		p1 sendkey X, .5
+	}
+	sleep 2
+ 	while p1 inzone DragonSpire/DS_A3_Kings/DS_A3_FlightPath {
+		p1 sendkey X, .5
+	}
+	sleep 3
+	while NOT p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_LandingZone {
+		sleep .5
+	}
+	while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		p1 tp XYZ(3.592365264892578, 6199.720703125, 100.00003051757812)
+		sleep .1
+	} 
+	sleep 1
+	p1 sendkey X, 0.5
+	until p1 inzone DragonSpire/DS_A3_Kings/DS_A3Z3_Volcano/DS_Volcano1_2 {
+		sleep .1
+	}
+	sleep 2
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+		p1 tp XYZ(21.126346588134766, 497.5163879394531, -274.89056396484375)
+		sleep .1
+	}   
+	sleep 1
+	p1 sendkey X, 0.5
+	until p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+		sleep .1
+	}
+	sleep 1
+	p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+	sleep 1
+	until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+		sleep .1
+	}
+	p1 sendkey END, 0.5
+}	
+
+block CelestiaScalingElixir {
+	if NOT p1 inzone Celestia/CL_Hub {
+		until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep .1
+		}
+		p1 sendkey END, 0.5
+		while NOT p1 inzone Celestia/CL_Hub {
+			sleep .1
+		}
+		sleep 2
+	}
+	sleep 2
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+		p1 tp XYZ(-4.265087604522705, 15309.6982421875, -1049.6998291015625)
+		sleep .1
+	}
+	sleep 1
+	p1 sendkey X, .5
+	until p1 inzone Celestia/CL_Z12_Test_of_the_Spheres/StarRoom {
+		sleep .1
+	}
+	sleep 3
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+		p1 tp XYZ(-457.44305419921875, -3212.59033203125, -9.1552734375e-05)
+		sleep .1
+	}
+	sleep 1
+	until p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton'] {
+		p1 sendkey X, 0.5
+		sleep 1
+	}
+	sleep 1
+	p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+	sleep 1
+	until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+		sleep .1
+	} 
+	sleep 1
+	p1 sendkey END, 0.5
+	p1 waitforzonechange completion
+	sleep 3
+}		 
+
+#__________ Dungeons
+block TartarusFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if playercount 1 {
+			p1 sendkey X, .5
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-2104.7890625, 5063.15478515625, 1140.2039794921875)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			call WaitForDialogueBoxSOLO
+			p1 tp XYZ(885.8974609375, 1860.8170166015625, 572.7400512695312)
+			call zonechangeSOLO
+			p1 tp XYZ(29.34926986694336, -2036.3509521484375, 13.447509765625)
+			sleep 2
+			p1 tp XYZ(92.52122497558594, -479.7084045410156, 22.216827392578125)
+			call combatdoneSOLO
+			p1 tp XYZ(22.631399154663086, 836.7028198242188, 22.983680725097656)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			call WaitForDialogueBoxSOLO
+			p1 tp XYZ(-2.0268239974975586, -3330.50244140625, 22.3201904296875)
+			call zonechangeSOLO
+			p1 tp XYZ(-5352.81298828125, -4480.673828125, -1283.760986328125)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			call WaitForDialogueBoxSOLO
+			p1 tp XYZ(-423.0002746582031, 1181.0572509765625, 572.5337524414062)
+			sleep 2
+			times 4 {
+			p1 sendkey X, .5
+			}
+			p1 tp XYZ(-2512.553955078125, -1929.7325439453125, 281.8876037597656)
+			sleep 2
+			times 4 {
+			p1 sendkey X, .5
+			}
+			p1 tp XYZ(-1806.58642578125, -3068.077392578125, -646.2623901367188)
+			sleep 2
+			times 4 {
+			p1 sendkey X, .5
+			}
+			p1 tp XYZ(2867.426513671875, -2426.983154296875, -603.126220703125)
+			sleep 2
+			times 4 {
+			p1 sendkey X, .5
+			}
+			p1 tp XYZ(-3954.535888671875, 2259.546142578125, 1154.7091064453125)
+			sleep 2
+			times 4 {
+			p1 sendkey X, .5
+			}
+			p1 tp XYZ(-1686.06005859375, 3327.014892578125, 567.9629516601562)
+			sleep 2
+			times 4 {
+			p1 sendkey X, .5
+			}
+			p1 tp XYZ(-5352.81298828125, -4480.673828125, -1283.760986328125)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			call WaitForDialogueBoxSOLO
+			p1 tp XYZ(-5380.291015625, -6166.92626953125, -1391.7547607421875)
+			sleep 2
+			p1 tp XYZ(-5318.560546875, -6724.94970703125, -1393.543212890625)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			call WaitForDialogueBoxSOLO
+			p1 tp XYZ(-20346.7890625, -30933.55078125, -2901.177001953125)
+			sleep 2
+			p1 tp XYZ(-20306.87109375, -32951.0078125, -2999.592041015625) 
+			call combatdoneSOLO
+			until p1 healthabove 90% {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(-20160.546875, -35502.6171875, -2876.732666015625)
+			call zonechangeSOLO
+			p1 tp XYZ(-4.0801239013671875, 841.2498779296875, 1.937865972518921)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			call WaitForDialogueBoxSOLO
+			#__Tartarus Urns
+			p1 tp XYZ(12940.03125, 14482.8984375, 2.192291259765625)
+			sleep .5
+			p1 entitytp urn
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(11512.580078125, -12102.3154296875, 2.221435546875)
+			sleep .5
+			p1 entitytp urn
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-12075.455078125, -11043.2275390625, 2.218994140625)
+			sleep .5
+			p1 entitytp urn
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-13208.38671875, 12378.73828125, 2.2073974609375)
+			sleep .5
+			p1 entitytp urn
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			#_____ End of urns
+			p1 tp XYZ(886.3054809570312, 882.7182006835938, 52.186676025390625)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(924.3541259765625, -937.7857666015625, 60.90765380859375)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-923.7197875976562, -930.9517822265625, 60.9085693359375)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-864.7722778320312, 887.50439453125, 46.208984375)
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			#_____ Lions leaves
+			p1 tp XYZ(11961.2724609375, 13959.158203125, 2.219482421875)
+			sleep .25
+			p1 entitytp lion
+			call WaitForInteractBoxSOLO
+			p1 sendkey X, .5
+			sleep 2
+			#_____ End of lions leaves
+			p1 tp XYZ(-4.284720420837402, 1508.408447265625, 158.056640625)
+			call zonechangeSOLO
+			p1 tp XYZ(-23097.05078125, -37800.44140625, -214.50169372558594)
+			sleep 2
+			p1 tp XYZ(-21767.740234375, -38526.56640625, -200.59033203125)
+			sleep 2
+			p1 tp XYZ(-20179.828125, -39556.44921875, -214.501708984375)
+			call combatdoneSOLO
+			p1 tp XYZ(-20148.701171875, -41117.5546875, 36.325347900390625)
+			call zonechangeSOLO
+			p1 tp XYZ(-30.406219482421875, -1718.958984375, 0.0014648439828306437)
+			sleep 2
+			p1 tp XYZ(-30.406219482421875, -3221.958984375, 2.97125244140625)
+			call combatdoneSOLO
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey END, 0.5
+			call zonechangeSOLO
+			p1 tp XYZ(7870.2646484375, 12943.7421875, -1659.60595703125)
+			sleep 2
+		} else {
+			if sameplace {
+				sendkey X, .5
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-2104.7890625, 5063.15478515625, 1140.2039794921875)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				call WaitForDialogueBoxMASS
+				tp XYZ(885.8974609375, 1860.8170166015625, 572.7400512695312)
+				call zonechangeMASS
+				tp XYZ(29.34926986694336, -2036.3509521484375, 13.447509765625)
+				sleep 2
+				tp XYZ(92.52122497558594, -479.7084045410156, 22.216827392578125)
+				call combatdoneMASS
+				tp XYZ(22.631399154663086, 836.7028198242188, 22.983680725097656)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				call WaitForDialogueBoxMASS
+				tp XYZ(-2.0268239974975586, -3330.50244140625, 22.3201904296875)
+				call zonechangeSOLO
+				tp XYZ(-5352.81298828125, -4480.673828125, -1283.760986328125)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				call WaitForDialogueBoxMASS
+					tp XYZ(-423.0002746582031, 1181.0572509765625, 572.5337524414062)
+					sleep 2
+					times 4 {
+					sendkey X, .5
+					}
+					tp XYZ(-2512.553955078125, -1929.7325439453125, 281.8876037597656)
+					sleep 2
+					times 4 {
+					sendkey X, .5
+					}
+					tp XYZ(-1806.58642578125, -3068.077392578125, -646.2623901367188)
+					sleep 2
+					times 4 {
+					sendkey X, .5
+					}
+					tp XYZ(2867.426513671875, -2426.983154296875, -603.126220703125)
+					sleep 2
+					times 4 {
+					sendkey X, .5
+					}
+					sleep 1
+					tp XYZ(-3954.535888671875, 2259.546142578125, 1154.7091064453125)
+					sleep 2
+					times 4 {
+					sendkey X, .5
+					}
+					tp XYZ(-1686.06005859375, 3327.014892578125, 567.9629516601562)
+					sleep 2
+					times 4 {
+					sendkey X, .5
+					}
+				tp XYZ(-5352.81298828125, -4480.673828125, -1283.760986328125)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				call WaitForDialogueBoxMASS
+				tp XYZ(-5380.291015625, -6166.92626953125, -1391.7547607421875)
+				sleep 2
+				tp XYZ(-5318.560546875, -6724.94970703125, -1393.543212890625)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				call WaitForDialogueBoxMASS
+				tp XYZ(-20346.7890625, -30933.55078125, -2901.177001953125)
+				sleep 2
+				tp XYZ(-20306.87109375, -32951.0078125, -2999.592041015625) 
+				call combatdoneMASS
+				until healthabove 90% {
+					entitytp Health
+					sleep .2
+				}
+				tp XYZ(-20160.546875, -35502.6171875, -2876.732666015625)
+				call zonechangeMASS
+				tp XYZ(-4.0801239013671875, 841.2498779296875, 1.937865972518921)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				call WaitForDialogueBoxMASS
+				#_____ Tartarus Urns
+				tp XYZ(12940.03125, 14482.8984375, 2.192291259765625)
+				sleep .5
+				entitytp urn
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				tp XYZ(11512.580078125, -12102.3154296875, 2.221435546875)
+				sleep .5
+				entitytp urn
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-12075.455078125, -11043.2275390625, 2.218994140625)
+				sleep .5
+				entitytp urn
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-13208.38671875, 12378.73828125, 2.2073974609375)
+				sleep .5
+				entitytp urn
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				#_____ End of urns
+				tp XYZ(886.3054809570312, 882.7182006835938, 52.186676025390625)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				tp XYZ(924.3541259765625, -937.7857666015625, 60.90765380859375)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-923.7197875976562, -930.9517822265625, 60.9085693359375)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-864.7722778320312, 887.50439453125, 46.208984375)
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				#_____ Tartarus lion leaves
+				tp XYZ(11961.2724609375, 13959.158203125, 2.219482421875)
+				sleep .5
+				entitytp lion
+				call WaitForInteractBoxMASS
+				sendkey X, .5
+				sleep 2
+				#_____ End of lion leaves
+				tp XYZ(-4.284720420837402, 1508.408447265625, 158.056640625)
+				call zonechangeMASS
+				tp XYZ(-23097.05078125, -37800.44140625, -214.50169372558594)
+				sleep 2
+				tp XYZ(-21767.740234375, -38526.56640625, -200.59033203125)
+				sleep 2
+				tp XYZ(-20179.828125, -39556.44921875, -214.501708984375)
+				call combatdoneMASS
+				tp XYZ(-20148.701171875, -41117.5546875, 36.325347900390625)
+				call zonechangeMASS
+				tp XYZ(-30.406219482421875, -1718.958984375, 0.0014648439828306437)
+				sleep 2
+				tp XYZ(-30.406219482421875, -3221.958984375, 2.97125244140625)
+				call combatdoneMASS
+				until NOT windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey END, 0.5
+				call zonechangeMASS
+				tp XYZ(7870.2646484375, 12943.7421875, -1659.60595703125)
+				sleep 2
+			} else {
+				print Please bring all clients together before starting.
+				return
+			}
+		}
+	}
+	print Cancelling Tartarus farm.
+	p1 sendkey F, .5
+}
+			
+block HalfangFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if p1 goldbelow 100% {
+			if p1 healthabove 30% {
+				if p1 manaabove 30% {
+					if NOT p1 bagcount 100% {
+						p1 sendkey X, 0.5
+						p1 waitforzonechange completion
+						sleep 2
+						p1 entitytp GH2-Boar-6-BOSS-R9
+						p1 waitforcombat completion 
+						sleep 1
+						p1 tp XYZ(-349.9123840332031, -1886.302978515625, 1.94146728515625)
+						p1 waitforzonechange completion
+						sleep 2
+					} else {
+						print Bag full. Selling all items.
+						call gotoBazaar
+						p1 sendkey X, 0.5
+						sleep 2
+						call BazaarAutoSeller
+						sleep 1
+						p1 sendkey PAGE_UP, 0.5
+						until p1 inzone Grizzleheim/GH_HFjord/GH_Vestrilund {
+							sleep .1
+						}
+						sleep 2
+					}
+				
+				} else {
+					print "Mana is low. Please manually refill."
+					break
+				}
+			} else {
+				print Refilling health before continuing.	
+				call healthcheck
+			}
+		} else {
+			print Max gold reached.
+			print gold
+		}
+	}
+	p1 sendkey F, .5
+}
+
+block MirrorLakeFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if playercount 1 {
+			p1 sendkey X, 0.5
+			p1 waitforzonechange completion
+			sleep 2	
+			p1 tp quest
+			sleep 5
+			p1 tp quest
+			p1 waitforcombat completion
+			sleep 1
+			p1 tp quest
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp quest
+			sleep 2
+			p1 tp quest
+			p1 waitforcombat completion
+			sleep 1
+			p1 tp quest
+			sleep 5
+			p1 tp quest
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp quest
+			sleep 2
+			p1 tp quest
+			p1 waitforcombat completion 
+			sleep 1	
+			p1 tp quest
+			sleep 5
+			p1 tp quest
+			p1 waitforcombat completion
+			sleep 3
+			p1 sendkey END, 0.5
+			p1 waitforzonechange completion
+			sleep 2
+			times 5 {
+				p1 entitytp Mana
+				sleep .5
+			}
+			p1 tp XYZ(-51.158145904541016, 849.9508056640625, -976.413818359375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			until p1 inzone Zafaria/ZF_Z10_Elephant_Graveyard {
+				p1 sendkey X, 0.5
+			}
+			sleep 2
+			times 4 {
+				p1 entitytp Health
+				sleep .5
+			}
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey END, 0.5
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(3163.875, 2676.468994140625, -959.1171264648438)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+		} elif playercount 2 {
+			if p1:p2 sameplace {
+				p1:p2 sendkey X, 0.5
+				p1:p2 waitforzonechange completion
+				sleep 2	
+				p1:p2 tp quest
+				sleep 5
+				p1:p2 tp quest
+				p1:p2 waitforcombat completion
+				sleep 1
+				p1:p2 tp quest
+				p1:p2 waitforzonechange completion
+				sleep 2
+				p1:p2 tp quest
+				sleep 2
+				p1:p2 tp quest
+				p1:p2 waitforcombat completion
+				sleep 1
+				p1:p2 tp quest
+				sleep 5
+				p1:p2 tp quest
+				p1:p2 waitforzonechange completion
+				sleep 2
+				p1:p2 tp quest
+				sleep 2
+				p1:p2 tp quest
+				p1:p2 waitforcombat completion 
+				sleep 1	
+				p1:p2 tp quest
+				sleep 5
+				p1:p2 tp quest
+				p1:p2 waitforcombat completion
+				sleep 3
+				p1:p2 sendkey END, 0.5
+				p1:p2 waitforzonechange completion
+				sleep 2
+				times 5 {
+					p1:p2 entitytp Mana
+					sleep .5
+				}
+				p1:p2 tp XYZ(-51.158145904541016, 849.9508056640625, -976.413818359375)
+				until p1:p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				until p1:p2 inzone Zafaria/ZF_Z10_Elephant_Graveyard {
+					p1:p2 sendkey X, 0.5
+				}
+				sleep 2
+				times 4 {
+					p1:p2 entitytp Health
+					sleep .5
+				}
+				until NOT p1:p2 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+					sleep .1
+				}
+				sleep 1
+				until NOT inzone Zafaria/ZF_Z10_Elephant_Graveyard {
+					sendkey END, 0.5
+				}
+				sleep 3
+				p1:p2 tp XYZ(3163.875, 2676.468994140625, -959.1171264648438)
+				until p1:p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			} else {
+				print Bring all clients together before starting.
+				break
+			}
+		} elif playercount 3 {
+			if p1:p2:p3 sameplace {
+				p1:p2:p3 sendkey X, 0.5
+				p1:p2:p3 waitforzonechange completion
+				sleep 2	
+				p1:p2:p3 tp quest
+				sleep 5
+				p1:p2:p3 tp quest
+				p1:p2:p3 waitforcombat completion
+				sleep 1
+				p1:p2:p3 tp quest
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp quest
+				sleep 2
+				p1:p2:p3 tp quest
+				p1:p2:p3 waitforcombat completion
+				sleep 1
+				p1:p2:p3 tp quest
+				sleep 5
+				p1:p2:p3 tp quest
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp quest
+				sleep 2
+				p1:p2:p3 tp quest
+				p1:p2:p3 waitforcombat completion 
+				sleep 1	
+				p1:p2:p3 tp quest
+				sleep 5
+				p1:p2:p3 tp quest
+				p1:p2:p3 waitforcombat completion
+				sleep 3
+				p1:p2:p3 sendkey END, 0.5
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				times 5 {
+					p1:p2:p3 entitytp Mana
+					sleep .5
+				}
+				p1:p2:p3 tp XYZ(-51.158145904541016, 849.9508056640625, -976.413818359375)
+				until p1:p2:p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				until p1:p2:p3 inzone Zafaria/ZF_Z10_Elephant_Graveyard {
+					p1:p2:p3 sendkey X, 0.5
+				}
+				sleep 2
+				times 4 {
+					p1:p2:p3 entitytp Health
+					sleep .5
+				}
+				until NOT p1:p2:p3 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+					sleep .1
+				}
+				sleep 1
+				p1:p2:p3 sendkey END, 0.5
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp XYZ(3163.875, 2676.468994140625, -959.1171264648438)
+				until p1:p2:p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			} else {
+				print Bring all clients together before starting.
+				break
+			}
+		} elif playercount 4 {
+			if p1:p2:p3:p4 sameplace {
+				p1:p2:p3:p4 sendkey X, 0.5
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2	
+				p1:p2:p3:p4 tp quest
+				sleep 5
+				p1:p2:p3:p4 tp quest
+				p1:p2:p3:p4 waitforcombat completion
+				sleep 1
+				p1:p2:p3:p4 tp quest
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp quest
+				sleep 2
+				p1:p2:p3:p4 tp quest
+				p1:p2:p3:p4 waitforcombat completion
+				sleep 1
+				p1:p2:p3:p4 tp quest
+				sleep 5
+				p1:p2:p3:p4 tp quest
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp quest
+				sleep 2
+				p1:p2:p3:p4 tp quest
+				p1:p2:p3:p4 waitforcombat completion 
+				sleep 1	
+				p1:p2:p3:p4 tp quest
+				sleep 5
+				p1:p2:p3:p4 tp quest
+				p1:p2:p3:p4 waitforcombat completion
+				sleep 3
+				p1:p2:p3:p4 sendkey END, 0.5
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				times 5 {
+					p1:p2:p3:p4 entitytp Mana
+					sleep .5
+				}
+				p1:p2:p3:p4 tp XYZ(-51.158145904541016, 849.9508056640625, -976.413818359375)
+				until p1:p2:p3:p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				until p1:p2:p3:p4 inzone Zafaria/ZF_Z10_Elephant_Graveyard {
+					p1:p2:p3:p4 sendkey X, 0.5
+				}
+				sleep 2
+				times 4 {
+					p1:p2:p3:p4 entitytp Health
+					sleep .5
+				}
+				until NOT p1:p2:p3:p4 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+					sleep .1
+				}
+				sleep 1
+				p1:p2:p3:p4 sendkey END, 0.5
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp XYZ(3163.875, 2676.468994140625, -959.1171264648438)
+				until p1:p2:p3:p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			} else {
+				print Bring all clients together before starting.
+				break
+			}
+		}
+	}
+	p1 sendkey F, .5
+}  
+
+block ZarathaxFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if playercount 1 {
+			if p1 healthbelow 30% {
+				call healthcheck
+			}			
+			call DragonspyreScalingElixir
+			until p1 inzone DragonSpire/DS_Hub_Cathedral {	
+				sleep .1
+			}
+			sleep 2 
+			if p1 inzone DragonSpire/DS_Hub_Cathedral {
+				p1 tp XYZ(-1149.94140625, 1223.9744873046875, -0.069854736328125)
+				until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				} 
+				until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library {
+					p1 sendkey X, 0.5
+				}
+				sleep 2
+				p1 tp XYZ(6410.724609375, 7213.21337890625, 383.04803466796875)
+				until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower {
+					sleep .1
+				}
+				sleep 2
+				p1 tp XYZ(16625.796875, -14666.7060546875, 933.843505859375) 
+				sleep 2 
+			}	
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			} 
+			p1 sendkey X, 0.5
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(-19.023189544677734, 190.833984375, 0.123504638671875)
+			p1 waitforcombat completion
+			sleep 1 
+			times 2 {
+				p1 entitytp Health
+				sleep .3
+				p1 entitytp Mana
+				sleep .3
+			}
+			p1 tp XYZ(13.875066757202148, 1382.21630859375, 0.123504638671875)
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(16544.787109375, -14593.7900390625, 933.843505859375)
+			sleep 2
+		} elif playercount 2 {
+			if p1:p2 sameplace {
+				if p1 healthbelow 30% {
+					call healthcheck
+				}			
+				call DragonspyreScalingElixir
+				until p1 inzone DragonSpire/DS_Hub_Cathedral {	
+					sleep .1
+				}
+				sleep 2 
+				if p1 inzone DragonSpire/DS_Hub_Cathedral {
+					p1 tp XYZ(-1149.94140625, 1223.9744873046875, -0.069854736328125)
+					until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep .1
+					} 
+					until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library {
+						p1 sendkey X, 0.5
+					}
+					sleep 2
+					p1 tp XYZ(6410.724609375, 7213.21337890625, 383.04803466796875)
+					until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower {
+						sleep .1
+					}
+					sleep 2
+					p1 tp XYZ(16625.796875, -14666.7060546875, 933.843505859375) 
+					sleep 2 
+				}	
+				until p1:p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				} 
+				p1:p2 sendkey X, 0.5
+				p1:p2 waitforzonechange completion
+				sleep 2
+				p1:p2 tp XYZ(-19.023189544677734, 190.833984375, 0.123504638671875)
+				p1:p2 waitforcombat completion
+				sleep 1 
+				times 2 {
+					p1:p2 entitytp Health
+					sleep .3
+					p1:p2 entitytp Mana
+					sleep .3
+				}
+				p1:p2 tp XYZ(13.875066757202148, 1382.21630859375, 0.123504638671875)
+				p1:p2 waitforzonechange completion
+				sleep 2
+				p1:p2 tp XYZ(16544.787109375, -14593.7900390625, 933.843505859375)
+				sleep 2
+			} else {
+				print Please bring all clients together before starting.
+				break
+			}
+		} elif playercount 3 {
+			if p1:p2:p3 sameplace {
+				if p1 healthbelow 30% {
+					call healthcheck
+				}			
+				call DragonspyreScalingElixir
+				until p1 inzone DragonSpire/DS_Hub_Cathedral {	
+					sleep .1
+				}
+				sleep 2 
+				if p1 inzone DragonSpire/DS_Hub_Cathedral {
+					p1 tp XYZ(-1149.94140625, 1223.9744873046875, -0.069854736328125)
+					until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep .1
+					} 
+					until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library {
+						p1 sendkey X, 0.5
+					}
+					sleep 2
+					p1 tp XYZ(6410.724609375, 7213.21337890625, 383.04803466796875)
+					until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower {
+						sleep .1
+					}
+					sleep 2
+					p1 tp XYZ(16625.796875, -14666.7060546875, 933.843505859375) 
+					sleep 2 
+				}	
+				until p1:p2:p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				} 
+				p1:p2:p3 sendkey X, 0.5
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp XYZ(-19.023189544677734, 190.833984375, 0.123504638671875)
+				p1:p2:p3 waitforcombat completion
+				sleep 1 
+				times 2 {
+					p1:p2:p3 entitytp Health
+					sleep .3
+					p1:p2:p3 entitytp Mana
+					sleep .3
+				}
+				p1:p2:p3 tp XYZ(13.875066757202148, 1382.21630859375, 0.123504638671875)
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp XYZ(16544.787109375, -14593.7900390625, 933.843505859375)
+				sleep 2
+			} else {
+				print Please bring all clients together before starting.
+				break
+			}
+		} elif playercount 4 {
+			if p1:p2:p3:p4 sameplace {
+				if p1 healthbelow 30% {
+					call healthcheck
+				}			
+				call DragonspyreScalingElixir
+				until p1 inzone DragonSpire/DS_Hub_Cathedral {	
+					sleep .1
+				}
+				sleep 2 
+				if p1 inzone DragonSpire/DS_Hub_Cathedral {
+					p1 tp XYZ(-1149.94140625, 1223.9744873046875, -0.069854736328125)
+					until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep .1
+					} 
+					until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Hub_Library {
+						p1 sendkey X, 0.5
+					}
+					sleep 2
+					p1 tp XYZ(6410.724609375, 7213.21337890625, 383.04803466796875)
+					until p1 inzone DragonSpire/DS_A1_Knowledge/DS_A1Z1_WizardTower {
+						sleep .1
+					}
+					sleep 2
+					p1 tp XYZ(16625.796875, -14666.7060546875, 933.843505859375) 
+					sleep 2 
+				}	
+				until p1:p2:p3:p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				} 
+				p1:p2:p3:p4 sendkey X, 0.5
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp XYZ(-19.023189544677734, 190.833984375, 0.123504638671875)
+				p1:p2:p3:p4 waitforcombat completion
+				sleep 1 
+				times 2 {
+					p1:p2:p3:p4 entitytp Health
+					sleep .3
+					p1:p2:p3:p4 entitytp Mana
+					sleep .3
+				}
+				p1:p2:p3:p4 tp XYZ(13.875066757202148, 1382.21630859375, 0.123504638671875)
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp XYZ(16544.787109375, -14593.7900390625, 933.843505859375)
+				sleep 2
+			} else {
+				print Please bring all clients together before starting.
+				break
+			}
+		}
+	}
+	p1 sendkey F, .5
+}
+
+block TanglerootFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if playercount 1 {
+			if p1 healthbelow 30% {
+				call healthcheck
+			}
+			call CelestiaScalingElixir
+			until p1 inzone Celestia/CL_Hub {
+				sleep .1
+			}
+			sleep 2		
+			p1 tp XYZ(-6689.95703125, 8172.5341796875, -804.49755859375)
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(-8676.267578125, 16721.0546875, 164.86380004882812)
+			sleep 3
+			p1 sendkey X, .5
+			until p1 inzone Celestia/Interiors/CL_Z05i2_FloatingLand {
+				sleep .1
+			}
+			sleep 1
+			until p1 incombat {
+				p1 tp XYZ(-185.4054412841797, 1761.8140869140625, 10.10101318359375)
+				sleep .5
+			} 
+			p1 waitforcombat completion
+			sleep 1
+			times 2 {
+				p1 entitytp Health
+				sleep .3
+				p1 entitytp Mana
+				sleep .3
+			}
+			until p1 inzone Celestia/CL_Z05_The_Floating_Land {
+				p1 tp XYZ(-279.86724853515625, -2018.5137939453125, 10.061614990234375)
+				sleep .5
+			} 
+			sleep 2
+		}
+		if playercount 2 {
+			if p1:p2 sameplace {
+				if p1 healthbelow 30% {
+					call healthcheck
+				}
+				call CelestiaScalingElixir
+				until p1 inzone Celestia/CL_Hub {
+					sleep .1
+				}
+				sleep 2		
+				p1 tp XYZ(-6689.95703125, 8172.5341796875, -804.49755859375)
+				p1 waitforzonechange completion
+				sleep 2
+				p1:p2 tp XYZ(-8676.267578125, 16721.0546875, 164.86380004882812)
+				sleep 3
+				p1:p2 sendkey X, .5
+				until p1:p2 inzone Celestia/Interiors/CL_Z05i2_FloatingLand {
+					sleep .1
+				}
+				sleep 1
+				until p1:p2 incombat {
+					p1:p2 tp XYZ(-185.4054412841797, 1761.8140869140625, 10.10101318359375)
+					sleep .5
+				} 
+				p1:p2 waitforcombat completion
+				sleep 1
+				times 2 {
+					p1:p2 entitytp Health
+					sleep .3
+					p1:p2 entitytp Mana
+					sleep .3
+				}
+				until p1:p2 inzone Celestia/CL_Z05_The_Floating_Land {
+					p1:p2 tp XYZ(-279.86724853515625, -2018.5137939453125, 10.061614990234375)
+					sleep .5
+				} 
+				sleep 2
+			} else {
+				print Please bring all clients together before starting.
+				break
+			}
+		}
+		if playercount 3 {
+			if p1:p2:p3 sameplace {
+				if p1 healthbelow 30% {
+					call healthcheck
+				}
+				call CelestiaScalingElixir
+				until p1 inzone Celestia/CL_Hub {
+					sleep .1
+				}
+				sleep 2		
+				p1 tp XYZ(-6689.95703125, 8172.5341796875, -804.49755859375)
+				p1 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp XYZ(-8676.267578125, 16721.0546875, 164.86380004882812)
+				sleep 3
+				p1:p2:p3 sendkey X, .5
+				until p1:p2:p3 inzone Celestia/Interiors/CL_Z05i2_FloatingLand {
+					sleep .1
+				}
+				sleep 1
+				until p1:p2:p3 incombat {
+					p1:p2:p3 tp XYZ(-185.4054412841797, 1761.8140869140625, 10.10101318359375)
+					sleep .5
+				} 
+				p1:p2:p3 waitforcombat completion
+				sleep 1
+				times 2 {
+					p1:p2:p3 entitytp Health
+					sleep .3
+					p1:p2:p3 entitytp Mana
+					sleep .3
+				}
+				until p1:p2:p3 inzone Celestia/CL_Z05_The_Floating_Land {
+					p1:p2:p3 tp XYZ(-279.86724853515625, -2018.5137939453125, 10.061614990234375)
+					sleep .5
+				} 
+				sleep 2
+			} else {
+				print Please bring all clients together before starting.
+				break
+			}
+		}
+		if playercount 4 {
+			if p1:p2:p3:p4 sameplace {
+				if p1 healthbelow 30% {
+					call healthcheck
+				}
+				call CelestiaScalingElixir
+				until p1 inzone Celestia/CL_Hub {
+					sleep .1
+				}
+				sleep 2		
+				p1 tp XYZ(-6689.95703125, 8172.5341796875, -804.49755859375)
+				p1 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp XYZ(-8676.267578125, 16721.0546875, 164.86380004882812)
+				sleep 3
+				p1:p2:p3:p4 sendkey X, .5
+				until p1:p2:p3:p4 inzone Celestia/Interiors/CL_Z05i2_FloatingLand {
+					sleep .1
+				}
+				sleep 1
+				until p1:p2:p3:p4 incombat {
+					p1:p2:p3:p4 tp XYZ(-185.4054412841797, 1761.8140869140625, 10.10101318359375)
+					sleep .5
+				} 
+				p1:p2:p3:p4 waitforcombat completion
+				sleep 1
+				times 2 {
+					p1:p2:p3:p4 entitytp Health
+					sleep .3
+					p1:p2:p3:p4 entitytp Mana
+					sleep .3
+				}
+				until p1:p2:p3:p4 inzone Celestia/CL_Z05_The_Floating_Land {
+					p1:p2:p3:p4 tp XYZ(-279.86724853515625, -2018.5137939453125, 10.061614990234375)
+					sleep .5
+				} 
+				sleep 2
+			} else {
+				print Please bring all clients together before starting.
+				break
+			}
+		}
+	}
+	p1 sendkey F, .5
+}	
+
+block CrashTheBanditcootFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if p1 healthbelow 30% {
+			call healthcheck
+		}
+		if playercount 1 {
+			while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				p1 tp XYZ(-5271.82470703125, -1434.4581298828125, 177.65875244140625)
+				sleep 1
+				p1 tp XYZ(-5950.77587890625, -1942.962158203125, 196.93228149414062)
+				sleep 1 
+			}
+			p1 sendkey X, .5
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(2684.0654296875, -8501.1689453125, -976.7601318359375)
+			p1 waitforcombat completion
+			times 4 {
+				p1 entitytp health
+				sleep .2
+				p1 entitytp Mana
+				sleep .2
+			}
+			p1 tp XYZ(708.4364013671875, -11968.8046875, -976.8988037109375)
+			p1 waitforzonechange completion
+			sleep 2
+			until p1 healthabove 90% {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(-5925.8837890625, -1902.02880859375, 196.93228149414062)
+		}
+		if playercount 2 {
+			if p1:p2 sameplace {
+				while NOT p1:p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					p1:p2 tp XYZ(-5271.82470703125, -1434.4581298828125, 177.65875244140625)
+					sleep 1
+					p1:p2 tp XYZ(-5950.77587890625, -1942.962158203125, 196.93228149414062)
+					sleep 1 
+				}
+				p1:p2 sendkey X, .5
+				p1:p2 waitforzonechange completion
+				sleep 2
+				p1:p2 tp XYZ(2684.0654296875, -8501.1689453125, -976.7601318359375)
+				p1:p2 waitforcombat completion
+				times 4 {
+					p1:p2 entitytp health
+					sleep .2
+					p1:p2 entitytp Mana
+					sleep .2
+				}
+				p1:p2 tp XYZ(708.4364013671875, -11968.8046875, -976.8988037109375)
+				p1:p2 waitforzonechange completion
+				sleep 2
+				until p1:p2 healthabove 90% {
+					p1:p2 entitytp Health
+					sleep .2
+				}
+				p1:p2 tp XYZ(-5925.8837890625, -1902.02880859375, 196.93228149414062)
+			}
+		}
+		if playercount 3 {
+			if p1:p2:p3 sameplace {
+				while NOT p1:p2:p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					p1:p2:p3 tp XYZ(-5271.82470703125, -1434.4581298828125, 177.65875244140625)
+					sleep 1
+					p1:p2:p3 tp XYZ(-5950.77587890625, -1942.962158203125, 196.93228149414062)
+					sleep 1 
+				}
+				p1:p2:p3 sendkey X, .5
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp XYZ(2684.0654296875, -8501.1689453125, -976.7601318359375)
+				p1:p2:p3 waitforcombat completion
+				times 4 {
+					p1:p2:p3 entitytp health
+					sleep .2
+					p1:p2:p3 entitytp Mana
+					sleep .2
+				}
+				p1:p2:p3 tp XYZ(708.4364013671875, -11968.8046875, -976.8988037109375)
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				until p1:p2:p3 healthabove 90% {
+					p1:p2:p3 entitytp Health
+					sleep .2
+				}
+				p1:p2:p3 tp XYZ(-5925.8837890625, -1902.02880859375, 196.93228149414062)
+			}
+		}
+		if playercount 4 {
+			if p1:p2:p3:p4 sameplace {
+				while NOT p1:p2:p3:p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					p1:p2:p3:p4 tp XYZ(-5271.82470703125, -1434.4581298828125, 177.65875244140625)
+					sleep 1
+					p1:p2:p3:p4 tp XYZ(-5950.77587890625, -1942.962158203125, 196.93228149414062)
+					sleep 1 
+				}
+				p1:p2:p3:p4 sendkey X, .5
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp XYZ(2684.0654296875, -8501.1689453125, -976.7601318359375)
+				p1:p2:p3:p4 waitforcombat completion
+				times 4 {
+					p1:p2:p3:p4 entitytp health
+					sleep .2
+					p1:p2:p3:p4 entitytp Mana
+					sleep .2
+				}
+				p1:p2:p3:p4 tp XYZ(708.4364013671875, -11968.8046875, -976.8988037109375)
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				until p1:p2:p3:p4 healthabove 90% {
+					p1:p2:p3:p4 entitytp Health
+					sleep .2
+				}
+				p1:p2:p3:p4 tp XYZ(-5925.8837890625, -1902.02880859375, 196.93228149414062)
+			}
+		}
+	}
+	p1 sendkey F, .5
+}		
+
+block FreddieKroakerFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if p1 healthbelow 30% {
+			call healthcheck
+		}
+		if playercount 1 {
+			while NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				p1 tp XYZ(-218.8672332763672, 8927.533203125, -26.391754150390625)
+				sleep 1
+				p1 tp XYZ(-246.14431762695312, 10021.9189453125, -1.040191650390625)
+				sleep 1 
+			}
+			p1 sendkey X, .5
+			p1 waitforzonechange completion
+			sleep 2
+			until p1 incombat {
+				p1 entitytp WL_Toad_EvilClaw_A_01
+				sleep .1
+			}
+			p1 waitforcombat completion
+			sleep 1
+			times 4 {
+				p1 entitytp Health
+				sleep .2
+				p1 entitytp Mana
+				sleep .2
+			}
+			until p1 inzone Wallaru/WL_Z04_TheDreaming { 
+				p1 tp XYZ(92.51797485351562, -812.3743896484375, -9.407073974609375)
+				sleep 1
+				p1 tp XYZ(0, 0, 0)
+				sleep 1
+			} 
+			sleep 5
+			p1 tp XYZ(208.06590270996094, -2798.6611328125, -1.074005126953125) 
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(7518.86328125, -4752.3583984375, 862.31005859375)
+			until p1 healthabove 99% {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(-1758.55029296875, 10977.421875, 1330.7188720703125)
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(-289.3201904296875, 10036.8232421875, -1.040191650390625)
+		}
+		if playercount 2 {
+			if p1:p2 sameplace {
+				while NOT p1:p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					p1:p2 tp XYZ(-218.8672332763672, 8927.533203125, -26.391754150390625)
+					sleep 1
+					p1:p2 tp XYZ(-246.14431762695312, 10021.9189453125, -1.040191650390625)
+					sleep 1 
+				}
+				p1:p2 sendkey X, .5
+				p1:p2 waitforzonechange completion
+				sleep 2
+				until p1:p2 incombat {
+					p1:p2 entitytp WL_Toad_EvilClaw_A_01
+					sleep .1
+				}
+				p1:p2 waitforcombat completion
+				sleep 1
+				times 4 {
+					p1:p2 entitytp Health
+					sleep .2
+					p1:p2 entitytp Mana
+					sleep .2
+				}
+				until p1:p2 inzone Wallaru/WL_Z04_TheDreaming { 
+					p1:p2 tp XYZ(92.51797485351562, -812.3743896484375, -9.407073974609375)
+					sleep 1
+					p1:p2 tp XYZ(0, 0, 0)
+					sleep 1
+				} 
+				sleep 5
+				p1:p2 tp XYZ(208.06590270996094, -2798.6611328125, -1.074005126953125) 
+				p1:p2 waitforzonechange completion
+				sleep 2
+				p1:p2 tp XYZ(7518.86328125, -4752.3583984375, 862.31005859375)
+				until p1:p2 healthabove 99% {
+					p1:p2 entitytp Health
+					sleep .2
+				}
+				p1:p2 tp XYZ(-1758.55029296875, 10977.421875, 1330.7188720703125)
+				p1:p2 waitforzonechange completion
+				sleep 2
+				p1:p2 tp XYZ(-289.3201904296875, 10036.8232421875, -1.040191650390625)
+			}
+		}
+		if playercount 3 {
+			if p1:p2:p3 sameplace {
+				while NOT p1:p2:p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					p1:p2:p3 tp XYZ(-218.8672332763672, 8927.533203125, -26.391754150390625)
+					sleep 1
+					p1:p2:p3 tp XYZ(-246.14431762695312, 10021.9189453125, -1.040191650390625)
+					sleep 1 
+				}
+				p1:p2:p3 sendkey X, .5
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				until p1:p2:p3 incombat {
+					p1:p2:p3 entitytp WL_Toad_EvilClaw_A_01
+					sleep .1
+				}
+				p1:p2:p3 waitforcombat completion
+				sleep 1
+				times 4 {
+					p1:p2:p3 entitytp Health
+					sleep .2
+					p1:p2:p3 entitytp Mana
+					sleep .2
+				}
+				until p1:p2:p3 inzone Wallaru/WL_Z04_TheDreaming { 
+					p1:p2:p3 tp XYZ(92.51797485351562, -812.3743896484375, -9.407073974609375)
+					sleep 1
+					p1:p2:p3 tp XYZ(0, 0, 0)
+					sleep 1
+				} 
+				sleep 5
+				p1:p2:p3 tp XYZ(208.06590270996094, -2798.6611328125, -1.074005126953125) 
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp XYZ(7518.86328125, -4752.3583984375, 862.31005859375)
+				until p1:p2:p3 healthabove 99% {
+					p1:p2:p3 entitytp Health
+					sleep .2
+				}
+				p1:p2:p3 tp XYZ(-1758.55029296875, 10977.421875, 1330.7188720703125)
+				p1:p2:p3 waitforzonechange completion
+				sleep 2
+				p1:p2:p3 tp XYZ(-289.3201904296875, 10036.8232421875, -1.040191650390625)
+			}
+		}
+		if playercount 4 {
+			if p1:p2:p3:p4 sameplace {
+				while NOT p1:p2:p3:p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					p1:p2:p3:p4 tp XYZ(-218.8672332763672, 8927.533203125, -26.391754150390625)
+					sleep 1
+					p1:p2:p3:p4 tp XYZ(-246.14431762695312, 10021.9189453125, -1.040191650390625)
+					sleep 1 
+				}
+				p1:p2:p3:p4 sendkey X, .5
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				until p1:p2:p3:p4 incombat {
+					p1:p2:p3:p4 entitytp WL_Toad_EvilClaw_A_01
+					sleep .1
+				}
+				p1:p2:p3:p4 waitforcombat completion
+				sleep 1
+				times 4 {
+					p1:p2:p3:p4 entitytp Health
+					sleep .2
+					p1:p2:p3:p4 entitytp Mana
+					sleep .2
+				}
+				until p1:p2:p3:p4 inzone Wallaru/WL_Z04_TheDreaming { 
+					p1:p2:p3:p4 tp XYZ(92.51797485351562, -812.3743896484375, -9.407073974609375)
+					sleep 1
+					p1:p2:p3:p4 tp XYZ(0, 0, 0)
+					sleep 1
+				} 
+				sleep 5
+				p1:p2:p3:p4 tp XYZ(208.06590270996094, -2798.6611328125, -1.074005126953125) 
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp XYZ(7518.86328125, -4752.3583984375, 862.31005859375)
+				until p1:p2:p3:p4 healthabove 99% {
+					p1:p2:p3:p4 entitytp Health
+					sleep .2
+				}
+				p1:p2:p3:p4 tp XYZ(-1758.55029296875, 10977.421875, 1330.7188720703125)
+				p1:p2:p3:p4 waitforzonechange completion
+				sleep 2
+				p1:p2:p3:p4 tp XYZ(-289.3201904296875, 10036.8232421875, -1.040191650390625)
+			}
+		}
+	}
+	p1 sendkey F, .5
+}  
+		
+block MrMontgomeryFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if playercount 1 {
+			if p1 healthbelow 30% {
+				call healthcheck
+			}
+			p1 sendkey X, .5
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(23.705368041992188, -14241.3466796875, -0.192047119140625)
+			p1 waitforcombat completion
+			times 4 {
+				p1 entitytp Health
+				sleep .2
+				p1 entitytp Mana
+				sleep .2
+			}
+			p1 tp XYZ(14.738951683044434, 704.3111572265625, -5.667236328125)
+			p1 sendkey ENTER, .1
+			p1 waitforzonechange completion
+			sleep 2
+			p1 tp XYZ(-1528.5263671875, 1371.291259765625, -1.934173583984375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+		} else {
+			if sameplace {
+				sendkey X, .5
+				waitforzonechange completion
+				sleep 2
+				tp XYZ(23.705368041992188, -14241.3466796875, -0.192047119140625)
+				waitforcombat completion
+				times 4 {
+					entitytp Health
+					sleep .2
+					entitytp Mana
+					sleep .2
+				}
+				tp XYZ(14.738951683044434, 704.3111572265625, -5.667236328125)
+				waitforzonechange completion
+				sleep 2
+				tp XYZ(-335.9326477050781, -1744.8994140625, 12.483917236328125)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				while inzone Novus/NV_Z07_DoomMoon {
+					sendkey X, .5
+				}
+				sleep 3
+				tp XYZ(-7590.7431640625, -3460.107421875, 547.500244140625)
+				sleep .5
+				until manaabove 90% {
+					entitytp Mana
+					sleep .2
+				}
+				tp XYZ(-16898.845703125, 825.0860595703125, 3546.485107421875)
+				while inzone Novus/NV_Z01_Conatus {
+					sendkey X, .5
+				}
+				sleep 3
+				tp XYZ(-759.2296752929688, 1802.68017578125, 250.56484985351562)
+				sleep .5
+				until healthabove 90% {
+					entitytp Health
+					sleep .2
+				}
+				sleep .5
+				tp XYZ(407.74920654296875, -3691.55517578125, 283.9621887207031)
+				while inzone Novus/NV_Z05_LaVilleRose {
+					sendkey X, .5
+				}
+				sleep 3
+				tp XYZ(-10764.26953125, -8247.2900390625, 2608.816162109375)
+				while inzone Novus/NV_Z01_Conatus {
+					sendkey X, .5
+				}
+				sleep 3
+				tp XYZ(-1528.5263671875, 1371.291259765625, -1.934173583984375)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+			} else {
+				print Please bring all clients together before starting.
+				return
+			}
+		}
+	}
+	p1 sendkey F, .5
+}
+	
+block MountOlympusFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if playercount 1 {
+			p1 sendkey X, .5
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(233.82546997070312, 538.28466796875, -68.28720092773438)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(6628.5859375, 8292.9443359375, -10.139556884765625)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-182.38621520996094, 38.319786071777344, -33.165191650390625)
+			p1 waitforcombat completion
+			times 2 {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(-236.2872314453125, 1373.7353515625, -2.190826416015625)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-209.66078186035156, -2614.93603515625, 109.26504516601562)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+			until p1 healthabove 90% {
+				p1 entitytp Health
+				sleep .2
+				p1 entitytp Mana
+				sleep .2
+			}
+			p1 tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-6640.9716796875, 8305.3681640625, -10.13946533203125)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-135.16122436523438, -278.6536865234375, -33.83984375)
+			p1 waitforcombat completion
+			times 2 {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(-174.0919647216797, 1541.1151123046875, 4.13037109375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-209.52911376953125, -2441.639404296875, 109.26507568359375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+			until p1 healthabove 90% {
+				p1 entitytp Health
+				sleep .2
+				p1 entitytp Mana
+				sleep .2
+			}
+			p1 tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(80.71617889404297, 13430.9072265625, 317.7637023925781)
+			p1 waitforcombat completion
+			p1 tp XYZ(851.7640991210938, 15254.291015625, 317.7624206542969)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 2
+			p1 sendkey X, .5
+			p1 tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+			until p1 healthabove 90% {
+				p1 entitytp Health
+				sleep .2
+				p1 entitytp Mana
+				sleep .2
+			}
+			p1 tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(56.5811882019043, 11392.099609375, -1446.0009765625)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(1159.679931640625, 7923.0546875, -1671.382080078125)
+			sleep 4
+			p1 tp XYZ(442.25469970703125, 8834.8544921875, -1671.384521484375)
+			sleep 2
+			p1 sendkey X, .5
+			sleep 7
+			p1 tp XYZ(-516.5166625976562, 8838.7373046875, -1671.3843994140625)
+			sleep 3
+			p1 sendkey X, .5
+			sleep 7
+			p1 tp XYZ(-17.50725746154785, 8896.181640625, -1671.384765625)
+			sleep 3
+			p1 sendkey X, .5
+			sleep 7
+			p1 tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(1.0116196870803833, 13627.4619140625, -1290.5882568359375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(67.06098937988281, -291.84100341796875, 3.0517578125e-05)
+			p1 waitforcombat completion
+			times 2 {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(43.67510223388672, 5026.74853515625, 200.00015258789062)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(3.311084747314453, 1010.531982421875, 100.00003051757812)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 2
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-27.38692283630371, -1480.9188232421875, -6.103515625e-05)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-15.975669860839844, -5032.36962890625, 200.000244140625)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-2501.4658203125, 12325.267578125, -979.5342407226562)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 2
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-4901.87060546875, 6182.60009765625, -10.138092041015625)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-1397.8277587890625, -1111.9046630859375, -68.28619384765625)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(6636.4375, 8293.013671875, -10.139495849609375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(381.44451904296875, -2189.98388671875, 109.26507568359375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-168.86782836914062, -2486.272705078125, 109.26504516601562)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(1.013045310974121, 13654.6416015625, -1290.588134765625)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(27.0283145904541, 5024.384765625, 200.00021362304688)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-5.371358871459961, 1022.5501708984375, 100.00003051757812)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(6.000619411468506, -1475.4581298828125, -6.103515625e-05)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(7.135519027709961, -5036.7197265625, 200.00033569335938)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(12.476670265197754, 15792.744140625, 317.7620544433594)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-6.747776031494141, -354.4169616699219, -3.0517578125e-05) 
+			p1 waitforcombat completion
+			sleep 1
+			times 2 {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(13.63887882232666, 5021.10546875, 200.00021362304688)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(16.868803024291992, -742.695068359375, 0.169586181640625) 
+			p1 waitforcombat completion
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 sendkey END, 0.5
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-433.2589111328125, 4257.548828125, -89.76168823242188)
+			sleep 3
+		} else {
+			if sameplace {
+				sendkey X, .5
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(233.82546997070312, 538.28466796875, -68.28720092773438)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(6628.5859375, 8292.9443359375, -10.139556884765625)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-182.38621520996094, 38.319786071777344, -33.165191650390625)
+				waitforcombat completion
+				times 2 {
+					entitytp Health
+					sleep .2
+				}
+				tp XYZ(-236.2872314453125, 1373.7353515625, -2.190826416015625)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-209.66078186035156, -2614.93603515625, 109.26504516601562)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+				until healthabove 90% {
+					entitytp Health
+					sleep .2
+					entitytp Mana
+					sleep .2
+				}
+				tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-6640.9716796875, 8305.3681640625, -10.13946533203125)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-135.16122436523438, -278.6536865234375, -33.83984375)
+				waitforcombat completion
+				times 2 {
+					entitytp Health
+					sleep .2
+				}
+				tp XYZ(-174.0919647216797, 1541.1151123046875, 4.13037109375)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-209.52911376953125, -2441.639404296875, 109.26507568359375)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+				until healthabove 90% {
+					entitytp Health
+					sleep .2
+					entitytp Mana
+					sleep .2
+				}
+				tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(80.71617889404297, 13430.9072265625, 317.7637023925781)
+				waitforcombat completion
+				tp XYZ(851.7640991210938, 15254.291015625, 317.7624206542969)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+				until healthabove 90% {
+					entitytp Health
+					sleep .2
+					entitytp Mana
+					sleep .2
+				}
+				tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(56.5811882019043, 11392.099609375, -1446.0009765625)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				sleep 2
+				tp XYZ(1159.679931640625, 7923.0546875, -1671.382080078125)
+				sleep 5
+				tp XYZ(442.25469970703125, 8834.8544921875, -1671.384521484375)
+				sleep 2
+				sendkey X, .5
+				sleep 7
+				tp XYZ(-516.5166625976562, 8838.7373046875, -1671.3843994140625)
+				sleep 2
+				sendkey X, .5
+				sleep 7
+				tp XYZ(-17.50725746154785, 8896.181640625, -1671.384765625)
+				sleep 2
+				sendkey X, .5
+				sleep 7
+				tp XYZ(322.3639831542969, 594.1177978515625, -68.28720092773438)
+				until  windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(1.0116196870803833, 13627.4619140625, -1290.5882568359375)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(67.06098937988281, -291.84100341796875, 3.0517578125e-05)
+				waitforcombat completion
+				times 2 {
+					entitytp Health
+					sleep .2
+				}
+				tp XYZ(43.67510223388672, 5026.74853515625, 200.00015258789062)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(3.311084747314453, 1010.531982421875, 100.00003051757812)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-27.38692283630371, -1480.9188232421875, -6.103515625e-05)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-15.975669860839844, -5032.36962890625, 200.000244140625)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-2501.4658203125, 12325.267578125, -979.5342407226562)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-4901.87060546875, 6182.60009765625, -10.138092041015625)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-1397.8277587890625, -1111.9046630859375, -68.28619384765625)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				sleep 2
+				tp XYZ(6636.4375, 8293.013671875, -10.139495849609375)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(381.44451904296875, -2189.98388671875, 109.26507568359375)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-168.86782836914062, -2486.272705078125, 109.26504516601562)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(1.013045310974121, 13654.6416015625, -1290.588134765625)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(27.0283145904541, 5024.384765625, 200.00021362304688)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-5.371358871459961, 1022.5501708984375, 100.00003051757812)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 1
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(6.000619411468506, -1475.4581298828125, -6.103515625e-05)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(7.135519027709961, -5036.7197265625, 200.00033569335938)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(12.476670265197754, 15792.744140625, 317.7620544433594)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-6.747776031494141, -354.4169616699219, -3.0517578125e-05) 
+				waitforcombat completion
+				sleep 1
+				times 2 {
+					entitytp Health
+					sleep .2
+				}
+				tp XYZ(13.63887882232666, 5021.10546875, 200.00021362304688)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(16.868803024291992, -742.695068359375, 0.169586181640625) 
+				waitforcombat completion
+				sleep 1
+				until NOT windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+					sleep .5
+				}
+				sleep 1
+				sendkey END, 0.5
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-433.2589111328125, 4257.548828125, -89.76168823242188)
+				sleep 3
+			} else {
+				print Please bring all clients together before starting.
+				return
+			}
+		}
+	}
+	print Cancelling Mount Olympus Farm.
+	p1 sendkey F, .5
+}
+	
+block AtlanteaFarm {
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+		if playercount 1 {
+			p1 sendkey X, .5
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-878.57177734375, -6375.08251953125, 333.76702880859375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-899.5421142578125, -410.9440002441406, 99.88385009765625)
+			p1 waitforcombat completion
+			sleep 1
+			p1 tp XYZ(-864.8486328125, -6331.2890625, 333.76702880859375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(3535.052490234375, -2006.975341796875, 386.927734375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(20.364290237426758, 343.4142150878906, 45.465179443359375)
+			sleep 2
+			p1 tp XYZ(-71.56660461425781, 1990.85107421875, 2.066802978515625)
+			p1 waitforcombat completion
+			times 2 {
+				p1 entitytp Health
+				sleep .2
+			}
+			sleep 1
+			p1 tp XYZ(-17.68805694580078, 4326.7392578125, 96.25018310546875)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 2
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-16.689815521240234, -1028.80859375, 96.25021362304688)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-855.0608520507812, -6309.19677734375, 333.76702880859375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-5287.87158203125, 1290.7874755859375, 386.9278564453125)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-14.164719581604004, -1750.2490234375, -53.374629974365234)
+			sleep 2
+			p1 tp XYZ(0.06508159637451172, -158.11282348632812, 0.00079345703125)
+			p1 waitforcombat completion
+			times 2 {
+				entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(-2410.985595703125, -3.6612515449523926, 94.1427001953125)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 2
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(11.635161399841309, -3228.97900390625, 188.48870849609375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-904.6344604492188, -6389.22802734375, 333.7669982910156) 
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-5283.28271484375, -2132.690673828125, 386.92767333984375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-7.2989501953125, -1898.697998046875, 94.2021484375) 
+			sleep 2
+			p1 tp XYZ(-129.16506958007812, -75.6804428100586, -0.00067138671875)
+			p1 waitforcombat completion
+			times 2 {
+				p1 entitytp Health
+				sleep .5
+			}
+			p1 tp XYZ(-39.233646392822266, -3757.688232421875, 188.47323608398438)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-892.2237548828125, -6366.74951171875, 333.76702880859375) 
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-908.7136840820312, 2659.19775390625, 341.5808410644531)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-23.98983383178711, 402.62701416015625, 22.687255859375)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			while p1 hasdialogue {
+				sleep 1
+			}
+			p1 tp XYZ(-668.7377319335938, 5987.44970703125, 203.6767578125)
+			sleep 2
+			p1 tp XYZ(406.2668151855469, 5721.60498046875, 203.67669677734375)
+			sleep 2
+			p1 tp XYZ(27.15589141845703, 5499.0849609375, 203.67672729492188)
+			sleep 2
+			p1 tp XYZ(-1128.650390625, 6384.92333984375, 190.14776611328125)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			sleep 2
+			p1 tp XYZ(-1392.2330322265625, 5537.076171875, 190.16726684570312)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-4031.9580078125, 5444.564453125, 341.5833435058594)
+			p1 waitforcombat completion
+			until p1 healthabove 90% {
+				p1 entitytp Health
+				sleep .2
+			}
+			until p1 manaabove 90% {
+				p1 entitytp Mana
+				sleep .2
+			}
+			p1 tp XYZ(-2348.932373046875, 9134.67578125, 672.45703125) 
+			p1 waitforcombat completion
+			times 2 {
+				p1 entitytp Health
+				sleep .2
+			}
+			p1 tp XYZ(-1533.8917236328125, 10762.548828125, 672.45703125)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			sleep 1
+			p1 tp XYZ(-2712.436279296875, 10745.056640625, 672.4570922851562)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+			sleep 2
+			p1 sendkey X, .5
+			sleep 1
+			p1 tp XYZ(-2068.195068359375, 11416.8076171875, 672.4571533203125)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(16.593429565429688, 1053.802978515625, -345.7998046875)
+			sleep 2
+			p1 tp XYZ(-4.707216739654541, 1987.161376953125, -345.79998779296875)
+			p1 waitforcombat completion
+			times 2 {
+				p1 entitytp health
+				sleep .2
+			}
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+					sleep .5
+				}
+			sleep 1
+			p1 sendkey END, 0.5
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(11403.638671875, 9007.8076171875, -1479.7139892578125)
+			sleep 3
+		} else {
+			if sameplace {
+				sendkey X, .5
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-878.57177734375, -6375.08251953125, 333.76702880859375)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep .1
+					}
+				sleep 2
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-899.5421142578125, -410.9440002441406, 99.88385009765625)
+				waitforcombat completion
+				sleep 1
+				tp XYZ(-864.8486328125, -6331.2890625, 333.76702880859375)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep .1
+					}
+				sleep 2
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(3535.052490234375, -2006.975341796875, 386.927734375)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(20.364290237426758, 343.4142150878906, 45.465179443359375)
+				sleep 2
+				tp XYZ(-71.56660461425781, 1990.85107421875, 2.066802978515625)
+				waitforcombat completion
+				times 2 {
+					entitytp Health
+					sleep .2
+				}
+				sleep 1
+				tp XYZ(-17.68805694580078, 4326.7392578125, 96.25018310546875)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep .1
+					}
+				sleep 2
+				sendkey X, .5
+				sleep 2
+				tp XYZ(-16.689815521240234, -1028.80859375, 96.25021362304688)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-855.0608520507812, -6309.19677734375, 333.76702880859375)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep .1
+					}
+				sleep 2
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-5287.87158203125, 1290.7874755859375, 386.9278564453125)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-14.164719581604004, -1750.2490234375, -53.374629974365234)
+				sleep 2
+				tp XYZ(0.06508159637451172, -158.11282348632812, 0.00079345703125)
+				waitforcombat completion
+				times 2 {
+					entitytp Health
+					sleep .2
+				}
+				tp XYZ(-2410.985595703125, -3.6612515449523926, 94.1427001953125)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 2
+				sendkey X, .5
+				sleep 2
+				tp XYZ(11.635161399841309, -3228.97900390625, 188.48870849609375)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-904.6344604492188, -6389.22802734375, 333.7669982910156) 
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 2
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-5283.28271484375, -2132.690673828125, 386.92767333984375)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-7.2989501953125, -1898.697998046875, 94.2021484375) 
+				sleep 2
+				tp XYZ(-129.16506958007812, -75.6804428100586, -0.00067138671875)
+				waitforcombat completion
+				times 2 {
+					entitytp Health
+					sleep .5
+				}
+				tp XYZ(-39.233646392822266, -3757.688232421875, 188.47323608398438)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-892.2237548828125, -6366.74951171875, 333.76702880859375) 
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 2
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				tp XYZ(-908.7136840820312, 2659.19775390625, 341.5808410644531)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-23.98983383178711, 402.62701416015625, 22.687255859375)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 2
+				sendkey X, .5
+				while hasdialogue {
+					sleep 1
+				}
+				p1 tp XYZ(-668.7377319335938, 5987.44970703125, 203.6767578125)
+				sleep 2
+				p1 tp XYZ(406.2668151855469, 5721.60498046875, 203.67669677734375)
+				sleep 2
+				p1 tp XYZ(27.15589141845703, 5499.0849609375, 203.67672729492188)
+				sleep 2
+				p1 tp XYZ(-1128.650390625, 6384.92333984375, 190.14776611328125)
+				until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 2
+				p1 sendkey X, .5
+				sleep 2
+				tp XYZ(-1392.2330322265625, 5537.076171875, 190.16726684570312)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(-4031.9580078125, 5444.564453125, 341.5833435058594)
+				waitforcombat completion
+				until healthabove 90% {
+					entitytp Health
+					sleep .2
+				}
+				until manaabove 90% {
+					entitytp Mana
+					sleep .2
+				}
+				tp XYZ(-2348.932373046875, 9134.67578125, 672.45703125) 
+				waitforcombat completion
+				times 2 {
+					entitytp Health
+					sleep .2
+				}
+				tp XYZ(-1533.8917236328125, 10762.548828125, 672.45703125)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 2
+				sendkey X, .5
+				sleep 1
+				tp XYZ(-2712.436279296875, 10745.056640625, 672.4570922851562)
+				until windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+					sleep .1
+				}
+				sleep 2
+				sendkey X, .5
+				sleep 1
+				tp XYZ(-2068.195068359375, 11416.8076171875, 672.4571533203125)
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(16.593429565429688, 1053.802978515625, -345.7998046875)
+				sleep 2
+				tp XYZ(-4.707216739654541, 1987.161376953125, -345.79998779296875)
+				waitforcombat completion
+				times 2 {
+					entitytp health
+					sleep .2
+				}
+				until NOT windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+					sleep .5
+				}
+				sleep 1
+				sendkey END, 0.5
+				waitforzonechange completion
+				sleep 1
+				tp XYZ(11403.638671875, 9007.8076171875, -1479.7139892578125)
+				sleep 3
+			} else {
+				print Please bring all clients together before starting.
+				return
+			}
+		}
+	} 
+	print Cancelling Atlantea Farm.
+	p1 sendkey F, .5
+}
+			
+#__________ Location Farms
+block ThievesDenJewelFarm {
+	loop {
+		if NOT p1 inzone Mirage/MR_Z07_ThievesDen {
+			print Not in Thieves Den. Cancelling farm.
+			return
+		}
+		if p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+			print Cancelling Thieves Den Jewel farm.
+			p1 sendkey F, 0.5
+			if p1 inzone Mirage/MR_Z07_ThievesDen {
+				p1 tp XYZ(1535.890380859375, 2318.99755859375, 34.808319091796875)
+				sleep .3
+			}
+			return
+		}
+		if NOT p1 incombat {
+			if p1 healthabove 30% {
+				if p1 manaabove 30% {
+					p1 tp XYZ(3325.231201171875, 3655.51708984375, -58.206573486328125)
+					p1 waitforcombat completion
+					sleep 1
+					times 2 {
+						p1 entitytp Health
+						sleep .3
+						p1 entitytp Mana
+						sleep .3
+					}
+					p1 sendkey A, .5
+					p1 sendkey D, .5
+				} else {
+					print Not enough mana to start.
+					break
+				} 
+			} else {
+				print "Refilling health then try again."
+				call healthcheck
+			}
+		}
+	}
+} 
+
+block MonkeySpidersFarm {
+	loop {
+		if NOT p1 inzone Empyrea/Interiors/EM_Z01_MonkeySpiderCave {
+			print Not in monkey spider cave. Cancelling farm.
+			return
+		}
+		if p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+			print Cancelling Monkey Spider farm.
+			p1 sendkey F, 0.5
+			if p1 inzone Empyrea/Interiors/EM_Z01_MonkeySpiderCave {
+				p1 tp XYZ(537.2504272460938, -1142.8760986328125, -23.13555908203125)
+				sleep .3
+			}
+			return
+		} 
+		if p1 manabelow 30% {
+			p1 tp XYZ(537.2504272460938, -1142.8760986328125, -23.13555908203125)
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			p1 sendkey END, 0.5
+			until p1 inzone Empyrea/EM_Z00_Aeriel_HUB {
+				sleep .1
+			}
+			sleep 2
+			until p1 manaabove 90% {
+				p1 entitytp Mana
+				sleep .3
+			} 
+			p1 tp XYZ(7025.69140625, -11014.326171875, -13.75189208984375)
+			until p1 inzone Empyrea/EM_Z01_Jungle {
+				sleep .1
+			}
+			sleep 2
+			p1 tp XYZ(-3031.8291015625, -3505.1083984375, -125.23049926757812)
+			until p1 inzone Empyrea/Interiors/EM_Z01_MonkeySpiderCave {
+				sleep .1
+			}
+			sleep 2
+		}
+		until p1 incombat {
+			p1 entitytp EM_MonkeySpider_Hunter_A_01
+			sleep .5
+		}
+		p1 waitforcombat completion
+		sleep 1
+		times 2 {
+			p1 entitytp Health
+			sleep .3
+			p1 entitytp Mana
+			sleep .3
+		}
+	}
+}					
+	
+#__________ Miscellaneous Things To Do
+block petdancegame {
+	if p1 inzone WizardCity/WC_Streets/Interiors/WC_PET_Park {
+		p1 sendkey X, 0.5
+		until p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+			until p1 windowvisible ['WorldView', 'PetGameTracks', 'wndBkgTracks', 'wndTracks', 'btnTrack0'] {
+				sleep .5
+			}
+			if NOT p1 windowvisible ['WorldView', 'PetGameTracks', 'SkipGameButton'] {
+				print Must use built in pet trainer until you are able to skip game.
+				p1 clickwindow ['WorldView', 'PetGameTracks', 'btnBack']
+				break
+				sleep 1
+			} else {
+				p1 clickwindow ['WorldView', 'PetGameTracks', 'SkipGameButton']
+				until p1 windowvisible ['WorldView', '', 'PetGameRewards', 'wndBkgBottom', 'wndCards', 'chkSnackCard0'] {
+					sleep .1
+				}
+				p1 clickwindow ['WorldView', '', 'PetGameRewards', 'wndBkgBottom', 'wndCards', 'chkSnackCard0']
+				sleep .5
+				p1 clickwindow ['WorldView', '', 'PetGameRewards', 'btnNext']
+				sleep 2
+				if p1 windowvisible ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'btnPetLevelClose'] {
+					p1 clickwindow ['WorldView', '', 'PetLevelUpWindow', 'wndPetLevelBkg', 'btnPetLevelClose']
+				}	
+				until p1 windowvisible ['WorldView', '', 'PetGameRewards', 'btnPlayAgain'] {
+					sleep .3
+				}
+				p1 clickwindow ['WorldView', '', 'PetGameRewards', 'btnPlayAgain']
+ 			}
+		}
+		p1 sendkey F, .5
+	}
+}
+
+block WorldTraveler {
+	if p1 windowvisible ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer'] {
+		sleep 2
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Wizard City" { 
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call devlesscode
+			print Welcome to Wizard City.
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Krokotopia" { 
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			while NOT p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton'] 
+				sleep 0.1
+			}
+			sleep 1
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Krokotopia.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKrokotopia']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(8.26285457611084, -2989.3740234375, 627.594482421875)
+			p1 waitforzonechange completion
+			sleep 1  
+			p1 tp XYZ(14.223456382751465, 1033.6531982421875, 30.55755615234375)
+			#___________________________________#
+			print Welcome to Krokotopia.
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Marleybone" { 
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Marleybone.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMarleybone']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(19.346458435058594, -3632.71240234375, -0.000244140625)
+			p1 waitforzonechange completion
+			sleep 1  
+			p1 tp XYZ(-1781.08203125, 1832.6112060546875, 0.0)
+			#___________________________________#
+			print Welcome to Marleybone.
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Mooshu" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Mooshu.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMooShu']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(-0.98193359375, -5222.86669921875, 0.008544921875)
+			p1 waitforzonechange completion
+			sleep 1  
+			p1 tp XYZ(8026.0888671875, -25.876657485961914, 225.58547973632812)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Dragonspyre" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Dragonspyre.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnDragonSpire']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(-0.1853923797607422, -402.95965576171875, -0.04150390625)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Celestia" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Celestia.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(-1042.902587890625, 6017.6708984375, -1124.699951171875)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Grizzleheim" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnGrizzleheim'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Grizzleheim.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnGrizzleheim']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnGrizzleheim']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnGrizzleheim']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(73.1571273803711, -620.12646484375, 1.691741943359375)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Wysteria" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWysteria'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Wysteria.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWysteria']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWysteria']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWysteria']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(103.61495208740234, 4091.337890625, -14.784027099609375)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Zafaria" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnZafaria'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Zafaria.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnZafaria']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnZafaria']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnZafaria']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(2052.324951171875, 1117.837890625, -1197.0849609375)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Avalon" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Avalon.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAvalon']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(-61.38458251953125, -1542.4656982421875, 0.399993896484375)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Azteca" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Azteca.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnAzteca']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(-23.432987213134766, 5268.67919921875, 276.0054626464844)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Khrysalis" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKhrysalis'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Khrysalis.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKhrysalis']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKhrysalis']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKhrysalis']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			#None
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Polaris" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Polaris.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnPolaris']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			#None
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Arcanum" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have The Arcanum.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum'] {
+						print Already in Arcanum.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			#None
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Mirage" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Mirage.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage'] {
+						print Already in Mirage.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnMirage']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(-1008.5042724609375, 511.3585205078125, 0.052032470703125)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Empyrea" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Empyrea.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea'] {
+						print Already in Empyrea.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			#None
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Karamelle" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKaramelle'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Karamelle.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKaramelle'] {
+						print Already in Karamelle.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKaramelle']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKaramelle']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnKaramelle']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(-2534.015625, 649.2659301757812, -6.567626953125)
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Lemuria" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Lemuria.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria'] {
+						print Already in Lemuria.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnLemuria']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			#None
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Novus" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Novus.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus'] {
+						print Already in Novus.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnNovus']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			#None
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Wallaru" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Wallaru.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .2
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru'] {
+						print Already in Wallaru.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			#None
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Bazaar" {
+			call gotoBazaar
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Help" {
+			call HelpPrint
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Emp Monkey Spiders" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Empyrea.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .5
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea'] {
+						print Already in Empyrea.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnEmpyrea']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(6866.328125, -11066.4130859375, -13.752044677734375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-3031.91845703125, -3490.239990234375, -125.48297119140625)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(587.4376220703125, -1108.405029296875, -22.5567626953125)
+			return
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Ambrose" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call devlesscode
+			sleep 1
+			p1 tp XYZ(-950.6837768554688, -2492.8134765625, 124.86575317382812)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-371.260498046875, 252.494140625, 0.0)
+			sleep .2
+			return
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Bandit Coot" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call WorldDoorPort
+			until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru'] {
+				p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+				sleep .5
+				if p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton'] {
+					print You don't have Wallaru.
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+					sleep .2
+					p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton'] 
+					break
+				} elif p1 windowdisabled ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru'] {
+						print Already in Wallaru.
+						p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton']
+						return
+				}
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnWallaru']
+			sleep .5
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			#_____ For Each Specific World _____#
+			p1 tp XYZ(2889.31396484375, 15667.580078125, 2.0)
+			until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				sleep .1
+			}
+			sleep 1
+			p1 sendkey X, .5
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton']
+			sleep 1
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnCelestia']
+			sleep 2
+			p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(5921.3681640625, -10137.12890625, 1168.162109375)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-5769.359375, -1942.9283447265625, 196.93228149414062)
+			sleep .2
+			return
+			#___________________________________#
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Pets" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call devlesscode
+			sleep 1
+			p1 tp XYZ(8421.9208984375, -2210.900390625, -27.913787841796875)
+			p1 waitforzonechange completion
+			sleep 1
+			return
+		}
+		if p1 windowtext ['WorldView', 'WizardChatBox', 'chatContainer', 'chatEditContainer', 'chatEdit'] contains "TT Mount Olympus" {
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+			sleep 1
+			until NOT p1 windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton'] {
+				sleep .5
+			}
+			sleep 1
+			p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton']
+			sleep 2
+			until NOT p1 loading {
+				sleep 1
+			}
+			sleep 3
+			call devlesscode
+			sleep 1
+			p1 tp XYZ(1391.1856689453125, -3759.43115234375, -27.9923095703125)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-6222.6455078125, -3207.667724609375, -29.47540283203125)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-5410.39453125, 3169.884765625, -595.389892578125)
+			p1 waitforzonechange completion
+			sleep 1
+			p1 tp XYZ(-10095.416015625, 8184.16650390625, 25.899993896484375)
+			until NOT p1 inzone WizardCity/WC_Streets/WC_Cyclops {
+				p1 sendkey X, .5
+			}
+			sleep 3
+		}
+	}
+}			
+					
+#__________ Main Code __________
+
+if NOT p1 loading {
+	if NOT p1 incombat {
+		call refillpotions
+		call WorldTraveler
+		if p1 windowvisible ['WorldView', 'windowHUD', 'wndFriendsList'] {
+			if NOT p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				call healthcheck
+			} else {
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Elik Silverfist" { #At the bazaar 
+					p1 sendkey F, 0.5
+					p1 sendkey X, 0.5
+					call BazaarAutoSeller
+					sleep 1
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Dance Game" { #Dance pet game 
+					p1 sendkey F, 0.5
+					call petdancegame
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Halfang's Cave" { #Halfang Gold Farm 
+					p1 sendkey F, 0.5
+					call HalfangFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Mirror Lake" { #Mirror Lake Farm 
+					p1 sendkey F, 0.5
+					call MirrorLakeFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Zarathax's Tower" { #Zarathax Farm (Grabs elixir) 
+					p1 sendkey F, 0.5
+					call ZarathaxFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Tangleroot's Grove" { #Tangleroot Farm (Grabs elixir) 
+					p1 sendkey F, 0.5
+					call TanglerootFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "Crash's Cave" { #Farms Crash the Bandit Coot 
+					p1 sendkey F, 0.5
+					call CrashTheBanditcootFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "Freddie's Domain" { #Farms Crash the Bandit Coot 
+					p1 sendkey F, 0.5
+					call FreddieKroakerFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "Engineering" { #Farms Mr. Montgomery 
+					p1 sendkey F, 0.5
+					call MrMontgomeryFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "Mount Olympus" { #Farms Mount Olympus 
+					p1 sendkey F, 0.5
+					call MountOlympusFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "Atlantea" { #Farms Atlantea 
+					p1 sendkey F, 0.5
+					call AtlanteaFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] contains "Tartarus" { #Farms Tartarus 
+					p1 sendkey F, 0.5
+					call TartarusFarm
+				}
+				if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Prospector Zeke" { #Training Point Gather 
+					p1 sendkey F, 0.5
+					if p1 inzone WizardCity/WC_Hub {
+						call QFindTheSmiths
+					}
+					if p1 inzone Krokotopia/KT_Hub {
+						call QFindTheBeetles
+					}
+					if p1 inzone Marleybone/MB_Hub {
+						call QStrayCats
+					}
+					if p1 inzone MooShu/MS_Hub {
+						call QBlueOysters
+					}
+					if p1 inzone DragonSpire/DS_Hub_Cathedral {
+						call QStoneRoses
+					}
+				}
+			}
+			if p1 inzone Mirage/MR_Z07_ThievesDen {
+				p1 sendkey F, .5
+				call ThievesDenJewelFarm 
+			}
+			if p1 inzone Empyrea/Interiors/EM_Z01_MonkeySpiderCave {
+				p1 sendkey F, .5
+				call MonkeySpidersFarm 
+			}
+		}
+		if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Wooden Chest" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Present" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Agave Nectar" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Ancient Scroll" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Blood Moss" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Brass" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Diamond" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Fossil" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Glass Sliver" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Grendelweed" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Nightshade" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Scales" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Stardust" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Steel" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Turquoise" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Water Lily" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Sandstone" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Stone Block" {
+				p1 sendkey X, 0.5
+			}
+			if p1 windowtext ["WorldView", "NPCRangeWin", "wndTitleBackground", "NPCRangeTxtTitle"] "Agave" {
+				p1 sendkey X, 0.5
+			}
+		}
+		if p1 windowvisible ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingJournal', 'QuestingJournal'] { 
+			if p1 windowtext ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingJournal', 'titleText'] "<center><center>Quest Journal" {
+				print Running Quick Sell. Switch screens in 5 seconds to cancel.
+				sleep 5
+				if p1 windowvisible ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingJournal', 'QuestingJournal'] {
+					if p1 windowtext ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingJournal', 'titleText'] "<center><center>Quest Journal" {		
+						until p1 windowvisible ['WorldView', 'DeckConfiguration', 'InventorySpellbookPage', 'QuickSell_Item'] {
+							p1 sendkey B, 0.5
+						}
+						call QuickSell
+					} else {
+						print Cancelling quick sell.
+					}
+				} else {
+					print canceling quick sell
+				}
+			}
+		}
+		if p1 windowvisible ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingTips'] {
+			if p1 windowtext ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingTips', 'titleText'] "<center>Crafting Tips" {
+				print Running Auto Collect. Switch screens in 5 seconds to cancel.
+				sleep 5
+				if p1 windowvisible ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingTips'] {
+					if p1 windowtext ['WorldView', 'DeckConfiguration', 'HelpSpellbookPage', 'mainBackground', 'HelpQuestingTips', 'titleText'] "<center>Crafting Tips" {	
+						print running auto collect
+						p1 clickwindow ['WorldView', 'DeckConfiguration', 'Close_Button']
+						call AutoCollect
+					} else {
+						print Cancelling Auto Collect.
+					}
+				} else {
+					print Cancelling Auto Collect.
+				}
+			}
+		}			 
+	}
+}

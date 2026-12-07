@@ -1,0 +1,17 @@
+{
+  "zone": "G14_DM/Interiors/DM_Z05_I01_Hallway",
+  "world": "G14_DM",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Upper halls",
+      "zone": "G14_DM/Interiors/DM_Z05_I01_Hallway",
+      "world": "G14_DM",
+      "author": "Discord: Mon",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/G14_DM/Interiors/DM_Z05_I01_Hallway/Upper halls.txt"
+    }
+  ]
+}

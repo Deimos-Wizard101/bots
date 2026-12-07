@@ -1,7 +1,7 @@
 {
   "zone": "MooShu/MS_Hub",
   "world": "MooShu",
-  "count": 6,
+  "count": 8,
   "bots": [
     {
       "name": "Do Daga Feb 2025",
@@ -12,6 +12,16 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/MooShu/MS_Hub/Do Daga Feb 2025.txt"
+    },
+    {
+      "name": "Do-Daga (All Scaled)",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Do-Daga (All Scaled).txt"
     },
     {
       "name": "Do-Daga Feb 2025 EXPERTMODE - 1P",
@@ -42,6 +52,16 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/MooShu/MS_Hub/Feb 2025 Do Daga Farming bot.txt"
+    },
+    {
+      "name": "Jade Oni (All Scaled)",
+      "zone": "MooShu/MS_Hub",
+      "world": "MooShu",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Hub/Jade Oni (All Scaled).txt"
     },
     {
       "name": "Jade Oni (Solo & 2P Farm)",

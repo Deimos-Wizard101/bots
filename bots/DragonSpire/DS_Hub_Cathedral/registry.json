@@ -1,0 +1,27 @@
+{
+  "zone": "DragonSpire/DS_Hub_Cathedral",
+  "world": "DragonSpire",
+  "count": 2,
+  "bots": [
+    {
+      "name": "Sea Lord (All Scaled)",
+      "zone": "DragonSpire/DS_Hub_Cathedral",
+      "world": "DragonSpire",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_Hub_Cathedral/Sea Lord (All Scaled).txt"
+    },
+    {
+      "name": "Vasek Ashweaver (All Scaled)",
+      "zone": "DragonSpire/DS_Hub_Cathedral",
+      "world": "DragonSpire",
+      "author": "Discord: 라툴",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/DragonSpire/DS_Hub_Cathedral/Vasek Ashweaver (All Scaled).txt"
+    }
+  ]
+}

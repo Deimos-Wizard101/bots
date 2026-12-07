@@ -1,0 +1,2629 @@
+###deimos_expertmode
+# @name: Novus
+# @zone: Novus
+# @author: Discord: KamarJ
+# @format: expertmode
+# @clients: == 4
+
+### -| Last Update: 12/28/2024 |-
+
+##########_____Settings_____#############
+block Main_Port_To_Client_P2 {          #
+	p1 friendtp CLIENTP2CHARACTERNAME  	#	<-- Only need to change CLIENTP2CHARACTERNAME										   
+}                                       #
+block Main_Port_To_Client_P3 {          #
+	p1 friendtp CLIENTP3CHARACTERNAME   #	<-- Only need to change CLIENTP3CHARACTERNAME								
+}                                       #	Only change for any client in use.
+block Main_Port_To_Client_P4 {          #	Example: Only 3 clients connected so P4 should be left as-is.
+	p1 friendtp CLIENTP4CHARACTERNAME   #	<-- Only need to change CLIENTP4CHARACTERNAME									
+}              							#
+block Quester_Port_To_Main_P2 {			#
+	p2 friendtp CLIENTP1CHARACTERNAME   #	<-- Same rules as above. Should be set to your booster/main character name.
+}										#
+block Quester_Port_To_Main_P3 {			#
+	p3 friendtp CLIENTP1CHARACTERNAME   #
+}										#
+block Quester_Port_To_Main_P4 {			#
+	p4 friendtp CLIENTP1CHARACTERNAME   # 
+}										#
+block Speed_Delay {                     #
+	sleep 1                             #
+}                                       #
+#########################################
+########## Playstyle Editor Below ##########################################################
+# For questions on how to setup a playstyle within this script, please refer to this link. #
+# https://discord.com/channels/912917467792281600/912927606070988810/1294315527572946944   #
+############################################################################################
+
+#Space for loadplaystyle.
+
+######################################################################################################
+block Teleport_Main_To_Help_P2 {
+	call Main_Port_To_Client_P2 
+	times 6 {	
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			print "Unable to teleport. Maybe a solo area?" 																				
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']   
+			return
+		} else {
+			sleep 1
+		}
+	}
+	if NOT p1:p2 samezone {				
+		times 1000 {
+			if NOT p1:p2 sameplace {
+				sleep .1
+			} else {
+				break
+			}
+		}
+		sleep 2							
+	} else {							
+		sleep 6							
+	}     								
+}                                       
+block Teleport_Main_To_Help_P3 {        
+	call Main_Port_To_Client_P3 
+	times 6 {	
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			print "Unable to teleport. Maybe a solo area?" 																				
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']   
+			return
+		} else {
+			sleep 1
+		}
+	}
+	if NOT p1:p3 samezone {				
+		times 1000 {
+			if NOT p1:p3 sameplace {
+				sleep .1
+			} else {
+				break
+			}
+		} 
+		sleep 2							
+	} else {							
+		sleep 6							
+	}     								
+} 
+block Teleport_Main_To_Help_P4 {        
+	call Main_Port_To_Client_P4
+	times 6 {	
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton'] {
+			print "Unable to teleport. Maybe a solo area?" 																				
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']   
+			return
+		} else {
+			sleep 1
+		}
+	}
+	if NOT p1:p4 samezone {				
+		times 1000 {
+			if NOT p1:p4 sameplace {
+				sleep .1
+			} else {
+				break
+			}
+		} 
+		sleep 2							
+	} else {							
+		sleep 6							
+	}     								
+} 
+block Teleport_Main_To_Help_P1 {
+	sleep .01
+}
+block Return_To_Booster_P2 {
+	sleep 3
+	times 15 {
+		if p2 loading {
+			sleep 2
+		} else {
+			break
+		}
+	}
+	if p1:p2 samezone {
+		p2 tp p1
+	} else {
+		call Quester_Port_To_Main_P2
+	}
+}
+block Return_To_Booster_P3 {
+	sleep 3
+	times 15 {
+		if p3 loading {
+			sleep 2
+		} else {
+			break
+		}
+	}
+	if p1:p3 samezone {
+		p3 tp p1
+	} else {
+		call Quester_Port_To_Main_P3
+	}
+}
+block Return_To_Booster_P4 {
+	sleep 3
+	times 15 {
+		if p4 loading {
+			sleep 2
+		} else {
+			break
+		}
+	}
+	if p1:p4 samezone {
+		p4 tp p1
+	} else {
+		call Quester_Port_To_Main_P4
+	}
+}
+block Buy_Potions_If_Needed {
+	if playercount 1 {
+		if p1 potioncountbelow 1 {
+			if NOT p1 incombat {
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				call Speed_Delay
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p1 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p1 waitforzonechange completion
+				sleep 2
+				if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p1 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p1 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p1 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p1 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p1 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p1 sendkey X, .1
+					}
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p1 usepotion
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p1 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p1 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+	} elif playercount 2 {
+		if p1 potioncountbelow 1 {
+			if NOT p1 incombat {
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				call Speed_Delay
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p1 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p1 waitforzonechange completion
+				sleep 2
+				if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p1 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p1 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p1 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p1 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p1 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p1 sendkey X, .1
+					}
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p1 usepotion
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p1 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p1 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+		if p2 potioncountbelow 1 {
+			if NOT p2 incombat {
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p2 sendkey U, .1
+				}
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p2 sendkey U, .1
+				}
+				call Speed_Delay
+				p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p2 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p2 waitforzonechange completion
+				sleep 2
+				if p2 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p2 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p2 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p2 waitforzonechange completion
+					sleep 2
+					until p2 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p2 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p2 waitforzonechange completion
+					sleep 2
+					until p2 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p2 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p2 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p2 sendkey X, .1
+					}
+					times 2 {
+						p2 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p2 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p2 usepotion
+					times 2 {
+						p2 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p2 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p2 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p2 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p2 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+	} elif playercount 3 {
+		if p1 potioncountbelow 1 {
+			if NOT p1 incombat {
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				call Speed_Delay
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p1 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p1 waitforzonechange completion
+				sleep 2
+				if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p1 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p1 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p1 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p1 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p1 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p1 sendkey X, .1
+					}
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p1 usepotion
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p1 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p1 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+		if p2 potioncountbelow 1 {
+			if NOT p2 incombat {
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p2 sendkey U, .1
+				}
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p2 sendkey U, .1
+				}
+				call Speed_Delay
+				p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p2 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p2 waitforzonechange completion
+				sleep 2
+				if p2 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p2 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p2 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p2 waitforzonechange completion
+					sleep 2
+					until p2 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p2 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p2 waitforzonechange completion
+					sleep 2
+					until p2 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p2 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p2 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p2 sendkey X, .1
+					}
+					times 2 {
+						p2 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p2 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p2 usepotion
+					times 2 {
+						p2 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p2 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p2 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p2 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p2 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+		if p3 potioncountbelow 1 {
+			if NOT p3 incombat {
+				until p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p3 sendkey U, .1
+				}
+				until p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p3 sendkey U, .1
+				}
+				call Speed_Delay
+				p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p3 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p3 waitforzonechange completion
+				sleep 2
+				if p3 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p3 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p3 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p3 waitforzonechange completion
+					sleep 2
+					until p3 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p3 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p3 waitforzonechange completion
+					sleep 2
+					until p3 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p3 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p3 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p3 sendkey X, .1
+					}
+					times 2 {
+						p3 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p3 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p3 usepotion
+					times 2 {
+						p3 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p3 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p3 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p3 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p3 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+	} elif playercount 4 {
+		if p1 potioncountbelow 1 {
+			if NOT p1 incombat {
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p1 sendkey U, .1
+				}
+				call Speed_Delay
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p1 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p1 waitforzonechange completion
+				sleep 2
+				if p1 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p1 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p1 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p1 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p1 waitforzonechange completion
+					sleep 2
+					until p1 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p1 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p1 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p1 sendkey X, .1
+					}
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p1 usepotion
+					times 2 {
+						p1 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p1 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p1 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p1 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+		if p2 potioncountbelow 1 {
+			if NOT p2 incombat {
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p2 sendkey U, .1
+				}
+				until p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p2 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p2 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p2 sendkey U, .1
+				}
+				call Speed_Delay
+				p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p2 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p2 waitforzonechange completion
+				sleep 2
+				if p2 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p2 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p2 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p2 waitforzonechange completion
+					sleep 2
+					until p2 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p2 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p2 waitforzonechange completion
+					sleep 2
+					until p2 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p2 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p2 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p2 sendkey X, .1
+					}
+					times 2 {
+						p2 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p2 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p2 usepotion
+					times 2 {
+						p2 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p2 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p2 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p2 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p2 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+		if p3 potioncountbelow 1 {
+			if NOT p3 incombat {
+				until p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p3 sendkey U, .1
+				}
+				until p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p3 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p3 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p3 sendkey U, .1
+				}
+				call Speed_Delay
+				p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p3 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p3 waitforzonechange completion
+				sleep 2
+				if p3 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p3 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p3 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p3 waitforzonechange completion
+					sleep 2
+					until p3 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p3 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p3 waitforzonechange completion
+					sleep 2
+					until p3 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p3 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p3 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p3 sendkey X, .1
+					}
+					times 2 {
+						p3 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p3 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p3 usepotion
+					times 2 {
+						p3 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p3 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p3 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p3 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p3 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+		if p4 potioncountbelow 1 {
+			if NOT p4 incombat {
+				until p4 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p4 sendkey U, .1
+				}
+				until p4 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p4 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p4 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}
+				call Speed_Delay
+				until NOT p4 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1', 'fist' ] {
+					p4 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'Item_1' ]
+					p4 clickwindow [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage', 'windowForBtns', 'Layout', 'Equip_Item' ]
+				}	
+				call Speed_Delay
+				until NOT p4 windowvisible [ 'WorldView', 'DeckConfiguration', 'FurnitureSpellbookPage' ] {
+					p4 sendkey U, .1
+				}
+				call Speed_Delay
+				p4 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton' ]	
+				call Speed_Delay
+				until p4 windowdisabled [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ] {
+					p4 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GotoDormButton' ]
+				}
+				p4 waitforzonechange completion
+				sleep 2
+				if p4 inzone WizardCity/Interiors/WC_Housing_Dorm_Interior {
+					until p4 hasxyz XYZ(-202.81295776367188, 22.34906578063965, 0.0) {
+						p4 tp XYZ(-202.81295776367188, 22.34906578063965, 0.0)
+					}
+					p4 waitforzonechange completion
+					sleep 2
+					until p4 hasxyz XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625) { 
+						p4 tp XYZ(-2.2481577396392822, -2181.48193359375, -153.10992431640625)
+					}
+					p4 waitforzonechange completion
+					sleep 2
+					until p4 hasxyz XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125) { 
+						p4 tp XYZ(-4370.94384765625, 1067.6156005859375, 229.00079345703125)
+					}
+					until p4 windowvisible [ 'WorldView', 'main', 'fillallpotions' ] {
+						p4 sendkey X, .1
+					}
+					times 2 {
+						p4 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p4 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					p4 usepotion
+					times 2 {
+						p4 clickwindow [ 'WorldView', 'main', 'fillallpotions' ]
+					}
+					p4 clickwindow [ 'WorldView', 'main', 'buyAction' ]
+					call Speed_Delay
+					until NOT p4 windowvisible [ 'WorldView', 'main', 'exit' ] {
+						p4 clickwindow [ 'WorldView', 'main', 'exit' ]
+					}
+					if p4 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+						p4 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+						return
+					} 
+					p4 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton' ]
+				}
+			}
+		}
+	}
+}	
+block Check_If_Clients_Are_Loading {
+	sleep 3
+	block Go_To_Heaven {
+		times 2 {
+			tp XYZ(0,100000,0)
+		}
+	}
+	loop {
+		if playercount 1 {
+			if p1 loading {
+				sleep 1
+				if NOT p1 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+		} elif playercount 2 {
+			if p1 loading {
+				sleep 1
+				if NOT p1 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+			if p2 loading {
+				sleep 1
+				if NOT p2 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break 
+			}
+		} elif playercount 3 {
+			if p1 loading {
+				sleep 1
+				if NOT p1 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+			if p2 loading {
+				sleep 1
+				if NOT p2 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+			if p3 loading {
+				sleep 1
+				if NOT p3 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+		} elif playercount 4 {
+			if p1 loading {
+				sleep 1
+				if NOT p1 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+			if p2 loading {
+				sleep 1
+				if NOT p2 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+			if p3 loading {
+				sleep 1
+				if NOT p3 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+			if p4 loading {
+				sleep 1
+				if NOT p4 loading {
+					call Go_To_Heaven
+				}
+			} else {
+				break
+			}
+		}
+	}
+}
+block Close_Menus {
+	#_____________________________________#
+	# Possible windows that could open up 
+	#_____________________________________#
+	clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+	clickwindow [ 'WorldView', 'mainwindow', 'exit' ]
+	clickwindow [ 'WorldView', 'main', 'exit' ]
+	clickwindow [ 'WorldView', 'shopGUI', 'buyWindow', 'exit' ]
+	clickwindow [ 'WorldView', 'NPCTrainingGUI', 'Dialog', 'ExitButton' ]
+	clickwindow [ 'WorldView', 'NPCTrainingGUI', 'TrainingSelection', 'ExitButton' ]
+	clickwindow [ 'WorldView', 'ShoppingPetSnackWindow', 'buyWindow', 'exit' ]
+	clickwindow [ 'WorldView', 'wndDialogMain', 'btnYes' ]
+	clickwindow [ 'WorldView', 'wndDialogMain', 'btnRight' ]
+	clickwindow [ 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton' ]
+	clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton']
+	clickwindow [ 'WorldView', 'PlanningPhase', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'centerButton' ]
+	clickwindow [ 'WorldView', 'PlanningPhase', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'rightButton' ]
+	clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton']
+	clickwindow [ 'WorldView', 'PetLevelUpWindow', 'wndPetLevelBkg', 'btnPetLevelClose' ]
+	clickwindow ['WorldView', 'ClassPicture', 'exit']
+	clickwindow ['WorldView', 'HelpHousingTips2', 'toolbar', 'exit']
+	clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'cancelButton' ]
+	#_____________________________________#
+}
+block Send_P1_To_Safe_Area {		
+	times 2 {
+		p1 tp XYZ(0,100000,0)
+	}
+}
+block Waiting_For_All_To_Arrive {
+	print "Waiting for all clients to reach this sigil."
+}
+block Dungeon_X_Key_Mass {
+	times 15 {
+		sendkey X, .1
+	}
+	sleep 2
+}
+block Dungeon_Entrance {
+	times 20 {
+		sendkey X, .1
+	}
+	sleep 13
+}
+block Dungeon_Combat_Handler_All_Clients {
+	block Quick_Refresh {
+		times 4 {
+			entitytp health
+			entitytp mana
+		}
+	}
+	times 7 {
+		if incombat {
+			waitforcombat completion
+			call Quick_Refresh
+			break
+		} else {
+			sleep 1
+		}
+	}		
+}
+block Quest_Follow_Checker_P1 {
+	until p1 incombat {
+		if NOT p1 windowvisible ['WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow'] {
+			while NOT p1 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p1 sendkey Q, .5
+				sleep 1
+			}
+			times 2 {
+				p1 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton']
+			}
+			if p1 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0', 'questInfoWindow', 'wndQuestInfo', 'LeftMainline'] {
+				times 2 {
+					p1 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0']
+				}
+			} else {
+				print "Unable to select main quest. Please select main quest."
+			}
+			while p1 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p1 sendkey Q, .5
+				sleep 1
+			}
+		}
+		return
+	}
+}
+block Quest_Follow_Checker_P2 {
+	until p2 incombat {
+		if NOT p2 windowvisible ['WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow'] {
+			while NOT p2 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p2 sendkey Q, .5
+				sleep 1
+			}
+			times 2 {
+				p2 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton']
+			}
+			if p2 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0', 'questInfoWindow', 'wndQuestInfo', 'LeftMainline'] {
+				times 2 {
+					p2 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0']
+				}
+			} else {
+				print "Unable to select main quest. Please select main quest."
+			}
+			while p2 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p2 sendkey Q, .5
+				sleep 1
+			}
+		}
+		return
+	}
+}
+block Quest_Follow_Checker_P3 {
+	until p3 incombat {
+		if NOT p3 windowvisible ['WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow'] {
+			while NOT p3 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p3 sendkey Q, .5
+				sleep 1
+			}
+			times 2 {
+				p3 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton']
+			}
+			if p3 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0', 'questInfoWindow', 'wndQuestInfo', 'LeftMainline'] {
+				times 2 {
+					p3 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0']
+				}
+			} else {
+				print "Unable to select main quest. Please select main quest."
+			}
+			while p3 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p3 sendkey Q, .5
+				sleep 1
+			}
+		}
+		return
+	}
+}
+block Quest_Follow_Checker_P4 {
+	until p4 incombat {
+		if NOT p4 windowvisible ['WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow'] {
+			while NOT p4 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p4 sendkey Q, .5
+				sleep 1
+			}
+			times 2 {
+				p4 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton']
+			}
+			if p4 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0', 'questInfoWindow', 'wndQuestInfo', 'LeftMainline'] {
+				times 2 {
+					p4 clickwindow ['WorldView', 'DeckConfiguration', 'wndQuestList', 'wndQuestInfo0']
+				}
+			} else {
+				print "Unable to select main quest. Please select main quest."
+			}
+			while p4 windowvisible ['WorldView', 'DeckConfiguration', 'wndQuestList', 'QuestLogMainlineAndSideButton'] {
+				p4 sendkey Q, .5
+				sleep 1
+			}
+		}
+		return
+	}
+}
+block Mass_Zone_Change_Anti_Lock {
+	times 120 {
+		if loading {
+			sleep 2
+		} else {
+			sleep 2
+			break
+		}
+	}
+}
+block Check_X_Key_Type_For_P1 {
+	times 30 {
+		if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+				if NOT playercount 1 {
+					if NOT p1:p2 sameplace {
+						call Teleport_Main_To_Help_P1
+					}
+					if NOT sameplace {
+						call Waiting_For_All_To_Arrive
+						return
+					} else {
+						times 15 {
+							sendkey X, .1
+						}
+						sleep 10
+						call Mass_Zone_Change_Anti_Lock
+					}
+				} else {
+					times 15 {
+						sendkey X, .1
+					}
+					sleep 12
+				}
+			} else {
+				sleep 1
+				if NOT sameplace {
+					times 20 {
+						p1 sendkey X, .1
+					}
+				} else {
+					times 20 {
+						sendkey X, .1
+					}
+				}
+				while p1 hasdialogue {
+					clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+					sleep 2
+				}
+				break
+			}
+		}
+		sleep .1
+	}
+}
+block Check_X_Key_Type_For_P2 {
+	times 30 {
+		if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+				if NOT playercount 1 {
+					if NOT p1:p2 sameplace {
+						call Teleport_Main_To_Help_P2
+					}
+					if NOT sameplace {
+						call Waiting_For_All_To_Arrive
+						return
+					} else {
+						times 15 {
+							sendkey X, .1
+						}
+						sleep 10
+						call Mass_Zone_Change_Anti_Lock
+					}
+				} else {
+					times 15 {
+						sendkey X, .1
+					}
+					sleep 12
+				}
+			} else {
+				sleep 1
+				if NOT except p1 sameplace {
+					times 20 {
+						p2 sendkey X, .1
+					}
+				} else {
+					times 20 {
+						sendkey X, .1
+					}
+				}
+				while p2 hasdialogue {
+					clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+					sleep 2
+				}
+				break
+			}
+		}
+		sleep .1
+	}
+}
+block Check_X_Key_Type_For_P3 {
+	times 30 {
+		if p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			if p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+				if NOT playercount 1 {
+					if NOT p1:p3 sameplace {
+						call Teleport_Main_To_Help_P3
+					}
+					if NOT sameplace {
+						call Waiting_For_All_To_Arrive
+						return
+					} else {
+						times 15 {
+							sendkey X, .1
+						}
+						sleep 10
+						call Mass_Zone_Change_Anti_Lock
+					}
+				} else {
+					times 15 {
+						sendkey X, .1
+					}
+					sleep 12
+				}
+			} else {
+				sleep 1
+				if NOT except p1 sameplace {
+					times 20 {
+						p3 sendkey X, .1
+					}
+				} else {
+					times 20 {
+						sendkey X, .1
+					}
+				}
+				while p3 hasdialogue {
+					clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+					sleep 2
+				}
+				break
+			}
+		}
+		sleep .1
+	}
+}
+block Check_X_Key_Type_For_P4 {
+	times 30 {
+		if p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+			if p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+				if NOT playercount 1 {
+					if NOT p1:p4 sameplace {
+						call Teleport_Main_To_Help_P4
+					}
+					if NOT sameplace {
+						call Waiting_For_All_To_Arrive
+						return
+					} else {
+						times 15 {
+							sendkey X, .1
+						}
+						sleep 10
+						call Mass_Zone_Change_Anti_Lock
+					}
+				} else {
+					times 15 {
+						sendkey X, .1
+					}
+					sleep 12
+				}
+			} else {
+				sleep 1
+				if NOT except p1 sameplace {
+					times 20 {
+						p4 sendkey X, .1
+					}
+				} else {
+					times 20 {
+						sendkey X, .1
+					}
+				}
+				while p4 hasdialogue {
+					clickwindow ['WorldView', 'NPCServicesWin', 'wndDialogMain', 'Exit']
+					sleep 2
+				}
+				break
+			}
+		}
+		sleep .1
+	}
+}
+block Quest_Entity_Collect_List {
+	block Entity_Speed_Delay {
+		sleep 1
+	}
+	block Entities {
+		entitytp Gazania_Flower
+		call Speed_Delay
+		entitytp Grave_Drum
+		call Speed_Delay
+		entitytp Blue_Calliantha_Flower
+		call Speed_Delay
+		entitytp Blood_Lily_Flower
+		call Speed_Delay
+		entitytp PeppermintPosie
+		call Speed_Delay
+		entitytp DurianFruit
+		call Speed_Delay
+		entitytp LM_Driftwood
+		call Speed_Delay
+		entitytp WispDandruff_Blue
+		call Speed_Delay
+		entitytp WispDandruff_Red
+		call Speed_Delay
+		entitytp WildlandCherries
+		call Speed_Delay
+	}
+	if playercount 1 {
+		times 3 {
+			call Entities
+			if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				times 5 {
+					p1 sendkey X, .1
+				}
+				break
+			} else {
+				sleep 1
+			}
+		}
+	} elif playercount 2 {
+		times 3 {
+			call Entities
+			if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				times 5 {
+					p2 sendkey X, .1
+				}
+				break
+			} else {
+				sleep 1
+			}
+		}
+	} elif playercount 3 {
+		times 3 {
+			call Entities
+			if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				times 5 {
+					p2 sendkey X, .1
+				}
+				break
+			} elif p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+				times 5 {
+					p3 sendkey X, .1
+				}
+				break
+			} else {
+				sleep 1
+			}
+		}
+	} elif playercount 4 {
+		times 3 {
+			call Entities
+			if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				times 5 {
+					p2 sendkey X, .1
+				}
+				break
+			} elif p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] { 
+				times 5 {
+					p3 sendkey X, .1
+				}
+				break
+			} elif p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+				times 5 {
+					p4 sendkey X, .1
+				}
+				break
+			} else {
+				sleep 1
+			}
+		}
+	}
+}	
+######################################################################################################
+block Dungeons_And_Broken_Quests_For_P1 {
+	if p1 tracking_quest "something wicked that way goes" {
+		if p1 tracking_goal "return to maulwurf von trap in the arcanum" {
+			if p1 inzone Arcanum/Interiors/AR_Z01_AstalSchool {
+				p1 tp XYZ(-27.33596420288086, -558.9783325195312, 7.740203857421875)
+			}
+		}
+	}
+	if p1 inzone Novus/Interiors/NV_Z03_CrazyStairs {
+		if p1 tracking_goal "find the door to the clockwork surveyor in puerto nuovo" {
+			p1 tp XYZ(1636.9263916015625, 3990.57666015625, 805.9925537109375)
+			print "Manually select the even number door and the bot will continue."
+			sleep 2
+			until NOT p1 tracking_goal "choose the correct door in puerto nuovo" {
+				sleep .1
+			}
+			sleep 3
+			p1 entitytp NV_Tessellate_Base_A_01
+			p1 waitforcombat completion
+		}
+	}
+	if p1 tracking_quest "monkeys of doom" {
+		until NOT p1 tracking_goal "gather silver berries in puerto nuovo" {
+			if p1 inzone Novus/NV_Z03_PuertoNuovo_VA {	
+				p1 tp XYZ(-12810.40234375, 21102.576171875, -1656.42138671875)
+				call Check_X_Key_Type_For_P1
+				p1 tp XYZ(-11271.9814453125, 20397.619140625, -1656.4234619140625)
+				call Check_X_Key_Type_For_P1
+				p1 tp XYZ(-11324.162109375, 18934.291015625, -1656.412841796875)
+				call Check_X_Key_Type_For_P1
+				p1 tp XYZ(-11874.740234375, 16496.693359375, -1656.412841796875)
+				call Check_X_Key_Type_For_P1
+				p1 tp XYZ(-17262.009765625, 18108.513671875, -2061.833740234375)
+				call Check_X_Key_Type_For_P1
+			}
+		}
+	}
+	if p1 inzone Novus/Interiors/NV_Z05_MatheusHouse {
+		if p1 tracking_goal "defeat cabal soldier in la ville rose" {
+			tp XYZ(7172.77783203125, -2993.695556640625, -348.6950988769531)
+		}
+	}
+	if p1 tracking_quest "vive la several revolutions" {
+		if p1 tracking_goal "talk to phileas dogg in new vicorgia" {
+			if p1 inzone Novus/Interiors/NV_Z04_WateringHole {
+				p1 tp XYZ(31.828214645385742, 1383.09814453125, 73.03890991210938)
+			}
+		}
+	}
+	if p1 tracking_quest "this war of mind" {
+		if p1 tracking_goal "talk to zander in hall of theurgy" {
+			if p1 inzone Novus/NV_Z01_Conatus {		
+				times 120 {
+					if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep 1
+						break
+					} else {
+						p1 tp quest
+					}
+				}
+				until p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p1 sendkey X, .1
+				}
+				times 30 {
+					if NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+						sleep 1
+					} else {
+						break
+					}
+				}
+				while NOT p1 windowdisabled [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ] {
+					p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ]
+				}
+				until p1 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ] {
+					p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+				}
+				times 2 {
+					p1 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ]
+				}
+				until NOT p1 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p1 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+				}
+			}
+			if p1 inzone Arcanum/Interiors/AR_Z01_LifeSchool {
+				p1 tp quest
+				call Check_X_Key_Type_For_P1
+				sleep 5
+				p1 tp XYZ(270.6459655761719, -321.81146240234375, 4.25250244140625)
+				sleep 2
+				call Check_X_Key_Type_For_P1
+			}
+		}
+	}
+	if p1 tracking_quest "naval razing" {
+		if p1 tracking_goal "talk to maxine rockhoppierre in new vicorgia" {
+			if p1 inzone Novus/NV_Z04_NewVicorgia {
+				p1 tp quest
+				sleep 1
+				p1 turncam 3.02
+				sleep 3
+				call Check_X_Key_Type_For_P1
+			}
+		}
+	}
+}
+block Dungeons_And_Broken_Quests_For_P2 {
+	if p2 tracking_quest "something wicked that way goes" {
+		if p2 tracking_goal "return to maulwurf von trap in the arcanum" {
+			if p2 inzone Arcanum/Interiors/AR_Z01_AstalSchool {
+				p2 tp XYZ(-27.33596420288086, -558.9783325195312, 7.740203857421875)
+			}
+		}
+	}
+	if p2 inzone Novus/Interiors/NV_Z03_CrazyStairs {
+		if p2 tracking_goal "find the door to the clockwork surveyor in puerto nuovo" {
+			p2 tp XYZ(1636.9263916015625, 3990.57666015625, 805.9925537109375)
+			print "Manually select the even number door and the bot will continue."
+			sleep 2
+			until NOT p2 tracking_goal "choose the correct door in puerto nuovo" {
+				sleep .1
+			}
+			sleep 3
+			p2 entitytp NV_Tessellate_Base_A_01
+			p2 waitforcombat completion
+		}
+	}
+	if p2 tracking_quest "monkeys of doom" {
+		until NOT p2 tracking_goal "gather silver berries in puerto nuovo" {
+			if p2 inzone Novus/NV_Z03_PuertoNuovo_VA {	
+				p2 tp XYZ(-12810.40234375, 21102.576171875, -1656.42138671875)
+				call Check_X_Key_Type_For_P2
+				p2 tp XYZ(-11271.9814453125, 20397.619140625, -1656.4234619140625)
+				call Check_X_Key_Type_For_P2
+				p2 tp XYZ(-11324.162109375, 18934.291015625, -1656.412841796875)
+				call Check_X_Key_Type_For_P2
+				p2 tp XYZ(-11874.740234375, 16496.693359375, -1656.412841796875)
+				call Check_X_Key_Type_For_P2
+				p2 tp XYZ(-17262.009765625, 18108.513671875, -2061.833740234375)
+				call Check_X_Key_Type_For_P2
+			}
+		}
+	}
+	if p2 inzone Novus/Interiors/NV_Z05_MatheusHouse {
+		if p2 tracking_goal "defeat cabal soldier in la ville rose" {
+			tp XYZ(7172.77783203125, -2993.695556640625, -348.6950988769531)
+		}
+	}
+	if p2 tracking_quest "vive la several revolutions" {
+		if p2 tracking_goal "talk to phileas dogg in new vicorgia" {
+			if p2 inzone Novus/Interiors/NV_Z04_WateringHole {
+				p2 tp XYZ(31.828214645385742, 1383.09814453125, 73.03890991210938)
+			}
+		}
+	}
+	if p2 tracking_quest "this war of mind" {
+		if p2 tracking_goal "talk to zander in hall of theurgy" {
+			if p2 inzone Novus/NV_Z01_Conatus {		
+				times 120 {
+					if p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep 1
+						break
+					} else {
+						p2 tp quest
+					}
+				}
+				until p2 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p2 sendkey X, .1
+				}
+				times 30 {
+					if NOT p2 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+						sleep 1
+					} else {
+						break
+					}
+				}
+				while NOT p2 windowdisabled [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ] {
+					p2 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ]
+				}
+				until p2 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ] {
+					p2 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+				}
+				times 2 {
+					p2 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ]
+				}
+				until NOT p2 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p2 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+				}
+			}
+			if p2 inzone Arcanum/Interiors/AR_Z01_LifeSchool {
+				p2 tp quest
+				call Check_X_Key_Type_For_P2
+				sleep 5
+				p2 tp XYZ(270.6459655761719, -321.81146240234375, 4.25250244140625)
+				sleep 2
+				call Check_X_Key_Type_For_P2
+			}
+		}
+	}
+	if p2 tracking_quest "naval razing" {
+		if p2 tracking_goal "talk to maxine rockhoppierre in new vicorgia" {
+			if p2 inzone Novus/NV_Z04_NewVicorgia {
+				p2 tp quest
+				sleep 1
+				p2 turncam 3.02
+				sleep 3
+				call Check_X_Key_Type_For_P2
+			}
+		}
+	}
+}
+block Dungeons_And_Broken_Quests_For_P3 {
+	if p3 tracking_quest "something wicked that way goes" {
+		if p3 tracking_goal "return to maulwurf von trap in the arcanum" {
+			if p3 inzone Arcanum/Interiors/AR_Z01_AstalSchool {
+				p3 tp XYZ(-27.33596420288086, -558.9783325195312, 7.740203857421875)
+			}
+		}
+	}
+	if p3 inzone Novus/Interiors/NV_Z03_CrazyStairs {
+		if p3 tracking_goal "find the door to the clockwork surveyor in puerto nuovo" {
+			p3 tp XYZ(1636.9263916015625, 3990.57666015625, 805.9925537109375)
+			print "Manually select the even number door and the bot will continue."
+			sleep 2
+			until NOT p3 tracking_goal "choose the correct door in puerto nuovo" {
+				sleep .1
+			}
+			sleep 3
+			p3 entitytp NV_Tessellate_Base_A_01
+			p3 waitforcombat completion
+		}
+	}
+	if p3 tracking_quest "monkeys of doom" {
+		until NOT p3 tracking_goal "gather silver berries in puerto nuovo" {
+			if p3 inzone Novus/NV_Z03_PuertoNuovo_VA {	
+				p3 tp XYZ(-12810.40234375, 21102.576171875, -1656.42138671875)
+				call Check_X_Key_Type_For_P3
+				p3 tp XYZ(-11271.9814453125, 20397.619140625, -1656.4234619140625)
+				call Check_X_Key_Type_For_P3
+				p3 tp XYZ(-11324.162109375, 18934.291015625, -1656.412841796875)
+				call Check_X_Key_Type_For_P3
+				p3 tp XYZ(-11874.740234375, 16496.693359375, -1656.412841796875)
+				call Check_X_Key_Type_For_P3
+				p3 tp XYZ(-17262.009765625, 18108.513671875, -2061.833740234375)
+				call Check_X_Key_Type_For_P3
+			}
+		}
+	}
+	if p3 inzone Novus/Interiors/NV_Z05_MatheusHouse {
+		if p3 tracking_goal "defeat cabal soldier in la ville rose" {
+			tp XYZ(7172.77783203125, -2993.695556640625, -348.6950988769531)
+		}
+	}
+	if p3 tracking_quest "vive la several revolutions" {
+		if p3 tracking_goal "talk to phileas dogg in new vicorgia" {
+			if p3 inzone Novus/Interiors/NV_Z04_WateringHole {
+				p3 tp XYZ(31.828214645385742, 1383.09814453125, 73.03890991210938)
+			}
+		}
+	}
+	if p3 tracking_quest "this war of mind" {
+		if p3 tracking_goal "talk to zander in hall of theurgy" {
+			if p3 inzone Novus/NV_Z01_Conatus {		
+				times 120 {
+					if p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep 1
+						break
+					} else {
+						p3 tp quest
+					}
+				}
+				until p3 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p3 sendkey X, .1
+				}
+				times 30 {
+					if NOT p3 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+						sleep 1
+					} else {
+						break
+					}
+				}
+				while NOT p3 windowdisabled [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ] {
+					p3 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ]
+				}
+				until p3 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ] {
+					p3 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+				}
+				times 2 {
+					p3 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ]
+				}
+				until NOT p3 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p3 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+				}
+			}
+			if p3 inzone Arcanum/Interiors/AR_Z01_LifeSchool {
+				p3 tp quest
+				call Check_X_Key_Type_For_P3
+				sleep 5
+				p3 tp XYZ(270.6459655761719, -321.81146240234375, 4.25250244140625)
+				sleep 2
+				call Check_X_Key_Type_For_P3
+			}
+		}
+	}
+	if p3 tracking_quest "naval razing" {
+		if p3 tracking_goal "talk to maxine rockhoppierre in new vicorgia" {
+			if p3 inzone Novus/NV_Z04_NewVicorgia {
+				p3 tp quest
+				sleep 1
+				p3 turncam 3.02
+				sleep 3
+				call Check_X_Key_Type_For_P3
+			}
+		}
+	}
+}
+block Dungeons_And_Broken_Quests_For_P4 {
+	if p4 tracking_quest "something wicked that way goes" {
+		if p4 tracking_goal "return to maulwurf von trap in the arcanum" {
+			if p4 inzone Arcanum/Interiors/AR_Z01_AstalSchool {
+				p4 tp XYZ(-27.33596420288086, -558.9783325195312, 7.740203857421875)
+			}
+		}
+	}
+	if p4 inzone Novus/Interiors/NV_Z03_CrazyStairs {
+		if p4 tracking_goal "find the door to the clockwork surveyor in puerto nuovo" {
+			p4 tp XYZ(1636.9263916015625, 3990.57666015625, 805.9925537109375)
+			print "Manually select the even number door and the bot will continue."
+			sleep 2
+			until NOT p4 tracking_goal "choose the correct door in puerto nuovo" {
+				sleep .1
+			}
+			sleep 3
+			p4 entitytp NV_Tessellate_Base_A_01
+			p4 waitforcombat completion
+		}
+	}
+	if p4 tracking_quest "monkeys of doom" {
+		until NOT p4 tracking_goal "gather silver berries in puerto nuovo" {
+			if p4 inzone Novus/NV_Z03_PuertoNuovo_VA {	
+				p4 tp XYZ(-12810.40234375, 21102.576171875, -1656.42138671875)
+				call Check_X_Key_Type_For_P4
+				p4 tp XYZ(-11271.9814453125, 20397.619140625, -1656.4234619140625)
+				call Check_X_Key_Type_For_P4
+				p4 tp XYZ(-11324.162109375, 18934.291015625, -1656.412841796875)
+				call Check_X_Key_Type_For_P4
+				p4 tp XYZ(-11874.740234375, 16496.693359375, -1656.412841796875)
+				call Check_X_Key_Type_For_P4
+				p4 tp XYZ(-17262.009765625, 18108.513671875, -2061.833740234375)
+				call Check_X_Key_Type_For_P4
+			}
+		}
+	}
+	if p4 inzone Novus/Interiors/NV_Z05_MatheusHouse {
+		if p4 tracking_goal "defeat cabal soldier in la ville rose" {
+			tp XYZ(7172.77783203125, -2993.695556640625, -348.6950988769531)
+		}
+	}
+	if p4 tracking_quest "vive la several revolutions" {
+		if p4 tracking_goal "talk to phileas dogg in new vicorgia" {
+			if p4 inzone Novus/Interiors/NV_Z04_WateringHole {
+				p4 tp XYZ(31.828214645385742, 1383.09814453125, 73.03890991210938)
+			}
+		}
+	}
+	if p4 tracking_quest "this war of mind" {
+		if p4 tracking_goal "talk to zander in hall of theurgy" {
+			if p4 inzone Novus/NV_Z01_Conatus {		
+				times 120 {
+					if p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+						sleep 1
+						break
+					} else {
+						p4 tp quest
+					}
+				}
+				until p4 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p4 sendkey X, .1
+				}
+				times 30 {
+					if NOT p4 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+						sleep 1
+					} else {
+						break
+					}
+				}
+				while NOT p4 windowdisabled [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ] {
+					p4 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'leftButton' ]
+				}
+				until p4 windowvisible [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ] {
+					p4 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'rightButton' ]
+				}
+				times 2 {
+					p4 clickwindow [ 'WorldView', '', 'messageBoxBG', 'ControlSprite', 'optionWindow', 'wbtnArcanum' ]
+				}
+				until NOT p4 windowvisible ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] {
+					p4 clickwindow ['WorldView', '', 'messageBoxBG', 'ControlSprite', 'teleportButton'] 
+				}
+			}
+			if p4 inzone Arcanum/Interiors/AR_Z01_LifeSchool {
+				p4 tp quest
+				call Check_X_Key_Type_For_P4
+				sleep 5
+				p4 tp XYZ(270.6459655761719, -321.81146240234375, 4.25250244140625)
+				sleep 2
+				call Check_X_Key_Type_For_P4
+			}
+		}
+	}
+	if p4 tracking_quest "naval razing" {
+		if p4 tracking_goal "talk to maxine rockhoppierre in new vicorgia" {
+			if p4 inzone Novus/NV_Z04_NewVicorgia {
+				p4 tp quest
+				sleep 1
+				p4 turncam 3.02
+				sleep 3
+				call Check_X_Key_Type_For_P4
+			}
+		}
+	}
+}
+######################################################################################################
+block Extreme_Low_Health_Check {
+	if playercount 2 {
+		if p1 healthbelow 10% {
+			p1 usepotion
+			call Buy_Potions_If_Needed
+			if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+		if p2 healthbelow 10% {
+			p2 usepotion
+			call Buy_Potions_If_Needed
+			if p2 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}		
+	} elif playercount 3 {
+		if p1 healthbelow 10% {
+			p1 usepotion
+			call Buy_Potions_If_Needed
+			if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+		if p2 healthbelow 10% {
+			p2 usepotion
+			call Buy_Potions_If_Needed
+			if p2 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+		if p3 healthbelow 10% {
+			p3 usepotion
+			call Buy_Potions_If_Needed
+			if p3 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+	} elif playercount 4 {
+		if p1 healthbelow 10% {
+			p1 usepotion
+			call Buy_Potions_If_Needed
+			if p1 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p1 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+		if p2 healthbelow 10% {
+			p2 usepotion
+			call Buy_Potions_If_Needed
+			if p2 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p2 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+		if p3 healthbelow 10% {
+			p3 usepotion
+			call Buy_Potions_If_Needed
+			if p3 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p3 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+		if p4 healthbelow 10% {
+			p4 usepotion
+			call Buy_Potions_If_Needed
+			if p4 windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				p4 clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+	} else {
+		if healthbelow 10% {
+			usepotion
+			call Buy_Potions_If_Needed
+			if windowvisible [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ] {
+				clickwindow [ 'WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'ResumeInstanceButton' ]
+			}
+		}
+	}
+}
+block Check_If_Clients_Are_In_Combat {
+	block Check_If_Died {
+		if playercount 2 {
+			if p2 healthbelow 1% {
+				if p2 incombat {
+					until NOT p2 incombat {
+						p2 clickwindow [ 'WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton' ]	
+						call Close_Menus
+					}
+				} else {
+					return
+				}
+				until p2 windowvisible [ 'WorldView', 'windowHUD', 'btnSpellbook' ] {
+					sleep .1
+				}
+				sleep 5
+				call Extreme_Low_Health_Check
+				call Return_To_Booster_P2
+				sleep 3
+				times 3 {
+					call Close_Menus
+				}
+			}
+		} elif playercount 3 {
+			if p2 healthbelow 1% {
+				if p2 incombat {
+					until NOT p2 incombat {
+						p2 clickwindow [ 'WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton' ]	
+						call Close_Menus
+					}
+				} else {
+					return
+				}
+				until p2 windowvisible [ 'WorldView', 'windowHUD', 'btnSpellbook' ] {
+					sleep .1
+				}
+				sleep 5
+				call Extreme_Low_Health_Check
+				call Return_To_Booster_P2
+				sleep 3
+				times 3 {
+					call Close_Menus
+				}
+			}
+			if p3 healthbelow 1% {
+				if p3 incombat {
+					until NOT p3 incombat {
+						p3 clickwindow [ 'WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton' ]	
+						call Close_Menus
+					}
+				} else {
+					return
+				}
+				until p3 windowvisible [ 'WorldView', 'windowHUD', 'btnSpellbook' ] {
+					sleep .1
+				}
+				sleep 5
+				call Extreme_Low_Health_Check
+				call Return_To_Booster_P3
+				sleep 3
+				times 3 {
+					call Close_Menus
+				}
+			}
+		} elif playercount 4 {
+			if p2 healthbelow 1% {
+				if p2 incombat {
+					until NOT p2 incombat {
+						p2 clickwindow [ 'WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton' ]	
+						call Close_Menus
+					}
+				} else {
+					return
+				}
+				until p2 windowvisible [ 'WorldView', 'windowHUD', 'btnSpellbook' ] {
+					sleep .1
+				}
+				sleep 5
+				call Extreme_Low_Health_Check
+				call Return_To_Booster_P2
+				sleep 3
+				times 3 {
+					call Close_Menus
+				}
+			}
+			if p3 healthbelow 1% {
+				if p3 incombat {
+					until NOT p3 incombat {
+						p3 clickwindow [ 'WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton' ]	
+						call Close_Menus
+					}
+				} else {
+					return
+				}
+				until p3 windowvisible [ 'WorldView', 'windowHUD', 'btnSpellbook' ] {
+					sleep .1
+				}
+				sleep 5
+				call Extreme_Low_Health_Check
+				call Return_To_Booster_P3
+				sleep 3
+				times 3 {
+					call Close_Menus
+				}
+			}
+			if p4 healthbelow 1% {
+				if p4 incombat {
+					until NOT p4 incombat {
+						p4 clickwindow [ 'WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'DoneWindow', 'DefeatedFleeButton' ]	
+						call Close_Menus
+					}
+				} else {
+					return
+				}
+				until p4 windowvisible [ 'WorldView', 'windowHUD', 'btnSpellbook' ] {
+					sleep .1
+				}
+				sleep 5
+				call Extreme_Low_Health_Check
+				call Return_To_Booster_P4
+				sleep 3
+				times 3 {
+					call Close_Menus
+				}
+			}
+		}
+	}		
+	if playercount 1 {
+		if p1 incombat {
+			p1 waitforcombat completion
+			times 4 {
+				entitytp health
+				entitytp mana
+			}
+			if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				tp XYZ(0,100000,0)
+			} else {
+				call Quest_Entity_Collect_List
+			}
+			call Extreme_Low_Health_Check
+		}
+	} elif playercount 2 {
+		if p2 incombat {
+			if p1 incombat {
+				times 10000 {
+					if p1 incombat {
+						call Check_If_Died
+						sleep .1
+					} else {
+						break
+					}
+				}
+			}
+			if p1 loading {
+				while p1 loading {
+					sleep 2
+				}
+			}
+			if except p1 samezone {
+				except p1 tp p2
+			}
+			if NOT p1:p2 samezone {
+				call Teleport_Main_To_Help_P2
+			} else {
+				p1 tp p2
+			}
+			times 10000 {
+				if NOT p2 incombat {
+					break
+				} else {
+					if NOT except p1 samezone {
+						call Check_If_Died
+						sleep .1
+					} else {
+						call Check_If_Died
+						tp XYZ(0,100000,0)
+						sleep .1
+						tp p2
+						sleep .1
+					}
+				}
+			}
+			times 4 {
+				entitytp health
+				entitytp mana
+			}
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				tp XYZ(0,100000,0)
+			} else {
+				call Quest_Entity_Collect_List
+			}
+			call Extreme_Low_Health_Check
+		}
+	} elif playercount 3 {
+		if p2 incombat {
+			if p1 incombat {
+				times 10000 {
+					if p1 incombat {
+						call Check_If_Died
+						sleep .1
+					} else {
+						break
+					}
+				}
+			}
+			if p1 loading {
+				while p1 loading {
+					sleep 2
+				}
+			}
+			if except p1 samezone {
+				except p1 tp p2
+			}
+			if NOT p1:p2 samezone {
+				call Teleport_Main_To_Help_P2
+			} else {
+				p1 tp p2
+			}
+			times 10000 {
+				if NOT p2 incombat {
+					break
+				} else {
+					if NOT except p1 samezone {
+						call Check_If_Died
+						sleep .1
+					} else {
+						call Check_If_Died
+						tp XYZ(0,100000,0)
+						sleep .1
+						tp p2
+						sleep .1
+					}
+				}
+			}
+			times 4 {
+				entitytp health
+				entitytp mana
+			}
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					tp XYZ(0,100000,0)
+				} else {
+					call Quest_Entity_Collect_List
+				}
+			} else {
+				call Quest_Entity_Collect_List
+			}
+			call Extreme_Low_Health_Check
+		}
+		if p3 incombat {
+			if p1 incombat {
+				times 10000 {
+					if p1 incombat {
+						call Check_If_Died
+						sleep .1
+					} else {
+						break
+					}
+				}
+			}
+			if p1 loading {
+				while p1 loading {
+					sleep 2
+				}
+			}
+			if except p1 samezone {
+				except p1 tp p3
+			}
+			if NOT p1:p3 samezone {
+				call Teleport_Main_To_Help_P3
+			} else {
+				p1 tp p3
+			}
+			times 10000 {
+				if NOT p3 incombat {
+					break
+				} else {
+					if NOT except p1 samezone {
+						call Check_If_Died
+						sleep .1
+					} else {
+						call Check_If_Died
+						tp XYZ(0,100000,0)
+						sleep .1
+						tp p3
+						sleep .1
+					}
+				}
+			}
+			times 4 {
+				entitytp health
+				entitytp mana
+			}
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					tp XYZ(0,100000,0)
+				} else {
+					call Quest_Entity_Collect_List
+				}
+			} else {
+				call Quest_Entity_Collect_List
+			}
+			call Extreme_Low_Health_Check
+		}
+	} elif playercount 4 {
+		if p2 incombat {
+			if p1 incombat {
+				times 10000 {
+					if p1 incombat {
+						call Check_If_Died
+						sleep .1
+					} else {
+						break
+					}
+				}
+			}
+			if p1 loading {
+				while p1 loading {
+					sleep 2
+				}
+			}
+			if except p1 samezone {
+				except p1 tp p2
+			}
+			if NOT p1:p2 samezone {
+				call Teleport_Main_To_Help_P2
+			} else {
+				p1 tp p2
+			}
+			times 10000 {
+				if NOT p2 incombat {
+					break
+				} else {
+					if NOT except p1 samezone {
+						call Check_If_Died
+						sleep .1
+					} else {
+						call Check_If_Died
+						tp XYZ(0,100000,0)
+						sleep .1
+						tp p2
+						sleep .1
+					}
+				}
+			}
+			times 4 {
+				entitytp health
+				entitytp mana
+			}
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						tp XYZ(0,100000,0)
+					} else {
+						call Quest_Entity_Collect_List
+					}
+				} else {
+					call Quest_Entity_Collect_List
+				}
+			} else {
+				call Quest_Entity_Collect_List
+			}
+			call Extreme_Low_Health_Check
+		}
+		if p3 incombat {
+			if p1 incombat {
+				times 10000 {
+					if p1 incombat {
+						call Check_If_Died
+						sleep .1
+					} else {
+						break
+					}
+				}
+			}
+			if p1 loading {
+				while p1 loading {
+					sleep 2
+				}
+			}
+			if except p1 samezone {
+				except p1 tp p3
+			}
+			if NOT p1:p3 samezone {
+				call Teleport_Main_To_Help_P3
+			} else {
+				p1 tp p3
+			}
+			times 10000 {
+				if NOT p3 incombat {
+					break
+				} else {
+					if NOT except p1 samezone {
+						call Check_If_Died
+						sleep .1
+					} else {
+						call Check_If_Died
+						tp XYZ(0,100000,0)
+						sleep .1
+						tp p3
+						sleep .1
+					}
+				}
+			}
+			times 4 {
+				entitytp health
+				entitytp mana
+			}
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						tp XYZ(0,100000,0)
+					} else {
+						call Quest_Entity_Collect_List
+					}
+				} else {
+					call Quest_Entity_Collect_List
+				}
+			} else {
+				call Quest_Entity_Collect_List
+			}
+			call Extreme_Low_Health_Check
+		}
+		if p4 incombat {
+			if p1 incombat {
+				times 10000 {
+					if p1 incombat {
+						call Check_If_Died
+						sleep .1
+					} else {
+						break
+					}
+				}
+			}
+			if p1 loading {
+				while p1 loading {
+					sleep 2
+				}
+			}
+			if except p1 samezone {
+				except p1 tp p4
+			}
+			if NOT p1:p4 samezone {
+				call Teleport_Main_To_Help_P4
+			} else {
+				p1 tp p4
+			}
+			times 10000 {
+				if NOT p4 incombat {
+					break
+				} else {
+					if NOT except p1 samezone {
+						call Check_If_Died
+						sleep .1
+					} else {
+						call Check_If_Died
+						tp XYZ(0,100000,0)
+						sleep .1
+						tp p4
+						sleep .1
+					}
+				}
+			}
+			times 4 {
+				entitytp health
+				entitytp mana
+			}
+			if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						tp XYZ(0,100000,0)
+					} else {
+						call Quest_Entity_Collect_List
+					}
+				} else {
+					call Quest_Entity_Collect_List
+				}
+			} else {
+				call Quest_Entity_Collect_List
+			}
+			call Extreme_Low_Health_Check
+		}
+	}
+}
+block Main_Quest_Handler {
+	call Check_If_Clients_Are_In_Combat
+	call Close_Menus
+	call Extreme_Low_Health_Check
+	if playercount 1 {
+		call Dungeons_And_Broken_Quests_For_P1
+		times 30 {
+			if p1 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p1 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', 'ArrowWindow', 'txtDistance' ] "<center>0</center>" {
+					p1 tp quest
+					call Check_X_Key_Type_For_P1
+					call Check_If_Clients_Are_In_Combat
+				} else {
+					call Check_If_Clients_Are_In_Combat
+					call Quest_Entity_Collect_List
+				}
+				sleep 1
+			} else {
+				return
+			}
+		}
+		if NOT sameplace {
+			p1 tp quest
+		} else { 
+			tp quest
+		}
+		if p1 loading {
+			times 30 {
+				if p1 loading {
+					sleep 1
+				} else {
+					break
+				}
+			}
+		} else {
+			call Check_X_Key_Type_For_P1
+		}
+		call Check_If_Clients_Are_In_Combat
+		call Quest_Follow_Checker_P1
+	} elif playercount 2 {
+		call Dungeons_And_Broken_Quests_For_P2
+		times 30 {
+			if p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', 'ArrowWindow', 'txtDistance' ] "<center>0</center>" {
+					call Check_If_Clients_Are_In_Combat
+					p2 tp quest
+					call Check_X_Key_Type_For_P2
+				} else {
+					call Check_If_Clients_Are_In_Combat
+					call Quest_Entity_Collect_List
+				}
+				sleep 1
+			} else {
+				break
+			}
+		}
+		if NOT sameplace {
+			p2 tp quest
+		} else {
+			if playercount 2 {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					tp quest
+				}
+			}
+		}
+		if p2 loading {
+			times 30 {
+				if p2 loading {
+					sleep 1
+				} else {
+					break
+				}
+			}
+		} else {
+			call Check_X_Key_Type_For_P2
+		}
+		call Check_If_Clients_Are_In_Combat
+		call Quest_Follow_Checker_P2
+	} elif playercount 3 {
+		call Dungeons_And_Broken_Quests_For_P2
+		times 30 {
+			if p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', 'ArrowWindow', 'txtDistance' ] "<center>0</center>" {
+					call Check_If_Clients_Are_In_Combat
+					p2 tp quest
+					call Check_X_Key_Type_For_P2
+				} else {
+					call Check_If_Clients_Are_In_Combat
+					call Quest_Entity_Collect_List
+				}
+				sleep 1
+			} else {
+				break
+			}
+		}
+		if NOT sameplace {
+			p2 tp quest
+		} else {
+			if playercount 3 {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						tp quest
+					}
+				}
+			}
+		}
+		if p2 loading {
+			times 30 {
+				if p2 loading {
+					sleep 1
+				} else {
+					break
+				}
+			}
+		} else {
+			call Check_X_Key_Type_For_P2
+		}
+		call Check_If_Clients_Are_In_Combat
+		call Quest_Follow_Checker_P2
+		call Dungeons_And_Broken_Quests_For_P3
+		times 30 {
+			if p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', 'ArrowWindow', 'txtDistance' ] "<center>0</center>" {
+					call Check_If_Clients_Are_In_Combat
+					p3 tp quest
+					call Check_X_Key_Type_For_P3
+				} else {
+					call Check_If_Clients_Are_In_Combat
+					call Quest_Entity_Collect_List
+				}
+				sleep 1
+			} else {
+				break
+			}
+		}
+		if NOT sameplace {
+			p3 tp quest
+		} else {
+			if playercount 3 {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						tp quest
+					}
+				}
+			}
+		}
+		if p3 loading {
+			times 30 {
+				if p3 loading {
+					sleep 1
+				} else {
+					break
+				}
+			}
+		} else {
+			call Check_X_Key_Type_For_P3
+		}
+		call Check_If_Clients_Are_In_Combat
+		call Quest_Follow_Checker_P3
+	} elif playercount 4 {
+		call Dungeons_And_Broken_Quests_For_P2
+		times 30 {
+			if p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', 'ArrowWindow', 'txtDistance' ] "<center>0</center>" {
+					call Check_If_Clients_Are_In_Combat
+					p2 tp quest
+					call Check_X_Key_Type_For_P2
+				} else {
+					call Check_If_Clients_Are_In_Combat
+					call Quest_Entity_Collect_List
+				}
+				sleep 1
+			} else {
+				break
+			}
+		}
+		if NOT sameplace {
+			p2 tp quest
+		} else {
+			if playercount 4 {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						if NOT p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+							tp quest
+						}
+					}
+				}
+			}
+		}
+		if p2 loading {
+			times 30 {
+				if p2 loading {
+					sleep 1
+				} else {
+					break
+				}
+			}
+		} else {
+			call Check_X_Key_Type_For_P2
+		}
+		call Check_If_Clients_Are_In_Combat
+		call Quest_Follow_Checker_P2
+		call Dungeons_And_Broken_Quests_For_P3
+		times 30 {
+			if p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', 'ArrowWindow', 'txtDistance' ] "<center>0</center>" {
+					call Check_If_Clients_Are_In_Combat
+					p3 tp quest
+					call Check_X_Key_Type_For_P3
+				} else {
+					call Check_If_Clients_Are_In_Combat
+					call Quest_Entity_Collect_List
+				}
+				sleep 1
+			} else {
+				break
+			}
+		}
+		if NOT sameplace {
+			p3 tp quest
+		} else {
+			if playercount 4 {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						if NOT p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+							tp quest
+						}
+					}
+				}
+			}
+		}
+		if p3 loading {
+			times 30 {
+				if p3 loading {
+					sleep 1
+				} else {
+					break
+				}
+			}
+		} else {
+			call Check_X_Key_Type_For_P3
+		}
+		call Check_If_Clients_Are_In_Combat
+		call Quest_Follow_Checker_P3
+		call Dungeons_And_Broken_Quests_For_P4
+		times 30 {
+			if p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+				if NOT p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', 'ArrowWindow', 'txtDistance' ] "<center>0</center>" {
+					call Check_If_Clients_Are_In_Combat
+					p4 tp quest
+					call Check_X_Key_Type_For_P4
+				} else {
+					call Check_If_Clients_Are_In_Combat
+					call Quest_Entity_Collect_List
+				}
+				sleep 1
+			} else {
+				break
+			}
+		}
+		if NOT sameplace {
+			p4 tp quest
+		} else {
+			if playercount 4 {
+				if NOT p2 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+					if NOT p3 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+						if NOT p4 windowtext [ 'WorldView', 'windowHUD', 'QuestHelperHud', 'ElementWindow', '', 'txtGoalName' ] contains "collect" {
+							tp quest
+						}
+					}
+				}
+			}
+		}
+		if p4 loading {
+			times 30 {
+				if p4 loading {
+					sleep 1
+				} else {
+					break
+				}
+			}
+		} else {
+			call Check_X_Key_Type_For_P4
+		}
+		call Check_If_Clients_Are_In_Combat
+		call Quest_Follow_Checker_P4
+	}
+	call Check_If_Clients_Are_In_Combat
+}
+
+call Main_Quest_Handler
+

@@ -1,18 +1,8 @@
 {
   "zone": "Marleybone",
   "world": "Marleybone",
-  "count": 14,
+  "count": 17,
   "bots": [
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "Marleybone",
-      "world": "Marleybone",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/Marleybone/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Marleybone Main Quest Tree.txt"
-    },
     {
       "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
       "zone": "Marleybone",
@@ -32,6 +22,16 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/Marleybone/ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot] - MarleyboneMainQuestTreeP1-Client.txt"
+    },
+    {
+      "name": "Cantrip Chest",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/Marleybone/Cantrip Chest.txt"
     },
     {
       "name": "Jacques the Scratcher. (Rank 1-4 Spellements)",
@@ -74,6 +74,46 @@
       "path": "bots/Marleybone/Marleybone Zeke bot.txt"
     },
     {
+      "name": "Monster ( COMPLETED)",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Marleybone/Monster ( COMPLETED).txt"
+    },
+    {
+      "name": "Old Smokey",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/Old Smokey.txt"
+    },
+    {
+      "name": "Scrap Iron",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Marleybone/Scrap Iron.txt"
+    },
+    {
+      "name": "Smogger",
+      "zone": "Marleybone",
+      "world": "Marleybone",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Marleybone/Smogger.txt"
+    },
+    {
       "name": "Spike the Crusher and Meowiarty Bot (Solo)",
       "zone": "Marleybone",
       "world": "Marleybone",
@@ -112,16 +152,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Marleybone/Tier 1-4 Spellements - Jacques.txt"
-    },
-    {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

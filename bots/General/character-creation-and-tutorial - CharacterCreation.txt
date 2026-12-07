@@ -1,0 +1,84 @@
+###deimos_expertmode
+# @name: character-creation-and-tutorial - CharacterCreation
+# @zone: General
+# @author: Discord: Mon
+# @format: expertmode
+# @clients: == 1
+
+block TutorialAndUnicornWay {
+    if inzone WizardCity/Tutorial_Exterior {
+        clickwindow ['TutorialWindow', 'DialogWindow', 'SkipButton']
+        sleep 1
+        clickwindow ['WorldView', 'MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+        waitforzonechange completion
+    }
+    if inzone WizardCity/Interiors/WC_Headmistress_House {
+        tp XYZ(-324.774, 168.946, 0.000)
+        sleep 1
+        if windowvisible ['WorldView', 'NPCRangeWin'] {
+            sendkey X, 0.1
+            times 5 {
+                  sendkey SPACEBAR, 0.1
+                  sleep 0.2
+                }
+            }
+        waitforzonechange completion
+        }
+    if inzone WizardCity/WC_Streets/WC_Unicorn {
+        waitforfree
+        sleep 1
+        if windowvisible ['WorldView', 'wndDialogMain'] {
+            times 4 {
+                sendkey SPACEBAR, 0.1
+                sleep 0.2
+            }
+        }
+        sleep 3
+        if windowvisible ['WorldView', 'wndDialogMain'] {
+            sendkey SPACEBAR, 0.1
+            sleep 0.2
+        }
+        until windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+            sendkey ESC, 0.1
+            sleep 1
+        }
+        clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton' ]
+        sleep 5
+    }
+}
+
+
+block CharacterCreation {
+    if windowdisabled ['WorldView', 'mainWindow', 'btnNew'] {
+        return
+    } else {
+        clickwindow ['WorldView', 'mainWindow', 'btnNew']
+    }
+    sleep 0.2
+    times 12 {
+        sendkey SPACEBAR, 0.1
+        sleep 0.1
+    }
+    sleep 0.2
+    clickwindow ['WorldView', 'ClassSelectWindow', 'ControlSprite', 'SkipButton']
+    sleep 0.2
+    clickwindow ['WorldView', 'ClassSelectWindow', 'ControlSprite', 'SelectFireButton']
+    sleep 0.2
+    clickwindow ['WorldView', 'ClassSelectWindow', 'ControlSprite', 'OKButton']
+    sleep 0.2
+    clickwindow ['WorldView', 'CreationFeatureDialogWindow', 'sprtDialogBG', 'NextButton']
+    sleep 0.2
+    sendkey SPACEBAR, 0.1
+    sendkey SPACEBAR, 0.1
+    sleep 0.2
+    clickwindow ['WorldView', 'PostCreationFeatureDialogWindow', 'sprtDialogBG', 'NextButton']
+    sleep 0.2
+    clickwindow ['WorldView', '', 'ControlSprite', 'DoneButton']
+    sleep 3
+    clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+    waitforzonechange completion
+}
+    
+    
+call TutorialAndUnicornWay
+call CharacterCreation

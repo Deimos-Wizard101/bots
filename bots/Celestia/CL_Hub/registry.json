@@ -1,7 +1,7 @@
 {
   "zone": "Celestia/CL_Hub",
   "world": "Celestia",
-  "count": 6,
+  "count": 7,
   "bots": [
     {
       "name": "[P1 Only + Scale] Big Salgio (BOSS) - All Schools Ranks 3-7 Spellements - Celestia - The Chancel (Sigil)",
@@ -42,6 +42,16 @@
       "clients": "> 3",
       "description": "",
       "path": "bots/Celestia/CL_Hub/Tempus stormfist SCALED - stormfist 3scale TESTED.txt"
+    },
+    {
+      "name": "Trial of the Spheres (Mithraya)",
+      "zone": "Celestia/CL_Hub",
+      "world": "Celestia",
+      "author": "Discord: Kevin",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/Celestia/CL_Hub/Trial of the Spheres (Mithraya).txt"
     },
     {
       "name": "Trial of the Spheres Bot (Level Scaled)",

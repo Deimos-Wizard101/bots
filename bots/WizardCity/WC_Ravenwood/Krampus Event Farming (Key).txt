@@ -1,0 +1,142 @@
+###deimos_expertmode
+# @name: Krampus Event Farming (Key)
+# @zone: WizardCity/WC_Ravenwood
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: >= 1
+
+##### BLOCKS #####
+
+block Delay {
+    sleep 2
+}
+
+block Load {
+    # Wait for loading screen to appear
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    # Wait for loading screen to finish
+    while any loading {
+        sleep 0.1
+    }
+
+    # Verify UI is ready by checking EasyChat tooltip
+    until windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+        sleep 0.1
+    }
+
+    # Hover over spellbook to reset cursor state
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+block Recover {
+   
+	# Collect Mana Wisps until all characters exceed 80% Mana
+    if any manabelow 10%  {
+        any usepotion 
+    }
+
+    call Delay
+}
+
+block Sigil {
+    # Abort if any character is not in WizardCity/WC_Ravenwood
+    if not inzone WizardCity/WC_Ravenwood {
+        print " All wizards not in WizardCity/WC_Ravenwood!"
+        kill
+    }
+
+    # Position characters until sigil interaction window appears
+    until windowvisible ['WorldView', 'NPCRangeWin', 'imgPortrait'] {
+        tp XYZ(5201.665, 1973.623, -28.976)
+        call Delay
+        minustp XYZ(0, 0, 500)
+        call Delay
+	tp XYZ(5201.665, 1973.623, -28.976)
+    }
+
+ 	# Activate sigil to enter dungeon
+    while windowvisible ['WorldView', 'NPCRangeWin', 'imgPortrait'] {
+	minustp XYZ(0, 0, 500)
+        sleep 0.5
+	tp XYZ(5201.665, 1973.623, -28.976)
+	call Delay
+        sendkey X,1
+        call Delay
+    }
+
+    # Wait for dungeon load
+   sleep 11
+   call Load
+   }
+
+block Check {
+	loop {
+if sameplace {
+   if inzone WizardCity/WC_Ravenwood {
+	restartbot
+	} else {
+	break
+	}
+} else {
+	break 
+}
+}
+if not sameplace {
+    print not in the same place, attempting to fix 
+            
+       if any inzone WizardCity/Interiors/WC_Krampus_LandingZone {
+       waitforwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       call Delay
+       clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       sleep 8
+       call Load
+    }
+        if not any inzone WizardCity/Interiors/WC_Krampus_LandingZone {
+         waitforwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       call Delay
+       clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       sleep 8
+       call Load
+    }
+    print clients are free and together 
+    restartbot
+}
+}
+
+block Dungeon {
+
+tp XYZ(-750.010, 10.889, 9.581)
+call Delay
+if any windowvisible ['WorldView', 'NPCRangeWin', 'imgPortrait'] {
+any sendkey X,1 
+call Load
+}
+tp XYZ(-397.006, 39.624, 9.581)
+call Load
+tp XYZ(-750.010, 10.889, 9.581)
+call Load
+tp XYZ(178.931, 619.956, 89.110)
+sleep 0.25
+entitytp WC_GoldSkeletonKey_Krampus
+waitforcombat completion
+call Delay
+tp XYZ(-1361.847, 686.117, 1.502)
+call Delay 
+call Load
+tp XYZ(-71.193, 1847.930, -27.992)
+call Delay
+call Load
+}
+
+########BOT#############
+call Sigil
+call Check
+call Dungeon
+call Recover

@@ -1,0 +1,268 @@
+###deimos_expertmode
+# @name: State Wing (COMPLETED) - StateWing CM
+# @zone: Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: > 4
+
+##### SETTINGS #####
+# Boolean toggles (True / False, case-sensitive)
+
+# Enable Challenge Mode
+setvar ChallengeMode = True
+
+# Scales Player 1
+setvar ScaleP1 = False
+
+# Scales Player 2
+setvar ScaleP2 = False
+
+# Scales Player 3
+setvar ScaleP3 = False
+
+# Scales Player 4
+setvar ScaleP4 = False
+
+##### BLOCKS #####
+
+block Delay {
+    sleep 2
+}
+
+block Load {
+    # Wait for loading screen to appear
+    times 100 {
+        if any loading {
+            break
+        } else {
+            sleep 0.1
+        }
+    }
+
+    # Wait for loading screen to finish
+    while any loading {
+        sleep 0.1
+    }
+
+    # Verify UI is ready by checking EasyChat tooltip
+    until windowtext ['ToolTipContainer', 'ToolTipText'] "right-click on a phrase to add to/remove from favorites" {
+        cursorwindow ['WorldView', 'windowQuickChat', 'btnRadialQuickChat']
+        sleep 0.1
+    }
+
+    # Hover over spellbook to reset cursor state
+    cursorwindow ['WorldView', 'windowHUD', 'btnSpellbook']
+}
+
+
+block Recover {
+    # Collect Mana Wisps until all characters exceed 80% Mana
+    if any manabelow 10%  {
+        any usepotion 
+    }
+
+    call Delay
+}
+
+
+block Check {
+	loop {
+if sameplace {
+   if inzone Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard {
+	restartbot
+	} else {
+	break
+	}
+} else {
+	break 
+}
+}
+if not sameplace {
+    print not in the same place, attempting to fix 
+            
+       if any inzone Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard {
+       waitforwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       call Delay
+       clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       sleep 8
+       call Load
+    }
+        if not any inzone Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard {
+         waitforwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       call Delay
+       clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+       sleep 8
+       call Load
+    }
+    print clients are free and together 
+    restartbot
+}
+}
+
+block Exit {
+    # Exit dungeon and return to Barkingham Hub
+ waitforcombat completion
+call Load
+ clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+ call Delay
+ call Load
+}
+
+block Sigil {
+    # Abort if any character is not in Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard
+    if not inzone Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard {
+        print "All characters not in Marleybone/G14_Gauntlet/MB_Z01_BarkinghamCourtyard!"
+        kill
+    }
+
+    # Position characters until sigil interaction window appears
+    until windowvisible ['WorldView','NPCRangeWin','imgBackground','TeamUpButton'] {
+        tp XYZ(2478.646, -4013.142, -4823.624)
+        call Delay
+        minustp XYZ(0, 0, 500)
+        call Delay
+	tp XYZ(2478.646, -4013.142, -4823.624)
+    }
+
+ 	# Activate sigil to enter dungeon
+    while windowvisible ['WorldView','NPCRangeWin','imgBackground','TeamUpButton'] {
+	minustp XYZ(0, 0, 500)
+        sleep 0.5
+	tp XYZ(2478.646, -4013.142, -4823.624)
+	call Delay
+	
+
+    # Toggle Challenge Mode if enabled
+    if ChallengeMode = True {
+        clickwindow ['WorldView', 'NPCRangeWin', 'sigilModeToggleButton']
+        call Delay
+    }
+        sendkey X,1
+        call Delay
+    }
+
+    # Wait for dungeon load
+   sleep 11
+   call Load
+   }
+
+block StateWing {
+if ScaleP1 = True {
+if not p1 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p1 entitytp MB-SCOT-SCALING
+        call Delay
+    }
+p1 sendkey X, 1
+call Delay
+p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+call Delay
+}
+}
+
+if ScaleP2 = True {
+if not p2 windowvisible  ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+until p2 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p2 entitytp MB-SCOT-SCALING
+        call Delay
+    }
+p2 sendkey X, 1
+call Delay
+p2 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+call Delay
+}
+}
+
+if ScaleP3 = True {
+if not p3 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+until p3 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p3 entitytp MB-SCOT-SCALING
+        call Delay
+    }
+
+p3 sendkey X, 1
+call Delay
+p3 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+call Delay
+}    
+}
+if ScaleP4 = True {
+if not p4 windowvisible  ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+until p4 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground'] {
+        p4 entitytp MB-SCOT-SCALING
+        call Delay
+    }
+p4 sendkey X, 1
+call Delay
+p4 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+call Delay
+}
+}
+
+until incombat {
+        p1 entitytp G14-BP-CorruptedYeomen
+	sleep 0.25
+	p2 entitytp G14-BP-CorruptedYeomen 
+	sleep 0.25
+	p3 entitytp G14-BP-CorruptedYeomen 
+	sleep 0.25
+	p4 entitytp G14-BP-CorruptedYeomen 
+        
+    }
+waitforcombat completion
+call Delay
+waitforfree
+walkto XYZ(566.374, 1000.531, 0.200)
+waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+call Delay
+sendkey X, 1
+call Delay
+waitforfree
+except p1 walkto XYZ(15.927, 1660.275, 0.200)
+call Delay
+p1 walkto XYZ(15.927, 1660.275, 0.200)
+call Load
+waitforfree
+until incombat {
+        p1 entitytp G14-BP-RatMagician
+	sleep 0.25
+	p2 entitytp G14-BP-RatMagician 
+	sleep 0.25
+	p3 entitytp G14-BP-RatMagician 
+	sleep 0.25
+	p4 entitytp G14-BP-RatMagician 
+    }
+waitforcombat completion
+call Delay
+waitforfree
+except p1 tp XYZ(26.617, 1562.489, 0.200)
+call Delay
+p1 tp XYZ(26.617, 1562.489, 0.200)
+call Delay
+call Load
+until incombat {
+      
+	p1 entitytp G14-BP-Thug-RightHand 
+	sleep 0.25
+	p2 entitytp G14-BP-Thug-RightHand 
+	sleep 0.25
+	p3 entitytp G14-BP-Thug-RightHand 
+	sleep 0.25
+	p4 entitytp G14-BP-Thug-RightHand  
+	
+    }
+}
+
+
+##### MAIN #####
+loop {
+    # Enter dungeon via sigil
+    call Sigil
+    call Check
+  
+
+    # Execute State Wing
+    call StateWing
+    call Exit
+    call Recover
+}

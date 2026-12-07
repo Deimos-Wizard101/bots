@@ -1,0 +1,231 @@
+###deimos_expertmode
+# @name: azoth-scout-replenishing-happiness - AzothPepperFarmer
+# @zone: General
+# @author: Discord: Mon
+# @format: expertmode
+# @clients: == 1
+
+# KEMBAALUNG VILLAGE AZOTH/HATCH PEPPER FARMER
+# LAST UPDATED 12/5/2025
+# CREDITS TO SYRUP FOR THE BASE OF THE BOT
+# CREDITS TO KAMARJ FOR CHARACTER SWAP
+# CREDITS TO MON FOR HELP AND FEEDBACK
+# PLEASE REPORT ANY ERRORS
+# INSTRUCTIONS:
+# DIALOGUE ON BEFORE YOU RUN THE BOT!
+# YOU MUST CHANGE until windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" TO ALL YOUR WIZARD NAMES AT THE BOTTOM
+# COMMENT OUT THE LINES AT THE BOTTOM IF YOU ARE NOT USING 7/7 WIZARDs.
+# REFEEDS AFTER EACH RUN (it uses 4th slot of snacks by default - see the comments under BLOCK FEEDER if you want to change it)
+# HAVE YOUR SCOUT/HATCH PEPPER PETS EQUIPPED 
+# THE PET TALENT BAR SHOULD BE CLOSED
+# ALL CHARACTERS MUST BE IN KEMBAALUNG VILLAGE
+# IT DOES HAVE PLAYER DETECTION, IT AVOIDS GOING INTO DUNGEON WHEN OTHER PEOPLE ARE AROUND, BUT GO TO EMPTY REALMS YOURSELF, OTHERWISE YOU WILL STAY THERE FOREVER.
+# MAKE SURE YOUR DEIMOS CLIENT IS HOOKED, START THE BOT IN CHARACTER SELECTION
+
+block loader {
+    until p1 windowvisible [ 'WorldView', 'mainWindow', 'btnOptions' ] {
+        sleep .1
+    }
+    sleep .5
+    p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'OkButton' ]
+}
+
+block feeder {
+    p1 waitforpath ['WorldView', 'windowHUD', 'PetSystemButton']
+    p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+    p1 waitforpath ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+    p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'FeedPetButton']
+    p1 waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard3'] #YOU CAN CHANGE 'chkSnackCard4' FROM 0 - 4 TO USE ANY OF THE 5 SNACK SLOTS
+    p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'wndBkgBottom', 'wndCards', 'chkSnackCard3']  #YOU CAN CHANGE 'chkSnackCard4' FROM 0 - 4 TO USE ANY OF THE 5 SNACK SLOTS
+    p1 waitforpath ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+    p1 clickwindow ['WorldView', 'PetFeedForHappinessWindow', 'FeedStackOfSnacksButton']
+    p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton']
+}
+
+block dungeon {
+    p1 waitforfree
+    sleep 1
+    if NOT p1 hasxyz XYZ(10000, 1000, 1000) {
+        p1 tp XYZ(10000, 1000, 1000)
+    }
+    sleep 1 
+    until p1 hasxyz XYZ(3815.999, -11567.999, 3738.932) {
+        p1 tp XYZ(3815.999, -11567.999, 3738.932)
+    }
+    sleep 1
+    until NOT p1 inrange "player object" {
+        sleep 1
+    }
+    if p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+        sleep 1
+        times 5 {
+            sendkey X, 0.1
+        }
+        } else {
+            p1 tp XYZ(10000, 1000, 1000)
+            sleep 0.5
+            p1 tp XYZ(3815.999, -11567.999, 3738.932)
+            call dungeon
+            return
+    }
+    print Entering the dungeon
+    sendkey X, 0.1 # failsafe
+    until p1 loading {
+        if NOT p1 inrange "player object" {
+            sleep 1
+        } else {
+            sendkey W, 0.1
+            print Player in range, avoiding
+            sleep 0.5
+            call dungeon
+            return
+        }
+    }
+    sleep 3
+    waitforfree
+    print Inside the dungeon, looking for reagents.
+    until p1 hasxyz XYZ(-681.249, -768.806, -500.000) { 
+        p1 tp XYZ(-681.249, -768.806, -500.000)
+    }
+    sleep 1
+    if p1 windowvisible ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton'] {
+        times 10 {
+            p1 clickwindow ['WorldView', 'windowHUD', 'PetSystemButton', 'PetButtonLayout', 'UsePetPowerButton']
+        }
+        print Grabbing the reagent
+    } else {
+        print No reagent present, resetting
+        p1 sendkey ESC, .1
+        p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton' ]
+        sleep 4
+        p1 sendkey ENTER, 0.1
+        times 10 {
+            sleep 1 
+            if p1 windowvisible ['WorldView', 'mainWindow', 'btnPlay'] {
+                break
+            }
+        }
+        times 3 {
+            p1 clickwindow ['WorldView', 'mainWindow', 'btnPlay']
+        }
+        call dungeon
+        return
+    }
+    sleep 4
+    call feeder
+    print Feeding the pet
+    until p1 windowvisible [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'VideoOptions' ] {
+        p1 sendkey ESC, .1
+    }
+    sleep 1
+    p1 clickwindow [ 'WorldView', 'DeckConfiguration', 'SettingPage', 'QuitButton' ]
+    sleep 2
+    p1 sendkey ENTER, 0.1
+    call loader
+}
+
+block FirstWizard {
+    until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+        p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+        times 6 { 
+            sendkey TAB 
+        }
+        p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+        p1 sendkey TAB
+    }
+    p1 sendkey ENTER
+    print Loading first wizard
+    call dungeon
+}
+
+block SecondWizard {
+    until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+        p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+        times 6 { 
+            sendkey TAB 
+        }
+        p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+        p1 sendkey TAB
+    }
+    p1 sendkey ENTER
+    print Loading second wizard
+    call dungeon
+}
+
+block ThirdWizard {
+    until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+        p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+        times 6 { 
+            sendkey TAB 
+        }
+        p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+        p1 sendkey TAB
+    }
+    p1 sendkey ENTER
+    print Loading third wizard
+    call dungeon
+}
+
+block FourthWizard {
+    until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+        p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+        times 6 { 
+            sendkey TAB 
+        }
+        p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+        p1 sendkey TAB
+    }
+    p1 sendkey ENTER
+    print Loading fourth wizard
+    call dungeon
+}
+
+block FifthWizard {
+    until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+        p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+        times 6 { 
+            sendkey TAB 
+        }
+        p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+        p1 sendkey TAB
+    }
+    p1 sendkey ENTER
+    print Loading fifth wizard
+    call dungeon
+}
+
+block SixthWizard {
+    until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+        p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+        times 6 { 
+            sendkey TAB 
+        }
+        p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+        p1 sendkey TAB
+    }
+    p1 sendkey ENTER
+    print Loading sixth wizard
+    call dungeon
+}
+
+block SeventhWizard {
+    until p1 windowtext ['WorldView', 'mainWindow', 'sprBanner', 'txtName'] contains "CHARNAME" {
+        p1 clickwindow ['WorldView', 'mainWindow', 'RightClassRoomButton']
+        times 6 { 
+            sendkey TAB 
+        }
+        p1 clickwindow ['WorldView', 'mainWindow', 'LeftClassRoomButton']
+        p1 sendkey TAB
+    }
+    p1 sendkey ENTER
+    print Loading seventh wizard
+    call dungeon
+}
+
+call FirstWizard
+call SecondWizard
+call ThirdWizard
+call FourthWizard
+call FifthWizard
+call SixthWizard
+call SeventhWizard

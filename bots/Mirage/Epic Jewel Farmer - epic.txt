@@ -1,0 +1,28 @@
+# @name: Epic Jewel Farmer - epic
+# @zone: Mirage
+# @author: Discord: ♱
+# @format: bot
+# @clients: > 4
+
+mass tp XYZ(1871.262, -2520.649, 2.524)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.1
+sleep 0.5
+mass sendkey X, 0.1
+mass waitforzonechange completion
+mass tp closestmob
+mass waitforcombat completion
+mass waitforfree
+mass entitytp Mana
+sleep 0.5
+mass tp XYZ(16.572, 13.181, 2.524)
+p1 walkto XYZ(4.084, 502.086, 2.524)
+p1 waitforzonechange completion
+p2 walkto XYZ(4.084, 502.086, 2.524)
+p2 waitforzonechange completion
+p3 walkto XYZ(4.084, 502.086, 2.524)
+p3 waitforzonechange completion
+p4 walkto XYZ(4.084, 502.086, 2.524)
+p4 waitforzonechange completion

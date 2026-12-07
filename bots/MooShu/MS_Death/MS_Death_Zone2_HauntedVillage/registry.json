@@ -1,7 +1,7 @@
 {
   "zone": "MooShu/MS_Death/MS_Death_Zone2_HauntedVillage",
   "world": "MooShu",
-  "count": 1,
+  "count": 2,
   "bots": [
     {
       "name": "Oyotomi Auto Farming Bot (Storm Elegant Hat Stitch)",
@@ -12,6 +12,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/MooShu/MS_Death/MS_Death_Zone2_HauntedVillage/Oyotomi Auto Farming Bot (Storm Elegant Hat Stitch).txt"
+    },
+    {
+      "name": "Oyotomi the Defiler",
+      "zone": "MooShu/MS_Death/MS_Death_Zone2_HauntedVillage",
+      "world": "MooShu",
+      "author": "Discord: jeff",
+      "format": "expertmode",
+      "clients": "> 1",
+      "description": "",
+      "path": "bots/MooShu/MS_Death/MS_Death_Zone2_HauntedVillage/Oyotomi the Defiler.txt"
     }
   ]
 }

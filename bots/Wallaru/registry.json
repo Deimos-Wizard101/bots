@@ -1,8 +1,18 @@
 {
   "zone": "Wallaru",
   "world": "Wallaru",
-  "count": 12,
+  "count": 20,
   "bots": [
+    {
+      "name": "Cantrip Chest Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/Wallaru/Cantrip Chest Wallaru.txt"
+    },
     {
       "name": "Cantrip Wallaru",
       "zone": "Wallaru",
@@ -44,6 +54,56 @@
       "path": "bots/Wallaru/Cantrip Wallaru - message.txt"
     },
     {
+      "name": "Crash the Bandit Coot",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Wallaru/Crash the Bandit Coot.txt"
+    },
+    {
+      "name": "Dreamstone Farmer - Dreamstone2.0",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Wallaru/Dreamstone Farmer - Dreamstone2.0.txt"
+    },
+    {
+      "name": "Fleets",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Wallaru/Fleets.txt"
+    },
+    {
+      "name": "Freddie Kroaker - freddie",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Wallaru/Freddie Kroaker - freddie.txt"
+    },
+    {
+      "name": "Freddie Kroaker - freddy",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Wallaru/Freddie Kroaker - freddy.txt"
+    },
+    {
       "name": "Golden Coffee Table Farming Bot (Housing Item)",
       "zone": "Wallaru",
       "world": "Wallaru",
@@ -52,6 +112,26 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Wallaru/Golden Coffee Table Farming Bot (Housing Item).txt"
+    },
+    {
+      "name": "Monquistan Embassay",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Wallaru/Monquistan Embassay.txt"
+    },
+    {
+      "name": "Mr. Montgomery",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 4",
+      "description": "",
+      "path": "bots/Wallaru/Mr. Montgomery.txt"
     },
     {
       "name": "Solo Crash the Bandit Coot Farm",
@@ -84,6 +164,16 @@
       "path": "bots/Wallaru/UPDATED Feb, 2nd All my useful scripts - Template cantrip.txt"
     },
     {
+      "name": "Wallaru",
+      "zone": "Wallaru",
+      "world": "Wallaru",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Wallaru/Wallaru.txt"
+    },
+    {
       "name": "Wallaru ZekeEloise Bot",
       "zone": "Wallaru",
       "world": "Wallaru",
@@ -92,16 +182,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Wallaru/Wallaru ZekeEloise Bot.txt"
-    },
-    {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

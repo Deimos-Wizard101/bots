@@ -1,7 +1,7 @@
 {
   "zone": "Polaris",
   "world": "Polaris",
-  "count": 7,
+  "count": 8,
   "bots": [
     {
       "name": "Moros Auto Farmer",
@@ -12,6 +12,16 @@
       "clients": "> 4",
       "description": "",
       "path": "bots/Polaris/Moros Auto Farmer.txt"
+    },
+    {
+      "name": "Polaris",
+      "zone": "Polaris",
+      "world": "Polaris",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Polaris/Polaris.txt"
     },
     {
       "name": "Polaris Spellements Cantrip Automatic",

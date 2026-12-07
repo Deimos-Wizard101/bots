@@ -1,0 +1,130 @@
+# @name: gardening-quests - Gardening Quest Khrysalis
+# @zone: General
+# @author: Discord: adam
+# @format: bot
+# @clients: >= 1
+
+# Start in Bastion
+mass tp XYZ(-489.60772705078125, -6420.16650390625, -159.70001220703125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ["WorldView", "NPCServicesWin", "ControlSprite", "optionsLayout", "NPCServicesOptionWindow", "OptionButton"]
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(6546.873046875, -1699.31689453125, 377.28936767578125)
+sleep 1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-15808.9208984375, -16208.8310546875, 360.81610107421875)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(-18513.8984375, -17709.73828125, 359.64947509765625)
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-654.7171630859375, -4750.724609375, 39.02276611328125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(1397.4617919921875, -6997.767578125, 1.1463623046875)
+mass waitforcombat completion
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+mass tp XYZ(-125.46453094482422, -2284.255615234375, -0.33880615234375)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-15910.0166015625, -20150.5234375, 360.8160705566406)
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 2
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(-2666.5859375, -2142.09130859375, -14.7747802734375) # need to defeat 5 flamelegs
+mass waitforcombat completion
+mass sendkey A, 0.1
+sleep 0.5
+mass walkto XYZ(-2666.5859375, -2142.09130859375, -14.7747802734375)
+mass sendkey W, 0.1
+sleep 0.5
+mass waitforfree
+sleep 1
+mass walkto XYZ(-2666.5859375, -2142.09130859375, -14.7747802734375)
+sleep 1
+mass waitforcombat completion
+mass sendkey A, 0.1
+sleep 0.5
+mass walkto XYZ(-2666.5859375, -2142.09130859375, -14.7747802734375)
+mass sendkey W, 0.1
+sleep 0.5
+mass waitforfree
+sleep 1
+mass walkto XYZ(-2666.5859375, -2142.09130859375, -14.7747802734375)
+sleep 1
+mass waitforcombat completion
+mass tp XYZ(-15813.4814453125, -20237.470703125, 360.8160705566406)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 2
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass sendkey END, 0.1
+mass waitforzonechange completion
+sleep 1
+mass walkto XYZ(-80.94882202148438, -6529.7529296875, -159.70001220703125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass tp XYZ(-7161.92822265625, -4144.65673828125, 482.0235290527344)
+mass waitforzonechange completion
+sleep 1
+mass tp XYZ(-2719.75146484375, -7062.77099609375, 5.000030517578125)
+sleep 1
+mass sendkey X, 0.1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+sleep 1
+mass clickwindow ['WorldView', 'wndDialogMain', 'btnRight']
+kill

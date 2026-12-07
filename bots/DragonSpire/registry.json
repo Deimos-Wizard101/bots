@@ -1,18 +1,8 @@
 {
   "zone": "DragonSpire",
   "world": "DragonSpire",
-  "count": 26,
+  "count": 32,
   "bots": [
-    {
-      "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
-      "zone": "DragonSpire",
-      "world": "DragonSpire",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/DragonSpire/(EXPERTMODE) Arc 1 Main Quest Tree Bots - EXPERTMODE Dragonspyre Main Quest Tree.txt"
-    },
     {
       "name": "ARC 1 Main Quest Tree Bot [P1 + Mass + Ultimate Bot]",
       "zone": "DragonSpire",
@@ -34,6 +24,26 @@
       "path": "bots/DragonSpire/Ascendant Staff - Gurtok Firebender.txt"
     },
     {
+      "name": "Cantrip Chest Dragonspyre",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 3",
+      "description": "",
+      "path": "bots/DragonSpire/Cantrip Chest Dragonspyre.txt"
+    },
+    {
+      "name": "Dragonspyre",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/DragonSpire/Dragonspyre.txt"
+    },
+    {
       "name": "Dragonspyre- Zeke Bot",
       "zone": "DragonSpire",
       "world": "DragonSpire",
@@ -42,6 +52,36 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/DragonSpire/Dragonspyre- Zeke Bot.txt"
+    },
+    {
+      "name": "Labyrinth Reagents",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/DragonSpire/Labyrinth Reagents.txt"
+    },
+    {
+      "name": "Loremaster - lore",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/Loremaster - lore.txt"
+    },
+    {
+      "name": "Loremaster - loremastertcfarmer",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/Loremaster - loremastertcfarmer.txt"
     },
     {
       "name": "Malistaire Skip AFK bot (Dragonspyre 1 - 4)",
@@ -92,6 +132,36 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/DragonSpire/Mushoo finished required.( lv 35-40 ) Arc 1 (elemental) spellments Farm.txt"
+    },
+    {
+      "name": "Nebryx",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/DragonSpire/Nebryx.txt"
+    },
+    {
+      "name": "Sea Lord - sealord",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/DragonSpire/Sea Lord - sealord.txt"
+    },
+    {
+      "name": "Sea Lord - sealordspelles",
+      "zone": "DragonSpire",
+      "world": "DragonSpire",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/DragonSpire/Sea Lord - sealordspelles.txt"
     },
     {
       "name": "Spellements Rank 2-6 (Boss Farming)",
@@ -232,16 +302,6 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/DragonSpire/Zarathax bot - Zarathax Bot.txt"
-    },
-    {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

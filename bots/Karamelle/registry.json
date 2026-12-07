@@ -1,7 +1,7 @@
 {
   "zone": "Karamelle",
   "world": "Karamelle",
-  "count": 9,
+  "count": 12,
   "bots": [
     {
       "name": "Heidi Bot",
@@ -12,6 +12,16 @@
       "clients": "> 1",
       "description": "",
       "path": "bots/Karamelle/Heidi Bot.txt"
+    },
+    {
+      "name": "Karamelle",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 4",
+      "description": "",
+      "path": "bots/Karamelle/Karamelle.txt"
     },
     {
       "name": "Karamelle Zeke Bot",
@@ -52,6 +62,26 @@
       "clients": "== 1",
       "description": "",
       "path": "bots/Karamelle/Parchment Bot (Sweetzburg, Karamelle).txt"
+    },
+    {
+      "name": "Pretzel Sticks - Pretzel",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/Karamelle/Pretzel Sticks - Pretzel.txt"
+    },
+    {
+      "name": "Pretzel Sticks - pretzelstick",
+      "zone": "Karamelle",
+      "world": "Karamelle",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": ">= 1",
+      "description": "",
+      "path": "bots/Karamelle/Pretzel Sticks - pretzelstick.txt"
     },
     {
       "name": "Ratings Board (Sigil)",

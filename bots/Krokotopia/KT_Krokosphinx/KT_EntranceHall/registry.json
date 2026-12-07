@@ -1,8 +1,18 @@
 {
   "zone": "Krokotopia/KT_Krokosphinx/KT_EntranceHall",
   "world": "Krokotopia",
-  "count": 1,
+  "count": 2,
   "bots": [
+    {
+      "name": "Khai Amahte",
+      "zone": "Krokotopia/KT_Krokosphinx/KT_EntranceHall",
+      "world": "Krokotopia",
+      "author": "Discord: medicinals",
+      "format": "bot",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Krokotopia/KT_Krokosphinx/KT_EntranceHall/Khai Amahte.txt"
+    },
     {
       "name": "Myth Trap item card jewel bot",
       "zone": "Krokotopia/KT_Krokosphinx/KT_EntranceHall",

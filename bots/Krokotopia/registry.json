@@ -1,7 +1,7 @@
 {
   "zone": "Krokotopia",
   "world": "Krokotopia",
-  "count": 12,
+  "count": 13,
   "bots": [
     {
       "name": "(EXPERTMODE) Arc 1 Main Quest Tree Bots",
@@ -64,6 +64,16 @@
       "path": "bots/Krokotopia/Full Auto Krokotopia Beetle Collector.txt"
     },
     {
+      "name": "House of Scales",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: medicinals",
+      "format": "expertmode",
+      "clients": "> 2",
+      "description": "",
+      "path": "bots/Krokotopia/House of Scales.txt"
+    },
+    {
       "name": "Krokotopia Zeke Bot",
       "zone": "Krokotopia",
       "world": "Krokotopia",
@@ -94,14 +104,14 @@
       "path": "bots/Krokotopia/Level 1 - 25 Power Leveling Bot (Requires Carry Account).txt"
     },
     {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
+      "name": "Parchment",
+      "zone": "Krokotopia",
+      "world": "Krokotopia",
+      "author": "Discord: Mon",
       "format": "expertmode",
-      "clients": "== 4",
+      "clients": "== 1",
       "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
+      "path": "bots/Krokotopia/Parchment.txt"
     },
     {
       "name": "Ultimate Training Points 2.0",

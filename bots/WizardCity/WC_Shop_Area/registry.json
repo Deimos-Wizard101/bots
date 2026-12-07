@@ -1,8 +1,28 @@
 {
   "zone": "WizardCity/WC_Shop_Area",
   "world": "WizardCity",
-  "count": 3,
+  "count": 5,
   "bots": [
+    {
+      "name": "Rate My Stitch (event only) - Rate My Stitch Bot",
+      "zone": "WizardCity/WC_Shop_Area",
+      "world": "WizardCity",
+      "author": "Discord: Jure",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Shop_Area/Rate My Stitch (event only) - Rate My Stitch Bot.txt"
+    },
+    {
+      "name": "Rate My Stitch (event only) - Rate My Stitch Bot Fight Fest",
+      "zone": "WizardCity/WC_Shop_Area",
+      "world": "WizardCity",
+      "author": "Discord: Jure",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "",
+      "path": "bots/WizardCity/WC_Shop_Area/Rate My Stitch (event only) - Rate My Stitch Bot Fight Fest.txt"
+    },
     {
       "name": "Rate my stitch bot",
       "zone": "WizardCity/WC_Shop_Area",

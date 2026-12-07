@@ -4,16 +4,6 @@
   "count": 6,
   "bots": [
     {
-      "name": "(EXPERTMODE) Quality of Life",
-      "zone": "WizardCity, Housing_AR_Dormroom, Krokotopia, DragonSpire, Celestia, Grizzleheim, Zafaria, Wallaru, Novus, Mirage, Empyrea, Marleybone, MooShu",
-      "world": "WizardCity",
-      "author": "Discord: KamarJ",
-      "format": "expertmode",
-      "clients": "== 4",
-      "description": "",
-      "path": "bots/WizardCity/(EXPERTMODE) Quality of Life.txt"
-    },
-    {
       "name": "Ultimate Training Points 2.0",
       "zone": "WizardCity, Krokotopia, Marleybone, MooShu, DragonSpire, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Grizzleheim, Wysteria",
       "world": "WizardCity",
@@ -52,6 +42,16 @@
       "clients": ">= 1",
       "description": "",
       "path": "bots/Zafaria/Iklaw Warrior Bot.txt"
+    },
+    {
+      "name": "Khrysalis",
+      "zone": "Zafaria",
+      "world": "Zafaria",
+      "author": "Discord: KamarJ",
+      "format": "expertmode",
+      "clients": "== 2",
+      "description": "",
+      "path": "bots/Zafaria/Khrysalis.txt"
     },
     {
       "name": "Zafaria Zeke Bot",

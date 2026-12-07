@@ -1,0 +1,544 @@
+###deimos_expertmode
+# @name: Pretzel Sticks - Pretzel
+# @zone: Karamelle
+# @author: Discord: medicinals
+# @format: expertmode
+# @clients: == 1
+
+block CheckParch {
+    times 4 {
+                if inrange "Parchment" {
+            print "Reagent Detected. Checking now"
+            entitytp Parchment
+	    sleep 1
+	    if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground']  {
+                 sendkey X, 1
+		}
+    	    if not windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground']  {
+            call CheckParch	
+            break
+	}
+    }
+}
+                    }
+block CheckStick {
+    times 4 {
+                if inrange "PretzelSticks" {
+            print "Reagent Detected. Checking now"
+            entitytp PretzelSticks
+	    sleep 1
+	    if windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground']  {
+                 sendkey X, 1
+		}
+    	    if not windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground']  {
+            call CheckStick	
+            break
+	}
+    }
+}
+                    }
+    
+block Realm6 {
+sendkey ESC, 1
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm6']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 10
+
+}
+
+block Realm5 {
+sendkey ESC, 1
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm5']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 10
+
+}
+
+block Realm4 {
+sendkey ESC, 1
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm4']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 10
+
+}
+
+block Realm3 {
+sendkey ESC, 1
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm3']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 10
+
+}
+
+block Realm2 {
+sendkey ESC, 1
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm2']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 10
+
+}
+
+block Realm1 {
+sendkey ESC, 1
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm1']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 10
+
+}
+
+block Realm7 {
+sendkey ESC, 1
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'TabWindow', 'RealmsButton']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm7']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'wndRealmPanel', 'btnRealm7']
+sleep 1
+waitforpath ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+clickwindow ['WorldView', 'DeckConfiguration', 'SettingPage', 'RealmOptions', 'btnGoToRealm']
+sleep 10
+
+}
+
+tp XYZ(-5360.797, 765.302, 94.013)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5286.628, 2097.111, 107.142)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-72.900, 2280.149, 17.501)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(937.770, 4797.145, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(1330.016, 6092.922, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(5529.949, 4919.822, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4912.709, 666.356, 32.187)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4854.853, -4273.585, 149.393)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4646.890, -6353.105, 109.489)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(868.864, -4813.335, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-2294.103, -5297.461, 17.499)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5294.327, -6540.935, 99.123)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5059.445, -3183.112, 49.970)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-4960.295, -635.050, 2.499)
+call CheckParch
+call CheckStick
+sleep 1
+call Realm6
+tp XYZ(-5360.797, 765.302, 94.013)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5286.628, 2097.111, 107.142)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-72.900, 2280.149, 17.501)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(937.770, 4797.145, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(1330.016, 6092.922, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(5529.949, 4919.822, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4912.709, 666.356, 32.187)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4854.853, -4273.585, 149.393)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4646.890, -6353.105, 109.489)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(868.864, -4813.335, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-2294.103, -5297.461, 17.499)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5294.327, -6540.935, 99.123)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5059.445, -3183.112, 49.970)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-4960.295, -635.050, 2.499)
+call CheckParch
+call CheckStick
+sleep 1
+call Realm5
+tp XYZ(-5360.797, 765.302, 94.013)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5286.628, 2097.111, 107.142)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-72.900, 2280.149, 17.501)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(937.770, 4797.145, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(1330.016, 6092.922, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(5529.949, 4919.822, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4912.709, 666.356, 32.187)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4854.853, -4273.585, 149.393)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4646.890, -6353.105, 109.489)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(868.864, -4813.335, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-2294.103, -5297.461, 17.499)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5294.327, -6540.935, 99.123)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5059.445, -3183.112, 49.970)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-4960.295, -635.050, 2.499)
+call CheckParch
+call CheckStick
+sleep 1
+call Realm4
+tp XYZ(-5360.797, 765.302, 94.013)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5286.628, 2097.111, 107.142)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-72.900, 2280.149, 17.501)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(937.770, 4797.145, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(1330.016, 6092.922, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(5529.949, 4919.822, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4912.709, 666.356, 32.187)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4854.853, -4273.585, 149.393)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4646.890, -6353.105, 109.489)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(868.864, -4813.335, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-2294.103, -5297.461, 17.499)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5294.327, -6540.935, 99.123)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5059.445, -3183.112, 49.970)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-4960.295, -635.050, 2.499)
+call CheckParch
+call CheckStick
+sleep 1
+call Realm3
+tp XYZ(-5360.797, 765.302, 94.013)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5286.628, 2097.111, 107.142)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-72.900, 2280.149, 17.501)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(937.770, 4797.145, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(1330.016, 6092.922, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(5529.949, 4919.822, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4912.709, 666.356, 32.187)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4854.853, -4273.585, 149.393)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4646.890, -6353.105, 109.489)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(868.864, -4813.335, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-2294.103, -5297.461, 17.499)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5294.327, -6540.935, 99.123)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5059.445, -3183.112, 49.970)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-4960.295, -635.050, 2.499)
+call CheckParch
+call CheckStick
+sleep 1
+call Realm2
+tp XYZ(-5360.797, 765.302, 94.013)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5286.628, 2097.111, 107.142)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-72.900, 2280.149, 17.501)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(937.770, 4797.145, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(1330.016, 6092.922, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(5529.949, 4919.822, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4912.709, 666.356, 32.187)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4854.853, -4273.585, 149.393)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4646.890, -6353.105, 109.489)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(868.864, -4813.335, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-2294.103, -5297.461, 17.499)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5294.327, -6540.935, 99.123)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5059.445, -3183.112, 49.970)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-4960.295, -635.050, 2.499)
+call CheckParch
+call CheckStick
+sleep 1
+call Realm1
+tp XYZ(-5360.797, 765.302, 94.013)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5286.628, 2097.111, 107.142)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-72.900, 2280.149, 17.501)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(937.770, 4797.145, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(1330.016, 6092.922, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(5529.949, 4919.822, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4912.709, 666.356, 32.187)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4854.853, -4273.585, 149.393)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(4646.890, -6353.105, 109.489)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(868.864, -4813.335, 17.500)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-2294.103, -5297.461, 17.499)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5294.327, -6540.935, 99.123)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-5059.445, -3183.112, 49.970)
+call CheckParch
+call CheckStick
+sleep 1
+tp XYZ(-4960.295, -635.050, 2.499)
+call CheckParch
+call CheckStick
+sleep 1
+

@@ -1,0 +1,128 @@
+# @name: Abandoned House Octo-Client
+# @zone: WizardCity/WC_Streets/WC_Drains/Z00_Drains_HUB
+# @author: Discord: medicinals
+# @format: bot
+# @clients: > 8
+
+#OCTOBOT IS SO REAL
+
+#This bot used 8 accounts to farm Abandoned House
+#The first 4 will defeat the dungeon
+#During the run, the second 4 will do the dungeon until they get to Final
+#Once the first 4 finish, they will teleport in and do the second boss. 
+#After this fight, all 8 will go back to the sigil and repeat
+
+#FIRST 4 GO INTO SIGIL
+p1:p2:p3:p4 tp XYZ(12988.0, -15520.0, 180.0)
+p1:p2:p3:p4 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+p1:p2:p3:p4 sendkey X, 0.1
+sleep 1
+p1:p2:p3:p4 sendkey X, 0.1
+p1:p2:p3:p4 waitforzonechange completion
+sleep 1
+
+#SECOND 4 GO INTO SIGIL
+p5:p6:p7:p8 tp XYZ(12988.0, -15520.0, 180.0)
+p5:p6:p7:p8 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton']
+p5:p6:p7:p8  sendkey X, 0.1
+sleep 1
+p5:p6:p7:p8 sendkey X, 0.1
+p5:p6:p7:p8  waitforzonechange completion
+sleep 1
+
+#FIRST DIALOGUE
+mass walkto XYZ(-10.678157806396484, -4566.33544921875, 539.5009765625)
+sleep 0.5
+
+#FIRST FIGHT
+p1:p5 tp closestmob
+except p1:p5 waitforcombat
+except p1:p5 tp closestmob
+mass waitforcombat completion
+mass waitforfree
+sleep 1
+
+#SECOND DIALOGUE 
+mass tp XYZ(13.959006309509277, -1988.253173828125, 539.5010375976562)
+sleep 0.5
+mass walkto XYZ(44.216922760009766, -1584.9832763671875, 539.5009765625)
+sleep 1
+
+#SECOND FIGHT
+p1:p5 tp closestmob
+except p1:p5 waitforcombat
+except p1:p5 tp closestmob
+mass waitforcombat completion
+mass waitforfree
+sleep 1
+
+#THIRD DIALOGUE
+p1:p5 tp XYZ(-942.2161865234375, 742.45947265625, 0.4000244140625)
+p1:p5 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+p1:p5 sendkey X, 0.1
+sleep 2
+
+#BOSS ROOM
+p1:p5 tp XYZ(13.378578186035156, 1128.447509765625, 0.400054931640625)
+p1:p5 waitforzonechange completion
+sleep 1
+except p1:p5 tp XYZ(13.378578186035156, 1128.447509765625, 0.400054931640625)
+except p1:p5 waitforzonechange completion
+sleep 1
+
+#BOSS DIALOGUE
+mass sendkey W, 0.5
+sleep 3
+
+#BOSS FIGHT
+except p4:p8 tp closestmob
+except p4:p8 waitforcombat
+p4:p8 tp closestmob
+mass waitforcombat completion
+sleep 1
+
+#SWAP
+p6:p7:p8 sendkey END, 0.1
+p6:p7:p8 waitforzonechange completion
+p6:p7:p8 waitforfree
+sleep 1
+p1:p2:p3 friendtp icon
+p1:p2:p3 waitforzonechange completion
+p1:p2:p3 waitforfree
+sleep 1
+p5 sendkey END, 0.1
+p5 waitforzonechange completion
+p5 waitforfree
+sleep 1
+p4 friendtp icon 
+p4 waitforzonechange completion
+
+#FIRST TEAM SECOND BOSS
+mass sendkey W, 0.5
+sleep 3
+p1:p2:p3 tp closestmob
+p1:p2:p3 p4 waitforcombat
+p4 tp closestmob
+p1:p2:p3:p4 waitforcombat completion
+sleep 1
+
+#COMMONS
+p1:p2:p3:p4 sendkey END, 0.1
+p1:p2:p3:p4 waitforzonechange completion
+p1:p2:p3:p4 waitforfree
+sleep 1
+
+#GO BACK
+mass tp XYZ(-6322.68798828125, 2662.13330078125, 229.00079345703125)
+sleep 0.1
+mass tp XYZ(-6322.68798828125, 2662.13330078125, 229.00079345703125)
+mass waitforzonechange completion
+sleep 3
+mass tp XYZ(-3496.45166015625, 1978.750732421875, 50.558990478515625)
+mass tp XYZ(-3496.45166015625, 1978.750732421875, 50.558990478515625)
+mass waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground']
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass sendkey X, 0.1
+mass waitforzonechange completion
+sleep 1
