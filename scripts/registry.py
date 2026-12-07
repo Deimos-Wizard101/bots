@@ -15,6 +15,15 @@ deimoslang interpreter ignores (``#`` starts a line comment):
     # @clients: 1-4
     # @description: Farms the Golem Tower boss for gear.
 
+``@zone`` may be a single zone or a comma-separated list. The first zone is the
+bot's home: the file lives in that folder, and ``build`` moves it there if an
+edit changes it. The rest only make the bot discoverable from those zones --
+its entry is copied into their registry.json, while the file itself exists once.
+
+A zone may also name an umbrella rather than one instance: any ancestor path of
+a real zone is accepted, so ``WizardCity/WC_Streets`` covers a bot that works
+throughout the streets, and ``Housing`` one that works in a house.
+
 Generated artifacts:
     bots/<zone>/registry.json  full per-zone registry (what a client fetches)
     index.json                 slim global index for cross-zone search
@@ -53,10 +62,23 @@ CLIENTS_RE = re.compile(r"^(==|!=|>=|<=|>|<)\s*\d+$")
 
 
 def load_valid_zones() -> set[str]:
+    """Every zone in zones.json, plus every ancestor path of each.
+
+    The ancestors are what make an umbrella ``@zone`` legal: a leaf like
+    "WizardCity/WC_Streets/WC_Golem_Tower" also admits "WizardCity/WC_Streets"
+    and "WizardCity", for bots that are not tied to one instance.
+    """
     if not ZONES_FILE.exists():
         raise SystemExit(f"missing {ZONES_FILE.name}; cannot validate zones")
     # utf-8-sig tolerates a stray BOM if the file was edited on Windows.
-    return set(json.loads(ZONES_FILE.read_text(encoding="utf-8-sig")))
+    zones = set(json.loads(ZONES_FILE.read_text(encoding="utf-8-sig")))
+    ancestors = {
+        "/".join(parts[:i])
+        for z in zones
+        for parts in (z.split("/"),)
+        for i in range(1, len(parts))
+    }
+    return zones | ancestors
 
 
 @dataclass
@@ -75,19 +97,35 @@ class Bot:
         return self.path.parent.relative_to(BOTS_DIR).as_posix()
 
     @property
+    def zones(self) -> list[str]:
+        """The @zone header split out; the first entry is the home zone."""
+        return [z.strip() for z in self.headers.get("zone", "").split(",") if z.strip()]
+
+    @property
+    def home_zone(self) -> str:
+        return self.zones[0] if self.zones else ""
+
+    @property
+    def target_rel(self) -> str:
+        """Where the file belongs, which is its home zone's folder."""
+        if self.home_zone:
+            return f"bots/{self.home_zone}/{self.path.name}"
+        return self.rel
+
+    @property
     def world(self) -> str:
-        return self.folder_zone.split("/", 1)[0]
+        return (self.home_zone or self.folder_zone).split("/", 1)[0]
 
     def to_entry(self) -> dict:
         return {
             "name": self.headers.get("name", ""),
-            "zone": self.headers.get("zone", ""),
+            "zone": ", ".join(self.zones),
             "world": self.world,
             "author": self.headers.get("author", ""),
             "format": self.headers.get("format", ""),
             "clients": self.headers.get("clients", ""),
             "description": self.headers.get("description", ""),
-            "path": self.rel,
+            "path": self.target_rel,
         }
 
 
@@ -137,17 +175,24 @@ def validate_bot(bot: Bot, valid_zones: set[str]) -> None:
         if not bot.headers.get(f):
             bot.errors.append(f"missing required header '@{f}'")
 
-    zone = bot.headers.get("zone", "")
-    if zone:
+    for zone in bot.zones:
         is_general = zone == GENERAL_WORLD or zone.startswith(GENERAL_WORLD + "/")
         if not is_general and zone not in valid_zones:
             bot.errors.append(
-                f"@zone '{zone}' is not a known game zone (not in zones.json) "
-                f"and is not under the reserved '{GENERAL_WORLD}' namespace"
+                f"@zone '{zone}' is not a known game zone or an umbrella of one "
+                f"(not in zones.json) and is not under the reserved "
+                f"'{GENERAL_WORLD}' namespace"
             )
-        if zone != bot.folder_zone:
+
+    # The file is moved to its home zone on build, so refuse a move that would
+    # overwrite a different bot that already sits there.
+    home = bot.home_zone
+    if home and home != bot.folder_zone:
+        dest = BOTS_DIR / home / bot.path.name
+        if dest.exists() and dest.resolve() != bot.path.resolve():
             bot.errors.append(
-                f"@zone '{zone}' does not match folder location '{bot.folder_zone}'"
+                f"@zone '{home}' would relocate this bot onto "
+                f"'bots/{home}/{bot.path.name}', which is a different existing bot"
             )
 
     fmt = bot.headers.get("format", "")
@@ -168,14 +213,19 @@ def collect_bots() -> list[Bot]:
     return [parse_bot(p) for p in sorted(BOTS_DIR.rglob("*.txt"))]
 
 
-def resolve_bot_files(raw_paths: list[str]) -> tuple[list[Path], list[str]]:
+def resolve_bot_files(
+    raw_paths: list[str],
+) -> tuple[list[Path], list[str], list[str]]:
     """Turn CLI/file-list path strings into absolute bot paths under bots/.
 
-    Returns (paths, warnings). Non-existent, non-.txt, or outside-bots/ entries
-    are skipped with a warning rather than failing; a PR may list a file that
-    was renamed away, and only real bot introductions should gate.
+    Returns (paths, problems, warnings). A path that should be a bot but is not
+    on disk is a problem, not a warning: it means the caller listed a file it
+    could not hand us, and a gate that shrugs at that lets the bot through
+    unchecked. Non-.txt or outside-bots/ entries stay warnings -- a PR may
+    legitimately touch those.
     """
     paths: list[Path] = []
+    problems: list[str] = []
     warnings: list[str] = []
     for raw in raw_paths:
         raw = raw.strip()
@@ -189,10 +239,33 @@ def resolve_bot_files(raw_paths: list[str]) -> tuple[list[Path], list[str]]:
             warnings.append(f"skipping '{raw}': not a .txt file under bots/")
             continue
         if not p.exists():
-            warnings.append(f"skipping '{raw}': file does not exist")
+            problems.append(f"'{raw}' was listed as a bot but is not on disk")
             continue
         paths.append(p)
-    return paths, warnings
+    return paths, problems, warnings
+
+
+def relocate_bots(bots: list[Bot], dry_run: bool) -> list[str]:
+    """Move each bot into its home zone's folder.
+
+    An edit that changes the first @zone moves the file on the next build, so
+    the folder a bot sits in always matches the zone it claims. Vacated folders
+    are left in place: every zone keeps its folder whether a bot lives there or
+    not (see scripts/zones.py).
+    """
+    moved: list[str] = []
+    for bot in bots:
+        if not bot.home_zone or bot.folder_zone == bot.home_zone:
+            continue
+        dest = BOTS_DIR / bot.home_zone / bot.path.name
+        if dest.exists() and dest.resolve() != bot.path.resolve():
+            continue  # validate_bot already rejected this
+        moved.append(f"{bot.rel} -> {bot.target_rel}")
+        if not dry_run:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            bot.path.rename(dest)
+            bot.path = dest
+    return moved
 
 
 def cmd_validate(only: list[Path] | None = None) -> int:
@@ -210,22 +283,21 @@ def cmd_validate(only: list[Path] | None = None) -> int:
     return 1 if failed else 0
 
 
-def build_registry() -> list[dict]:
+def build_registry(dry_run: bool = False) -> tuple[list[dict], list[str]]:
     valid_zones = load_valid_zones()
     bots = collect_bots()
     errors = 0
-    entries = []
     for bot in bots:
         validate_bot(bot, valid_zones)
         if bot.errors:
             errors += 1
             print(f"FAIL {bot.rel}: {'; '.join(bot.errors)}", file=sys.stderr)
-            continue
-        entries.append(bot.to_entry())
     if errors:
         raise SystemExit(f"refusing to build registry: {errors} invalid bot(s)")
+    moved = relocate_bots(bots, dry_run=dry_run)
+    entries = [bot.to_entry() for bot in bots]
     entries.sort(key=lambda e: (e["world"], e["zone"], e["name"].lower()))
-    return entries
+    return entries, moved
 
 
 def render_zone_json(zone: str, world: str, entries: list[dict]) -> str:
@@ -239,7 +311,8 @@ def render_index(entries: list[dict]) -> str:
     slim_keys = ("name", "zone", "world", "author", "format", "clients", "path")
     zones: dict[str, int] = {}
     for e in entries:
-        zones[e["zone"]] = zones.get(e["zone"], 0) + 1
+        for z in entry_zones(e):
+            zones[z] = zones.get(z, 0) + 1
     doc = {
         "generated_by": "scripts/registry.py",
         "count": len(entries),
@@ -250,17 +323,33 @@ def render_index(entries: list[dict]) -> str:
     return json.dumps(doc, indent=2, ensure_ascii=False) + "\n"
 
 
+def entry_zones(entry: dict) -> list[str]:
+    """The zones an entry is listed under, deduplicated, order preserved."""
+    seen: dict[str, None] = {}
+    for z in entry.get("zone", "").split(","):
+        z = z.strip()
+        if z:
+            seen.setdefault(z, None)
+    return list(seen)
+
+
 def generate_outputs(entries: list[dict]) -> dict[Path, str]:
-    """Map every generated file path to its desired content."""
+    """Map every generated file path to its desired content.
+
+    A bot's entry goes into its home zone's registry.json and into every
+    additional zone it lists, which is how one file becomes discoverable from
+    several zones without a second copy of it existing in the repo.
+    """
     outputs: dict[Path, str] = {
         INDEX_JSON: render_index(entries),
     }
     by_zone: dict[str, list[dict]] = {}
     for e in entries:
-        by_zone.setdefault(e["zone"], []).append(e)
+        for z in entry_zones(e):
+            by_zone.setdefault(z, []).append(e)
     for zone, zentries in by_zone.items():
         path = BOTS_DIR / zone / ZONE_REGISTRY_NAME
-        outputs[path] = render_zone_json(zone, zentries[0]["world"], zentries)
+        outputs[path] = render_zone_json(zone, zone.split("/", 1)[0], zentries)
     return outputs
 
 
@@ -275,12 +364,12 @@ def stale_files(outputs: dict[Path, str]) -> set[Path]:
 
 
 def cmd_build(check: bool) -> int:
-    entries = build_registry()
+    entries, moved = build_registry(dry_run=check)
     outputs = generate_outputs(entries)
     stale = stale_files(outputs)
 
     if check:
-        drift = []
+        drift = [f"{m} (relocation)" for m in moved]
         for path, content in outputs.items():
             if not path.exists() or path.read_text(encoding="utf-8") != content:
                 drift.append(path.relative_to(REPO_ROOT).as_posix())
@@ -297,7 +386,10 @@ def cmd_build(check: bool) -> int:
     for path in sorted(stale):
         path.unlink()
     for path, content in outputs.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
+    for m in moved:
+        print(f"Relocated {m}")
     zone_files = sum(1 for p in outputs if p.name == ZONE_REGISTRY_NAME)
     print(
         f"Wrote index.json and {zone_files} per-zone "
@@ -335,9 +427,13 @@ def main() -> int:
         if args.files_from:
             raw += Path(args.files_from).read_text(encoding="utf-8").splitlines()
         if raw:
-            only, warnings = resolve_bot_files(raw)
+            only, problems, warnings = resolve_bot_files(raw)
             for w in warnings:
                 print(w)
+            for e in problems:
+                print(f"ERROR: {e}", file=sys.stderr)
+            if problems:
+                return 1
             if not only:
                 print("No bot files to validate.")
                 return 0

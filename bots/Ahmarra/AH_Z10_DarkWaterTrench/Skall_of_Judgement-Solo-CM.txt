@@ -1,0 +1,150 @@
+###deimos_expertmode
+# @name: Skall of Judgement - Solo - CM
+# @zone: Ahmarra/AH_Z10_DarkWaterTrench
+# @author: mugshot
+# @format: expertmode
+# @clients: ==1
+# @description: Solo tribunal farm, preferable to use a tanky setup with oni's shadow trained
+
+## INSTRUCTIONS ##
+## Don't be a friendly wizard, and disable friend ports obviously. ##
+## Disable endorsements. ##
+## Enable remember realm and pick a dead realm. ##
+## Disable friend requests, group invites, and guild invites. ##
+## Deck setup: 2x Volcanic Shield, 1x Oni's Shadow ##
+## Enable autocombat ##
+## IMPORTANT: Leave a mark at the Skall of Judgement sigil ##
+## IMPORTANT: Rebind the navigate down key to numpad Subtract ##
+## Start the bot while anywhere in Ahmara ##
+block toBase {
+	log "Going to Bale Flotilla - toBase function"
+	if not p1 inzone Ahmarra/AH_Z00_BaleFlotilla {
+		if windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep 1.0
+			call toBase
+		}
+		p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+		until p1 inzone Ahmarra/AH_Z00_BaleFlotilla {
+			sleep 0.5
+		}
+	}
+}
+block replenish {
+    log "Checking health..."
+
+    while p1 healthbelow 100% {
+        if p1 inrange "health" {
+            log "Collecting health wisps"
+            times 3 {
+                p1 entitytp WC_WispHealth
+                sleep 1.5
+            }
+        }
+        else {
+            log "Health wisps not detected in range"
+            sleep 2.0
+        }
+    }
+
+    log "Health full, checking mana..."
+
+    if p1 manabelow 30% {
+        call toBase
+
+        until p1 inzone Ahmarra/AH_Z00_BaleFlotilla {
+            sleep 0.5
+        }
+		
+		while p1 manabelow 100% {
+			if p1 inrange "mana" {
+				times 10 {
+					p1 entitytp WC_WispMana
+					sleep 1.5
+				}
+			}
+			else {
+				log "Mana wisps not detected in range"
+				p1 tp XYZ(83.731, 2306.479, -36.801)
+				sleep 2.0
+			}
+		}
+    }
+    log "Full resources, continuing..."
+}
+block toTribunal {
+	call replenish
+	until p1 inzone Ahmarra/AH_Z10_DarkWaterTrench {
+		log "Incorrect zone, teleporting to Dark Water Trench"
+		p1 sendkey PAGE_UP, 0.1
+		sleep 5.0
+	}
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+		log "Teleporting to Sigil"
+		p1 tp XYZ(12828.338, -5786.385, 751.891)
+		sleep 1.0
+	}
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'wndMonthlyGauntletCreditsWindow', 'MonthlyGauntletCreditsText'] {
+		log "Waiting for Challenge Mode icon"
+		sleep 1.0
+	}
+	p1 clickwindow ['WorldView', 'NPCRangeWin', 'wndMonthlyGauntletCreditsWindow', 'MonthlyGauntletCreditsText']
+	until p1 inzone Ahmarra/Interiors/AH_Z10I07_SkallofJudgement_Hard {
+		log "Entering Challenge Mode Skall of Judgement Instance"
+		p1 sendkey X, 0.1
+		sleep 1.0
+	}
+	sleep 3.0
+	# Checking for other players
+	if inrange "Player Object" {
+        log "Detected other players, leaving and trying again."
+		call toTribunal
+    }
+	# Accessing Theodolite
+	until p1 windowvisible ['WorldView', 'NPCRangeWin'] {
+		p1 walkto XYZ(1811.631, -1715.006, -62.230)
+		sleep 2.0
+		p1 walkto XYZ(1694.108, -1199.118, -62.230)
+	}
+	until p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite'] {
+		p1 sendkey X, 0.1
+	}
+	while p1 windowvisible ['WorldView', 'NPCServicesWin', 'ControlSprite'] {
+		p1 sendkey Subtract, 0.1
+		sleep 0.5
+		p1 sendkey Subtract, 0.1
+		sleep 0.5
+		p1 sendkey Subtract, 0.1
+		sleep 0.5
+		p1 sendkey Subtract, 0.1
+		sleep 0.5
+		p1 sendkey SPACEBAR, 0.1
+		sleep 2.0
+	}
+	
+	# Looking for Tribunal
+	while p1 inrange "Adv_AH_StormTitanAvatar_C_06" {
+		# Found Tribunal, teleporting
+		p1 tp XYZ(4204.130, -2921.437, 76.388)
+		sleep 5.0
+	}
+	until p1 inzone Ahmarra/AH_Z10_DarkWaterTrench {
+		p1 sendkey PAGE_UP, 0.1
+		if p1 windowvisible ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton'] {
+			p1 clickwindow ['MessageBoxModalWindow', 'messageBoxBG', 'messageBoxLayout', 'AdjustmentWindow', 'Layout', 'leftButton']
+		}
+	}
+	log "Combat ended leaving zone"
+	if p1 inzone Ahmarra/Interiors/AH_Z10I07_SkallofJudgement_Hard {
+		until p1 Ahmarra/AH_Z10_DarkWaterTrench {
+			p1 sendkey PAGE_UP, 0.1
+		}
+	}
+	else {
+		call replenish
+		until p1 inzone Ahmarra/AH_Z10_DarkWaterTrench {
+			sleep 5.0
+			p1 sendkey PAGE_UP, 0.1
+		}
+	}
+}
+call toTribunal
