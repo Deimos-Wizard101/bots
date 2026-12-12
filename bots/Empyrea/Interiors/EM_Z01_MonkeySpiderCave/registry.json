@@ -1,0 +1,17 @@
+{
+  "zone": "Empyrea/Interiors/EM_Z01_MonkeySpiderCave",
+  "world": "Empyrea",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Monkey Spider Farm + Realm Hop, Walking (Empyrea)",
+      "zone": "Empyrea/Interiors/EM_Z01_MonkeySpiderCave",
+      "world": "Empyrea",
+      "author": "jasongbgr",
+      "format": "expertmode",
+      "clients": "== 1",
+      "description": "TURN ON DEIMOS AUTO COMBAT FIRST (Hotkeys tab, Combat), out of combat, right before Run; keep it on.\nStart it out of combat: the bot loads its own playstyle first, and a fight already running keeps the old one.\nFarms Monkey Spiders (Myth) in the Monkey Spider Cave with any AoE damage spell (any school) and Quick Sells the drops on its sell list.\nWalks only (never teleports, no zone travel): start it standing at the Monkey Spider spawn inside the Monkey Spider Cave; after 2 minutes without a battle it walks back to the spawn; to sell it walks to the safe spot (-1358.558, -1805.241, -168.252) and back, a straight line with no pathfinding, so both paths must be clear.\nDeck: AoE damage spells and damage enchants only; NO shadow-enhanced spells (Deimos cannot answer their prompt).\nNeeds one game and a usable potion (a full charge). It drinks one below 25% health or 5% mana.\nRealm hop: before each fight, if another player is loaded nearby, it changes to a Perfect (then Normal) realm.\nSell list: 288 names (gear, decks, jewels, seeds, housing items); kept: Couch Potatoes, Evil Magma Peas. Quick Sell must show them.\nIt sells EVERY backpack item whose name is on its sell list, including ones you had before Run: move anything you want to keep (a Crowns copy too) out of the backpack first.\nAt the start it turns on Hidden to Friends (game settings) and leaves it on after it stops; turn it off yourself to be visible again.\nIt stops itself (kill) on: health or mana low with no potion left, no Monkey Spider fight for about 10 minutes, a second lost fight, a fight over 5 minutes, a game message box, leaving the Monkey Spider Cave, a bag still over 85% after selling, or anything unexpected while selling.\nA stop (or Kill Bot) ends only the script: Deimos auto combat stays on and keeps fighting mobs that reach you; switch Combat off on the Hotkeys tab.\nGenerated from the Deimos-Mac farm bots (the Mac builds add commands stock Deimos lacks; this edition uses none).",
+      "path": "bots/Empyrea/Interiors/EM_Z01_MonkeySpiderCave/Monkey_Spider_Farm_Realm_Hop_Walking_Empyrea.txt"
+    }
+  ]
+}

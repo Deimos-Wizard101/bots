@@ -1,6 +1,6 @@
 {
   "generated_by": "scripts/registry.py",
-  "count": 858,
+  "count": 861,
   "worlds": [
     "Ahmarra",
     "Aquila",
@@ -99,6 +99,7 @@
     "Empyrea/EM_Z14_ChaosJungle": 1,
     "Empyrea/EM_Z15_Nexus": 1,
     "Empyrea/EM_Z16_Husk": 4,
+    "Empyrea/Interiors/EM_Z01_MonkeySpiderCave": 1,
     "Empyrea/Interiors/EM_Z01_RaiderTunnels": 2,
     "Empyrea/Interiors/EM_Z05_NodoChord": 1,
     "G14_DM": 5,
@@ -197,7 +198,7 @@
     "Marleybone/MB_Station/MB_HydePark": 1,
     "Mirage": 11,
     "Mirage/Interiors/MR_Z04_BaronsAudienceChamber": 2,
-    "Mirage/MR_Z00_Hub": 8,
+    "Mirage/MR_Z00_Hub": 10,
     "Mirage/MR_Z01_AlkaliBarrows": 1,
     "Mirage/MR_Z02_Aggrobah": 1,
     "Mirage/MR_Z07_ThievesDen": 1,
@@ -2391,6 +2392,15 @@
       "format": "bot",
       "clients": "> 4",
       "path": "bots/Empyrea/EM_Z16_Husk/Titan's trident(standard).txt"
+    },
+    {
+      "name": "Monkey Spider Farm + Realm Hop, Walking (Empyrea)",
+      "zone": "Empyrea/Interiors/EM_Z01_MonkeySpiderCave",
+      "world": "Empyrea",
+      "author": "jasongbgr",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Empyrea/Interiors/EM_Z01_MonkeySpiderCave/Monkey_Spider_Farm_Realm_Hop_Walking_Empyrea.txt"
     },
     {
       "name": "UPDATED Secret Tunnel + simplified spider monkeys",
@@ -5622,6 +5632,24 @@
       "format": "expertmode",
       "clients": ">= 1",
       "path": "bots/Mirage/MR_Z00_Hub/Ghulture Farm.txt"
+    },
+    {
+      "name": "Ghulture Farm + Realm Hop, Teleport (Mirage Caravan)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "jasongbgr",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Mirage/MR_Z00_Hub/Ghulture_Farm_Realm_Hop_Teleport_Mirage_Caravan.txt"
+    },
+    {
+      "name": "Ghulture Farm + Realm Hop, Walking (Mirage Caravan)",
+      "zone": "Mirage/MR_Z00_Hub",
+      "world": "Mirage",
+      "author": "jasongbgr",
+      "format": "expertmode",
+      "clients": "== 1",
+      "path": "bots/Mirage/MR_Z00_Hub/Ghulture_Farm_Realm_Hop_Walking_Mirage_Caravan.txt"
     },
     {
       "name": "Healing IV Reagent Farmers (Multi-client compatible)",
