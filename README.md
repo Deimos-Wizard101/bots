@@ -6,12 +6,18 @@
 - Subfolders are created to match the internal zone path of the zone the bot belongs to.
 
 ## Zone coverage
-Every zone in the game has a folder under [bots/](https://github.com/Deimos-Wizard101/bots/tree/main/bots), and
-[zones.json](https://github.com/Deimos-Wizard101/bots/blob/main/zones.json) is the zone list `@zone` headers are
-validated against. Both are reconciled against KingsIsle's patch file list every week by
-[Sync zones](https://github.com/Deimos-Wizard101/bots/blob/main/.github/workflows/zones.yml), which opens a PR
-whenever a game revision adds zones. `zones.config.json` decides which `Data/GameData` wads count as zones, so a
-newly released world has to be listed there before its zones are picked up.
+[zones.json](zones.json) lists the Wizard101 and Pirate101 paths accepted in `@zone` headers.
+Each path has a matching folder under [bots/](bots/). Deimos looks up the internal path directly,
+so a path used by both games, such as `Polaris/PL_Z01_Harbor`, shares one folder and bot registry.
+
+[Sync zones](.github/workflows/zones.yml) polls both US patch servers daily at 07:17 UTC
+and can also run manually. It reports both revisions and opens or updates a PR when zones or
+folders are missing. Old entries stay in place. Each game has its own rules for classifying
+`Data/GameData` WADs in [zones.config.json](zones.config.json) and
+[pirate101.zones.config.json](pirate101.zones.config.json). An unknown WAD fails the run.
+Add a newly released world to the corresponding `worlds` list or a confirmed asset to
+`non_zone_wads`. Both games exclude shared `WorldData` archives. Pirate101 also excludes
+the empty Skull Island intro cinematic.
 
 `Housing` is a reserved umbrella meaning *any house*, which is what a gauntlet farmer wants: gauntlet sigils
 can be placed in any house, and houses are spread across both `Housing/...` and 400-odd `Housing_<House>`
@@ -22,10 +28,14 @@ Classic mode re-skins zones that already exist, so it has no folders of its own:
 each other.
 
 To reconcile by hand, with [wizpatch](https://github.com/Deimos-Wizard101/wizpatch):
+
 ```sh
-wizpatch search 'Data/GameData/*.wad' > wads.txt
-python scripts/zones.py sync --file-list wads.txt
+wizpatch search --platform windows 'Data/GameData/*.wad' > wizard.txt
+wizpatch search --game pirate101 --platform steam 'Data/GameData/*.wad' > pirate.txt
+python scripts/zones.py sync --file-list wizard.txt --pirate-file-list pirate.txt
 ```
+
+Add `--check` for a read-only report. Omitting `--pirate-file-list` runs a Wizard101-only sync.
 
 ## Creating bots
 `@zone` takes one zone or a comma-separated list. The first is the bot's home and decides which folder the

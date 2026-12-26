@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Keep zones.json, and the bots/ folder skeleton built from it, in step with
-the game.
+both games.
 
 The authoritative zone list is the live patch file list: every zone ships as
 one wad under ``Data/GameData`` whose name is the zone path with ``-`` in place
@@ -8,6 +8,7 @@ of ``/`` (``WizardCity-WC_Hub.wad`` is the zone ``WizardCity/WC_Hub``). Feed
 this script the output of
 
     wizpatch search 'Data/GameData/*.wad'
+    wizpatch search --game pirate101 --platform steam 'Data/GameData/*.wad'
 
 (https://github.com/Deimos-Wizard101/wizpatch) and it reconciles two things:
 
@@ -15,7 +16,7 @@ this script the output of
     bots/<zone>/.gitkeep   one folder per zone, so every zone is browsable
 
 ``Data/GameData`` also holds wads that are not zones, and nothing in a filename
-distinguishes them, so zones.config.json carries the lists that decide. A wad is
+distinguishes them, so each game config carries the lists that decide. A wad is
 a zone when its first segment is in ``worlds``, unless:
 
 * its last segment is in ``non_zone_leaf_segments`` — ``WizardCity-WorldData.wad``
@@ -36,8 +37,8 @@ revisions, a leftover empty folder costs nothing, and deleting one could take
 bots with it.
 
 Usage:
-    python scripts/zones.py sync --file-list wads.txt
-    python scripts/zones.py sync --file-list wads.txt --check  # report only
+    python scripts/zones.py sync --file-list wads.txt --pirate-file-list pirate.txt
+    python scripts/zones.py sync --file-list wads.txt --pirate-file-list pirate.txt --check  # report only
     python scripts/zones.py folders                            # from zones.json alone
     python scripts/zones.py folders --check
 """
@@ -54,6 +55,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 BOTS_DIR = REPO_ROOT / "bots"
 ZONES_FILE = REPO_ROOT / "zones.json"
 CONFIG_FILE = REPO_ROOT / "zones.config.json"
+PIRATE_CONFIG = REPO_ROOT / "pirate101.zones.config.json"
 KEEP_FILE = ".gitkeep"
 # Reserved namespace for world-agnostic bots; keeps a folder but is not a zone.
 GENERAL_WORLD = "General"
@@ -88,12 +90,12 @@ def zone_from_src(src: str) -> tuple[str, str] | None:
     return wad, "/".join(name.split("-"))
 
 
-def parse_file_list(text: str) -> tuple[list[str], list[str]]:
+def parse_file_list(text: str, config_file: Path = CONFIG_FILE) -> tuple[list[str], list[str]]:
     """Split `wizpatch search` output into (zone paths, unrecognised wads).
 
     Both are deduplicated: the file list carries the same wad once per platform.
     """
-    config = load_json(CONFIG_FILE)
+    config = load_json(config_file)
     worlds = set(config["worlds"])
     aliases = config["world_aliases"]
     asset_leaves = set(config["non_zone_leaf_segments"])
@@ -125,7 +127,7 @@ def parse_file_list(text: str) -> tuple[list[str], list[str]]:
 
     if not zones:
         raise SystemExit(
-            "no zone wads in the file list — is this the output of "
+            f"{config_file.name} matched no zone wads in the file list — is this the output of "
             "`wizpatch search 'Data/GameData/*.wad'`?"
         )
     return sorted(zones), sorted(unrecognised)
@@ -167,28 +169,41 @@ def sync_folders(zones: list[str], check: bool) -> list[str]:
     return missing
 
 
-def cmd_sync(file_list: Path, check: bool) -> int:
-    game_zones, unrecognised = parse_file_list(
-        file_list.read_text(encoding="utf-8", errors="replace")
-    )
-    known = load_json(ZONES_FILE)
-    new_zones = sorted(set(game_zones) - set(known))
-    all_zones = sorted(set(known) | set(game_zones))
+def cmd_sync(file_list: Path, check: bool, pirate_file_list: Path | None = None) -> int:
+    # Classify separately so a world in one game cannot hide a new world in
+    # the other. Deimos looks up the raw zone path, even for shared paths.
+    sources = [("Wizard101", file_list, CONFIG_FILE)]
+    if pirate_file_list is not None:
+        sources.append(("Pirate101", pirate_file_list, PIRATE_CONFIG))
 
-    print(f"File list has {len(game_zones)} zone wad(s); zones.json has {len(known)}.")
+    game_zones: set[str] = set()
+    has_unknown = False
+    for game, path, config in sources:
+        zones, unknown = parse_file_list(path.read_text(encoding="utf-8"), config)
+        print(f"{game}: {len(zones)} zones.")
+        report(f"{game} unrecognised wads ({config.name})", unknown)
+        has_unknown |= bool(unknown)
+        game_zones.update(zones)
+
+    known = load_json(ZONES_FILE)
+    new_zones = sorted(game_zones - set(known))
+    all_zones = sorted(set(known) | game_zones)
+
+    print(f"Found {len(game_zones)} distinct zones; zones.json has {len(known)}.")
     report("New zones", new_zones)
-    report(
-        "In zones.json but not in the file list (left in place)",
-        sorted(set(known) - set(game_zones)),
-    )
-    report("Unrecognised wads", unrecognised)
+    # A Wizard-only sync cannot identify stale entries in the combined list.
+    if pirate_file_list is not None:
+        report(
+            "In zones.json but absent from both lists (left in place)",
+            sorted(set(known) - game_zones),
+        )
 
     if check:
         missing = sync_folders(all_zones, check=True)
         if new_zones or missing:
             print(
                 "\nzones.json / folders are out of date; run: "
-                "python scripts/zones.py sync --file-list <list>"
+                "python scripts/zones.py sync --file-list <wizard> --pirate-file-list <pirate>"
             )
     else:
         if new_zones:
@@ -198,12 +213,8 @@ def cmd_sync(file_list: Path, check: bool) -> int:
         missing = sync_folders(all_zones, check=False)
         print(f"\nAdded {len(new_zones)} zone(s) and {len(missing)} folder(s).")
 
-    if unrecognised:
-        print(
-            "\nEvery wad above is in no known world and is not listed in "
-            f"{CONFIG_FILE.name}. Add its world to `worlds` if a new world "
-            "shipped, otherwise add the wad to `non_zone_wads`."
-        )
+    if has_unknown:
+        print("Update worlds or non_zone_wads in the game config named above.")
         return 1
     if check and (new_zones or missing):
         return 1
@@ -231,13 +242,19 @@ def main() -> int:
         metavar="PATH",
         help="output of: wizpatch search 'Data/GameData/*.wad'",
     )
+    s.add_argument(
+        "--pirate-file-list",
+        type=Path,
+        metavar="PATH",
+        help="output of: wizpatch search --game pirate101 --platform steam 'Data/GameData/*.wad'",
+    )
     s.add_argument("--check", action="store_true", help="report drift without writing")
     f = sub.add_parser("folders", help="reconcile folders with zones.json")
     f.add_argument("--check", action="store_true", help="report drift without writing")
     args = ap.parse_args()
 
     if args.cmd == "sync":
-        return cmd_sync(args.file_list, args.check)
+        return cmd_sync(args.file_list, args.check, args.pirate_file_list)
     return cmd_folders(args.check)
 
 
