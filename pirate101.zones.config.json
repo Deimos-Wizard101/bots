@@ -1,0 +1,36 @@
+{
+  "worlds": [
+    "Aquila",
+    "CoolRanch",
+    "Dragonspyre",
+    "Housing",
+    "Housing_AQ",
+    "Housing_CR",
+    "Housing_MB",
+    "Housing_MR",
+    "Housing_PL",
+    "Housing_SI",
+    "Housing_ShipCabins",
+    "Krokotopia",
+    "Marleybone",
+    "MiniGames",
+    "Monquista",
+    "MooShu",
+    "PetGames",
+    "Polaris",
+    "QA_World",
+    "SkullIsland",
+    "SpiralThread",
+    "Tutorial",
+    "Valencia"
+  ],
+  "world_aliases": {},
+  "non_zone_leaf_segments": [
+    "WorldData"
+  ],
+  "non_zone_wads": [
+    "KIBrowser.wad",
+    "Root.wad",
+    "SkullIsland-SI_SkullIsland_Intro_Cinematic.wad"
+  ]
+}
