@@ -1,0 +1,170 @@
+###deimos_expertmode
+# @name: Boris the Boarder - Rank 8 to Polaris spellements
+# @zone: Polaris/PL_Z00_Walruskberg
+# @author: mugshot
+# @format: expertmode
+# @clients: ==1
+# @description: Notable drops include Amber, Steel, Titanium, King Parsley, Ultra King Parsley, Ice Horns, Stalwart Guardian, and spellements of course
+
+## ---- DEIMOS CONFIGURATION ---- ##
+## Enable Dialogue ##
+## Enable Combat ##
+## Enable No Drops (reduce odds of infinite loading screen, obviously this kills the bot) ##
+## PLAYSTYLE || Feint[Potent] @ boss | Feint @ boss | Frenzy | Orthrus[any<mod_damage>] ##
+## Activate playstyle => then run bot ##
+
+## ---- WIZ CONFIGURATION ---- ##
+## Don't be a friendly wizard ##
+## Disable teleports ##
+## Disable endorsements ##
+## Pick a dead realm preferably ##
+## Disable friend requests ##
+## Disable group invites ##
+## Disable guild invites (unless already in a guild) ##
+## Deck setup: 1x Orthrus, 1x Epic, 2x Feint, 1x Potent, 1x Frenzy ##
+## IMPORTANT: Leave a mark at the Borealis Peaks sigil so that the prompt appears when teleporting (The Rat fight) ##
+## Start the bot while in Polaris ##
+
+## ---- NOTABLE DROPS ---- ##
+## Farms spellements rank 8, 9, 10, and Polaris shadow pip spells | King Parsley, Ultra King Parsley | The Ice Horns, The Stalwart Guardian | Amber, Agave, Steel, Titanium, Turquioise, Sunstone, Merle's Whisker, Vine | ##
+
+
+block toBase {
+	log "Going to Walruskberg - toBase function"
+	if not p1 inzone Polaris/PL_Z00_Walruskberg {
+		if windowdisabled ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton'] {
+			sleep 1.0
+			call toBase
+		}
+		p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'GoHomeButton']
+		until p1 inzone Polaris/PL_Z00_Walruskberg {
+			sleep 0.5
+		}
+	}
+}
+block replenishHealth {
+	log "Checking for health"
+	while p1 healthbelow 100% {
+		p1 entitytp WC_WispHealth
+		sleep 2
+		p1 tp XYZ(2955.563, 3666.346, -970.572)
+	}
+	log "Full Health, continuing..."
+}
+block replenishMana {
+	call toBase
+	log "Checking for mana"
+	while p1 manabelow 30% {
+		p1 entitytp WC_WispMana
+		sleep 0.5
+	}
+	log "Full Mana, continuing..."
+}
+block replenish {
+	if not p1 inzone Polaris/PL_Z00_Walruskberg {
+		call replenishMana
+	}
+}
+block getElixir {
+	log "Going to Scales of Knowledge"
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage'] {
+		# TP to scales
+		p1 entitytp PL-SCALING
+		sleep 0.5
+	}
+	log "Collecting elixir"
+	until p1 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+		p1 sendkey X, 0.1
+		sleep 1.0
+		p1 clickwindow ['WorldView', 'NPCServicesWin', 'ControlSprite', 'optionsLayout', 'NPCServicesOptionWindow', 'OptionButton']
+	}
+}
+block toSkyAnchorPeak {
+	log "Checking if elixir is gone"
+	if not p1 windowvisible ['WorldView', 'windowHUD', 'wndElixirContainer', 'sprtElixir1'] {
+		log "Elixir is gone, going to mark @ Sky Anchor Peak"
+		until p1 inzone Polaris/Interiors/PL_Z07_SkyAnchorPeak {
+			p1 sendkey PAGE_UP, 0.1
+			sleep 0.5
+		}
+		log "Awaiting sigil"
+		p1 waitforpath ['WorldView', 'NPCRangeWin', 'imgBackground', 'NPCRangeTxtMessage']
+		until p1 inzone Polaris/Interiors/PL_Z07_PL_Horizon_Hold {
+			log "Entering sigil"
+			p1 sendkey X, 0.1
+			sleep 1.0
+		}
+		if p1 inzone Polaris/Interiors/PL_Z07_PL_Horizon_Hold {
+			call getElixir
+		}
+		else {
+			log "Something went wrong, retrying this block"
+			call toSkyAnchorPeak
+		}
+	}
+	else {
+		log "Elixir is still active"
+	}
+}
+block toBorisTheBoarder {
+	if p1 inzone Polaris/PL_Z00_Walruskberg {
+		until p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "Kalypso" {
+			p1 tp XYZ(-1155.448, 2302.217, -129.343)
+		}
+		until p1 inzone Polaris/Interiors/PL_Z06_TitanPod {
+			p1 sendkey X, 1
+		}
+	}
+	call replenishHealth
+	until p1 windowvisible ['WorldView', 'NPCRangeWin', 'imgBackground', 'TeamUpButton'] {
+		p1 tp XYZ(51.961, 5834.714, -970.572)
+	}
+	until p1 inzone Polaris/Interiors/PL_Z06_Kalypso_BelowDeck {
+		log "Entering Kalypso"
+		p1 sendkey X, 0.1
+		sleep 1.0
+	}
+	log "Completing quest objectives"
+	until p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "Alternative" {
+		p1 tp XYZ(299.564, -2045.957, 0.015)
+	}
+	until not p1 windowvisible ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] {
+		p1 sendkey X, 1
+	}
+	until p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "Flue" {
+		p1 tp XYZ(-362.489, -2180.312, 0.018)
+	}
+	until not p1 windowvisible ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] {
+		p1 sendkey X, 1
+	}
+	until p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "Steam" {
+		p1 tp XYZ(358.492, 568.948, 0.000)
+	}
+	until not p1 windowvisible ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] {
+		p1 sendkey X, 1
+	}
+	until p1 windowtext ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] contains "Safety" {
+		p1 tp XYZ(-27.141, -1258.709, 0.001)
+	}
+	until not p1 windowvisible ['WorldView', 'NPCRangeWin', 'wndTitleBackground', 'NPCRangeTxtTitle'] {
+		p1 sendkey X, 1
+	}
+	until p1 inzone Polaris/Interiors/PL_Z06_Kalypso_AboveDeck {
+		p1 tp XYZ(11.655, 2304.398, 280.697)
+	}
+	p1 tp XYZ(590.557, 691.067, 0.183)
+	sleep 2
+	until p1 windowvisible ['WorldView', 'PlanningPhase', 'Alignment', 'PlanningPhaseSubWindow', 'PlanningTimer'] {
+		p1 entitytp PL_Bacuda_D
+		sleep 2.0
+	}
+	
+	waitforcombat completion
+}
+block main {
+	call toSkyAnchorPeak
+	call toBase
+	call replenish
+	call toBorisTheBoarder
+}
+call main
