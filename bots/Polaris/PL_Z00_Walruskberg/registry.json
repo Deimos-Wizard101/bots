@@ -1,0 +1,17 @@
+{
+  "zone": "Polaris/PL_Z00_Walruskberg",
+  "world": "Polaris",
+  "count": 1,
+  "bots": [
+    {
+      "name": "Boris the Boarder - Rank 8 to Polaris spellements",
+      "zone": "Polaris/PL_Z00_Walruskberg",
+      "world": "Polaris",
+      "author": "mugshot",
+      "format": "expertmode",
+      "clients": "==1",
+      "description": "Notable drops include Amber, Steel, Titanium, King Parsley, Ultra King Parsley, Ice Horns, Stalwart Guardian, and spellements of course",
+      "path": "bots/Polaris/PL_Z00_Walruskberg/Boris_the_Boarder_-_Rank_8_to_Polaris_spellements.txt"
+    }
+  ]
+}

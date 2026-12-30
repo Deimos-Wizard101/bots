@@ -1,6 +1,6 @@
 {
   "generated_by": "scripts/registry.py",
-  "count": 861,
+  "count": 862,
   "worlds": [
     "Ahmarra",
     "Aquila",
@@ -225,6 +225,7 @@
     "Novus/NV_Z05_LaVilleRose": 2,
     "Novus/NV_Z06_NucleusGallery": 3,
     "Polaris": 8,
+    "Polaris/PL_Z00_Walruskberg": 1,
     "Polaris/PL_Z04_UrvilleStation": 1,
     "Polaris/PL_Z07_BorealisPeaks": 3,
     "ThePhantomZoneWorld": 1,
@@ -6379,6 +6380,15 @@
       "format": "bot",
       "clients": "== 2",
       "path": "bots/Polaris/Warlord Minak Bot [Mana+Health Collection] - p2 - WarlordMinak - Bot Farm.txt"
+    },
+    {
+      "name": "Boris the Boarder - Rank 8 to Polaris spellements",
+      "zone": "Polaris/PL_Z00_Walruskberg",
+      "world": "Polaris",
+      "author": "mugshot",
+      "format": "expertmode",
+      "clients": "==1",
+      "path": "bots/Polaris/PL_Z00_Walruskberg/Boris_the_Boarder_-_Rank_8_to_Polaris_spellements.txt"
     },
     {
       "name": "Polaris Cantrips Chest (AUTOMATIC) - Urville Station",
