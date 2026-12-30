@@ -1,0 +1,56 @@
+###deimos_expertmode
+# @name: Zaneki Farm | MooShu
+# @zone: MooShu/MS_Plague/MS_Plague_Hub_FarmVillage
+# @author: clearly.gg
+# @format: expertmode
+# @description: Automated Zaneki farming in Shirataki Temple, MooShu.
+# 
+# ### Features
+# - Automatic dungeon entry and navigation
+# - Automatic mark and recall
+# - Continuous farming loop
+# - Multi-client support
+# 
+# ### Instructions
+# 1. Start in Shoshun Village.
+# 2. Enable Auto Combat.
+# 3. Ensure you have sufficient mana.
+# 4. Run the bot.
+# 
+# ### Requirements
+# - Shirataki Temple unlocked
+# - Suitable combat configuration
+# 
+# [Boss Information](https://wiki.wizard101central.com/wiki/Creature:Zaneki)
+
+loop {
+    mass tp XYZ(-172.000, 15823.999, 702.072)
+    sleep 1
+
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    sleep 1
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'MarkButton']
+    sleep 2
+
+    mass tp XYZ(-169.013, 15644.019, 702.072)
+    sleep 1
+    mass sendkey X, 0.1
+    sleep 2
+
+    mass waitforzonechange completion
+
+    mass tp XYZ(4019.465, 22309.021, 153.522)
+
+    mass waitforzonechange completion
+
+    mass tp XYZ(31.868, -196.438, -99.999)
+
+    mass waitforcombat completion
+    sleep 2
+
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+    mass clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'RecallButton']
+
+    mass waitforzonechange completion
+    sleep 2
+}
